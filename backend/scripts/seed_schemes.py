@@ -61,6 +61,15 @@ async def seed():
             dept = s.get("department", "Ministry of Health & Family Welfare")
             state = s.get("state", "Central / All India")
             official_url = s.get("official_url", "")
+            portal_url = s.get("portal_url") or official_url
+            guidelines_url = s.get("guidelines_url") or official_url
+            verification_status = s.get("verification_status", "VERIFIED")
+            how_to_apply = {
+                "application_mode": s.get("application_mode", ""),
+                "where_to_apply": s.get("where_to_apply", ""),
+                "how_to_apply_steps": s.get("how_to_apply_steps", []),
+                "helpline": s.get("helpline", ""),
+            }
             benefits_summary = s.get("benefits_summary", "")
             coverage_amount = s.get("coverage_amount_inr", "Coverage per scheme rules")
             cashless = s.get("cashless", True)
@@ -79,12 +88,16 @@ async def seed():
                 scheme_name=s_name,
                 department=dept,
                 state=state,
-                category="State Government" if "Central" not in state and "India" not in state else "Central Government",
+                category="State Government" if not str(s_id).startswith("scheme_C") and "Central" not in state and "India" not in state else "Central Government",
                 coverage_amount=coverage_amount,
                 cashless=cashless,
                 eligibility=eligibility_str,
                 benefits=benefits_str,
                 official_url=official_url,
+                portal_url=portal_url,
+                guidelines_url=guidelines_url,
+                verification_status=verification_status,
+                how_to_apply=how_to_apply,
                 last_updated=date(2026, 3, 1),
                 eligibility_criteria=elig_criteria,
                 key_covered_conditions=s.get("key_covered_conditions", []),

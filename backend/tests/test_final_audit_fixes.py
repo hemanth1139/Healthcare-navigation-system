@@ -25,7 +25,7 @@ from app.models.profile import PatientProfile
 from app.rag.embeddings import EmbeddingService
 from app.rag.vectorstore import VectorStore, _cosine_similarity
 from app.rag.pipeline import resolve_scheme_context, _evaluate_scheme_criteria, ALL_SCHEMES_MAP
-from app.services.prediction_service import RuleBasedPredictionService
+from app.services.prediction_service import PredictionService
 
 pytestmark = pytest.mark.asyncio
 

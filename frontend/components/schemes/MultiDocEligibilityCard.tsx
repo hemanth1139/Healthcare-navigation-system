@@ -31,6 +31,8 @@ import {
   Briefcase,
   Accessibility,
   Baby,
+  Globe,
+  PhoneCall,
 } from "lucide-react";
 
 interface MultiDocEligibilityCardProps {
@@ -744,6 +746,13 @@ export const MultiDocEligibilityCard: React.FC<MultiDocEligibilityCardProps> = (
               const sRelevance = source.relevance_score ?? fsource.relevanceScore ?? sMatch;
               const sCoverage = source.coverage_amount || fsource.coverageAmount || "Per official guidelines";
               const sUrl = source.official_url || fsource.officialUrl;
+              const sPortalUrl = source.portal_url || (source as any).portalUrl || sUrl;
+              const sGuidelinesUrl = source.guidelines_url || (source as any).guidelinesUrl || sUrl;
+              const sReqDocs: string[] = source.required_documents || (source as any).requiredDocuments || [];
+              const sApplySteps: string[] = source.how_to_apply_steps || (source as any).howToApplySteps || [];
+              const sWhereToApply: string | undefined = source.where_to_apply || (source as any).whereToApply;
+              const sApplyMode: string | undefined = source.application_mode || (source as any).applicationMode;
+              const sHelpline: string | undefined = source.helpline;
               const sStatus = source.status?.replaceAll("_", " ") || "Potential match";
               const useIndigoAccent = idx % 2 === 1;
 
@@ -807,31 +816,102 @@ export const MultiDocEligibilityCard: React.FC<MultiDocEligibilityCardProps> = (
                         </ul>
                       </div>
                     )}
+                    {(sWhereToApply || sApplySteps.length > 0 || sReqDocs.length > 0) && (
+                      <details className="rounded-xl bg-teal-50/70 dark:bg-teal-950/20 border border-teal-200/70 dark:border-teal-900/50 p-3 group/apply">
+                        <summary className="text-[11px] font-bold text-teal-800 dark:text-teal-300 cursor-pointer flex items-center justify-between">
+                          <span>How to Apply &amp; Required Documents</span>
+                          <ChevronDown className="w-3.5 h-3.5 group-open/apply:rotate-180 transition-transform" />
+                        </summary>
+                        <div className="mt-2.5 flex flex-col gap-2.5 text-xs text-slate-700 dark:text-slate-300">
+                          {sApplyMode && (
+                            <p className="text-[11px]">
+                              <strong className="text-slate-900 dark:text-white">Mode:</strong> {sApplyMode}
+                            </p>
+                          )}
+                          {sWhereToApply && (
+                            <p className="text-[11px] leading-relaxed">
+                              <strong className="text-slate-900 dark:text-white">Where to apply:</strong> {sWhereToApply}
+                            </p>
+                          )}
+                          {sApplySteps.length > 0 && (
+                            <div>
+                              <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Steps</p>
+                              <ol className="list-decimal list-inside space-y-1 text-[11px] leading-relaxed">
+                                {sApplySteps.map((st, sIdx) => (
+                                  <li key={sIdx}>{st}</li>
+                                ))}
+                              </ol>
+                            </div>
+                          )}
+                          {sReqDocs.length > 0 && (
+                            <div>
+                              <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">Required Documents</p>
+                              <div className="flex flex-wrap gap-1">
+                                {sReqDocs.map((doc, dIdx) => (
+                                  <span key={dIdx} className="text-[10px] px-2 py-0.5 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+                                    {doc}
+                                  </span>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+                          {sHelpline && (
+                            <p className="text-[11px] flex items-center gap-1.5 text-teal-800 dark:text-teal-300 font-semibold">
+                              <PhoneCall className="w-3 h-3 shrink-0" />
+                              <span>Helpline: {sHelpline}</span>
+                            </p>
+                          )}
+                        </div>
+                      </details>
+                    )}
                     <p className="text-[10px] leading-relaxed text-slate-500 dark:text-slate-400">
                       Initial profile-based match only; final approval and enrollment are decided by the scheme authority.
                     </p>
                   </div>
 
-                  <div className="mx-4 flex items-center justify-between gap-2 py-3 border-t border-slate-100 dark:border-slate-800/80">
-                    <Link
-                      href={`/schemes/${sId}/eligibility`}
-                      className="inline-flex items-center gap-1 text-xs font-bold text-teal-600 dark:text-teal-400 hover:text-teal-700 hover:underline"
-                    >
-                      Check Eligibility
-                      <ArrowRight className="w-3 h-3" />
-                    </Link>
-
-                    {sUrl && (
-                      <a
-                        href={sUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-[11px] text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
+                  <div className="mx-4 flex flex-wrap items-center justify-between gap-2 py-3 border-t border-slate-100 dark:border-slate-800/80">
+                    <div className="flex items-center gap-3">
+                      <Link
+                        href={`/schemes/${sId}/eligibility`}
+                        className="inline-flex items-center gap-1 text-xs font-bold text-teal-600 dark:text-teal-400 hover:text-teal-700 hover:underline"
                       >
-                        Official Portal
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
-                    )}
+                        Check Eligibility
+                        <ArrowRight className="w-3 h-3" />
+                      </Link>
+                      {sId.startsWith("scheme_") && (
+                        <Link
+                          href={`/schemes/${sId}`}
+                          className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-600 dark:text-slate-300 hover:text-teal-700 hover:underline"
+                        >
+                          Details
+                        </Link>
+                      )}
+                    </div>
+
+                    <div className="flex items-center gap-2">
+                      {sGuidelinesUrl && sGuidelinesUrl !== sPortalUrl && (
+                        <a
+                          href={sGuidelinesUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-[11px] font-medium text-slate-500 hover:text-slate-700 dark:hover:text-slate-200"
+                        >
+                          Guidelines
+                          <ExternalLink className="w-2.5 h-2.5" />
+                        </a>
+                      )}
+                      {(sPortalUrl || sUrl) && (
+                        <a
+                          href={sPortalUrl || sUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-lg bg-teal-600 hover:bg-teal-700 text-white transition-colors"
+                        >
+                          <span>Apply / Website</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
               );
@@ -865,6 +945,133 @@ export const MultiDocEligibilityCard: React.FC<MultiDocEligibilityCardProps> = (
             </div>
           </div>
         )}
+
+      {/* Single-Scheme Official Website, Portal & How-to-Apply Action Card */}
+      {queryType !== "MULTI_SCHEME_ELIGIBILITY_QUERY" && (() => {
+        const firstEv = evidenceSources[0];
+        const firstScheme = (Array.isArray(result.schemes) ? result.schemes[0] : null) as Record<string, any> | null;
+        const details = result.scheme_details || (result as any).schemeDetails;
+        const officialUrl = details?.official_url || firstScheme?.official_url || firstEv?.official_url;
+        const portalUrl = details?.portal_url || firstScheme?.portal_url || firstEv?.portal_url || officialUrl;
+        const guidelinesUrl = details?.guidelines_url || firstScheme?.guidelines_url || firstEv?.guidelines_url;
+        const whereToApply = details?.where_to_apply || firstScheme?.where_to_apply || firstEv?.where_to_apply;
+        const applyMode = details?.application_mode || firstScheme?.application_mode || firstEv?.application_mode;
+        const applySteps: string[] = details?.how_to_apply_steps || firstScheme?.how_to_apply_steps || firstEv?.how_to_apply_steps || [];
+        const reqDocs: string[] = details?.required_documents || firstScheme?.required_documents || firstEv?.required_documents || [];
+        const helpline = details?.helpline || firstScheme?.helpline || firstEv?.helpline;
+        const schemeIdForLink = details?.scheme_id || result.scheme_id || firstScheme?.scheme_id;
+
+        if (!officialUrl && !portalUrl && applySteps.length === 0 && reqDocs.length === 0) {
+          return null;
+        }
+
+        return (
+          <div className="rounded-2xl bg-white/90 dark:bg-slate-900/70 border border-teal-200 dark:border-teal-800/80 p-4 flex flex-col gap-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 dark:border-slate-800 pb-2.5">
+              <div className="flex items-center gap-2">
+                <Globe className="w-4 h-4 text-[#0D9488]" />
+                <span className="text-xs font-bold text-slate-900 dark:text-white">
+                  Official Website &amp; How to Apply
+                </span>
+                {applyMode && (
+                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-teal-50 dark:bg-teal-950/40 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800">
+                    {applyMode}
+                  </span>
+                )}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {portalUrl && (
+                  <a
+                    href={portalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-xl bg-[#0D9488] hover:bg-[#0F766E] text-white transition-colors shadow-xs"
+                  >
+                    <span>Apply / Official Portal</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                )}
+                {officialUrl && officialUrl !== portalUrl && (
+                  <a
+                    href={officialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 text-[#0D9488] dark:text-[#14B8A6] border border-teal-500/20 transition-colors"
+                  >
+                    <span>Official Website</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
+                {guidelinesUrl && guidelinesUrl !== portalUrl && guidelinesUrl !== officialUrl && (
+                  <a
+                    href={guidelinesUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors"
+                  >
+                    <span>Guidelines</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
+                {schemeIdForLink && String(schemeIdForLink).startsWith("scheme_") && (
+                  <Link
+                    href={`/schemes/${schemeIdForLink}`}
+                    className="inline-flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+                  >
+                    <span>Full Scheme Page</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                )}
+              </div>
+            </div>
+
+            {whereToApply && (
+              <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                <strong className="text-slate-900 dark:text-white">Where to apply:</strong> {whereToApply}
+              </p>
+            )}
+
+            {applySteps.length > 0 && (
+              <div>
+                <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">
+                  Application Steps
+                </p>
+                <ol className="list-decimal list-inside space-y-1 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                  {applySteps.map((step, i) => (
+                    <li key={i}>{step}</li>
+                  ))}
+                </ol>
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
+              {reqDocs.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 mr-1">
+                    Documents:
+                  </span>
+                  {reqDocs.map((doc, i) => (
+                    <span
+                      key={i}
+                      className="text-[11px] px-2 py-0.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/70 dark:border-slate-700"
+                    >
+                      {doc}
+                    </span>
+                  ))}
+                </div>
+              )}
+
+              {helpline && (
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-teal-700 dark:text-teal-300">
+                  <PhoneCall className="w-3.5 h-3.5" />
+                  Helpline: {helpline}
+                </span>
+              )}
+            </div>
+          </div>
+        );
+      })()}
 
       {/* Criteria Breakdown (for single-scheme evaluation) */}
       {criteriaBreakdown.length > 0 && queryType !== "MULTI_SCHEME_ELIGIBILITY_QUERY" && (

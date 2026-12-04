@@ -2,11 +2,14 @@
 Pytest configuration and shared fixtures.
 """
 
+import os
+import shutil
 import pytest
 import asyncio
 from typing import AsyncGenerator
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
 
+from app.config import settings
 from app.core.database import Base, get_db
 from app.main import app
 
@@ -24,6 +27,22 @@ TestingSessionLocal = async_sessionmaker(
     expire_on_commit=False,
 )
 # ─── DB session factory ───────────────────────────────────────────────────────
+
+
+@pytest.fixture(scope="session", autouse=True)
+def isolate_vector_store(tmp_path_factory):
+    """Isolate VectorStore writes during tests so production vector_store.json is never mutated."""
+    orig_dir = settings.VECTOR_STORE_DIRECTORY
+    test_vs_dir = tmp_path_factory.mktemp("vector_store")
+    orig_file = os.path.join(os.path.abspath(orig_dir), "vector_store.json")
+    if os.path.exists(orig_file):
+        shutil.copy2(orig_file, test_vs_dir / "vector_store.json")
+    settings.VECTOR_STORE_DIRECTORY = str(test_vs_dir)
+    import app.rag.pipeline as rag_pipeline
+    rag_pipeline._vector_store = None
+    yield
+    rag_pipeline._vector_store = None
+    settings.VECTOR_STORE_DIRECTORY = orig_dir
 
 
 @pytest.fixture(scope="session", autouse=True)

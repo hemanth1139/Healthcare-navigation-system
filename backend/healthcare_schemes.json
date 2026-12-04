@@ -31,11 +31,19 @@
       "Non-approved treatment"
     ],
     "chunks": [
+      "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) (scheme_C01) is administered by National Health Authority, Ministry of Health and Family Welfare, Government of India. It is available in Central / All India (implemented in most States/UTs). Official website: https://nha.gov.in/PM-JAY. Application portal: https://beneficiary.nha.gov.in/. Summary: Cashless secondary and tertiary hospitalization cover for eligible poor and vulnerable families at empanelled public and private hospitals across India.",
+      "Coverage under Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary). Cashless treatment is available at empanelled hospitals.",
+      "Eligibility criteria for Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Income limit: Primarily SECC 2011 and other notified categories; no single universal income ceiling. BPL/SECC required: SECC 2011 or other notified category. Age group: All Ages. Target beneficiaries: Poor and vulnerable households as per SECC and state lists.",
+      "Required documents for Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Aadhaar or approved identity proof; Ration card / family card where applicable; Ayushman beneficiary record / card. All documents must be valid and original or attested copies as per official guidelines.",
+      "Conditions and services covered under Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Secondary and tertiary hospitalization; Major surgeries; Oncology; Cardiovascular procedures. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Exclusions and procedures NOT covered under Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Routine OPD outside packages; Cosmetic procedures; Non-approved treatment. Patients should verify specific exclusions with the scheme authority before treatment.",
+      "How to apply for Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Where to apply: AB-PMJAY Beneficiary Portal (beneficiary.nha.gov.in), Common Service Centre (CSC), or Ayushman Mitra desk at any empanelled hospital. Official website: https://nha.gov.in/PM-JAY; Application portal: https://beneficiary.nha.gov.in/; Guidelines: https://pmjay.gov.in/. Step 1: Check your eligibility online at https://beneficiary.nha.gov.in/ using your mobile number, Aadhaar, or ration card / SECC details. Step 2: If listed, complete Aadhaar e-KYC online or at an Ayushman Mitra / CSC kiosk to generate your Ayushman Card. Step 3: Present your Ayushman Card and Aadhaar/ID proof at an empanelled public or private hospital for cashless admission. Helpline: 14555 / 1800-11-4477.",
+      "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://beneficiary.nha.gov.in/) for enrollment details.",
+      "Key facts about Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Department: National Health Authority, Ministry of Health and Family Welfare, Government of India. State: Central / All India (implemented in most States/UTs). Coverage: Up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary). Cashless: Yes. Age group: All Ages. Income ceiling: Primarily SECC 2011 and other notified categories; no single universal income ceiling.",
       "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) (scheme_C01) is administered by National Health Authority, Ministry of Health and Family Welfare, Government of India. It is available in Central / All India (implemented in most States/UTs). Official website: https://pmjay.gov.in/. Summary: Cashless secondary and tertiary hospitalization cover for eligible poor and vulnerable families at empanelled public and private hospitals across India.",
       "Coverage under Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary). Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Income limit: Primarily SECC 2011 and other notified categories; no single universal income ceiling. BPL/SECC required: SECC 2011 or other notified category. Age group: All Ages. Target beneficiaries: Poor and vulnerable households as per SECC and state lists.",
       "Required documents for Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Aadhaar or approved identity proof; Ration card / family card where applicable; Ayushman beneficiary record / card. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Secondary and tertiary hospitalization; Major surgeries; Oncology; Cardiovascular procedures. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Routine OPD outside packages; Cosmetic procedures; Non-approved treatment. Patients should verify specific exclusions with the scheme authority before treatment.",
       "How to apply for Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY): Visit the official portal at https://pmjay.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or National Health Authority, Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
       "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
@@ -46,7 +54,15 @@
     ],
     "portal_url": "https://beneficiary.nha.gov.in/",
     "guidelines_url": "https://pmjay.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Online Self-Verification / CSC / Empanelled Hospital Desk",
+    "where_to_apply": "AB-PMJAY Beneficiary Portal (beneficiary.nha.gov.in), Common Service Centre (CSC), or Ayushman Mitra desk at any empanelled hospital",
+    "helpline": "14555 / 1800-11-4477",
+    "how_to_apply_steps": [
+      "Check your eligibility online at https://beneficiary.nha.gov.in/ using your mobile number, Aadhaar, or ration card / SECC details.",
+      "If listed, complete Aadhaar e-KYC online or at an Ayushman Mitra / CSC kiosk to generate your Ayushman Card.",
+      "Present your Ayushman Card and Aadhaar/ID proof at an empanelled public or private hospital for cashless admission."
+    ]
   },
   {
     "scheme_id": "scheme_C02",
@@ -80,14 +96,14 @@
       "Non-approved treatment"
     ],
     "chunks": [
-      "Ayushman Vay Vandana Card (PM-JAY for 70+) (scheme_C02) is administered by National Health Authority, Ministry of Health and Family Welfare, Government of India. It is available in Central / All India. Official website: https://pmjay.gov.in/. Summary: Dedicated Ayushman card for all Indian citizens aged 70 years and above, enabling cashless secondary and tertiary hospital treatment under AB-PMJAY.",
+      "Ayushman Vay Vandana Card (PM-JAY for 70+) (scheme_C02) is administered by National Health Authority, Ministry of Health and Family Welfare, Government of India. It is available in Central / All India. Official website: https://nha.gov.in/PM-JAY. Application portal: https://beneficiary.nha.gov.in/. Summary: Dedicated Ayushman card for all Indian citizens aged 70 years and above, enabling cashless secondary and tertiary hospital treatment under AB-PMJAY.",
       "Coverage under Ayushman Vay Vandana Card (PM-JAY for 70+): Up to ₹5 lakh per eligible senior citizen family unit per year under PM-JAY packages. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Ayushman Vay Vandana Card (PM-JAY for 70+): Income limit: No income ceiling for 70+ category. BPL/SECC required: No. Age group: Senior Citizens (70 years and above). Target beneficiaries: All Indian citizens aged 70+ irrespective of income.",
       "Required documents for Ayushman Vay Vandana Card (PM-JAY for 70+): Aadhaar; Age proof; Mobile number for OTP. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Ayushman Vay Vandana Card (PM-JAY for 70+): Secondary and tertiary hospitalization; Major surgeries; Oncology; Cardiac procedures. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Ayushman Vay Vandana Card (PM-JAY for 70+): Secondary and tertiary hospitalization; Major surgeries; Oncology; Cardiac procedures. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Ayushman Vay Vandana Card (PM-JAY for 70+): Routine OPD outside packages; Cosmetic procedures; Non-approved treatment. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Ayushman Vay Vandana Card (PM-JAY for 70+): Visit the official portal at https://pmjay.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or National Health Authority, Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Ayushman Vay Vandana Card (PM-JAY for 70+) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Ayushman Vay Vandana Card (PM-JAY for 70+): Where to apply: NHA Beneficiary Portal (beneficiary.nha.gov.in), Ayushman App, CSC, or Ayushman Mitra desk at empanelled hospitals. Official website: https://nha.gov.in/PM-JAY; Application portal: https://beneficiary.nha.gov.in/; Guidelines: https://pmjay.gov.in/. Step 1: Visit https://beneficiary.nha.gov.in/ or open the Ayushman App and select the 70+ senior citizen (Vay Vandana) option. Step 2: Verify age (70 years or above) via Aadhaar e-KYC and OTP on your linked mobile number. Step 3: Download your Ayushman Vay Vandana Card and show it at any PM-JAY empanelled hospital for cashless care. Helpline: 14555.",
+      "Ayushman Vay Vandana Card (PM-JAY for 70+) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://beneficiary.nha.gov.in/) for enrollment details.",
       "Key facts about Ayushman Vay Vandana Card (PM-JAY for 70+): Department: National Health Authority, Ministry of Health and Family Welfare, Government of India. State: Central / All India. Coverage: Up to ₹5 lakh per eligible senior citizen family unit per year under PM-JAY packages. Cashless: Yes. Age group: Senior Citizens (70 years and above). Income ceiling: No income ceiling for 70+ category.",
       "Launched in 2024 to cover all Indians aged 70+ under PM-JAY.",
       "Provides a distinct Ayushman card for senior citizens.",
@@ -95,7 +111,15 @@
     ],
     "portal_url": "https://beneficiary.nha.gov.in/",
     "guidelines_url": "https://pmjay.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Online e-KYC / Ayushman App / Empanelled Hospital Desk",
+    "where_to_apply": "NHA Beneficiary Portal (beneficiary.nha.gov.in), Ayushman App, CSC, or Ayushman Mitra desk at empanelled hospitals",
+    "helpline": "14555",
+    "how_to_apply_steps": [
+      "Visit https://beneficiary.nha.gov.in/ or open the Ayushman App and select the 70+ senior citizen (Vay Vandana) option.",
+      "Verify age (70 years or above) via Aadhaar e-KYC and OTP on your linked mobile number.",
+      "Download your Ayushman Vay Vandana Card and show it at any PM-JAY empanelled hospital for cashless care."
+    ]
   },
   {
     "scheme_id": "scheme_C03",
@@ -130,14 +154,14 @@
       "Non-medically necessary procedures"
     ],
     "chunks": [
-      "Central Government Health Scheme (CGHS) (scheme_C03) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / Selected cities and Government establishments in India. Official website: https://cghs.nic.in/. Summary: Comprehensive medical care for eligible Central Government employees, pensioners and dependents, including OPD, medicines, diagnostics and hospitalization under CGHS rules.",
+      "Central Government Health Scheme (CGHS) (scheme_C03) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / Selected cities and Government establishments in India. Official website: https://cghs.nic.in/. Application portal: https://cghs.nic.in/. Summary: Comprehensive medical care for eligible Central Government employees, pensioners and dependents, including OPD, medicines, diagnostics and hospitalization under CGHS rules.",
       "Coverage under Central Government Health Scheme (CGHS): No fixed annual sum insured; governed by CGHS entitlement and approved rates. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Central Government Health Scheme (CGHS): Income limit: N/A. BPL/SECC required: No. Age group: Eligible employees, pensioners and dependents. Target beneficiaries: Central Government employees, pensioners and eligible dependents.",
       "Required documents for Central Government Health Scheme (CGHS): CGHS card or electronic record; Employee or pension documentation; Identity proof; Dependency proof where applicable. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Central Government Health Scheme (CGHS): OPD consultation; Diagnostics; Medicines; Hospitalization. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Central Government Health Scheme (CGHS): OPD consultation; Diagnostics; Medicines; Hospitalization. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Central Government Health Scheme (CGHS): Non-beneficiaries; Unapproved services; Non-medically necessary procedures. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Central Government Health Scheme (CGHS): Visit the official portal at https://cghs.nic.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Central Government Health Scheme (CGHS) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Central Government Health Scheme (CGHS): Where to apply: CGHS Portal (cghs.nic.in), your Central Government office/ministry admin (for serving staff), or nearest CGHS Wellness Centre (for pensioners). Official website: https://cghs.nic.in/; Application portal: https://cghs.nic.in/; Guidelines: https://cghs.nic.in/index.php. Step 1: Submit the CGHS card application online through https://cghs.nic.in/ or via your Ministry/Department administration. Step 2: Attach employee ID or Pension Payment Order (PPO), Aadhaar/ID proof, photographs, and dependency proofs for family members. Step 3: Collect your CGHS Plastic Card / digital card and register with your local CGHS Wellness Centre for OPD and empanelled hospital referrals. Helpline: 1800-208-8900.",
+      "Central Government Health Scheme (CGHS) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://cghs.nic.in/) for enrollment details.",
       "Key facts about Central Government Health Scheme (CGHS): Department: Ministry of Health and Family Welfare, Government of India. State: Central / Selected cities and Government establishments in India. Coverage: No fixed annual sum insured; governed by CGHS entitlement and approved rates. Cashless: Yes. Age group: Eligible employees, pensioners and dependents. Income ceiling: N/A.",
       "CGHS provides comprehensive care rather than a fixed insurance limit.",
       "Eligibility depends on Central Government employment or pension status.",
@@ -145,7 +169,15 @@
     ],
     "portal_url": "https://cghs.nic.in/",
     "guidelines_url": "https://cghs.nic.in/index.php",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Online CGHS Portal / Department HR / Wellness Centre",
+    "where_to_apply": "CGHS Portal (cghs.nic.in), your Central Government office/ministry admin (for serving staff), or nearest CGHS Wellness Centre (for pensioners)",
+    "helpline": "1800-208-8900",
+    "how_to_apply_steps": [
+      "Submit the CGHS card application online through https://cghs.nic.in/ or via your Ministry/Department administration.",
+      "Attach employee ID or Pension Payment Order (PPO), Aadhaar/ID proof, photographs, and dependency proofs for family members.",
+      "Collect your CGHS Plastic Card / digital card and register with your local CGHS Wellness Centre for OPD and empanelled hospital referrals."
+    ]
   },
   {
     "scheme_id": "scheme_C04",
@@ -180,14 +212,14 @@
       "Non-medically necessary procedures"
     ],
     "chunks": [
-      "Employees' State Insurance Scheme (ESIC) (scheme_C04) is administered by Employees' State Insurance Corporation, Ministry of Labour and Employment, Government of India. It is available in Central / Implemented in 668+ districts across India. Official website: https://www.esic.nic.in/. Summary: Social security and health insurance for organized-sector employees and their families, covering hospitalization, maternity, disability and dependents' benefits.",
+      "Employees' State Insurance Scheme (ESIC) (scheme_C04) is administered by Employees' State Insurance Corporation, Ministry of Labour and Employment, Government of India. It is available in Central / Implemented in 668+ districts across India. Official website: https://www.esic.gov.in/. Application portal: https://www.esic.gov.in/. Summary: Social security and health insurance for organized-sector employees and their families, covering hospitalization, maternity, disability and dependents' benefits.",
       "Coverage under Employees' State Insurance Scheme (ESIC): No fixed annual sum insured; benefits as per ESIC rules and wage limits. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Employees' State Insurance Scheme (ESIC): Income limit: Employees earning up to ₹21,000 per month (₹25,000 for persons with disabilities). BPL/SECC required: No. Age group: Working-age employees and dependents. Target beneficiaries: Employees in ESIC-covered establishments and their families.",
       "Required documents for Employees' State Insurance Scheme (ESIC): ESIC number / IP number; Aadhaar; Employer details; Bank account details. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Employees' State Insurance Scheme (ESIC): Hospitalization; Maternity care; Disability benefits; Dependents' benefits in case of employment-related death. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Employees' State Insurance Scheme (ESIC): Hospitalization; Maternity care; Disability benefits; Dependents' benefits in case of employment-related death. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Employees' State Insurance Scheme (ESIC): Employees above wage ceiling; Establishments not covered under ESIC; Non-medically necessary procedures. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Employees' State Insurance Scheme (ESIC): Visit the official portal at https://www.esic.nic.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Employees' State Insurance Corporation, Ministry of Labour and Employment, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Employees' State Insurance Scheme (ESIC) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Employees' State Insurance Scheme (ESIC): Where to apply: Employer HR department via ESIC Portal (esic.gov.in) and your nearest ESIC Dispensary / Branch Office. Official website: https://www.esic.gov.in/; Application portal: https://www.esic.gov.in/; Guidelines: https://www.esic.gov.in/health-insurance. Step 1: Ask your employer (in an ESIC-covered establishment) to register you on the ESIC portal (https://www.esic.gov.in/) and generate your 17-digit Insurance Number (IP Number). Step 2: Submit Aadhaar, bank details, and family photographs to link your family and obtain your ESIC e-Pehchan Card. Step 3: Visit your mapped ESIC Dispensary or ESIC Hospital with your e-Pehchan Card for cashless care and referrals. Helpline: 1800-11-2526.",
+      "Employees' State Insurance Scheme (ESIC) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://www.esic.gov.in/) for enrollment details.",
       "Key facts about Employees' State Insurance Scheme (ESIC): Department: Employees' State Insurance Corporation, Ministry of Labour and Employment, Government of India. State: Central / Implemented in 668+ districts across India. Coverage: No fixed annual sum insured; benefits as per ESIC rules and wage limits. Cashless: Yes. Age group: Working-age employees and dependents. Income ceiling: Employees earning up to ₹21,000 per month (₹25,000 for persons with disabilities).",
       "ESIC covers organized-sector employees and their families.",
       "Both employer and employee contribute to the scheme.",
@@ -195,7 +227,15 @@
     ],
     "portal_url": "https://www.esic.gov.in/",
     "guidelines_url": "https://www.esic.gov.in/health-insurance",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Employer Registration / ESIC Portal & Dispensary",
+    "where_to_apply": "Employer HR department via ESIC Portal (esic.gov.in) and your nearest ESIC Dispensary / Branch Office",
+    "helpline": "1800-11-2526",
+    "how_to_apply_steps": [
+      "Ask your employer (in an ESIC-covered establishment) to register you on the ESIC portal (https://www.esic.gov.in/) and generate your 17-digit Insurance Number (IP Number).",
+      "Submit Aadhaar, bank details, and family photographs to link your family and obtain your ESIC e-Pehchan Card.",
+      "Visit your mapped ESIC Dispensary or ESIC Hospital with your e-Pehchan Card for cashless care and referrals."
+    ]
   },
   {
     "scheme_id": "scheme_C05",
@@ -232,14 +272,14 @@
       "Non-reimbursable expenses"
     ],
     "chunks": [
-      "Niramaya Health Insurance Scheme (scheme_C05) is administered by National Trust for the Care of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities, Ministry of Social Justice and Empowerment. It is available in Central / All India. Official website: https://thenationaltrust.gov.in/. Summary: Health insurance for persons with Autism, Cerebral Palsy, Mental Retardation or Multiple Disabilities, covering hospitalization, OPD, therapy and transport costs.",
-      "Coverage under Niramaya Health Insurance Scheme: Up to ₹1 lakh per year on reimbursement basis. Reimbursement-based treatment.",
+      "Niramaya Health Insurance Scheme (scheme_C05) is administered by National Trust for the Care of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities, Ministry of Social Justice and Empowerment. It is available in Central / All India. Official website: https://thenationaltrust.gov.in/. Application portal: https://thenationaltrust.gov.in/content/scheme/niramaya.php. Summary: Health insurance for persons with Autism, Cerebral Palsy, Mental Retardation or Multiple Disabilities, covering hospitalization, OPD, therapy and transport costs.",
+      "Coverage under Niramaya Health Insurance Scheme: Up to ₹1 lakh per year on reimbursement basis. Reimbursement or direct benefit transfer (DBT) / in-kind support.",
       "Eligibility criteria for Niramaya Health Insurance Scheme: Income limit: No income ceiling. BPL/SECC required: No. Age group: All Ages. Target beneficiaries: Persons with specified disabilities holding valid disability certificate and UDID.",
       "Required documents for Niramaya Health Insurance Scheme: Disability certificate; UDID card; Identity proof; Bank account details. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Niramaya Health Insurance Scheme: Hospitalization; OPD; Physiotherapy; Speech therapy; Dental care; Transport costs. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Niramaya Health Insurance Scheme: Hospitalization; OPD; Physiotherapy; Speech therapy; Dental care; Transport costs. Benefits are delivered as per scheme guidelines.",
       "Exclusions and procedures NOT covered under Niramaya Health Insurance Scheme: Persons without eligible disability certificate; Treatments outside scheme rules; Non-reimbursable expenses. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Niramaya Health Insurance Scheme: Visit the official portal at https://thenationaltrust.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or National Trust for the Care of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities, Ministry of Social Justice and Empowerment office. Carry all required documents including identity proof and income/category certificates.",
-      "Niramaya Health Insurance Scheme is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Niramaya Health Insurance Scheme: Where to apply: The National Trust portal (thenationaltrust.gov.in) or nearest Local Level Committee (LLC) / Registered Organization (RO). Official website: https://thenationaltrust.gov.in/; Application portal: https://thenationaltrust.gov.in/content/scheme/niramaya.php; Guidelines: https://thenationaltrust.gov.in/. Step 1: Obtain a valid Disability Certificate and UDID card confirming Autism, Cerebral Palsy, Mental Retardation, or Multiple Disabilities. Step 2: Apply online via https://thenationaltrust.gov.in/content/scheme/niramaya.php or through a National Trust Registered Organization with ID, address, and bank details. Step 3: Pay the nominal annual enrollment fee (as applicable), receive your Niramaya Health Card, and submit medical bills for reimbursement. Helpline: 011-43187878.",
+      "Niramaya Health Insurance Scheme is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://thenationaltrust.gov.in/content/scheme/niramaya.php) for enrollment details.",
       "Key facts about Niramaya Health Insurance Scheme: Department: National Trust for the Care of Persons with Autism, Cerebral Palsy, Mental Retardation and Multiple Disabilities, Ministry of Social Justice and Empowerment. State: Central / All India. Coverage: Up to ₹1 lakh per year on reimbursement basis. Cashless: No. Age group: All Ages. Income ceiling: No income ceiling.",
       "Niramaya covers persons with specified disabilities.",
       "Annual premium is ₹250 for BPL and ₹500 for others.",
@@ -247,7 +287,15 @@
     ],
     "portal_url": "https://thenationaltrust.gov.in/content/scheme/niramaya.php",
     "guidelines_url": "https://thenationaltrust.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "National Trust Portal / Registered Disability Organization (SNAC/LLC)",
+    "where_to_apply": "The National Trust portal (thenationaltrust.gov.in) or nearest Local Level Committee (LLC) / Registered Organization (RO)",
+    "helpline": "011-43187878",
+    "how_to_apply_steps": [
+      "Obtain a valid Disability Certificate and UDID card confirming Autism, Cerebral Palsy, Mental Retardation, or Multiple Disabilities.",
+      "Apply online via https://thenationaltrust.gov.in/content/scheme/niramaya.php or through a National Trust Registered Organization with ID, address, and bank details.",
+      "Pay the nominal annual enrollment fee (as applicable), receive your Niramaya Health Card, and submit medical bills for reimbursement."
+    ]
   },
   {
     "scheme_id": "scheme_C06",
@@ -283,14 +331,14 @@
       "Treatment available free elsewhere"
     ],
     "chunks": [
-      "Rashtriya Arogya Nidhi (RAN) (scheme_C06) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / All India. Official website: https://main.mohfw.gov.in/major-programmes/poor-patients-financial-assistance/rashtriya-arogya-nidhi. Summary: One-time financial assistance for BPL patients with specified life-threatening diseases receiving treatment in eligible Government hospitals.",
-      "Coverage under Rashtriya Arogya Nidhi (RAN): Case-based one-time grant; no universal fixed amount. Reimbursement-based treatment.",
+      "Rashtriya Arogya Nidhi (RAN) (scheme_C06) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / All India. Official website: https://mohfw.gov.in/. Application portal: https://mohfw.gov.in/. Summary: One-time financial assistance for BPL patients with specified life-threatening diseases receiving treatment in eligible Government hospitals.",
+      "Coverage under Rashtriya Arogya Nidhi (RAN): Case-based one-time grant; no universal fixed amount. Reimbursement or direct benefit transfer (DBT) / in-kind support.",
       "Eligibility criteria for Rashtriya Arogya Nidhi (RAN): Income limit: Applicable BPL threshold. BPL/SECC required: BPL required. Age group: All Ages. Target beneficiaries: BPL patients with specified life-threatening diseases.",
       "Required documents for Rashtriya Arogya Nidhi (RAN): RAN application; Medical report and treatment estimate; BPL or ration card; Income certificate; Identity proof. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Rashtriya Arogya Nidhi (RAN): Specified life-threatening diseases; Cancer and other listed serious illnesses; Major treatment in Government hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Rashtriya Arogya Nidhi (RAN): Specified life-threatening diseases; Cancer and other listed serious illnesses; Major treatment in Government hospitals. Benefits are delivered as per scheme guidelines.",
       "Exclusions and procedures NOT covered under Rashtriya Arogya Nidhi (RAN): Non-BPL applicants; Private treatment outside rules; Already incurred expenditure; Treatment available free elsewhere. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Rashtriya Arogya Nidhi (RAN): Visit the official portal at https://main.mohfw.gov.in/major-programmes/poor-patients-financial-assistance/rashtriya-arogya-nidhi or contact the nearest Common Service Centre (CSC), district hospital, or Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Rashtriya Arogya Nidhi (RAN) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Rashtriya Arogya Nidhi (RAN): Where to apply: Medical Superintendent / Social Welfare Desk of the treating Central or State Government Hospital. Official website: https://mohfw.gov.in/; Application portal: https://mohfw.gov.in/; Guidelines: https://mohfw.gov.in/. Step 1: Obtain a diagnosis and itemized treatment cost estimate from the Head of Department at the treating Government hospital. Step 2: Complete the RAN application form and attach your BPL/ration card, income certificate, and identity proof. Step 3: Submit through the Medical Superintendent of the hospital, who forwards the verified case to MoHFW for direct grant release to the hospital. Helpline: Contact treating Government Hospital RAN Desk / MoHFW.",
+      "Rashtriya Arogya Nidhi (RAN) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://mohfw.gov.in/) for enrollment details.",
       "Key facts about Rashtriya Arogya Nidhi (RAN): Department: Ministry of Health and Family Welfare, Government of India. State: Central / All India. Coverage: Case-based one-time grant; no universal fixed amount. Cashless: No. Age group: All Ages. Income ceiling: Applicable BPL threshold.",
       "RAN provides a case-based one-time grant, not annual insurance.",
       "Eligibility requires BPL status and a qualifying life-threatening disease.",
@@ -298,7 +346,15 @@
     ],
     "portal_url": "https://mohfw.gov.in/",
     "guidelines_url": "https://mohfw.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Hospital-Assisted Application (Treating Government Hospital)",
+    "where_to_apply": "Medical Superintendent / Social Welfare Desk of the treating Central or State Government Hospital",
+    "helpline": "Contact treating Government Hospital RAN Desk / MoHFW",
+    "how_to_apply_steps": [
+      "Obtain a diagnosis and itemized treatment cost estimate from the Head of Department at the treating Government hospital.",
+      "Complete the RAN application form and attach your BPL/ration card, income certificate, and identity proof.",
+      "Submit through the Medical Superintendent of the hospital, who forwards the verified case to MoHFW for direct grant release to the hospital."
+    ]
   },
   {
     "scheme_id": "scheme_C07",
@@ -334,14 +390,14 @@
       "Claims outside permitted child-order rules"
     ],
     "chunks": [
-      "Pradhan Mantri Matru Vandana Yojana (PMMVY) (scheme_C07) is administered by Ministry of Women and Child Development, Government of India. It is available in Central / All India. Official website: https://www.spniwcd.wcd.gov.in/pradhan-mantri-vandana-yojna/faqs. Summary: Direct maternity benefit for eligible pregnant women and lactating mothers from specified disadvantaged groups.",
-      "Coverage under Pradhan Mantri Matru Vandana Yojana (PMMVY): ₹5000 for first living child; ₹6000 for second living child if the second child is a girl, subject to conditions. Reimbursement-based treatment.",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY) (scheme_C07) is administered by Ministry of Women and Child Development, Government of India. It is available in Central / All India. Official website: https://pmmvy.wcd.gov.in/. Application portal: https://pmmvy.wcd.gov.in/. Summary: Direct maternity benefit for eligible pregnant women and lactating mothers from specified disadvantaged groups.",
+      "Coverage under Pradhan Mantri Matru Vandana Yojana (PMMVY): ₹5000 for first living child; ₹6000 for second living child if the second child is a girl, subject to conditions. Reimbursement or direct benefit transfer (DBT) / in-kind support.",
       "Eligibility criteria for Pradhan Mantri Matru Vandana Yojana (PMMVY): Income limit: No single universal ceiling; eligible disadvantaged categories apply. BPL/SECC required: Not universally required. Age group: Pregnant Women and Lactating Mothers. Target beneficiaries: Eligible pregnant women and lactating mothers.",
       "Required documents for Pradhan Mantri Matru Vandana Yojana (PMMVY): Identity proof; Bank or post-office account details; Pregnancy and ANC record; Birth record; Immunization record. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Pradhan Mantri Matru Vandana Yojana (PMMVY): Pregnancy registration; Antenatal care; Childbirth; Child immunization. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Pradhan Mantri Matru Vandana Yojana (PMMVY): Pregnancy registration; Antenatal care; Childbirth; Child immunization. Benefits are delivered as per scheme guidelines.",
       "Exclusions and procedures NOT covered under Pradhan Mantri Matru Vandana Yojana (PMMVY): Failure to meet milestone conditions; Duplicate benefits; Claims outside permitted child-order rules. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Pradhan Mantri Matru Vandana Yojana (PMMVY): Visit the official portal at https://www.spniwcd.wcd.gov.in/pradhan-mantri-vandana-yojna/faqs or contact the nearest Common Service Centre (CSC), district hospital, or Ministry of Women and Child Development, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Pradhan Mantri Matru Vandana Yojana (PMMVY) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Pradhan Mantri Matru Vandana Yojana (PMMVY): Where to apply: Nearest Anganwadi Centre (AWC), ASHA/ANM worker, or PMMVY Citizen Portal (pmmvy.wcd.gov.in). Official website: https://pmmvy.wcd.gov.in/; Application portal: https://pmmvy.wcd.gov.in/; Guidelines: https://wcd.nic.in/schemes/pradhan-mantri-matru-vandana-yojana. Step 1: Register your pregnancy early at the nearest Anganwadi Centre or health facility and obtain your MCP (Mother & Child Protection) Card. Step 2: Submit the PMMVY form via your Anganwadi/ASHA worker or https://pmmvy.wcd.gov.in/ with Aadhaar and Aadhaar-seeded bank/post-office account. Step 3: Complete antenatal checkups, institutional delivery, and child immunization milestones to receive DBT instalments directly in your account. Helpline: 14408 / Local Anganwadi & WCD Office.",
+      "Pradhan Mantri Matru Vandana Yojana (PMMVY) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://pmmvy.wcd.gov.in/) for enrollment details.",
       "Key facts about Pradhan Mantri Matru Vandana Yojana (PMMVY): Department: Ministry of Women and Child Development, Government of India. State: Central / All India. Coverage: ₹5000 for first living child; ₹6000 for second living child if the second child is a girl, subject to conditions. Cashless: No. Age group: Pregnant Women and Lactating Mothers. Income ceiling: No single universal ceiling; eligible disadvantaged categories apply.",
       "PMMVY provides maternity assistance through DBT.",
       "Benefits depend on pregnancy registration, ANC, childbirth and immunization milestones.",
@@ -349,7 +405,15 @@
     ],
     "portal_url": "https://pmmvy.wcd.gov.in/",
     "guidelines_url": "https://wcd.nic.in/schemes/pradhan-mantri-matru-vandana-yojana",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Online PMMVY Portal / Anganwadi Centre / ASHA Worker",
+    "where_to_apply": "Nearest Anganwadi Centre (AWC), ASHA/ANM worker, or PMMVY Citizen Portal (pmmvy.wcd.gov.in)",
+    "helpline": "14408 / Local Anganwadi & WCD Office",
+    "how_to_apply_steps": [
+      "Register your pregnancy early at the nearest Anganwadi Centre or health facility and obtain your MCP (Mother & Child Protection) Card.",
+      "Submit the PMMVY form via your Anganwadi/ASHA worker or https://pmmvy.wcd.gov.in/ with Aadhaar and Aadhaar-seeded bank/post-office account.",
+      "Complete antenatal checkups, institutional delivery, and child immunization milestones to receive DBT instalments directly in your account."
+    ]
   },
   {
     "scheme_id": "scheme_C08",
@@ -382,14 +446,14 @@
       "Private facility care outside programme rules"
     ],
     "chunks": [
-      "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) (scheme_C08) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / All India. Official website: https://pmsma.nhp.gov.in/. Summary: Free, assured antenatal care on the 9th of every month for all pregnant women at designated government health facilities.",
+      "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) (scheme_C08) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / All India. Official website: https://pmsma.mohfw.gov.in/. Application portal: https://pmsma.mohfw.gov.in/. Summary: Free, assured antenatal care on the 9th of every month for all pregnant women at designated government health facilities.",
       "Coverage under Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Free antenatal services; no fixed monetary limit. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Income limit: N/A. BPL/SECC required: No. Age group: Pregnant Women. Target beneficiaries: All pregnant women, especially in second and third trimester.",
       "Required documents for Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Identity proof where available; Pregnancy record / MCH card. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Antenatal check-ups; Blood tests; Ultrasound; Blood pressure monitoring; Nutritional counseling. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Antenatal check-ups; Blood tests; Ultrasound; Blood pressure monitoring; Nutritional counseling. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Non-antenatal services; Private facility care outside programme rules. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Visit the official portal at https://pmsma.nhp.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) is a Central Government scheme available across all States and Union Territories of India. Implementation may vary by state. Check with local health authorities for state-specific enrollment.",
+      "How to apply for Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Where to apply: Nearest Government PHC, CHC, District Hospital, or designated PMSMA clinic on the 9th of any month. Official website: https://pmsma.mohfw.gov.in/; Application portal: https://pmsma.mohfw.gov.in/; Guidelines: https://pmsma.mohfw.gov.in/about-scheme/. Step 1: Visit any designated Government hospital or Primary Health Centre on the 9th day of the month during pregnancy (especially 2nd/3rd trimester). Step 2: Carry your Mother & Child Protection (MCP) Card / ANC record and identity proof if available. Step 3: Receive free doctor-led antenatal check-up, blood/urine tests, ultrasound, and high-risk pregnancy follow-up with no prior online fee. Helpline: 104 / Local Government Health Facility.",
+      "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://pmsma.mohfw.gov.in/) for enrollment details.",
       "Key facts about Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA): Department: Ministry of Health and Family Welfare, Government of India. State: Central / All India. Coverage: Free antenatal services; no fixed monetary limit. Cashless: Yes. Age group: Pregnant Women. Income ceiling: N/A.",
       "PMSMA guarantees free antenatal care on the 9th of every month.",
       "Aims to detect high-risk pregnancies early and reduce maternal mortality.",
@@ -397,7 +461,15 @@
     ],
     "portal_url": "https://pmsma.mohfw.gov.in/",
     "guidelines_url": "https://pmsma.mohfw.gov.in/about-scheme/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Walk-in at Designated Government Health Facility (9th of Every Month)",
+    "where_to_apply": "Nearest Government PHC, CHC, District Hospital, or designated PMSMA clinic on the 9th of any month",
+    "helpline": "104 / Local Government Health Facility",
+    "how_to_apply_steps": [
+      "Visit any designated Government hospital or Primary Health Centre on the 9th day of the month during pregnancy (especially 2nd/3rd trimester).",
+      "Carry your Mother & Child Protection (MCP) Card / ANC record and identity proof if available.",
+      "Receive free doctor-led antenatal check-up, blood/urine tests, ultrasound, and high-risk pregnancy follow-up with no prior online fee."
+    ]
   },
   {
     "scheme_id": "scheme_C09",
@@ -433,14 +505,14 @@
       "Services after the applicable entitlement period"
     ],
     "chunks": [
-      "Janani Shishu Suraksha Karyakram (JSSK) (scheme_C09) is administered by National Health Mission, Ministry of Health and Family Welfare, Government of India. It is available in Central / All India; implemented in all States including Tamil Nadu. Official website: https://nhm.gov.in/. Summary: Free and no-expense delivery, caesarean section, medicines, diagnostics, blood, diet and transport in public health institutions for eligible pregnant women and sick newborns.",
+      "Janani Shishu Suraksha Karyakram (JSSK) (scheme_C09) is administered by National Health Mission, Ministry of Health and Family Welfare, Government of India. It is available in Central / All India; implemented in all States including Tamil Nadu. Official website: https://nhm.gov.in/. Application portal: https://nhm.gov.in/. Summary: Free and no-expense delivery, caesarean section, medicines, diagnostics, blood, diet and transport in public health institutions for eligible pregnant women and sick newborns.",
       "Coverage under Janani Shishu Suraksha Karyakram (JSSK): No fixed monetary limit; free-of-cost entitlement under programme rules. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Janani Shishu Suraksha Karyakram (JSSK): Income limit: N/A for the universal public-facility entitlement, subject to programme rules. BPL/SECC required: No. Age group: Pregnant Women and Newborns. Target beneficiaries: Pregnant women delivering in public institutions and eligible sick newborns.",
       "Required documents for Janani Shishu Suraksha Karyakram (JSSK): Identity proof where available; Pregnancy or delivery record; Newborn health record where applicable. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Janani Shishu Suraksha Karyakram (JSSK): Normal delivery; Caesarean delivery; Sick newborn care; Diagnostics; Blood and medicines; Transport. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Janani Shishu Suraksha Karyakram (JSSK): Normal delivery; Caesarean delivery; Sick newborn care; Diagnostics; Blood and medicines; Transport. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Janani Shishu Suraksha Karyakram (JSSK): Non-public-facility care outside programme rules; Non-eligible services; Services after the applicable entitlement period. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Janani Shishu Suraksha Karyakram (JSSK): Visit the official portal at https://nhm.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or National Health Mission, Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "Janani Shishu Suraksha Karyakram (JSSK) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Janani Shishu Suraksha Karyakram (JSSK): Where to apply: Any Government / Public Health Institution (PHC, CHC, Taluk or District Hospital). Official website: https://nhm.gov.in/; Application portal: https://nhm.gov.in/; Guidelines: https://nhm.gov.in/. Step 1: Register for antenatal care and choose a Government health facility for delivery or sick newborn treatment. Step 2: Present your Mother & Child Protection (MCP) / pregnancy record at admission (no prior insurance card purchase needed). Step 3: Avail free normal/C-section delivery, medicines, diagnostics, blood, diet, and free home-to-hospital/return transport. Helpline: 102 / 108 / 104.",
+      "Janani Shishu Suraksha Karyakram (JSSK) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://nhm.gov.in/) for enrollment details.",
       "Key facts about Janani Shishu Suraksha Karyakram (JSSK): Department: National Health Mission, Ministry of Health and Family Welfare, Government of India. State: Central / All India; implemented in all States including Tamil Nadu. Coverage: No fixed monetary limit; free-of-cost entitlement under programme rules. Cashless: Yes. Age group: Pregnant Women and Newborns. Income ceiling: N/A for the universal public-facility entitlement, subject to programme rules.",
       "JSSK provides free delivery and caesarean services in public health institutions.",
       "The programme includes medicines, diagnostics, blood, diet and transport.",
@@ -448,7 +520,15 @@
     ],
     "portal_url": "https://nhm.gov.in/",
     "guidelines_url": "https://nhm.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Automatic Entitlement at Public Health Institutions",
+    "where_to_apply": "Any Government / Public Health Institution (PHC, CHC, Taluk or District Hospital)",
+    "helpline": "102 / 108 / 104",
+    "how_to_apply_steps": [
+      "Register for antenatal care and choose a Government health facility for delivery or sick newborn treatment.",
+      "Present your Mother & Child Protection (MCP) / pregnancy record at admission (no prior insurance card purchase needed).",
+      "Avail free normal/C-section delivery, medicines, diagnostics, blood, diet, and free home-to-hospital/return transport."
+    ]
   },
   {
     "scheme_id": "scheme_C10",
@@ -482,14 +562,14 @@
       "Duplicate claims"
     ],
     "chunks": [
-      "Janani Suraksha Yojana (JSY) (scheme_C10) is administered by Ministry of Health and Family Welfare, Government of India; implemented by State NHM. It is available in Central / All India; implemented in all States including Tamil Nadu. Official website: https://nhm.gov.in/. Summary: Safe-motherhood cash assistance programme encouraging institutional delivery among eligible pregnant women under Government rules.",
-      "Coverage under Janani Suraksha Yojana (JSY): Amount varies by State, rural or urban location and beneficiary category; no single India-wide amount. Reimbursement-based treatment.",
+      "Janani Suraksha Yojana (JSY) (scheme_C10) is administered by Ministry of Health and Family Welfare, Government of India; implemented by State NHM. It is available in Central / All India; implemented in all States including Tamil Nadu. Official website: https://nhm.gov.in/. Application portal: https://nhm.gov.in/. Summary: Safe-motherhood cash assistance programme encouraging institutional delivery among eligible pregnant women under Government rules.",
+      "Coverage under Janani Suraksha Yojana (JSY): Amount varies by State, rural or urban location and beneficiary category; no single India-wide amount. Reimbursement or direct benefit transfer (DBT) / in-kind support.",
       "Eligibility criteria for Janani Suraksha Yojana (JSY): Income limit: Eligibility depends on current JSY State and category rules. BPL/SECC required: BPL or other notified category may be required. Age group: Pregnant Women. Target beneficiaries: Eligible pregnant women, especially poor and vulnerable women.",
       "Required documents for Janani Suraksha Yojana (JSY): Identity proof; MCH or pregnancy record; BPL or category document where required; Bank account details. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Janani Suraksha Yojana (JSY): Institutional delivery; Antenatal and postnatal care linkage; Maternal referral support. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Janani Suraksha Yojana (JSY): Institutional delivery; Antenatal and postnatal care linkage; Maternal referral support. Benefits are delivered as per scheme guidelines.",
       "Exclusions and procedures NOT covered under Janani Suraksha Yojana (JSY): Applicants outside notified categories; Incomplete institutional-delivery conditions; Duplicate claims. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Janani Suraksha Yojana (JSY): Visit the official portal at https://nhm.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Ministry of Health and Family Welfare, Government of India; implemented by State NHM office. Carry all required documents including identity proof and income/category certificates.",
-      "Janani Suraksha Yojana (JSY) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Janani Suraksha Yojana (JSY): Where to apply: ASHA / Village Health Nurse (VHN) or Government / JSY-accredited health institution. Official website: https://nhm.gov.in/; Application portal: https://nhm.gov.in/; Guidelines: https://nhm.gov.in/. Step 1: Register your pregnancy with the local ASHA worker or ANM/VHN and obtain an MCH/MCP card. Step 2: Deliver at a Government hospital or JSY-accredited private institution with your identity, MCH card, and BPL/category proof (where applicable). Step 3: Ensure Aadhaar-linked bank account details are recorded with the facility so JSY cash assistance is transferred via DBT. Helpline: 104 / Local NHM Health Worker.",
+      "Janani Suraksha Yojana (JSY) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://nhm.gov.in/) for enrollment details.",
       "Key facts about Janani Suraksha Yojana (JSY): Department: Ministry of Health and Family Welfare, Government of India; implemented by State NHM. State: Central / All India; implemented in all States including Tamil Nadu. Coverage: Amount varies by State, rural or urban location and beneficiary category; no single India-wide amount. Cashless: No. Age group: Pregnant Women. Income ceiling: Eligibility depends on current JSY State and category rules.",
       "JSY provides cash assistance to encourage institutional delivery.",
       "Eligibility and payment vary by State, residence and beneficiary category.",
@@ -497,7 +577,15 @@
     ],
     "portal_url": "https://nhm.gov.in/",
     "guidelines_url": "https://nhm.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "ASHA / ANM / Government Health Facility Registration",
+    "where_to_apply": "ASHA / Village Health Nurse (VHN) or Government / JSY-accredited health institution",
+    "helpline": "104 / Local NHM Health Worker",
+    "how_to_apply_steps": [
+      "Register your pregnancy with the local ASHA worker or ANM/VHN and obtain an MCH/MCP card.",
+      "Deliver at a Government hospital or JSY-accredited private institution with your identity, MCH card, and BPL/category proof (where applicable).",
+      "Ensure Aadhaar-linked bank account details are recorded with the facility so JSY cash assistance is transferred via DBT."
+    ]
   },
   {
     "scheme_id": "scheme_C11",
@@ -531,14 +619,14 @@
       "Programme-specific eligibility exclusions"
     ],
     "chunks": [
-      "National Health Mission (NHM) (scheme_C11) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / All India; implemented in all States including Tamil Nadu. Official website: https://nhm.gov.in/. Summary: Umbrella public-health mission supporting rural and urban health services, maternal and child health, communicable and non-communicable disease programmes, health-system strengthening and free or subsidized public services.",
+      "National Health Mission (NHM) (scheme_C11) is administered by Ministry of Health and Family Welfare, Government of India. It is available in Central / All India; implemented in all States including Tamil Nadu. Official website: https://nhm.gov.in/. Application portal: https://nhm.gov.in/. Summary: Umbrella public-health mission supporting rural and urban health services, maternal and child health, communicable and non-communicable disease programmes, health-system strengthening and free or subsidized public services.",
       "Coverage under National Health Mission (NHM): Programme-specific; no single insurance amount. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for National Health Mission (NHM): Income limit: Varies by programme; many public-health services are not income-restricted. BPL/SECC required: Varies by programme. Age group: All Ages. Target beneficiaries: Residents using public health services and programme-specific target groups.",
       "Required documents for National Health Mission (NHM): Identity proof where required; Programme-specific health or beneficiary record. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under National Health Mission (NHM): Maternal and child health; Immunization; Communicable diseases; Non-communicable diseases; Public primary healthcare. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under National Health Mission (NHM): Maternal and child health; Immunization; Communicable diseases; Non-communicable diseases; Public primary healthcare. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under National Health Mission (NHM): Services outside the relevant programme; Non-authorized private treatment; Programme-specific eligibility exclusions. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for National Health Mission (NHM): Visit the official portal at https://nhm.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Ministry of Health and Family Welfare, Government of India office. Carry all required documents including identity proof and income/category certificates.",
-      "National Health Mission (NHM) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for National Health Mission (NHM): Where to apply: Nearest Sub-Centre, Health & Wellness Centre (HWC), Primary Health Centre (PHC), or District Hospital. Official website: https://nhm.gov.in/; Application portal: https://nhm.gov.in/; Guidelines: https://nhm.gov.in/. Step 1: Visit your nearest Government Health & Wellness Centre, PHC, or Urban Primary Health Centre. Step 2: Carry basic identity proof and any existing health records for programme registration (maternal, child immunization, TB, NCD, etc.). Step 3: Receive free or subsidized public primary care, essential medicines, diagnostics, and referrals under the applicable NHM programme. Helpline: 104 / 1075.",
+      "National Health Mission (NHM) is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. Check with local health authorities or the official portal (https://nhm.gov.in/) for enrollment details.",
       "Key facts about National Health Mission (NHM): Department: Ministry of Health and Family Welfare, Government of India. State: Central / All India; implemented in all States including Tamil Nadu. Coverage: Programme-specific; no single insurance amount. Cashless: Yes. Age group: All Ages. Income ceiling: Varies by programme; many public-health services are not income-restricted.",
       "NHM is an umbrella mission supporting public healthcare across India.",
       "Benefits and eligibility vary by programme, including maternal, child, communicable and non-communicable disease services.",
@@ -546,7 +634,15 @@
     ],
     "portal_url": "https://nhm.gov.in/",
     "guidelines_url": "https://nhm.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Public Health Facility Walk-in / Programme Registration",
+    "where_to_apply": "Nearest Sub-Centre, Health & Wellness Centre (HWC), Primary Health Centre (PHC), or District Hospital",
+    "helpline": "104 / 1075",
+    "how_to_apply_steps": [
+      "Visit your nearest Government Health & Wellness Centre, PHC, or Urban Primary Health Centre.",
+      "Carry basic identity proof and any existing health records for programme registration (maternal, child immunization, TB, NCD, etc.).",
+      "Receive free or subsidized public primary care, essential medicines, diagnostics, and referrals under the applicable NHM programme."
+    ]
   },
   {
     "scheme_id": "scheme_TN01",
@@ -581,14 +677,14 @@
       "Non-approved treatment"
     ],
     "chunks": [
-      "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS) (scheme_TN01) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.cmchistn.com/. Summary: Cashless hospitalization insurance for eligible Tamil Nadu resident families at empanelled hospitals, with coverage enhanced to ₹25 lakh per family per year as announced in August 2026.",
+      "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS) (scheme_TN01) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.cmchistn.com/. Application portal: https://www.cmchistn.com/. Summary: Cashless hospitalization insurance for eligible Tamil Nadu resident families at empanelled hospitals, with coverage enhanced to ₹25 lakh per family per year as announced in August 2026.",
       "Coverage under Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Up to ₹25 lakh per eligible family per year (announced August 2026; implementation ongoing). Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Income limit: Less than ₹120000 per family per year under existing eligibility documentation. BPL/SECC required: No; income and family-card eligibility apply. Age group: All Ages. Target beneficiaries: Eligible low-income Tamil Nadu resident families.",
       "Required documents for Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Tamil Nadu family or ration card; Income certificate; Aadhaar or identity proof; Residence proof. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Secondary and tertiary hospitalization; Oncology; Cardiac procedures; Major surgeries. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Secondary and tertiary hospitalization; Oncology; Cardiac procedures; Major surgeries. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Routine OPD outside packages; Cosmetic procedures; Non-approved treatment. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Visit the official portal at https://www.cmchistn.com/ or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Where to apply: District Collectorate CMCHIS Kiosk, e-Sevai Centre, or CMCHIS Liaison Officer at empanelled hospitals (cmchistn.com). Official website: https://www.cmchistn.com/; Application portal: https://www.cmchistn.com/; Guidelines: https://www.cmchistn.com/about.php. Step 1: Obtain an Income Certificate from the Village Administrative Officer (VAO) / Tahsildar (via e-Sevai) confirming family income below the CMCHIS ceiling. Step 2: Visit the District CMCHIS Enrollment Kiosk with your Tamil Nadu Ration/Family Card, VAO Income Certificate, and Aadhaar cards of family members. Step 3: Complete biometric enrollment to get your CMCHIS Smart Card / e-card and present it at empanelled hospitals for cashless treatment. Helpline: 1800-425-3993.",
+      "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS) is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS): Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: Up to ₹25 lakh per eligible family per year (announced August 2026; implementation ongoing). Cashless: Yes. Age group: All Ages. Income ceiling: Less than ₹120000 per family per year under existing eligibility documentation.",
       "CMCHIS coverage increased from ₹5 lakh to ₹25 lakh per family per year (August 2026 announcement).",
       "Eligibility requires Tamil Nadu residence and the applicable income criterion.",
@@ -596,7 +692,15 @@
     ],
     "portal_url": "https://www.cmchistn.com/",
     "guidelines_url": "https://www.cmchistn.com/about.php",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "e-Sevai / VAO Certificate + District Kiosk / Empanelled Hospital Desk",
+    "where_to_apply": "District Collectorate CMCHIS Kiosk, e-Sevai Centre, or CMCHIS Liaison Officer at empanelled hospitals (cmchistn.com)",
+    "helpline": "1800-425-3993",
+    "how_to_apply_steps": [
+      "Obtain an Income Certificate from the Village Administrative Officer (VAO) / Tahsildar (via e-Sevai) confirming family income below the CMCHIS ceiling.",
+      "Visit the District CMCHIS Enrollment Kiosk with your Tamil Nadu Ration/Family Card, VAO Income Certificate, and Aadhaar cards of family members.",
+      "Complete biometric enrollment to get your CMCHIS Smart Card / e-card and present it at empanelled hospitals for cashless treatment."
+    ]
   },
   {
     "scheme_id": "scheme_TN02",
@@ -633,14 +737,14 @@
       "Ineligible applicants"
     ],
     "chunks": [
-      "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS) (scheme_TN02) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://picme.tn.gov.in/picme_public/mrmbs.pdf. Summary: Maternity assistance scheme providing ₹18000 per eligible beneficiary through cash instalments and two nutrition kits, subject to pregnancy registration, antenatal care, childbirth and immunization conditions.",
-      "Coverage under Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): ₹18000 per eligible beneficiary, including cash and nutrition-kit benefits, subject to current guidelines. Reimbursement-based treatment.",
+      "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS) (scheme_TN02) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://picme.tn.gov.in/. Application portal: https://picme.tn.gov.in/. Summary: Maternity assistance scheme providing ₹18000 per eligible beneficiary through cash instalments and two nutrition kits, subject to pregnancy registration, antenatal care, childbirth and immunization conditions.",
+      "Coverage under Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): ₹18000 per eligible beneficiary, including cash and nutrition-kit benefits, subject to current guidelines. Reimbursement or direct benefit transfer (DBT) / in-kind support.",
       "Eligibility criteria for Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Income limit: Poor or eligible pregnant women under current Tamil Nadu guidelines. BPL/SECC required: Eligibility-category and income conditions apply; not an insurance scheme. Age group: Pregnant Women and Lactating Mothers. Target beneficiaries: Eligible poor pregnant women and mothers.",
       "Required documents for Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Aadhaar or identity proof; PICME registration; Antenatal record; Bank account details; Birth and immunization records. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Pregnancy registration; Antenatal care; Childbirth; Child immunization; Nutrition support. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Pregnancy registration; Antenatal care; Childbirth; Child immunization; Nutrition support. Benefits are delivered as per scheme guidelines.",
       "Exclusions and procedures NOT covered under Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Failure to meet milestone conditions; Duplicate benefits; Ineligible applicants. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Visit the official portal at https://picme.tn.gov.in/picme_public/mrmbs.pdf or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Where to apply: PICME Portal (picme.tn.gov.in), Village Health Nurse (VHN), Urban Health Nurse (UHN), or Government PHC. Official website: https://picme.tn.gov.in/; Application portal: https://picme.tn.gov.in/; Guidelines: https://picme.tn.gov.in/. Step 1: Register your pregnancy before 12 weeks at your nearest PHC or through https://picme.tn.gov.in/ to receive your 12-digit PICME / RCH ID. Step 2: Submit Aadhaar, Tamil Nadu ration/residence details, and bank passbook linked to Aadhaar with your VHN/UHN. Step 3: Complete scheduled ANC visits, receive nutrition kits, and deliver/immunize as per schedule to receive ₹18,000 in phased DBT instalments. Helpline: 104 / Local PHC VHN.",
+      "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS) is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS): Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: ₹18000 per eligible beneficiary, including cash and nutrition-kit benefits, subject to current guidelines. Cashless: No. Age group: Pregnant Women and Lactating Mothers. Income ceiling: Poor or eligible pregnant women under current Tamil Nadu guidelines.",
       "MRMBS provides ₹18000 maternity assistance through cash and nutrition-kit benefits.",
       "Eligibility depends on pregnancy registration, antenatal care, childbirth and immunization conditions.",
@@ -648,7 +752,15 @@
     ],
     "portal_url": "https://picme.tn.gov.in/",
     "guidelines_url": "https://picme.tn.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Online PICME Portal / Village Health Nurse (VHN) / PHC",
+    "where_to_apply": "PICME Portal (picme.tn.gov.in), Village Health Nurse (VHN), Urban Health Nurse (UHN), or Government PHC",
+    "helpline": "104 / Local PHC VHN",
+    "how_to_apply_steps": [
+      "Register your pregnancy before 12 weeks at your nearest PHC or through https://picme.tn.gov.in/ to receive your 12-digit PICME / RCH ID.",
+      "Submit Aadhaar, Tamil Nadu ration/residence details, and bank passbook linked to Aadhaar with your VHN/UHN.",
+      "Complete scheduled ANC visits, receive nutrition kits, and deliver/immunize as per schedule to receive ₹18,000 in phased DBT instalments."
+    ]
   },
   {
     "scheme_id": "scheme_TN03",
@@ -681,14 +793,14 @@
       "Items outside the approved kit"
     ],
     "chunks": [
-      "Amma Baby Care Kit (scheme_TN03) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.tn.gov.in/. Summary: Distribution of a newborn care kit to eligible babies delivered in Government health institutions under Tamil Nadu maternal and child-health programmes.",
-      "Coverage under Amma Baby Care Kit: In-kind benefit; value and contents depend on current Tamil Nadu Government specifications. Reimbursement-based treatment.",
+      "Amma Baby Care Kit (scheme_TN03) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.tn.gov.in/. Application portal: https://www.tn.gov.in/. Summary: Distribution of a newborn care kit to eligible babies delivered in Government health institutions under Tamil Nadu maternal and child-health programmes.",
+      "Coverage under Amma Baby Care Kit: In-kind benefit; value and contents depend on current Tamil Nadu Government specifications. Reimbursement or direct benefit transfer (DBT) / in-kind support.",
       "Eligibility criteria for Amma Baby Care Kit: Income limit: Generally linked to delivery in eligible Government facilities and current State rules. BPL/SECC required: Not universally required; facility and State conditions apply. Age group: Newborns. Target beneficiaries: Babies born in eligible Tamil Nadu Government health institutions.",
       "Required documents for Amma Baby Care Kit: Delivery record; Mother and child health record; Identity proof where required. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Amma Baby Care Kit: Newborn hygiene; Basic newborn care; Maternal and child-health support. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Amma Baby Care Kit: Newborn hygiene; Basic newborn care; Maternal and child-health support. Benefits are delivered as per scheme guidelines.",
       "Exclusions and procedures NOT covered under Amma Baby Care Kit: Births outside eligible facilities or rules; Duplicate distribution; Items outside the approved kit. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Amma Baby Care Kit: Visit the official portal at https://www.tn.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Amma Baby Care Kit is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Amma Baby Care Kit: Where to apply: Tamil Nadu Government Hospitals / PHCs where delivery takes place. Official website: https://www.tn.gov.in/; Application portal: https://www.tn.gov.in/; Guidelines: https://www.tn.gov.in/. Step 1: Deliver your baby at an eligible Tamil Nadu Government hospital or Primary Health Centre. Step 2: Provide your delivery and Mother & Child Health (PICME/MCH) record at the maternity ward. Step 3: Collect the Amma Baby Care Kit directly from the hospital authorities before discharge. Helpline: 104 / Hospital Maternity Ward Desk.",
+      "Amma Baby Care Kit is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Amma Baby Care Kit: Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: In-kind benefit; value and contents depend on current Tamil Nadu Government specifications. Cashless: No. Age group: Newborns. Income ceiling: Generally linked to delivery in eligible Government facilities and current State rules.",
       "Amma Baby Care Kit is an in-kind newborn-care benefit in Tamil Nadu.",
       "Eligibility generally depends on delivery in an eligible Government institution.",
@@ -696,7 +808,15 @@
     ],
     "portal_url": "https://www.tn.gov.in/",
     "guidelines_url": "https://www.tn.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Automatic Distribution at TN Government Hospitals After Delivery",
+    "where_to_apply": "Tamil Nadu Government Hospitals / PHCs where delivery takes place",
+    "helpline": "104 / Hospital Maternity Ward Desk",
+    "how_to_apply_steps": [
+      "Deliver your baby at an eligible Tamil Nadu Government hospital or Primary Health Centre.",
+      "Provide your delivery and Mother & Child Health (PICME/MCH) record at the maternity ward.",
+      "Collect the Amma Baby Care Kit directly from the hospital authorities before discharge."
+    ]
   },
   {
     "scheme_id": "scheme_TN04",
@@ -729,14 +849,14 @@
       "Private services outside authorization"
     ],
     "chunks": [
-      "Amma Arokiya Scheme (scheme_TN04) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.nhm.tn.gov.in/. Summary: Preventive health-screening initiative providing basic health checks and investigations through public health facilities, especially for adults aged 30 years and above.",
+      "Amma Arokiya Scheme (scheme_TN04) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.nhm.tn.gov.in/en. Application portal: https://www.nhm.tn.gov.in/en. Summary: Preventive health-screening initiative providing basic health checks and investigations through public health facilities, especially for adults aged 30 years and above.",
       "Coverage under Amma Arokiya Scheme: Free or Government-funded screening services; no fixed insurance sum. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Amma Arokiya Scheme: Income limit: N/A. BPL/SECC required: No. Age group: Adults aged 30 years and above. Target beneficiaries: Tamil Nadu residents eligible for public preventive screening.",
       "Required documents for Amma Arokiya Scheme: Identity proof where required; Health or screening record. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Amma Arokiya Scheme: Non-communicable disease screening; Blood pressure screening; Diabetes screening; Basic investigations. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Amma Arokiya Scheme: Non-communicable disease screening; Blood pressure screening; Diabetes screening; Basic investigations. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Amma Arokiya Scheme: Specialist treatment outside the screening service; Non-programme investigations; Private services outside authorization. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Amma Arokiya Scheme: Visit the official portal at https://www.nhm.tn.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Amma Arokiya Scheme is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Amma Arokiya Scheme: Where to apply: Nearest Tamil Nadu Government PHC, Urban Health Centre, or District Hospital. Official website: https://www.nhm.tn.gov.in/en; Application portal: https://www.nhm.tn.gov.in/en; Guidelines: https://www.nhm.tn.gov.in/en. Step 1: Visit your nearest Tamil Nadu Government PHC, Upgraded PHC, or Government Hospital (especially if aged 30 years or above). Step 2: Present identity proof (if requested) at the outpatient/NCD screening counter. Step 3: Undergo free blood pressure, diabetes, and basic preventive health screening tests. Helpline: 104.",
+      "Amma Arokiya Scheme is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Amma Arokiya Scheme: Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: Free or Government-funded screening services; no fixed insurance sum. Cashless: Yes. Age group: Adults aged 30 years and above. Income ceiling: N/A.",
       "Amma Arokiya provides preventive screening through Tamil Nadu public facilities.",
       "The programme focuses particularly on adults aged 30 and above.",
@@ -744,7 +864,15 @@
     ],
     "portal_url": "https://www.nhm.tn.gov.in/en",
     "guidelines_url": "https://www.nhm.tn.gov.in/en",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Walk-in at TN Government Hospitals / PHCs (Preventive Screening)",
+    "where_to_apply": "Nearest Tamil Nadu Government PHC, Urban Health Centre, or District Hospital",
+    "helpline": "104",
+    "how_to_apply_steps": [
+      "Visit your nearest Tamil Nadu Government PHC, Upgraded PHC, or Government Hospital (especially if aged 30 years or above).",
+      "Present identity proof (if requested) at the outpatient/NCD screening counter.",
+      "Undergo free blood pressure, diabetes, and basic preventive health screening tests."
+    ]
   },
   {
     "scheme_id": "scheme_TN05",
@@ -778,14 +906,14 @@
       "Non-approved services"
     ],
     "chunks": [
-      "Nammai Kaakkum 48 (scheme_TN05) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.tn.gov.in/go.php?dep_id=MTE=&year=MjAyNA==. Summary: Tamil Nadu emergency-care programme providing cashless treatment during the first 48 hours after eligible road-traffic accidents and other notified emergencies, subject to current Government rules and hospital authorization.",
+      "Nammai Kaakkum 48 (scheme_TN05) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.cmchistn.com/. Application portal: https://www.cmchistn.com/. Summary: Tamil Nadu emergency-care programme providing cashless treatment during the first 48 hours after eligible road-traffic accidents and other notified emergencies, subject to current Government rules and hospital authorization.",
       "Coverage under Nammai Kaakkum 48: Up to ₹200000 for eligible treatment under the cited revised Tamil Nadu Government provision. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Nammai Kaakkum 48: Income limit: N/A. BPL/SECC required: No; emergency and scheme conditions apply. Age group: All Ages. Target beneficiaries: Eligible emergency and accident patients in Tamil Nadu.",
       "Required documents for Nammai Kaakkum 48: Identity proof where available; Accident or emergency record; Hospital admission and treatment records. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Nammai Kaakkum 48: Emergency stabilization; Accident injuries; Critical care; Surgery and trauma care. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Nammai Kaakkum 48: Emergency stabilization; Accident injuries; Critical care; Surgery and trauma care. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Nammai Kaakkum 48: Non-eligible cases; Treatment outside notified emergency period; Non-approved services. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Nammai Kaakkum 48: Visit the official portal at https://www.tn.gov.in/go.php?dep_id=MTE=&year=MjAyNA== or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Nammai Kaakkum 48 is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Nammai Kaakkum 48: Where to apply: Emergency / Casualty Desk of any notified Government or Empanelled Private Hospital in Tamil Nadu. Official website: https://www.cmchistn.com/; Application portal: https://www.cmchistn.com/; Guidelines: https://www.tn.gov.in/. Step 1: In a road-traffic accident or eligible medical emergency in Tamil Nadu, call 108 or go immediately to the nearest notified Government or empanelled hospital. Step 2: Hospital emergency desk registers the trauma/accident case immediately without demanding upfront payment or pre-approval. Step 3: Hospital coordinates with the CMCHIS/NK48 portal for cashless stabilization and treatment during the first 48 hours. Helpline: 108 / 1800-425-3993.",
+      "Nammai Kaakkum 48 is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Nammai Kaakkum 48: Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: Up to ₹200000 for eligible treatment under the cited revised Tamil Nadu Government provision. Cashless: Yes. Age group: All Ages. Income ceiling: N/A.",
       "Nammai Kaakkum 48 provides cashless emergency treatment during the first 48 hours.",
       "The cited Tamil Nadu Government material reports a revised ceiling of ₹2 lakh.",
@@ -793,7 +921,15 @@
     ],
     "portal_url": "https://www.cmchistn.com/",
     "guidelines_url": "https://www.tn.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Immediate Emergency Hospitalization (No Prior Card Required)",
+    "where_to_apply": "Emergency / Casualty Desk of any notified Government or Empanelled Private Hospital in Tamil Nadu",
+    "helpline": "108 / 1800-425-3993",
+    "how_to_apply_steps": [
+      "In a road-traffic accident or eligible medical emergency in Tamil Nadu, call 108 or go immediately to the nearest notified Government or empanelled hospital.",
+      "Hospital emergency desk registers the trauma/accident case immediately without demanding upfront payment or pre-approval.",
+      "Hospital coordinates with the CMCHIS/NK48 portal for cashless stabilization and treatment during the first 48 hours."
+    ]
   },
   {
     "scheme_id": "scheme_TN06",
@@ -831,14 +967,21 @@
       "Private services outside authorization"
     ],
     "chunks": [
+      "Nalam 360 - Annual Free Health Check-up for All (scheme_TN06) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.nhm.tn.gov.in/en. Application portal: https://www.nhm.tn.gov.in/en. Summary: Annual free health check-up for all Tamil Nadu residents aged 30 years and above, offering 14 basic tests at government health facilities, with plans for home-based diagnostic services in metropolitan areas.",
+      "Coverage under Nalam 360 - Annual Free Health Check-up for All: Free screening services; no fixed insurance amount. Cashless treatment is available at empanelled hospitals.",
+      "Eligibility criteria for Nalam 360 - Annual Free Health Check-up for All: Income limit: N/A. BPL/SECC required: No. Age group: Adults aged 30 years and above. Target beneficiaries: Tamil Nadu residents aged 30+ using public health facilities.",
+      "Required documents for Nalam 360 - Annual Free Health Check-up for All: Identity proof where required; Health or screening record. All documents must be valid and original or attested copies as per official guidelines.",
+      "Conditions and services covered under Nalam 360 - Annual Free Health Check-up for All: Blood pressure screening; ECG; Haemoglobin and complete haemogram; Random blood sugar; Kidney function tests; Lipid profile; Liver function tests; Urine albumin; VIA cervical screening. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Exclusions and procedures NOT covered under Nalam 360 - Annual Free Health Check-up for All: Specialist treatment outside the screening service; Non-programme investigations; Private services outside authorization. Patients should verify specific exclusions with the scheme authority before treatment.",
+      "How to apply for Nalam 360 - Annual Free Health Check-up for All: Where to apply: 1,257 designated Tamil Nadu Government PHCs, Hospitals, and Nalam 360 screening centres. Official website: https://www.nhm.tn.gov.in/en; Application portal: https://www.nhm.tn.gov.in/en; Guidelines: https://www.nhm.tn.gov.in/en. Step 1: If you are a Tamil Nadu resident aged 30 years or above, visit a designated Tamil Nadu Government PHC or hospital (or book via the Nalam 360 app once launched). Step 2: Carry basic identity proof for registration at the preventive screening desk. Step 3: Complete the 14 annual preventive diagnostic tests (BP, ECG, blood sugar, kidney/liver/lipid profile, CBC, urine, VIA screening) free of cost. Helpline: 104.",
+      "Nalam 360 - Annual Free Health Check-up for All is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "Key facts about Nalam 360 - Annual Free Health Check-up for All: Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: Free screening services; no fixed insurance amount. Cashless: Yes. Age group: Adults aged 30 years and above. Income ceiling: N/A.",
       "Nalam 360 – Annual Free Health Check-up for All (scheme_TN06) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.nhm.tn.gov.in/. Summary: Annual free health check-up for all Tamil Nadu residents aged 30 years and above, offering 14 basic tests at government health facilities, with plans for home-based diagnostic services in metropolitan areas.",
       "Coverage under Nalam 360 – Annual Free Health Check-up for All: Free screening services; no fixed insurance amount. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Nalam 360 – Annual Free Health Check-up for All: Income limit: N/A. BPL/SECC required: No. Age group: Adults aged 30 years and above. Target beneficiaries: Tamil Nadu residents aged 30+ using public health facilities.",
       "Required documents for Nalam 360 – Annual Free Health Check-up for All: Identity proof where required; Health or screening record. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Nalam 360 – Annual Free Health Check-up for All: Blood pressure screening; ECG; Haemoglobin and complete haemogram; Random blood sugar; Kidney function tests; Lipid profile; Liver function tests; Urine albumin; VIA cervical screening. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Nalam 360 – Annual Free Health Check-up for All: Specialist treatment outside the screening service; Non-programme investigations; Private services outside authorization. Patients should verify specific exclusions with the scheme authority before treatment.",
       "How to apply for Nalam 360 – Annual Free Health Check-up for All: Visit the official portal at https://www.nhm.tn.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Nalam 360 – Annual Free Health Check-up for All is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Nalam 360 – Annual Free Health Check-up for All: Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: Free screening services; no fixed insurance amount. Cashless: Yes. Age group: Adults aged 30 years and above. Income ceiling: N/A.",
       "Announced in August 2026 as part of health department reforms.",
       "Provides 14 basic tests annually at 1,257 government facilities.",
@@ -846,7 +989,15 @@
     ],
     "portal_url": "https://www.nhm.tn.gov.in/en",
     "guidelines_url": "https://www.nhm.tn.gov.in/en",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Walk-in at Designated TN Government Health Facilities",
+    "where_to_apply": "1,257 designated Tamil Nadu Government PHCs, Hospitals, and Nalam 360 screening centres",
+    "helpline": "104",
+    "how_to_apply_steps": [
+      "If you are a Tamil Nadu resident aged 30 years or above, visit a designated Tamil Nadu Government PHC or hospital (or book via the Nalam 360 app once launched).",
+      "Carry basic identity proof for registration at the preventive screening desk.",
+      "Complete the 14 annual preventive diagnostic tests (BP, ECG, blood sugar, kidney/liver/lipid profile, CBC, urine, VIA screening) free of cost."
+    ]
   },
   {
     "scheme_id": "scheme_TN07",
@@ -882,14 +1033,14 @@
       "Beneficiaries below age 70"
     ],
     "chunks": [
-      "Chief Minister's Elderly Health Insurance Scheme (scheme_TN07) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.nhm.tn.gov.in/. Summary: Free health insurance for Tamil Nadu residents aged 70 years and above, covering super-speciality treatment including cancer care, advanced cardiac surgeries, organ transplants and high-end diagnostics at empanelled government and private hospitals, with no income ceiling.",
+      "Chief Minister's Elderly Health Insurance Scheme (scheme_TN07) is administered by Health and Family Welfare Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.nhm.tn.gov.in/en. Application portal: https://www.cmchistn.com/. Summary: Free health insurance for Tamil Nadu residents aged 70 years and above, covering super-speciality treatment including cancer care, advanced cardiac surgeries, organ transplants and high-end diagnostics at empanelled government and private hospitals, with no income ceiling.",
       "Coverage under Chief Minister's Elderly Health Insurance Scheme: No fixed monetary ceiling stated in announcement; covers specified super-speciality packages. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Chief Minister's Elderly Health Insurance Scheme: Income limit: No income ceiling. BPL/SECC required: No. Age group: Senior Citizens (70 years and above). Target beneficiaries: Tamil Nadu residents aged 70 years and above.",
       "Required documents for Chief Minister's Elderly Health Insurance Scheme: Identity proof; Age proof; Residence proof; Scheme enrollment/registration as per official process. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Chief Minister's Elderly Health Insurance Scheme: Cancer care packages; Advanced cardiac surgeries; Organ transplants; High-end diagnostic services; Super-speciality treatment at empanelled hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Conditions and services covered under Chief Minister's Elderly Health Insurance Scheme: Cancer care packages; Advanced cardiac surgeries; Organ transplants; High-end diagnostic services; Super-speciality treatment at empanelled hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Chief Minister's Elderly Health Insurance Scheme: Non-empanelled treatment outside scheme rules; Services not covered under approved packages; Beneficiaries below age 70. Patients should verify specific exclusions with the scheme authority before treatment.",
-      "How to apply for Chief Minister's Elderly Health Insurance Scheme: Visit the official portal at https://www.nhm.tn.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Health and Family Welfare Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Chief Minister's Elderly Health Insurance Scheme is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "How to apply for Chief Minister's Elderly Health Insurance Scheme: Where to apply: Tamil Nadu Health Department / CMCHIS & Empanelled Government or Private Hospitals. Official website: https://www.nhm.tn.gov.in/en; Application portal: https://www.cmchistn.com/; Guidelines: https://www.nhm.tn.gov.in/en. Step 1: Verify Tamil Nadu residence and age (70 years or above) with Aadhaar / age proof and residence/ration card. Step 2: Complete scheme registration at the designated TN enrollment kiosk or empanelled hospital help desk (no income limit required). Step 3: Present your enrollment card/ID at empanelled hospitals for cashless super-speciality packages. Helpline: 104 / 1800-425-3993.",
+      "Chief Minister's Elderly Health Insurance Scheme is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Chief Minister's Elderly Health Insurance Scheme: Department: Health and Family Welfare Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: No fixed monetary ceiling stated in announcement; covers specified super-speciality packages. Cashless: Yes. Age group: Senior Citizens (70 years and above). Income ceiling: No income ceiling.",
       "Announced in August 2026 to cover about 38 lakh senior citizens aged 70+.",
       "No income ceiling; free treatment at empanelled government and private hospitals.",
@@ -897,7 +1048,15 @@
     ],
     "portal_url": "https://www.cmchistn.com/",
     "guidelines_url": "https://www.nhm.tn.gov.in/en",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Empanelled Hospital Desk / TN Health Enrollment (Age 70+)",
+    "where_to_apply": "Tamil Nadu Health Department / CMCHIS & Empanelled Government or Private Hospitals",
+    "helpline": "104 / 1800-425-3993",
+    "how_to_apply_steps": [
+      "Verify Tamil Nadu residence and age (70 years or above) with Aadhaar / age proof and residence/ration card.",
+      "Complete scheme registration at the designated TN enrollment kiosk or empanelled hospital help desk (no income limit required).",
+      "Present your enrollment card/ID at empanelled hospitals for cashless super-speciality packages."
+    ]
   },
   {
     "scheme_id": "scheme_TN08",
@@ -933,14 +1092,21 @@
       "HIV/AIDS-related expenses as per guidelines"
     ],
     "chunks": [
+      "Tamil Nadu New Health Insurance Scheme (Employees) (scheme_TN08) is administered by Finance (Health Insurance) Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.tn.gov.in/. Application portal: https://www.tn.gov.in/. Summary: Health insurance for Tamil Nadu government employees and eligible family members, providing cashless treatment at empanelled hospitals with basic sum insured of ₹7.50 lakh and up to ₹12 lakh for specified illnesses, effective July 2026 for a five-year block.",
+      "Coverage under Tamil Nadu New Health Insurance Scheme (Employees): 750000 basic; up to 1200000 for specified illnesses; Corpus Fund up to 1500000 for rare/specified illnesses (employees only). Cashless treatment is available at empanelled hospitals.",
+      "Eligibility criteria for Tamil Nadu New Health Insurance Scheme (Employees): Income limit: N/A; based on government employment status. BPL/SECC required: No. Age group: Government employees and eligible dependents. Target beneficiaries: Government employees, eligible family members, and specified categories such as aided institution staff where adopted.",
+      "Required documents for Tamil Nadu New Health Insurance Scheme (Employees): Employee code / GPF / TPF / CPS number; Aadhaar or identity proof; Details of eligible family members; Photographs and dependency proofs as per enrollment form. All documents must be valid and original or attested copies as per official guidelines.",
+      "Conditions and services covered under Tamil Nadu New Health Insurance Scheme (Employees): Hospitalization and day-care procedures under approved packages; Specified illness procedures (46 listed); Treatments under 2,992 approved procedures; Super-speciality and critical care at empanelled hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Exclusions and procedures NOT covered under Tamil Nadu New Health Insurance Scheme (Employees): Outpatient (OPD) treatment; AYUSH treatments; Non-package and non-empanelled treatment outside rules; HIV/AIDS-related expenses as per guidelines. Patients should verify specific exclusions with the scheme authority before treatment.",
+      "How to apply for Tamil Nadu New Health Insurance Scheme (Employees): Where to apply: Your Drawing & Disbursing Officer (DDO) / Head of Office via Tamil Nadu IFHRMS Portal. Official website: https://www.tn.gov.in/; Application portal: https://www.tn.gov.in/; Guidelines: https://www.tn.gov.in/. Step 1: Verify your enrollment in Tamil Nadu NHIS 2026 through your department DDO and the IFHRMS payroll system. Step 2: Submit updated details of eligible family members, Aadhaar, and dependency proofs to your DDO/Head of Office. Step 3: Download your NHIS e-card and present it at any NHIS-empanelled hospital for cashless inpatient/day-care treatment. Helpline: 1800-233-5544 / District Treasury.",
+      "Tamil Nadu New Health Insurance Scheme (Employees) is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "Key facts about Tamil Nadu New Health Insurance Scheme (Employees): Department: Finance (Health Insurance) Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: 750000 basic; up to 1200000 for specified illnesses; Corpus Fund up to 1500000 for rare/specified illnesses (employees only). Cashless: Yes. Age group: Government employees and eligible dependents. Income ceiling: N/A; based on government employment status.",
       "Tamil Nadu New Health Insurance Scheme 2026 (Employees) (scheme_TN08) is administered by Finance (Health Insurance) Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://treasuries.tn.gov.in/. Summary: Health insurance for Tamil Nadu government employees and eligible family members, providing cashless treatment at empanelled hospitals with basic sum insured of ₹7.50 lakh and up to ₹12 lakh for specified illnesses, effective July 2026 for a five-year block.",
       "Coverage under Tamil Nadu New Health Insurance Scheme 2026 (Employees): 750000 basic; up to 1200000 for specified illnesses; Corpus Fund up to 1500000 for rare/specified illnesses (employees only). Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Tamil Nadu New Health Insurance Scheme 2026 (Employees): Income limit: N/A; based on government employment status. BPL/SECC required: No. Age group: Government employees and eligible dependents. Target beneficiaries: Government employees, eligible family members, and specified categories such as aided institution staff where adopted.",
       "Required documents for Tamil Nadu New Health Insurance Scheme 2026 (Employees): Employee code / GPF / TPF / CPS number; Aadhaar or identity proof; Details of eligible family members; Photographs and dependency proofs as per enrollment form. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Tamil Nadu New Health Insurance Scheme 2026 (Employees): Hospitalization and day-care procedures under approved packages; Specified illness procedures (46 listed); Treatments under 2,992 approved procedures; Super-speciality and critical care at empanelled hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Tamil Nadu New Health Insurance Scheme 2026 (Employees): Outpatient (OPD) treatment; AYUSH treatments; Non-package and non-empanelled treatment outside rules; HIV/AIDS-related expenses as per guidelines. Patients should verify specific exclusions with the scheme authority before treatment.",
       "How to apply for Tamil Nadu New Health Insurance Scheme 2026 (Employees): Visit the official portal at https://treasuries.tn.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Finance (Health Insurance) Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Tamil Nadu New Health Insurance Scheme 2026 (Employees) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Tamil Nadu New Health Insurance Scheme 2026 (Employees): Department: Finance (Health Insurance) Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: 750000 basic; up to 1200000 for specified illnesses; Corpus Fund up to 1500000 for rare/specified illnesses (employees only). Cashless: Yes. Age group: Government employees and eligible dependents. Income ceiling: N/A; based on government employment status.",
       "NHIS 2026 effective from 1 July 2026 to 30 June 2031 for employees and pensioners.",
       "Basic cover ₹7.50 lakh; specified illnesses up to ₹12 lakh; employees have Corpus Fund up to ₹15 lakh.",
@@ -948,7 +1114,15 @@
     ],
     "portal_url": "https://www.tn.gov.in/",
     "guidelines_url": "https://www.tn.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Automatic IFHRMS Payroll Enrollment / DDO Office",
+    "where_to_apply": "Your Drawing & Disbursing Officer (DDO) / Head of Office via Tamil Nadu IFHRMS Portal",
+    "helpline": "1800-233-5544 / District Treasury",
+    "how_to_apply_steps": [
+      "Verify your enrollment in Tamil Nadu NHIS 2026 through your department DDO and the IFHRMS payroll system.",
+      "Submit updated details of eligible family members, Aadhaar, and dependency proofs to your DDO/Head of Office.",
+      "Download your NHIS e-card and present it at any NHIS-empanelled hospital for cashless inpatient/day-care treatment."
+    ]
   },
   {
     "scheme_id": "scheme_TN09",
@@ -984,14 +1158,21 @@
       "HIV/AIDS-related expenses as per guidelines"
     ],
     "chunks": [
+      "Tamil Nadu New Health Insurance Scheme (Pensioners) (scheme_TN09) is administered by Finance (Health Insurance) Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://www.tn.gov.in/. Application portal: https://www.tn.gov.in/. Summary: Health insurance for Tamil Nadu government pensioners, family pensioners and eligible dependents, with basic sum insured of ₹7.50 lakh and up to ₹12 lakh for specified illnesses, effective July 2026 for a five-year block.",
+      "Coverage under Tamil Nadu New Health Insurance Scheme (Pensioners): 750000 basic; up to 1200000 for specified illnesses; no Corpus Fund for pensioners. Cashless treatment is available at empanelled hospitals.",
+      "Eligibility criteria for Tamil Nadu New Health Insurance Scheme (Pensioners): Income limit: N/A; based on pension status. BPL/SECC required: No. Age group: Pensioners and eligible dependents. Target beneficiaries: State civil, teacher, All India Service and other eligible pensioners and family pensioners drawing pension from Tamil Nadu Consolidated Fund.",
+      "Required documents for Tamil Nadu New Health Insurance Scheme (Pensioners): Pension Payment Order (PPO) number; Pension disbursing office and bank details; Identity and age proofs; Photographs and dependency proofs as per enrollment form. All documents must be valid and original or attested copies as per official guidelines.",
+      "Conditions and services covered under Tamil Nadu New Health Insurance Scheme (Pensioners): Hospitalization and day-care procedures under approved packages; Specified illness procedures (46 listed); Treatments under 2,992 approved procedures; Super-speciality and critical care at empanelled hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
+      "Exclusions and procedures NOT covered under Tamil Nadu New Health Insurance Scheme (Pensioners): Outpatient (OPD) treatment; AYUSH treatments; Non-package and non-empanelled treatment outside rules; HIV/AIDS-related expenses as per guidelines. Patients should verify specific exclusions with the scheme authority before treatment.",
+      "How to apply for Tamil Nadu New Health Insurance Scheme (Pensioners): Where to apply: Pension Disbursing Officer / District Treasury / Sub-Treasury Office (treasuries.tn.gov.in). Official website: https://www.tn.gov.in/; Application portal: https://www.tn.gov.in/; Guidelines: https://www.tn.gov.in/. Step 1: Confirm NHIS 2026 pensioner coverage via your Pension Payment Order (PPO) with your Pension Disbursing / Treasury Office (or submit the option form if in an optional category). Step 2: Update dependent details, Aadhaar, and photographs with the Treasury / Sub-Treasury office. Step 3: Use your NHIS Pensioner Card at empanelled hospitals for cashless treatment under approved packages. Helpline: 1800-233-5544 / District Treasury.",
+      "Tamil Nadu New Health Insurance Scheme (Pensioners) is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
+      "Key facts about Tamil Nadu New Health Insurance Scheme (Pensioners): Department: Finance (Health Insurance) Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: 750000 basic; up to 1200000 for specified illnesses; no Corpus Fund for pensioners. Cashless: Yes. Age group: Pensioners and eligible dependents. Income ceiling: N/A; based on pension status.",
       "Tamil Nadu New Health Insurance Scheme 2026 (Pensioners) (scheme_TN09) is administered by Finance (Health Insurance) Department, Government of Tamil Nadu. It is available in Tamil Nadu. Official website: https://treasuries.tn.gov.in/. Summary: Health insurance for Tamil Nadu government pensioners, family pensioners and eligible dependents, with basic sum insured of ₹7.50 lakh and up to ₹12 lakh for specified illnesses, effective July 2026 for a five-year block.",
       "Coverage under Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): 750000 basic; up to 1200000 for specified illnesses; no Corpus Fund for pensioners. Cashless treatment is available at empanelled hospitals.",
       "Eligibility criteria for Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): Income limit: N/A; based on pension status. BPL/SECC required: No. Age group: Pensioners and eligible dependents. Target beneficiaries: State civil, teacher, All India Service and other eligible pensioners and family pensioners drawing pension from Tamil Nadu Consolidated Fund.",
       "Required documents for Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): Pension Payment Order (PPO) number; Pension disbursing office and bank details; Identity and age proofs; Photographs and dependency proofs as per enrollment form. All documents must be valid and original or attested copies as per official guidelines.",
-      "Conditions and treatments covered under Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): Hospitalization and day-care procedures under approved packages; Specified illness procedures (46 listed); Treatments under 2,992 approved procedures; Super-speciality and critical care at empanelled hospitals. Treatment must be at an empanelled or government hospital for cashless benefit.",
       "Exclusions and procedures NOT covered under Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): Outpatient (OPD) treatment; AYUSH treatments; Non-package and non-empanelled treatment outside rules; HIV/AIDS-related expenses as per guidelines. Patients should verify specific exclusions with the scheme authority before treatment.",
       "How to apply for Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): Visit the official portal at https://treasuries.tn.gov.in/ or contact the nearest Common Service Centre (CSC), district hospital, or Finance (Health Insurance) Department, Government of Tamil Nadu office. Carry all required documents including identity proof and income/category certificates.",
-      "Tamil Nadu New Health Insurance Scheme 2026 (Pensioners) is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme.",
       "Key facts about Tamil Nadu New Health Insurance Scheme 2026 (Pensioners): Department: Finance (Health Insurance) Department, Government of Tamil Nadu. State: Tamil Nadu. Coverage: 750000 basic; up to 1200000 for specified illnesses; no Corpus Fund for pensioners. Cashless: Yes. Age group: Pensioners and eligible dependents. Income ceiling: N/A; based on pension status.",
       "NHIS 2026 pensioner component effective 1 July 2026 to 30 June 2031.",
       "Basic cover ₹7.50 lakh; specified illnesses up to ₹12 lakh; no Corpus Fund for pensioners.",
@@ -999,6 +1180,14 @@
     ],
     "portal_url": "https://www.tn.gov.in/",
     "guidelines_url": "https://www.tn.gov.in/",
-    "verification_status": "VERIFIED"
+    "verification_status": "VERIFIED",
+    "application_mode": "Automatic Pension Disbursing Enrollment / Treasury Office",
+    "where_to_apply": "Pension Disbursing Officer / District Treasury / Sub-Treasury Office (treasuries.tn.gov.in)",
+    "helpline": "1800-233-5544 / District Treasury",
+    "how_to_apply_steps": [
+      "Confirm NHIS 2026 pensioner coverage via your Pension Payment Order (PPO) with your Pension Disbursing / Treasury Office (or submit the option form if in an optional category).",
+      "Update dependent details, Aadhaar, and photographs with the Treasury / Sub-Treasury office.",
+      "Use your NHIS Pensioner Card at empanelled hospitals for cashless treatment under approved packages."
+    ]
   }
 ]

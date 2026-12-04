@@ -21,6 +21,9 @@ import { api } from "@/lib/api";
 
 interface HistoryItem {
   id: string;
+  predictionId?: string;
+  conversationId?: string;
+  hasPrediction?: boolean;
   date: string;
   symptom: string;
   severity: string;
@@ -65,8 +68,15 @@ export default function HistoryPage() {
                 ? "bg-amber-500/10 text-amber-600 dark:text-amber-400 border-amber-500/30"
                 : "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/30";
 
+            const hasPred = item.hasPrediction !== undefined
+              ? Boolean(item.hasPrediction)
+              : Boolean(item.predictionId && item.predictionId !== item.conversationId);
+
             return {
-              id: item.conversationId || item.predictionId,
+              id: item.predictionId || item.conversationId,
+              predictionId: item.predictionId,
+              conversationId: item.conversationId,
+              hasPrediction: hasPred,
               date: dateStr,
               symptom: item.predictedDisease || "Symptom Assessment",
               severity,
@@ -195,7 +205,11 @@ export default function HistoryPage() {
                   </span>
 
                   <Link
-                    href={`/predictions/${item.id}`}
+                    href={
+                      item.hasPrediction && item.predictionId
+                        ? `/predictions/${item.predictionId}`
+                        : `/history/${item.conversationId || item.id}`
+                    }
                     className="px-4 py-2 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 text-[#0D9488] dark:text-[#14B8A6] font-bold text-xs transition-colors flex items-center gap-1 w-fit"
                   >
                     <span>View Full Report</span>

@@ -323,6 +323,8 @@ class SchemeService:
         if isinstance(elig_res, dict):
             elig_res["query_id"] = str(q_id)
             elig_res["queryId"] = str(q_id)
+            if rag_res.get("follow_up_suggestions") and not elig_res.get("follow_up_suggestions"):
+                elig_res["follow_up_suggestions"] = rag_res["follow_up_suggestions"]
 
         q_log = SchemeQuery(
             query_id=q_id,
@@ -339,7 +341,11 @@ class SchemeService:
         await db.flush()
 
         # 4. Return formatted schema output
-        return SchemeQueryOut.from_orm(q_log, rag_res["retrieved_chunks"])
+        return SchemeQueryOut.from_orm(
+            q_log,
+            rag_res["retrieved_chunks"],
+            follow_up_suggestions=rag_res.get("follow_up_suggestions"),
+        )
 
     @staticmethod
     async def evaluate_scheme_eligibility(
@@ -378,6 +384,8 @@ class SchemeService:
         if isinstance(elig_res, dict):
             elig_res["query_id"] = str(q_id)
             elig_res["queryId"] = str(q_id)
+            if rag_res.get("follow_up_suggestions") and not elig_res.get("follow_up_suggestions"):
+                elig_res["follow_up_suggestions"] = rag_res["follow_up_suggestions"]
 
         q_log = SchemeQuery(
             query_id=q_id,
@@ -392,7 +400,11 @@ class SchemeService:
         db.add(q_log)
         await db.flush()
 
-        return SchemeQueryOut.from_orm(q_log, rag_res["retrieved_chunks"])
+        return SchemeQueryOut.from_orm(
+            q_log,
+            rag_res["retrieved_chunks"],
+            follow_up_suggestions=rag_res.get("follow_up_suggestions"),
+        )
 
     @staticmethod
     async def continue_scheme_eligibility(
@@ -536,6 +548,8 @@ class SchemeService:
         if isinstance(elig_res, dict):
             elig_res["query_id"] = str(q_log.query_id)
             elig_res["queryId"] = str(q_log.query_id)
+            if rag_res.get("follow_up_suggestions") and not elig_res.get("follow_up_suggestions"):
+                elig_res["follow_up_suggestions"] = rag_res["follow_up_suggestions"]
 
         q_log.user_question = combined_text
         q_log.ai_response = rag_res["ai_response"]
@@ -545,7 +559,11 @@ class SchemeService:
 
         await db.flush()
 
-        return SchemeQueryOut.from_orm(q_log, rag_res["retrieved_chunks"])
+        return SchemeQueryOut.from_orm(
+            q_log,
+            rag_res["retrieved_chunks"],
+            follow_up_suggestions=rag_res.get("follow_up_suggestions"),
+        )
 
     @staticmethod
     async def list_user_queries(

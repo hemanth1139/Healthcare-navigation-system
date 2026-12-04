@@ -63,6 +63,8 @@ async def reembed_schemes() -> int:
                 scheme.state,
                 scheme.category,
                 scheme.official_url,
+                scheme.portal_url,
+                scheme.guidelines_url,
                 _scheme_chunks(scheme),
             )
             for scheme in schemes
@@ -73,20 +75,22 @@ async def reembed_schemes() -> int:
 
     texts: list[str] = []
     metadatas: list[dict] = []
-    for scheme_id, scheme_name, department, state, category, official_url, chunks in indexed_rows:
+    for scheme_id, scheme_name, department, state, category, official_url, portal_url, guidelines_url, chunks in indexed_rows:
         for chunk_index, chunk in enumerate(chunks):
             texts.append(chunk)
             metadatas.append({
                 "scheme_id": scheme_id,
                 "scheme_name": scheme_name,
                 "official_url": official_url or "",
-                "portal_url": official_url or "",
+                "portal_url": portal_url or official_url or "",
+                "guidelines_url": guidelines_url or official_url or "",
                 "department": department or "Ministry of Health & Family Welfare",
                 "state": state or "Central / All India",
                 "category": category or (
                     "State Government" if state and "Central" not in state and "India" not in state else "Central Government"
                 ),
                 "chunk_index": chunk_index,
+                "is_patient_document": False,
             })
 
     print(f"[INFO] Generating embeddings for {len(texts)} chunks across {len(indexed_rows)} database schemes...")

@@ -22,6 +22,8 @@ import {
   UserCheck,
   FileText,
   XCircle,
+  ClipboardList,
+  PhoneCall,
 } from "lucide-react";
 
 export default function SchemeDetailPage({ params }: { params?: { id?: string } }) {
@@ -264,6 +266,47 @@ export default function SchemeDetailPage({ params }: { params?: { id?: string } 
           )}
         </Card>
       </div>
+
+      {/* How to Apply & Official Contact Card */}
+      {(scheme.how_to_apply?.how_to_apply_steps?.length || scheme.how_to_apply?.where_to_apply || scheme.how_to_apply?.helpline) && (
+        <Card className="p-6 border border-teal-500/20 bg-teal-50/30 dark:bg-teal-950/10 flex flex-col gap-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/80 dark:border-slate-800 pb-2.5">
+            <h2 className="font-heading font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
+              <ClipboardList className="w-4 h-4 text-[#0D9488]" />
+              How to Apply &amp; Enrollment Process
+            </h2>
+            {scheme.how_to_apply?.application_mode && (
+              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-500/10 text-[#0D9488] dark:text-[#14B8A6] border border-teal-500/20">
+                {scheme.how_to_apply.application_mode}
+              </span>
+            )}
+          </div>
+
+          {scheme.how_to_apply?.where_to_apply && (
+            <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+              <strong className="text-slate-900 dark:text-white">Where to Apply:</strong>{" "}
+              {scheme.how_to_apply.where_to_apply}
+            </p>
+          )}
+
+          {scheme.how_to_apply?.how_to_apply_steps && scheme.how_to_apply.how_to_apply_steps.length > 0 && (
+            <ol className="list-decimal list-inside space-y-2 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+              {scheme.how_to_apply.how_to_apply_steps.map((step, i) => (
+                <li key={i} className="pl-1">
+                  {step}
+                </li>
+              ))}
+            </ol>
+          )}
+
+          {scheme.how_to_apply?.helpline && (
+            <div className="flex items-center gap-2 pt-2 border-t border-slate-200/70 dark:border-slate-800 text-xs font-bold text-[#0D9488] dark:text-[#14B8A6]">
+              <PhoneCall className="w-4 h-4" />
+              <span>Helpline / Support: {scheme.how_to_apply.helpline}</span>
+            </div>
+          )}
+        </Card>
+      )}
 
       {/* Interactive Evaluation Action */}
       <div className="flex flex-col gap-4 pt-4 border-t border-slate-200 dark:border-slate-800">

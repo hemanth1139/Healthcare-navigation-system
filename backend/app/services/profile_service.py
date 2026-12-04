@@ -283,6 +283,7 @@ class ProfileService:
 
         return {
             "user_id": str(user_id),
+            "profile_id": str(profile.profile_id),
             "age": age,
             "gender": profile.gender,
             "state": profile.state,

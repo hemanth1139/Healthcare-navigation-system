@@ -18,6 +18,8 @@ def build_rich_chunks(s):
     dept = s.get("department", "")
     state = s.get("state", "")
     url = s.get("official_url", "")
+    portal_url = s.get("portal_url") or url
+    guidelines_url = s.get("guidelines_url") or url
     benefits = s.get("benefits_summary", "")
     coverage = s.get("coverage_amount_inr", "")
     cashless = s.get("cashless", False)
@@ -29,18 +31,21 @@ def build_rich_chunks(s):
     docs = ec.get("required_documents", [])
     covered = s.get("key_covered_conditions", [])
     exclusions = s.get("key_exclusions", [])
+    where_to_apply = s.get("where_to_apply", "")
+    apply_steps = s.get("how_to_apply_steps", [])
+    helpline = s.get("helpline", "")
 
     chunks = []
 
     # 1. Overview chunk
     chunks.append(
         f"{name} ({sid}) is administered by {dept}. "
-        f"It is available in {state}. Official website: {url}. "
+        f"It is available in {state}. Official website: {url}. Application portal: {portal_url}. "
         f"Summary: {benefits}"
     )
 
     # 2. Coverage amount chunk
-    cashless_text = "Cashless treatment is available at empanelled hospitals." if cashless else "Reimbursement-based treatment."
+    cashless_text = "Cashless treatment is available at empanelled hospitals." if cashless else "Reimbursement or direct benefit transfer (DBT) / in-kind support."
     chunks.append(
         f"Coverage under {name}: {coverage}. {cashless_text}"
     )
@@ -65,9 +70,13 @@ def build_rich_chunks(s):
     # 5. Covered conditions chunk
     if covered:
         cov_text = "; ".join(covered)
+        hospital_note = (
+            "Treatment must be at an empanelled or government hospital for cashless benefit."
+            if cashless
+            else "Benefits are delivered as per scheme guidelines."
+        )
         chunks.append(
-            f"Conditions and treatments covered under {name}: {cov_text}. "
-            f"Treatment must be at an empanelled or government hospital for cashless benefit."
+            f"Conditions and services covered under {name}: {cov_text}. {hospital_note}"
         )
 
     # 6. Exclusions chunk
@@ -78,24 +87,26 @@ def build_rich_chunks(s):
             f"Patients should verify specific exclusions with the scheme authority before treatment."
         )
 
-    # 7. How to apply chunk
+    # 7. How to apply chunk (scheme-specific)
+    steps_text = " ".join(f"Step {i+1}: {st}" for i, st in enumerate(apply_steps)) if apply_steps else ""
+    where_text = f"Where to apply: {where_to_apply}. " if where_to_apply else ""
+    helpline_text = f" Helpline: {helpline}." if helpline else ""
     chunks.append(
-        f"How to apply for {name}: Visit the official portal at {url} or contact the nearest "
-        f"Common Service Centre (CSC), district hospital, or {dept} office. "
-        f"Carry all required documents including identity proof and income/category certificates."
+        f"How to apply for {name}: {where_text}"
+        f"Official website: {url}; Application portal: {portal_url}; Guidelines: {guidelines_url}. "
+        f"{steps_text}{helpline_text}".strip()
     )
 
-    # 8. State-specific notes
-    if "Tamil Nadu" in state:
+    # 8. State-specific notes (check scheme_id prefix so Central schemes mentioning Tamil Nadu are not misclassified)
+    if str(sid).startswith("scheme_TN"):
         chunks.append(
-            f"{name} is a Tamil Nadu state-specific scheme. Only residents of Tamil Nadu with a valid "
-            f"family ration card or state domicile certificate are eligible. Non-Tamil Nadu residents "
-            f"should check PM-JAY or their own state's equivalent health scheme."
+            f"{name} is a Tamil Nadu state-specific scheme. Only eligible residents of Tamil Nadu "
+            f"under current state guidelines can apply. Non-Tamil Nadu residents should check PM-JAY or their own state's equivalent health scheme."
         )
-    elif "Central" in state or "All India" in state:
+    else:
         chunks.append(
-            f"{name} is a Central Government scheme available across all States and Union Territories of India. "
-            f"Implementation may vary by state. Check with local health authorities for state-specific enrollment."
+            f"{name} is a Central Government scheme available across India (including Tamil Nadu) as per notified scheme rules. "
+            f"Check with local health authorities or the official portal ({portal_url}) for enrollment details."
         )
 
     # 9. Key facts chunk
@@ -105,9 +116,21 @@ def build_rich_chunks(s):
         f"Age group: {age_group}. Income ceiling: {income_limit}."
     )
 
-    # 10. Keep original chunks if they add value
+    # 10. Keep only trailing concise summary facts (exclude previously generated boilerplate chunks)
+    generated_prefixes = (
+        f"{name} ({sid}) is administered by",
+        f"Coverage under {name}:",
+        f"Eligibility criteria for {name}:",
+        f"Required documents for {name}:",
+        f"Conditions and",
+        f"Exclusions and procedures NOT covered under {name}:",
+        f"How to apply for {name}:",
+        f"{name} is a Tamil Nadu state-specific scheme.",
+        f"{name} is a Central Government scheme",
+        f"Key facts about {name}:",
+    )
     for orig in s.get("chunks", []):
-        if orig.strip() and orig not in chunks:
+        if orig.strip() and not orig.startswith(generated_prefixes) and orig not in chunks:
             chunks.append(orig)
 
     return chunks

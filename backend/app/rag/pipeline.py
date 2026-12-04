@@ -22,35 +22,77 @@ from app.core.cache import rag_cache
 def compress_context_with_citations(
     chunks: List[Tuple[str, Dict[str, Any], float]],
     max_chunks: int = 5,
-    min_score: float = 0.3
+    min_score: float = 0.0
 ) -> Tuple[List[str], List[Dict[str, Any]]]:
     """
     Compresses retrieved chunks by keeping only the most relevant ones above a threshold.
     Adds citation information to each chunk.
     Returns (compressed_chunks, citation_metadata).
     """
-    # Filter by minimum score
     filtered = [(text, meta, score) for text, meta, score in chunks if score >= min_score]
-    
-    # Keep top-k chunks
     top_chunks = filtered[:max_chunks]
-    
+
     compressed_texts = []
     citations = []
-    
+
     for idx, (text, meta, score) in enumerate(top_chunks):
+        scheme_id = meta.get("scheme_id")
+        scheme_name = meta.get("scheme_name", "Government Scheme")
+        official_url = meta.get("official_url", "")
+        portal_url = meta.get("portal_url") or official_url
+        guidelines_url = meta.get("guidelines_url") or official_url
         compressed_texts.append(text)
         citations.append({
-            "chunk_id": f"chk_{idx+1}",
-            "document_title": meta.get("scheme_name", "Government Scheme"),
-            "page_number": 1,
-            "excerpt": text[:200] + "..." if len(text) > 200 else text,
-            "official_url": meta.get("official_url", ""),
-            "relevance_score": round(score, 3),
-            "source": "hybrid_search"
+            "chunk_id": f"chk_{idx+1}_{str(scheme_id or 'sch')[:6]}",
+            "scheme_id": scheme_id,
+            "scheme_name": scheme_name,
+            "document_title": f"{scheme_name} — Official Guidelines & Operational Framework",
+            "page_number": meta.get("page_number") or (idx + 1),
+            "excerpt": text,
+            "official_url": official_url,
+            "portal_url": portal_url,
+            "guidelines_url": guidelines_url,
+            "relevance_score": round(float(score), 3),
+            "source": "hybrid_search",
         })
-    
+
     return compressed_texts, citations
+
+
+def _extract_scheme_action_details(
+    scheme: Optional[Dict[str, Any]],
+    scheme_id: str,
+    scheme_name: str,
+    official_url: str,
+) -> Dict[str, Any]:
+    """Build normalized website, portal, documents, and how-to-apply metadata from a scheme record."""
+    record = scheme or {}
+    ec = record.get("eligibility_criteria") or {}
+    eff_official = record.get("official_url") or official_url or ""
+    eff_portal = record.get("portal_url") or eff_official
+    eff_guidelines = record.get("guidelines_url") or eff_official
+    docs = list(ec.get("required_documents") or []) if isinstance(ec, dict) else []
+    steps = list(record.get("how_to_apply_steps") or [])
+    if not steps and eff_portal:
+        steps = [
+            f"Visit the official portal at {eff_portal} or contact your nearest Common Service Centre (CSC) / district hospital help desk.",
+            "Carry your identity proof, residence/income or category certificates, and scheme-specific records.",
+            "Complete verification and obtain your beneficiary/enrollment card before availing treatment.",
+        ]
+    return {
+        "scheme_id": scheme_id,
+        "scheme_name": scheme_name,
+        "official_url": eff_official,
+        "portal_url": eff_portal,
+        "guidelines_url": eff_guidelines,
+        "application_mode": record.get("application_mode") or "Official Portal / Government Health Facility",
+        "where_to_apply": record.get("where_to_apply") or f"Official portal ({eff_portal}) or nearest government health facility / CSC",
+        "how_to_apply_steps": steps,
+        "required_documents": docs,
+        "helpline": record.get("helpline") or "",
+        "coverage_amount": record.get("coverage_amount_inr") or "Per official rules",
+        "cashless": record.get("cashless"),
+    }
 
 
 def generate_follow_up_suggestions(
@@ -227,6 +269,7 @@ async def _generate_llm_response(
     rule_status: Optional[str] = None,
     match_percentage: Optional[int] = None,
     criteria_breakdown: Optional[List[Dict[str, Any]]] = None,
+    scheme_details: Optional[Dict[str, Any]] = None,
 ) -> Optional[str]:
     """
     Calls Gemini LLM with retrieved RAG chunks as context to generate an intelligent,
@@ -240,6 +283,25 @@ async def _generate_llm_response(
 
     # Context compression: Use only top 5 most relevant chunks
     context_text = "\n\n---\n\n".join(retrieved_chunks[:5])  # Compressed to top 5 chunks
+
+    action_block = ""
+    if scheme_details:
+        steps_str = "\n".join(
+            f"  {idx + 1}. {step}"
+            for idx, step in enumerate(scheme_details.get("how_to_apply_steps") or [])
+        )
+        docs_str = ", ".join(scheme_details.get("required_documents") or []) or "See official guidelines"
+        action_block = (
+            "\n\nVERIFIED APPLICATION & WEBSITE RECORD\n"
+            f"- Official Website: {scheme_details.get('official_url') or 'Not specified'}\n"
+            f"- Application Portal: {scheme_details.get('portal_url') or 'Not specified'}\n"
+            f"- Guidelines URL: {scheme_details.get('guidelines_url') or 'Not specified'}\n"
+            f"- Application Mode: {scheme_details.get('application_mode') or 'Not specified'}\n"
+            f"- Where to Apply: {scheme_details.get('where_to_apply') or 'Not specified'}\n"
+            f"- Required Documents: {docs_str}\n"
+            f"- Helpline: {scheme_details.get('helpline') or 'Not specified'}\n"
+            + (f"- Application Steps:\n{steps_str}" if steps_str else "")
+        )
 
     patient_fields = [
         ("age", "Age"),
@@ -312,14 +374,14 @@ async def _generate_llm_response(
             "- **Criteria you meet:** One bullet per PASS criterion. State the requirement and the patient's detail that satisfies it.\n"
             "- **Criteria you do not meet:** One bullet per FAIL criterion. State the requirement and patient detail, respectfully and factually.\n"
             "- **Information missing or unclear:** One bullet per UNKNOWN criterion or relevant patient field marked not provided. Say what detail is needed; do not guess.\n"
-            "- **Benefits and next steps:** Summarize only benefits or application information present in the excerpts. If absent, say: The records provided do not include benefit or application details.\n"
+            "- **Benefits and next steps:** Summarize benefits/coverage from excerpts and include the verified official website/portal URL, required documents, and how-to-apply steps from the supplied record. If absent, say: The records provided do not include benefit or application details.\n"
             "- **Limits of this answer:** State whether excerpts were insufficient for any criterion and advise confirming with the official scheme source.\n"
             "Do not add criteria outside the breakdown or benefits/limits absent from excerpts."
         )
         prompt = f"""{task}
 
 User Question: {query_text}
-{patient_info}
+{patient_info}{action_block}
 
 --- Official Document Excerpts for {scheme_name} ---
 {context_text}
@@ -331,10 +393,10 @@ Provide a clear, structured answer:"""
         task = f"Based on the official excerpts below, answer whether the following treatment/procedure is covered under {scheme_name} and explain the coverage details, limits, and any exclusions."
     elif query_type == "REQUIREMENTS_QUERY":
         system_prompt = general_system_prompt
-        task = f"Based on the official excerpts below, list ALL eligibility criteria, required documents, and application process for {scheme_name}. Be specific and thorough."
+        task = f"Based on the official excerpts and verified application record below, list ALL eligibility criteria, required documents, official website/portal links, and how to apply for {scheme_name}."
     elif query_type == "APPLICATION_QUERY":
         system_prompt = general_system_prompt
-        task = f"Based on the official excerpts below, explain how to apply for {scheme_name}, including the application process, required documents, and contact information."
+        task = f"Based on the official excerpts and verified application record below, explain step-by-step how to apply for {scheme_name}, including where to apply, official website/portal URL, required documents, and helpline."
     elif query_type == "RENEWAL_QUERY":
         system_prompt = general_system_prompt
         task = f"Based on the official excerpts below, explain the renewal process, validity period, and duration of benefits for {scheme_name}."
@@ -346,16 +408,16 @@ Provide a clear, structured answer:"""
         task = f"Based on the official excerpts below, provide a comparison of {scheme_name} with other similar schemes, highlighting key differences in coverage, eligibility, and benefits."
     elif query_type == "GENERAL_INFORMATION":
         system_prompt = general_system_prompt
-        task = f"Based on the official excerpts below, provide a comprehensive overview of {scheme_name} including: what it covers, who it's for, coverage amount, and how to apply."
+        task = f"Based on the official excerpts and verified application record below, provide a comprehensive overview of {scheme_name} including: what it covers, who it's for, coverage amount, official website/portal, required documents, and how to apply."
     else:  # PERSONAL_ELIGIBILITY
         system_prompt = general_system_prompt
-        task = f"Based on the official excerpts and the patient's details below, assess whether this patient is likely eligible for {scheme_name}. Explain which criteria they meet and which they don't."
+        task = f"Based on the official excerpts and the patient's details below, assess whether this patient is likely eligible for {scheme_name}. Explain which criteria they meet, which they don't, and how/where to apply if eligible."
 
     if not (query_type == "PERSONAL_ELIGIBILITY" and rule_status is not None and match_percentage is not None):
         prompt = f"""{task}
 
 User Question: {query_text}
-{patient_info}
+{patient_info}{action_block}
 
 --- Official Document Excerpts for {scheme_name} ---
 {context_text}
@@ -1239,6 +1301,13 @@ class RAGPipeline:
                     "coverage_amount": s.get("coverage_amount_inr", "Per official rules"),
                     "benefits_summary": s.get("benefits_summary", ""),
                     "official_url": s_url,
+                    "portal_url": s.get("portal_url") or s_url,
+                    "guidelines_url": s.get("guidelines_url") or s_url,
+                    "application_mode": s.get("application_mode", ""),
+                    "where_to_apply": s.get("where_to_apply", ""),
+                    "how_to_apply_steps": list(s.get("how_to_apply_steps") or []),
+                    "required_documents": list((s.get("eligibility_criteria") or {}).get("required_documents") or []),
+                    "helpline": s.get("helpline", ""),
                     "criteria": s_criteria,
                 })
 
@@ -1311,6 +1380,13 @@ class RAGPipeline:
                             ) or "No additional scheme-specific demographic condition was triggered by the supplied profile.")
                         ).strip(),
                         "official_url": s["official_url"],
+                        "portal_url": s.get("portal_url") or s["official_url"],
+                        "guidelines_url": s.get("guidelines_url") or s["official_url"],
+                        "application_mode": s.get("application_mode", ""),
+                        "where_to_apply": s.get("where_to_apply", ""),
+                        "how_to_apply_steps": s.get("how_to_apply_steps", []),
+                        "required_documents": s.get("required_documents", []),
+                        "helpline": s.get("helpline", ""),
                         "page_number": 1,
                     })
 
@@ -1434,62 +1510,110 @@ class RAGPipeline:
                 "schemes": [],
             }
 
-        # 2. Check if user document chunks exist in VectorStore (Document Flow without reparsing raw PDF)
+        # Load structured scheme record & actionable website/application details
+        all_schemes = _load_all_schemes()
+        target_scheme = next((s for s in all_schemes if s.get("scheme_id") == top_scheme_id), {
+            "scheme_id": top_scheme_id,
+            "scheme_name": top_scheme_name,
+            "official_url": top_scheme_url,
+            "state": "Tamil Nadu" if "TN" in str(top_scheme_id) else "Central / All India"
+        })
+        scheme_details = _extract_scheme_action_details(
+            target_scheme, top_scheme_id, top_scheme_name, top_scheme_url
+        )
+
+        # 2. Check if user document chunks exist in isolated patient VectorStore
         doc_chunks = []
         if uploaded_document_id:
-            doc_chunks = vector_store.get_chunks_by_document_id(str(uploaded_document_id))
+            profile_acl = str(patient_context.get("profile_id") or "") if patient_context else None
+            doc_chunks = vector_store.get_chunks_by_document_id(
+                str(uploaded_document_id), profile_id=profile_acl or None
+            )
 
-        # 3. Scheme-Filtered Hybrid Vector Search: retrieve chunks belonging to top_scheme_id
+        # 3. Scheme-Filtered Hybrid Vector Search + Lexical Rerank (strictly excludes patient docs)
         search_prompt = f"{top_scheme_name} {query_text}"
         query_emb = await EmbeddingService.get_embedding(search_prompt)
 
-        # Use hybrid search (vector + BM25) with 60% weight on vector, 40% on keywords
-        all_results = vector_store.hybrid_search(query_emb, search_prompt, k=k*2, alpha=0.6)
-        
-        # Filter to only scoped scheme results
+        candidate_k = max(20, k * 3)
+        all_results = vector_store.hybrid_search(
+            query_emb, search_prompt, k=candidate_k, alpha=0.6, exclude_patient_docs=True
+        )
         results = [
             (text, meta, score) for text, meta, score in all_results
-            if meta.get("scheme_id") == top_scheme_id
-        ][:k]
-        
+            if meta.get("scheme_id") == top_scheme_id and not meta.get("is_patient_document")
+        ]
+
         if not results:
-            # Fallback to scheme-specific vector search if hybrid gives no results
             scoped_docs = [
                 doc for doc in vector_store.documents
                 if doc.get("metadata", {}).get("scheme_id") == top_scheme_id
+                and not doc.get("metadata", {}).get("is_patient_document")
             ]
             if scoped_docs:
-                scores = [
+                results = [
                     (doc["text"], doc["metadata"], _cosine_similarity(query_emb, doc["embedding"]))
                     for doc in scoped_docs
                 ]
-                scores.sort(key=lambda x: x[2], reverse=True)
-                results = scores[:k]
-            all_results = vector_store.similarity_search(query_emb, query_text=q_lower, k=k)
-            matched = [r for r in all_results if r[1].get("scheme_id") == top_scheme_id]
-            results = matched if matched else all_results
+            else:
+                all_sim = vector_store.similarity_search(
+                    query_emb, query_text=q_lower, k=candidate_k, exclude_patient_docs=True
+                )
+                results = [
+                    r for r in all_sim
+                    if r[1].get("scheme_id") == top_scheme_id and not r[1].get("is_patient_document")
+                ]
 
-        # Format retrieved chunks and evidence sources strictly from top_scheme_id
-        chunks = []
-        evidence_sources = []
-        for idx, (text, meta, score) in enumerate(results):
-            chunk_id = f"chk_{idx+1}_{str(top_scheme_id)[:6]}"
+        # Rerank scoped chunks with combined hybrid + query lexical overlap
+        reranked = []
+        for text, meta, score in results:
+            lex = lexical_score(query_text, text)
+            combined = 0.65 * min(max(float(score), 0.0), 1.0) + 0.35 * lex
+            reranked.append((text, meta, combined))
+        reranked.sort(key=lambda x: x[2], reverse=True)
+        results = reranked[:k]
 
-            chunks.append({
-                "chunk_id": chunk_id,
+        # Fallback to structured JSON context block if vector store had no chunks for this scheme
+        if not results and target_scheme.get("benefits_summary"):
+            json_block = build_scheme_context_block(target_scheme)
+            results = [(json_block, {
                 "scheme_id": top_scheme_id,
                 "scheme_name": top_scheme_name,
-                "excerpt": text,
                 "official_url": top_scheme_url,
-            })
+                "portal_url": scheme_details["portal_url"],
+                "guidelines_url": scheme_details["guidelines_url"],
+            }, 0.72)]
 
+        # Compress context & attach rich citations (preserves top_scheme_url compatibility)
+        _, compressed_citations = compress_context_with_citations(results, max_chunks=k, min_score=0.0)
+        chunks = []
+        evidence_sources = []
+        for idx, citation in enumerate(compressed_citations):
+            eff_official_url = top_scheme_url or citation.get("official_url", "")
+            chunks.append({
+                "chunk_id": citation["chunk_id"],
+                "scheme_id": top_scheme_id,
+                "scheme_name": top_scheme_name,
+                "excerpt": citation["excerpt"],
+                "official_url": eff_official_url,
+                "portal_url": scheme_details["portal_url"],
+                "guidelines_url": scheme_details["guidelines_url"],
+            })
             evidence_sources.append({
-                "chunk_id": chunk_id,
-                "document_title": f"{top_scheme_name} — Official Guidelines & Operational Framework",
-                "page_number": idx + 1,
-                "excerpt": text,
-                "official_url": top_scheme_url,
-                "relevance_score": round(float(score), 2) if score else 0.88,
+                "chunk_id": citation["chunk_id"],
+                "scheme_id": top_scheme_id,
+                "scheme_name": top_scheme_name,
+                "document_title": citation["document_title"],
+                "page_number": citation["page_number"],
+                "excerpt": citation["excerpt"],
+                "official_url": eff_official_url,
+                "portal_url": scheme_details["portal_url"],
+                "guidelines_url": scheme_details["guidelines_url"],
+                "required_documents": scheme_details["required_documents"],
+                "how_to_apply_steps": scheme_details["how_to_apply_steps"],
+                "where_to_apply": scheme_details["where_to_apply"],
+                "application_mode": scheme_details["application_mode"],
+                "helpline": scheme_details["helpline"],
+                "relevance_score": round(float(citation["relevance_score"]), 2) if citation["relevance_score"] else 0.75,
             })
 
         # Append document chunk evidence if available
@@ -1504,6 +1628,7 @@ class RAGPipeline:
             })
             evidence_sources.append({
                 "chunk_id": d_id,
+                "scheme_id": top_scheme_id,
                 "document_title": f"Patient Document: {d_chunk.get('metadata', {}).get('file_name', 'Uploaded Report')}",
                 "page_number": 1,
                 "excerpt": d_chunk["text"][:300],
@@ -1538,6 +1663,7 @@ class RAGPipeline:
                     "missing_required_fields": [],
                     "profile_completion_status": "incomplete",
                     "schemes": [],
+                    "scheme_details": scheme_details,
                     "queried_at": now_iso,
                 },
                 "profile_complete": False,
@@ -1546,47 +1672,29 @@ class RAGPipeline:
                 "schemes": [],
             }
 
-        top_score = results[0][2] if results else 0.88
-        confidence = float(max(0.0, min(1.0, (top_score + 1.0) / 2.0)))
+        top_score = float(results[0][2]) if results else 0.75
+        max_lex = max((lexical_score(query_text, r[0]) for r in results), default=0.0)
+        confidence = float(max(0.0, min(1.0, 0.7 * min(top_score, 1.0) + 0.3 * max_lex)))
 
         # ─── WORKFLOW A: COVERAGE_QUERY ───────────────────────────────────────
         if query_type == "COVERAGE_QUERY":
-            is_excluded = any(term in q_lower for term in ["cosmetic", "tattoo", "aesthetic", "car insurance", "gym", "non-therapeutic"])
-            
-            if is_excluded:
-                overall_status = "NOT_COVERED"
-                overall_exp = f"Elective cosmetic and non-therapeutic aesthetic procedures are strictly **excluded** under official {top_scheme_name} guidelines."
-                criteria = [{
-                    "criterion_id": "cr_necessity",
-                    "criterion_name": "Medical Necessity & Package Inclusions",
-                    "criterion_result": "FAIL",
-                    "required": True,
-                    "patient_value": "Elective cosmetic / aesthetic procedure",
-                    "required_value": "Therapeutic secondary and tertiary inpatient treatments",
-                    "explanation": "Official scheme guidelines explicitly exclude aesthetic, cosmetic, and non-essential elective procedures.",
-                    "source": "OFFICIAL_RULE",
-                    "field_key": "procedure_type",
-                    "supporting_evidence": evidence_sources[:2],
-                    "is_missing_info": False,
-                }]
-            else:
-                overall_status = "COVERED"
-                overall_exp = f"Therapeutic secondary and tertiary inpatient medical treatments are **covered** under {top_scheme_name} up to official package limits."
-                criteria = [{
-                    "criterion_id": "cr_necessity",
-                    "criterion_name": "Medical Necessity & Package Inclusions",
-                    "criterion_result": "PASS",
-                    "required": True,
-                    "patient_value": "Approved inpatient hospitalization package",
-                    "required_value": "Secondary / tertiary inpatient care at empanelled network hospitals",
-                    "explanation": "Procedure falls within the cashless secondary and tertiary surgical and medical benefit packages.",
-                    "source": "OFFICIAL_RULE",
-                    "field_key": "procedure_type",
-                    "supporting_evidence": evidence_sources[:2],
-                    "is_missing_info": False,
-                }]
+            cov_status, cov_exp, cov_crit_result = assess_coverage_from_json(target_scheme, query_text)
+            overall_status = cov_status
+            overall_exp = cov_exp
+            criteria = [{
+                "criterion_id": "cr_necessity",
+                "criterion_name": "Medical Necessity & Package Inclusions",
+                "criterion_result": cov_crit_result,
+                "required": cov_crit_result != "UNKNOWN",
+                "patient_value": query_text[:120],
+                "required_value": "; ".join(target_scheme.get("key_covered_conditions") or []) or "Approved scheme benefit packages",
+                "explanation": cov_exp,
+                "source": "OFFICIAL_RULE",
+                "field_key": "procedure_type",
+                "supporting_evidence": evidence_sources[:2],
+                "is_missing_info": cov_crit_result == "UNKNOWN",
+            }]
 
-            # Call Gemini LLM with retrieved official excerpts
             chunk_texts = [c.get("excerpt", "") for c in chunks if c.get("excerpt")]
             llm_text = await _generate_llm_response(
                 query_text=query_text,
@@ -1594,10 +1702,12 @@ class RAGPipeline:
                 scheme_name=top_scheme_name,
                 query_type="COVERAGE_QUERY",
                 patient_context=patient_context,
+                scheme_details=scheme_details,
             )
             if llm_text:
                 overall_exp = llm_text
 
+            follow_ups = generate_follow_up_suggestions("COVERAGE_QUERY", top_scheme_name, query_text)
             eligibility_result = {
                 "query_id": query_id_str,
                 "scheme_id": top_scheme_id,
@@ -1621,7 +1731,10 @@ class RAGPipeline:
                     "scheme_name": top_scheme_name,
                     "status": overall_status,
                     "official_url": top_scheme_url,
+                    "portal_url": scheme_details["portal_url"],
+                    "guidelines_url": scheme_details["guidelines_url"],
                 }],
+                "scheme_details": scheme_details,
                 "queried_at": now_iso,
             }
 
@@ -1629,30 +1742,60 @@ class RAGPipeline:
                 "ai_response": overall_exp,
                 "retrieved_chunks": chunks,
                 "confidence_score": round(confidence, 2),
-                "is_low_confidence": confidence < 0.65,
+                "is_low_confidence": confidence < 0.45,
+                "follow_up_suggestions": follow_ups,
                 "eligibility_result": eligibility_result,
             }
 
-        # ─── WORKFLOW B: REQUIREMENTS_QUERY ──────────────────────────────────
-        if query_type == "REQUIREMENTS_QUERY":
+        # ─── WORKFLOWS B–G: INFORMATIONAL QUERIES (SHARED PIPELINE) ─────────
+        informational_defaults = {
+            "REQUIREMENTS_QUERY": (
+                "REQUIREMENTS",
+                f"Official eligibility criteria and document requirements for **{top_scheme_name}** "
+                f"(Required documents: {', '.join(scheme_details['required_documents']) or 'See official portal'}):",
+            ),
+            "APPLICATION_QUERY": (
+                "APPLICATION",
+                f"How to apply for **{top_scheme_name}** ({scheme_details['application_mode']}): "
+                f"Visit {scheme_details['portal_url']} or {scheme_details['where_to_apply']}. "
+                + " ".join(f"Step {i+1}: {st}" for i, st in enumerate(scheme_details["how_to_apply_steps"])),
+            ),
+            "RENEWAL_QUERY": (
+                "RENEWAL",
+                f"Renewal and validity information for **{top_scheme_name}** (Official portal: {scheme_details['portal_url']}):",
+            ),
+            "HOSPITAL_NETWORK_QUERY": (
+                "HOSPITAL_NETWORK",
+                f"Hospital network and empanelled facilities for **{top_scheme_name}** (Check list at {scheme_details['portal_url']}):",
+            ),
+            "GENERAL_INFORMATION": (
+                "GENERAL_INFORMATION",
+                f"**{top_scheme_name}** — {target_scheme.get('benefits_summary') or 'Government healthcare assistance.'} "
+                f"Official portal: {scheme_details['portal_url']}.",
+            ),
+        }
+
+        if query_type in informational_defaults:
+            mapped_qtype, overall_exp = informational_defaults[query_type]
             overall_status = "INFORMATIONAL"
-            overall_exp = f"Official eligibility criteria and document requirements for **{top_scheme_name}** derived from government operational framework:"
 
             chunk_texts = [c.get("excerpt", "") for c in chunks if c.get("excerpt")]
             llm_text = await _generate_llm_response(
                 query_text=query_text,
                 retrieved_chunks=chunk_texts,
                 scheme_name=top_scheme_name,
-                query_type="REQUIREMENTS_QUERY",
+                query_type=query_type,
                 patient_context=patient_context,
+                scheme_details=scheme_details,
             )
             if llm_text:
                 overall_exp = llm_text
-            
+
+            follow_ups = generate_follow_up_suggestions(query_type, top_scheme_name, query_text)
             eligibility_result = {
                 "query_id": query_id_str,
                 "scheme_id": top_scheme_id,
-                "query_type": "REQUIREMENTS",
+                "query_type": mapped_qtype,
                 "user_question": query_text,
                 "interview_state": "COMPLETED",
                 "current_question": None,
@@ -1672,221 +1815,23 @@ class RAGPipeline:
                     "scheme_name": top_scheme_name,
                     "status": overall_status,
                     "official_url": top_scheme_url,
+                    "portal_url": scheme_details["portal_url"],
+                    "guidelines_url": scheme_details["guidelines_url"],
                 }],
+                "scheme_details": scheme_details,
                 "queried_at": now_iso,
             }
 
-            return {
+            info_result = {
                 "ai_response": overall_exp,
                 "retrieved_chunks": chunks,
                 "confidence_score": round(confidence, 2),
-                "is_low_confidence": confidence < 0.65,
+                "is_low_confidence": confidence < 0.45,
+                "follow_up_suggestions": follow_ups,
                 "eligibility_result": eligibility_result,
             }
-
-        # ─── WORKFLOW C: APPLICATION_QUERY ───────────────────────────────────
-        if query_type == "APPLICATION_QUERY":
-            overall_status = "INFORMATIONAL"
-            overall_exp = f"Application process and contact information for **{top_scheme_name}**:"
-
-            chunk_texts = [c.get("excerpt", "") for c in chunks if c.get("excerpt")]
-            llm_text = await _generate_llm_response(
-                query_text=query_text,
-                retrieved_chunks=chunk_texts,
-                scheme_name=top_scheme_name,
-                query_type="APPLICATION_QUERY",
-                patient_context=patient_context,
-            )
-            if llm_text:
-                overall_exp = llm_text
-            
-            eligibility_result = {
-                "query_id": query_id_str,
-                "scheme_id": top_scheme_id,
-                "query_type": "APPLICATION",
-                "user_question": query_text,
-                "interview_state": "COMPLETED",
-                "current_question": None,
-                "progress": None,
-                "match_percentage": None,
-                "overall_status": overall_status,
-                "overall_explanation": overall_exp,
-                "criteria_breakdown": [],
-                "missing_information": [],
-                "structured_missing_criteria": [],
-                "all_evidence_sources": evidence_sources,
-                "profile_complete": True,
-                "missing_required_fields": [],
-                "profile_completion_status": "complete",
-                "schemes": [{
-                    "scheme_id": top_scheme_id,
-                    "scheme_name": top_scheme_name,
-                    "status": overall_status,
-                    "official_url": top_scheme_url,
-                }],
-                "queried_at": now_iso,
-            }
-
-            return {
-                "ai_response": overall_exp,
-                "retrieved_chunks": chunks,
-                "confidence_score": round(confidence, 2),
-                "is_low_confidence": confidence < 0.65,
-                "eligibility_result": eligibility_result,
-            }
-
-        # ─── WORKFLOW D: RENEWAL_QUERY ───────────────────────────────────────
-        if query_type == "RENEWAL_QUERY":
-            overall_status = "INFORMATIONAL"
-            overall_exp = f"Renewal and validity information for **{top_scheme_name}**:"
-
-            chunk_texts = [c.get("excerpt", "") for c in chunks if c.get("excerpt")]
-            llm_text = await _generate_llm_response(
-                query_text=query_text,
-                retrieved_chunks=chunk_texts,
-                scheme_name=top_scheme_name,
-                query_type="RENEWAL_QUERY",
-                patient_context=patient_context,
-            )
-            if llm_text:
-                overall_exp = llm_text
-            
-            eligibility_result = {
-                "query_id": query_id_str,
-                "scheme_id": top_scheme_id,
-                "query_type": "RENEWAL",
-                "user_question": query_text,
-                "interview_state": "COMPLETED",
-                "current_question": None,
-                "progress": None,
-                "match_percentage": None,
-                "overall_status": overall_status,
-                "overall_explanation": overall_exp,
-                "criteria_breakdown": [],
-                "missing_information": [],
-                "structured_missing_criteria": [],
-                "all_evidence_sources": evidence_sources,
-                "profile_complete": True,
-                "missing_required_fields": [],
-                "profile_completion_status": "complete",
-                "schemes": [{
-                    "scheme_id": top_scheme_id,
-                    "scheme_name": top_scheme_name,
-                    "status": overall_status,
-                    "official_url": top_scheme_url,
-                }],
-                "queried_at": now_iso,
-            }
-
-            return {
-                "ai_response": overall_exp,
-                "retrieved_chunks": chunks,
-                "confidence_score": round(confidence, 2),
-                "is_low_confidence": confidence < 0.65,
-                "eligibility_result": eligibility_result,
-            }
-
-        # ─── WORKFLOW E: HOSPITAL_NETWORK_QUERY ───────────────────────────────
-        if query_type == "HOSPITAL_NETWORK_QUERY":
-            overall_status = "INFORMATIONAL"
-            overall_exp = f"Hospital network and empanelled facilities for **{top_scheme_name}**:"
-
-            chunk_texts = [c.get("excerpt", "") for c in chunks if c.get("excerpt")]
-            llm_text = await _generate_llm_response(
-                query_text=query_text,
-                retrieved_chunks=chunk_texts,
-                scheme_name=top_scheme_name,
-                query_type="HOSPITAL_NETWORK_QUERY",
-                patient_context=patient_context,
-            )
-            if llm_text:
-                overall_exp = llm_text
-            
-            eligibility_result = {
-                "query_id": query_id_str,
-                "scheme_id": top_scheme_id,
-                "query_type": "HOSPITAL_NETWORK",
-                "user_question": query_text,
-                "interview_state": "COMPLETED",
-                "current_question": None,
-                "progress": None,
-                "match_percentage": None,
-                "overall_status": overall_status,
-                "overall_explanation": overall_exp,
-                "criteria_breakdown": [],
-                "missing_information": [],
-                "structured_missing_criteria": [],
-                "all_evidence_sources": evidence_sources,
-                "profile_complete": True,
-                "missing_required_fields": [],
-                "profile_completion_status": "complete",
-                "schemes": [{
-                    "scheme_id": top_scheme_id,
-                    "scheme_name": top_scheme_name,
-                    "status": overall_status,
-                    "official_url": top_scheme_url,
-                }],
-                "queried_at": now_iso,
-            }
-
-            return {
-                "ai_response": overall_exp,
-                "retrieved_chunks": chunks,
-                "confidence_score": round(confidence, 2),
-                "is_low_confidence": confidence < 0.65,
-                "eligibility_result": eligibility_result,
-            }
-
-        # ─── WORKFLOW G: GENERAL_INFORMATION ────────────────────────────────
-        if query_type == "GENERAL_INFORMATION":
-            overall_status = "INFORMATIONAL"
-            overall_exp = f"**{top_scheme_name}** provides cashless secondary and tertiary hospitalization cover across public and empanelled private hospitals."
-
-            chunk_texts = [c.get("excerpt", "") for c in chunks if c.get("excerpt")]
-            llm_text = await _generate_llm_response(
-                query_text=query_text,
-                retrieved_chunks=chunk_texts,
-                scheme_name=top_scheme_name,
-                query_type="GENERAL_INFORMATION",
-                patient_context=patient_context,
-            )
-            if llm_text:
-                overall_exp = llm_text
-            
-            eligibility_result = {
-                "query_id": query_id_str,
-                "scheme_id": top_scheme_id,
-                "query_type": "GENERAL_INFORMATION",
-                "user_question": query_text,
-                "interview_state": "COMPLETED",
-                "current_question": None,
-                "progress": None,
-                "match_percentage": None,
-                "overall_status": overall_status,
-                "overall_explanation": overall_exp,
-                "criteria_breakdown": [],
-                "missing_information": [],
-                "structured_missing_criteria": [],
-                "all_evidence_sources": evidence_sources,
-                "profile_complete": True,
-                "missing_required_fields": [],
-                "profile_completion_status": "complete",
-                "schemes": [{
-                    "scheme_id": top_scheme_id,
-                    "scheme_name": top_scheme_name,
-                    "status": overall_status,
-                    "official_url": top_scheme_url,
-                }],
-                "queried_at": now_iso,
-            }
-
-            return {
-                "ai_response": overall_exp,
-                "retrieved_chunks": chunks,
-                "confidence_score": round(confidence, 2),
-                "is_low_confidence": confidence < 0.65,
-                "eligibility_result": eligibility_result,
-            }
+            rag_cache.set(cache_key, info_result, ttl_seconds=86400)
+            return info_result
 
         # ─── WORKFLOW H: PERSONAL_ELIGIBILITY (DYNAMIC MCQ INTERVIEW) ───────────
         # 1. Extract and normalize patient inputs from Profile context & User answers
@@ -1957,15 +1902,7 @@ class RAGPipeline:
 
         effective_gender = patient_context.get("gender") if patient_context else None
 
-        # Lookup resolved scheme data
-        all_schemes = _load_all_schemes()
-        target_scheme = next((s for s in all_schemes if s.get("scheme_id") == top_scheme_id), {
-            "scheme_id": top_scheme_id,
-            "scheme_name": top_scheme_name,
-            "official_url": top_scheme_url,
-            "state": "Tamil Nadu" if "TN" in str(top_scheme_id) else "Central / All India"
-        })
-
+        # Lookup resolved scheme data (already loaded above when resolving retrieval context)
         criteria, structured_missing_questions = _evaluate_scheme_criteria(
             scheme=target_scheme,
             effective_state=effective_state,
@@ -2040,6 +1977,7 @@ class RAGPipeline:
                 rule_status=overall_status,
                 match_percentage=match_pct,
                 criteria_breakdown=criteria,
+                scheme_details=scheme_details,
             )
             if llm_text:
                 overall_exp = f"{overall_exp}\n\n{llm_text}"
@@ -2069,7 +2007,15 @@ class RAGPipeline:
                 "match_percentage": match_pct,
                 "coverage_amount": target_scheme.get("coverage_amount_inr", "Per official rules"),
                 "official_url": top_scheme_url,
+                "portal_url": scheme_details["portal_url"],
+                "guidelines_url": scheme_details["guidelines_url"],
+                "application_mode": scheme_details["application_mode"],
+                "where_to_apply": scheme_details["where_to_apply"],
+                "how_to_apply_steps": scheme_details["how_to_apply_steps"],
+                "required_documents": scheme_details["required_documents"],
+                "helpline": scheme_details["helpline"],
             }],
+            "scheme_details": scheme_details,
             "queried_at": now_iso,
         }
 

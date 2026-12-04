@@ -194,10 +194,10 @@ class DocumentService:
         if not chunks:
             chunks = [raw_text[:1800]]
 
-        # Compute embeddings and store
+        # Compute embeddings and store in isolated per-profile patient document store
         from app.rag.embeddings import EmbeddingService
         from app.rag.vectorstore import VectorStore
-        vstore = VectorStore()
+        vstore = VectorStore.for_user_documents(profile_id)
 
         embeddings = []
         metadatas = []
@@ -262,11 +262,11 @@ class DocumentService:
         if doc.cloudinary_url:
             FileUploadManager.delete_file(doc.cloudinary_url, doc.cloudinary_public_id)
 
-        # 2. Purge vector chunks from VectorStore
+        # 2. Purge vector chunks from isolated patient store (and default store for legacy safety)
         try:
             from app.rag.vectorstore import VectorStore
-            vstore = VectorStore()
-            vstore.delete_by_document_id(str(document_id))
+            VectorStore.for_user_documents(str(doc.profile_id)).delete_by_document_id(str(document_id))
+            VectorStore().delete_by_document_id(str(document_id))
         except Exception as vec_err:
             print(f"[WARN] Error cleaning vector chunks: {vec_err}")
 

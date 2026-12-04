@@ -33,8 +33,32 @@ async def lifespan(app: FastAPI):
 
     # Initialize tables
     try:
+        from sqlalchemy import text
         async with engine.begin() as conn:
             await conn.run_sync(Base.metadata.create_all)
+            # Ensure newly added scheme application columns exist on pre-existing DBs
+            dialect = conn.dialect.name
+            if dialect == "sqlite":
+                cols_res = await conn.execute(text("PRAGMA table_info(government_schemes)"))
+                existing_cols = {row[1] for row in cols_res.fetchall()}
+                for col_name, col_type in (
+                    ("portal_url", "TEXT"),
+                    ("guidelines_url", "TEXT"),
+                    ("verification_status", "VARCHAR(50)"),
+                    ("how_to_apply", "JSON"),
+                ):
+                    if col_name not in existing_cols:
+                        await conn.execute(text(f"ALTER TABLE government_schemes ADD COLUMN {col_name} {col_type}"))
+            else:
+                for col_name, col_type in (
+                    ("portal_url", "TEXT"),
+                    ("guidelines_url", "TEXT"),
+                    ("verification_status", "VARCHAR(50)"),
+                    ("how_to_apply", "JSONB"),
+                ):
+                    await conn.execute(
+                        text(f"ALTER TABLE government_schemes ADD COLUMN IF NOT EXISTS {col_name} {col_type}")
+                    )
         print("[SUCCESS] Database tables verified / created successfully.")
     except Exception as e:
         print(f"[WARN] Database initialization error: {e}")
@@ -132,9 +156,13 @@ app = FastAPI(
 )
 
 # ─── CORS ────────────────────────────────────────────────────────────────────
+cors_origins = [origin for origin in [settings.FRONTEND_URL, "http://localhost:3000", "http://127.0.0.1:3000"] if origin]
+if settings.APP_ENV != "production":
+    cors_origins.append("http://localhost:3001")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*", settings.FRONTEND_URL, "http://localhost:3000"],
+    allow_origins=list(dict.fromkeys(cors_origins)),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

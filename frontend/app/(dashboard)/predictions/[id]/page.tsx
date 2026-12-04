@@ -86,8 +86,17 @@ export default function PredictionResultPage({ params }: { params?: { id?: strin
           setReport(data);
         }
       })
-      .catch((err) => {
-        console.warn("[Predictions] Report query error:", err);
+      .catch(async (err) => {
+        // Fallback when navigated with a conversationId instead of predictionId
+        try {
+          const { data } = await api.get(`/predictions/${id}`);
+          if (isMounted && data) {
+            setReport(data);
+            return;
+          }
+        } catch {
+          console.warn("[Predictions] Report query error:", err);
+        }
       })
       .finally(() => {
         if (isMounted) setLoading(false);
@@ -434,8 +443,11 @@ export default function PredictionResultPage({ params }: { params?: { id?: strin
         <div className="card-clinical p-6 flex flex-col gap-4">
           <h3 className="font-heading text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-[#0D9488]" />
-            <span>Differential Condition Mappings</span>
+            <span>Possible Explanations (Not a Diagnosis)</span>
           </h3>
+          <p className="text-[11px] text-slate-500 dark:text-slate-400 -mt-2">
+            Ranked conditions suggested by the clinical rule engine based on your reported symptoms. These are possibilities for discussion with a clinician, not confirmed diagnoses.
+          </p>
 
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">

@@ -39,6 +39,12 @@ interface PredictionReport {
   primary_symptom?: string;
   associated_symptoms?: string[];
   symptoms_used?: string[];
+  differential?: Array<{
+    disease_name?: string;
+    disease?: string;
+    confidence_score?: number;
+    urgency_tier?: string;
+  }>;
 }
 
 interface Message {
@@ -543,6 +549,25 @@ export default function SymptomChatPage() {
                         className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-medium"
                       >
                         • {rule}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Possible Explanations (differential — not a diagnosis) */}
+              {activePredictionReport.differential && activePredictionReport.differential.length > 0 && (
+                <div className="space-y-1.5">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                    Possible Explanations (Not a Diagnosis)
+                  </span>
+                  <div className="flex flex-wrap gap-1.5">
+                    {activePredictionReport.differential.slice(0, 4).map((d, idx) => (
+                      <span
+                        key={idx}
+                        className="px-2.5 py-1 rounded-lg bg-teal-500/10 text-teal-800 dark:text-teal-200 border border-teal-500/20 text-xs font-medium"
+                      >
+                        {d.disease_name || d.disease || "Condition"}
                       </span>
                     ))}
                   </div>

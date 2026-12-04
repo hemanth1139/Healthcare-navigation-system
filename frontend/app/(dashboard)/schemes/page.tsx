@@ -219,8 +219,11 @@ export default function SchemesLandingPage() {
     setQueryLoading(true);
     setQueryError(null);
     try {
-      const { eligibilityResult: result } = await schemeApi.continueEligibility(queryId, additionalInfo);
+      const { query, eligibilityResult: result } = await schemeApi.continueEligibility(queryId, additionalInfo);
       setEligibilityResult(result);
+      if (query?.follow_up_suggestions) {
+        setFollowUpSuggestions(query.follow_up_suggestions);
+      }
       const newQId = result?.query_id || queryId;
       setActiveQueryId(newQId);
       loadHistory();
@@ -246,9 +249,10 @@ export default function SchemesLandingPage() {
     "பிஎம்-ஜேஏஒய் (PM-JAY) திட்டத்தின் கீழ் அழகு சாதன சிகிச்சை சேர்க்கப்பட்டுள்ளதா?",
     "பிஎம்-ஜேஏஒய் திட்டத்திற்கு நான் தகுதியானவனா?",
   ] : [
+    "What schemes am I eligible for?",
     "Am I eligible for Ayushman Vay Vandana if I am 70+ years old?",
+    "How to apply and what documents are required for CMCHIS?",
     "Is cosmetic or aesthetic surgery covered under PM-JAY?",
-    "What are the income and document requirements for Ayushman Bharat PM-JAY?",
   ];
 
   return (
@@ -307,7 +311,7 @@ export default function SchemesLandingPage() {
               {language === "ta" ? "AI தகுதி உதவி மையம்" : "AI Scheme Eligibility Assistant"}
             </h2>
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
-              Powered by Gemini 2.5 Flash + Official Government Scheme Vector Store
+              Powered by Gemini AI + Official Government Scheme Vector Store
             </p>
           </div>
         </div>

@@ -27,6 +27,13 @@ export interface EvidenceSource {
   pending_criteria?: string[];
   excerpt: string;                 // Relevant text chunk retrieved from ChromaDB
   official_url: string;
+  portal_url?: string;
+  guidelines_url?: string;
+  required_documents?: string[];
+  how_to_apply_steps?: string[];
+  where_to_apply?: string;
+  application_mode?: string;
+  helpline?: string;
   page_number?: number;
   relevance_score_float?: number; // 0.0 to 1.0 (for backward compat)
 }
@@ -99,7 +106,29 @@ export interface MultiDocEligibilityResult {
   profile_completion_status?: "complete" | "incomplete" | string;
   profileCompletionStatus?: string;
   schemes?: GovernmentScheme[] | Record<string, unknown>[];
+  scheme_details?: {
+    scheme_id?: string;
+    scheme_name?: string;
+    official_url?: string;
+    portal_url?: string;
+    guidelines_url?: string;
+    application_mode?: string;
+    where_to_apply?: string;
+    how_to_apply_steps?: string[];
+    required_documents?: string[];
+    helpline?: string;
+    coverage_amount?: string;
+    cashless?: boolean;
+  };
+  follow_up_suggestions?: string[];
   queried_at: string;              // ISO timestamp
+}
+
+export interface SchemeHowToApply {
+  application_mode?: string;
+  where_to_apply?: string;
+  how_to_apply_steps?: string[];
+  helpline?: string;
 }
 
 export interface GovernmentScheme {
@@ -116,6 +145,7 @@ export interface GovernmentScheme {
   portal_url?: string;
   guidelines_url?: string;
   verification_status?: string;
+  how_to_apply?: SchemeHowToApply;
   last_updated: string;
   eligibility_criteria?: {
     income_limit_per_annum_inr?: string;
@@ -132,9 +162,12 @@ export interface GovernmentScheme {
 // Kept for backward compat — use MultiDocEligibilityResult for full Phase 1 flow
 export interface RetrievedChunk {
   chunk_id: string;
+  scheme_id?: string;
   scheme_name: string;
   excerpt: string;
   official_url: string;
+  portal_url?: string;
+  guidelines_url?: string;
 }
 
 export interface SchemeQuery {

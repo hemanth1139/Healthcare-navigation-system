@@ -3,6 +3,7 @@ Conversation service — database storage for chat sessions, messages,
 integration with LangGraph triage workflow, and cumulative clinical symptom extraction.
 """
 
+import logging
 from uuid import UUID, uuid4
 from datetime import datetime, timezone
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -22,6 +23,13 @@ from app.core.exceptions import NotFoundError, ValidationError
 from app.services.profile_service import ProfileService
 from app.services.prediction_service import PredictionService
 from app.ml.rule_based_predictor import extract_cumulative_symptoms, format_symptom_title
+from app.services.clinical_safety import (
+    evaluate_deterministic_rules,
+    merge_assessment_decision,
+    rule_engine_is_emergency,
+)
+
+logger = logging.getLogger(__name__)
 
 
 async def _get_profile_by_user(db: AsyncSession, user: User) -> PatientProfile:
@@ -155,14 +163,59 @@ class ConversationService:
         symptoms = cumulative_data["all_symptoms"]
         formatted_symptoms = cumulative_data["formatted_symptoms"]
 
+        # 5b. Deterministic clinical safety check — runs on EVERY user turn so an
+        # emergency combination is never deferred until interview completion.
+        # The LLM/FSM output can never downgrade a deterministic emergency.
+        rule_assessment = evaluate_deterministic_rules(symptoms, cumulative_data)
+        triage_flagged_emergency = is_emergency
+        decision = merge_assessment_decision(
+            rule_assessment,
+            llm_is_emergency=triage_state.get("is_emergency"),
+            llm_severity=triage_state.get("severity"),
+        )
+        is_emergency = decision["is_emergency"]
+        if is_emergency:
+            needs_more_info = False
+        if rule_engine_is_emergency(rule_assessment) and not triage_flagged_emergency:
+            logger.warning(
+                "[SAFETY] action=deterministic_emergency_override conversation_id=%s "
+                "rule_tier=%s rule_disease=%s",
+                conversation_id,
+                (rule_assessment.get("result") or {}).get("urgency_tier"),
+                (rule_assessment.get("result") or {}).get("predicted_disease"),
+            )
+        elif rule_assessment.get("status") == "error":
+            logger.warning(
+                "[SAFETY] action=rule_engine_unavailable conversation_id=%s error=%s "
+                "(LLM/FSM assessment preserved; not a safety clearance)",
+                conversation_id,
+                rule_assessment.get("error"),
+            )
+
         # 6. Formulate reply message text
         is_completed = (not needs_more_info) or is_emergency
 
         if is_emergency:
-            reply_text = triage_state.get("message") or (
-                "🚨 EMERGENCY ALERT: Your reported symptoms indicate potential acute medical risk requiring immediate evaluation. "
-                "Call 112 or 108 now. Do not drive yourself or travel alone if you feel unwell."
-            )
+            if triage_flagged_emergency:
+                reply_text = triage_state.get("message") or (
+                    "🚨 EMERGENCY ALERT: Your reported symptoms indicate potential acute medical risk requiring immediate evaluation. "
+                    "Call 112 or 108 now. Do not drive yourself or travel alone if you feel unwell."
+                )
+            elif rule_engine_is_emergency(rule_assessment):
+                rule_result = rule_assessment.get("result") or {}
+                rule_action = rule_result.get("recommended_action") or (
+                    "Seek immediate emergency medical care."
+                )
+                reply_text = (
+                    "🚨 EMERGENCY ALERT: The symptoms you reported match warning signs that require "
+                    f"immediate medical evaluation. {rule_action} "
+                    "Call 112 or 108 now. Do not drive yourself or travel alone if you feel unwell."
+                )
+            else:
+                reply_text = triage_state.get("message") or (
+                    "🚨 EMERGENCY ALERT: Your reported symptoms indicate potential acute medical risk requiring immediate evaluation. "
+                    "Call 112 or 108 now. Do not drive yourself or travel alone if you feel unwell."
+                )
             conv.status = "completed"
             conv.ended_at = datetime.now(timezone.utc)
         elif not needs_more_info:
@@ -199,10 +252,12 @@ class ConversationService:
                 isAnswered=False
             )
 
-        # 8. On completion, store identified symptoms using AI assessment
+        # 8. On completion, store identified symptoms using AI assessment merged
+        # with the deterministic rule-engine safety layer.
         prediction_id = None
         prediction_report = None
-        assessment_severity = triage_state.get("severity") or ("emergency" if is_emergency else None)
+        llm_severity = triage_state.get("severity")
+        assessment_severity = llm_severity or ("emergency" if is_emergency else None)
         recommended_specialists = [] if is_emergency else (triage_state.get("specialists") or [])
 
         if is_completed:
@@ -213,9 +268,11 @@ class ConversationService:
                     conversation_id=conversation_id,
                     symptoms=symptoms,
                     cumulative_metadata=cumulative_data,
-                    assessment_severity=assessment_severity,
+                    assessment_severity=llm_severity,
                     specialists=recommended_specialists,
                     assessment_message=triage_state.get("message"),
+                    rule_assessment=rule_assessment,
+                    llm_is_emergency=triage_state.get("is_emergency"),
                 )
                 prediction_id = prediction_report.get("prediction_id")
             except Exception as e:

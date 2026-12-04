@@ -27,6 +27,8 @@ async def reseed():
         sid = s.get("scheme_id", "")
         name = s.get("scheme_name", "")
         url = s.get("official_url", "")
+        portal_url = s.get("portal_url") or url
+        guidelines_url = s.get("guidelines_url") or url
         dept = s.get("department", "")
         state = s.get("state", "")
         chunks = s.get("chunks", [])
@@ -53,9 +55,12 @@ async def reseed():
                 "scheme_id": sid,
                 "scheme_name": name,
                 "official_url": url,
+                "portal_url": portal_url,
+                "guidelines_url": guidelines_url,
                 "department": dept,
                 "state": state,
                 "chunk_index": idx,
+                "is_patient_document": False,
             }
             for idx in range(len(chunks))
         ]
@@ -65,7 +70,7 @@ async def reseed():
         await asyncio.sleep(0.8)
 
     print(f"\nDone! Seeded {total} chunks across {len(schemes)} schemes.")
-    print(f"Vector store saved to: {vstore._ensure_store_dir.__func__}")
+    print(f"Vector store saved to: {vstore.store_path}")
 
 
 if __name__ == "__main__":

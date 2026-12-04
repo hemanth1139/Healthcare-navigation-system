@@ -95,6 +95,7 @@ async def get_assessment_history(db: DBSession, current_user: CurrentUser):
 
         history_list.append({
             "predictionId": str(pred.prediction_id) if pred else str(conv.conversation_id),
+            "hasPrediction": bool(pred),
             "conversationId": str(conv.conversation_id),
             "predictedDisease": disease_title,
             "confidenceScore": confidence_score,

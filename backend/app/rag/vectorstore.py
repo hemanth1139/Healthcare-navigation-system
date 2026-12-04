@@ -95,26 +95,37 @@ class BM25Index:
 
 
 class VectorStore:
-    def __init__(self):
+    def __init__(self, store_path: Optional[str] = None):
+        base_dir = os.path.abspath(settings.VECTOR_STORE_DIRECTORY)
+        self.store_path = os.path.abspath(store_path) if store_path else os.path.join(base_dir, "vector_store.json")
+        self.store_dir = os.path.dirname(self.store_path)
         self._ensure_store_dir()
         self.documents: List[Dict[str, Any]] = []
         self.bm25_index: Optional[BM25Index] = None
         self._loaded_mtime: Optional[float] = None
         self.load()
 
+    @classmethod
+    def for_user_documents(cls, profile_id: str) -> "VectorStore":
+        """Dedicated per-patient vector store isolated from public scheme embeddings."""
+        safe_profile_id = re.sub(r"[^a-zA-Z0-9_-]", "_", str(profile_id or "anonymous"))
+        base_dir = os.path.abspath(settings.VECTOR_STORE_DIRECTORY)
+        user_store_path = os.path.join(base_dir, "user_docs", f"{safe_profile_id}.json")
+        return cls(store_path=user_store_path)
+
     def _ensure_store_dir(self):
-        if not os.path.exists(STORE_DIR):
-            os.makedirs(STORE_DIR, exist_ok=True)
+        if not os.path.exists(self.store_dir):
+            os.makedirs(self.store_dir, exist_ok=True)
 
     def load(self):
         """Loads vector store from JSON file on disk."""
-        if os.path.exists(STORE_PATH):
+        if os.path.exists(self.store_path):
             try:
-                with open(STORE_PATH, "r", encoding="utf-8") as f:
+                with open(self.store_path, "r", encoding="utf-8") as f:
                     self.documents = json.load(f)
                 print(f"[INFO] Vector store loaded: {len(self.documents)} chunks.")
                 self._build_bm25_index()
-                self._loaded_mtime = os.path.getmtime(STORE_PATH)
+                self._loaded_mtime = os.path.getmtime(self.store_path)
             except Exception as e:
                 print(f"[WARN] Failed to load vector store: {e}. Starting fresh.")
                 self.documents = []
@@ -128,7 +139,7 @@ class VectorStore:
     def reload_if_changed(self):
         """Reload an index replaced by a scheme update while the API is running."""
         try:
-            current_mtime = os.path.getmtime(STORE_PATH)
+            current_mtime = os.path.getmtime(self.store_path)
         except OSError:
             current_mtime = None
         if current_mtime != self._loaded_mtime:
@@ -143,9 +154,10 @@ class VectorStore:
 
     def save(self):
         """Persists vector store to JSON file on disk."""
-        with open(STORE_PATH, "w", encoding="utf-8") as f:
+        self._ensure_store_dir()
+        with open(self.store_path, "w", encoding="utf-8") as f:
             json.dump(self.documents, f, indent=2, ensure_ascii=False)
-        self._loaded_mtime = os.path.getmtime(STORE_PATH)
+        self._loaded_mtime = os.path.getmtime(self.store_path)
 
     def _save_store(self):
         """Alias for save."""
@@ -168,29 +180,45 @@ class VectorStore:
         self._build_bm25_index()
 
     def similarity_search(
-        self, query_embedding: List[float], query_text: str = "", k: int = 3
+        self,
+        query_embedding: List[float],
+        query_text: str = "",
+        k: int = 3,
+        exclude_patient_docs: bool = True,
     ) -> List[Tuple[str, Dict[str, Any], float]]:
         """
         Cosine similarity search — pure Python, no numpy.
         Returns top-k (chunk_text, metadata, score) tuples.
         Falls back to BM25 keyword search if cosine similarity scores are too low (indicates embedding mismatch).
+        Never returns patient document chunks when exclude_patient_docs=True.
         """
         if not self.documents:
             return []
 
+        eligible_docs = [
+            doc for doc in self.documents
+            if not (exclude_patient_docs and doc.get("metadata", {}).get("is_patient_document"))
+        ]
+        if not eligible_docs:
+            return []
+
         scores = [
             (doc["text"], doc["metadata"], _cosine_similarity(query_embedding, doc["embedding"]))
-            for doc in self.documents
+            for doc in eligible_docs
         ]
         scores.sort(key=lambda x: x[2], reverse=True)
         
         # If top score is very low (likely due to embedding mismatch), use BM25 fallback
         if scores and scores[0][2] < 0.3 and self.bm25_index:
             logger.info("[VECTORSTORE] Low similarity score detected, falling back to BM25 keyword search")
-            bm25_results = self.bm25_index.search(query_text, k=k)
-            if bm25_results:
-                bm25_scores = [(self.documents[idx]["text"], self.documents[idx]["metadata"], score) for idx, score in bm25_results]
-                return bm25_scores
+            bm25_results = self.bm25_index.search(query_text, k=len(self.documents))
+            filtered_bm25 = [
+                (self.documents[idx]["text"], self.documents[idx]["metadata"], score)
+                for idx, score in bm25_results
+                if not (exclude_patient_docs and self.documents[idx].get("metadata", {}).get("is_patient_document"))
+            ][:k]
+            if filtered_bm25:
+                return filtered_bm25
         
         return scores[:k]
 
@@ -199,44 +227,52 @@ class VectorStore:
         query_embedding: List[float], 
         query_text: str, 
         k: int = 5,
-        alpha: float = 0.5
+        alpha: float = 0.5,
+        exclude_patient_docs: bool = True,
     ) -> List[Tuple[str, Dict[str, Any], float]]:
         """
         Hybrid search combining vector similarity and BM25 keyword search.
         alpha: weight for vector search (0-1), (1-alpha) for BM25
         Returns top-k (chunk_text, metadata, combined_score) tuples.
+        Never returns patient document chunks when exclude_patient_docs=True.
         """
         if not self.documents:
             return []
 
+        eligible_indices = [
+            idx for idx, doc in enumerate(self.documents)
+            if not (exclude_patient_docs and doc.get("metadata", {}).get("is_patient_document"))
+        ]
+        if not eligible_indices:
+            return []
+
         # Vector search scores
         vector_scores = {
-            idx: _cosine_similarity(query_embedding, doc["embedding"])
-            for idx, doc in enumerate(self.documents)
+            idx: _cosine_similarity(query_embedding, self.documents[idx]["embedding"])
+            for idx in eligible_indices
         }
 
         # BM25 search scores
         bm25_scores = {}
         if self.bm25_index:
             bm25_results = self.bm25_index.search(query_text, k=len(self.documents))
-            bm25_scores = {doc_id: score for doc_id, score in bm25_results}
+            eligible_set = set(eligible_indices)
+            bm25_scores = {doc_id: score for doc_id, score in bm25_results if doc_id in eligible_set}
 
         # If vector scores are very low (embedding mismatch), use BM25-only
         max_vec = max(vector_scores.values()) if vector_scores else 0.0
         if max_vec < 0.3 and bm25_scores:
             logger.info("[VECTORSTORE] Low vector scores detected, using BM25-only search")
-            bm25_results = self.bm25_index.search(query_text, k=k)
-            return [(self.documents[idx]["text"], self.documents[idx]["metadata"], score) for idx, score in bm25_results]
+            sorted_bm25 = sorted(bm25_scores.items(), key=lambda x: x[1], reverse=True)[:k]
+            return [(self.documents[idx]["text"], self.documents[idx]["metadata"], score) for idx, score in sorted_bm25]
 
         # Combine scores
+        max_bm25 = max(bm25_scores.values()) if bm25_scores else 1.0
         combined_scores = []
-        for idx, doc in enumerate(self.documents):
+        for idx in eligible_indices:
+            doc = self.documents[idx]
             vec_score = vector_scores.get(idx, 0.0)
             bm25_score = bm25_scores.get(idx, 0.0)
-            
-            # Normalize scores to 0-1 range
-            max_vec = max(vector_scores.values()) if vector_scores else 1.0
-            max_bm25 = max(bm25_scores.values()) if bm25_scores else 1.0
             
             norm_vec = vec_score / max_vec if max_vec > 0 else 0.0
             norm_bm25 = bm25_score / max_bm25 if max_bm25 > 0 else 0.0
@@ -246,6 +282,17 @@ class VectorStore:
 
         combined_scores.sort(key=lambda x: x[2], reverse=True)
         return combined_scores[:k]
+
+    def _iter_user_doc_store_paths(self) -> List[str]:
+        base_dir = os.path.abspath(settings.VECTOR_STORE_DIRECTORY)
+        user_docs_dir = os.path.join(base_dir, "user_docs")
+        if not os.path.isdir(user_docs_dir):
+            return []
+        return [
+            os.path.join(user_docs_dir, fname)
+            for fname in os.listdir(user_docs_dir)
+            if fname.endswith(".json")
+        ]
 
     def delete_by_document_id(self, document_id: str) -> int:
         """Removes all vector chunks associated with a specific uploaded document ID."""
@@ -260,22 +307,55 @@ class VectorStore:
             self.save()
             self._build_bm25_index()
             print(f"[INFO] Removed {removed} vector chunks for document {doc_id_str}.")
+
+        # Also clean any isolated per-profile user document store if called on default store
+        if os.path.basename(self.store_path) == "vector_store.json":
+            for path in self._iter_user_doc_store_paths():
+                ustore = VectorStore(store_path=path)
+                removed += ustore.delete_by_document_id(doc_id_str)
         return removed
 
-    def get_chunks_by_document_id(self, document_id: str) -> List[Dict[str, Any]]:
-        """Retrieves all indexed vector chunks for a specific document ID."""
+    def get_chunks_by_document_id(
+        self, document_id: str, profile_id: Optional[str] = None
+    ) -> List[Dict[str, Any]]:
+        """Retrieves all indexed vector chunks for a specific document ID (with optional profile ACL)."""
         doc_id_str = str(document_id)
-        return [
+        if profile_id:
+            ustore = VectorStore.for_user_documents(profile_id)
+            matches = [
+                d for d in ustore.documents
+                if str(d.get("metadata", {}).get("document_id")) == doc_id_str
+                and str(d.get("metadata", {}).get("profile_id")) == str(profile_id)
+            ]
+            if matches:
+                return matches
+
+        matches = [
             d for d in self.documents
             if str(d.get("metadata", {}).get("document_id")) == doc_id_str
+            and (not profile_id or str(d.get("metadata", {}).get("profile_id")) == str(profile_id))
         ]
+        if matches or profile_id:
+            return matches
+
+        # Scan isolated per-profile stores when caller did not pass profile_id
+        if os.path.basename(self.store_path) == "vector_store.json":
+            for path in self._iter_user_doc_store_paths():
+                ustore = VectorStore(store_path=path)
+                found = [
+                    d for d in ustore.documents
+                    if str(d.get("metadata", {}).get("document_id")) == doc_id_str
+                ]
+                if found:
+                    return found
+        return []
 
     def clear(self):
         """Clears the vector store from memory and disk."""
         self.documents = []
         self.bm25_index = None
-        if os.path.exists(STORE_PATH):
-            os.remove(STORE_PATH)
+        if os.path.exists(self.store_path):
+            os.remove(self.store_path)
         self._loaded_mtime = None
         self._ensure_store_dir()
 

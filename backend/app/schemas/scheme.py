@@ -2,6 +2,7 @@
 Government Schemes Pydantic schemas — request/response models.
 """
 
+from datetime import datetime, timezone
 from pydantic import BaseModel, Field
 from typing import List, Optional, Dict, Any
 
@@ -17,6 +18,10 @@ class GovernmentSchemeOut(BaseModel):
     eligibility: str
     benefits: str
     official_url: str = Field(..., alias="officialUrl")
+    portal_url: Optional[str] = Field(None, alias="portalUrl")
+    guidelines_url: Optional[str] = Field(None, alias="guidelinesUrl")
+    verification_status: Optional[str] = Field(None, alias="verificationStatus")
+    how_to_apply: Optional[Dict[str, Any]] = Field(None, alias="howToApply")
     last_updated: str = Field(..., alias="lastUpdated")
     eligibility_criteria: Optional[Dict[str, Any]] = Field(None, alias="eligibilityCriteria")
     key_covered_conditions: Optional[List[str]] = Field(None, alias="keyCoveredConditions")
@@ -38,6 +43,10 @@ class GovernmentSchemeOut(BaseModel):
             eligibility=scheme.eligibility or "General public eligibility.",
             benefits=scheme.benefits or "Financial health assistance.",
             officialUrl=scheme.official_url or "",
+            portalUrl=getattr(scheme, "portal_url", None) or scheme.official_url or "",
+            guidelinesUrl=getattr(scheme, "guidelines_url", None) or scheme.official_url or "",
+            verificationStatus=getattr(scheme, "verification_status", None) or "VERIFIED",
+            howToApply=getattr(scheme, "how_to_apply", None),
             lastUpdated=scheme.last_updated.strftime("%B %Y") if scheme.last_updated else "Current",
             eligibilityCriteria=getattr(scheme, "eligibility_criteria", None),
             keyCoveredConditions=getattr(scheme, "key_covered_conditions", None),
@@ -54,6 +63,7 @@ class EvidenceSourceOut(BaseModel):
     government_level: Optional[str] = Field(None, alias="governmentLevel")
     status: Optional[str] = Field(None, alias="status")
     match_percentage: Optional[int] = Field(None, alias="matchPercentage")
+    relevance_score: Optional[float] = Field(None, alias="relevanceScore")
     coverage_amount: Optional[str] = Field(None, alias="coverageAmount")
     benefits_summary: Optional[str] = Field(None, alias="benefitsSummary")
     matched_criteria: List[str] = Field(default_factory=list, alias="matchedCriteria")
@@ -61,7 +71,13 @@ class EvidenceSourceOut(BaseModel):
     page_number: Optional[int] = Field(None, alias="pageNumber")
     excerpt: str
     official_url: str = Field(..., alias="officialUrl")
-    relevance_score: Optional[float] = Field(None, alias="relevanceScore")
+    portal_url: Optional[str] = Field(None, alias="portalUrl")
+    guidelines_url: Optional[str] = Field(None, alias="guidelinesUrl")
+    required_documents: List[str] = Field(default_factory=list, alias="requiredDocuments")
+    how_to_apply_steps: List[str] = Field(default_factory=list, alias="howToApplySteps")
+    where_to_apply: Optional[str] = Field(None, alias="whereToApply")
+    application_mode: Optional[str] = Field(None, alias="applicationMode")
+    helpline: Optional[str] = Field(None, alias="helpline")
 
     model_config = {"populate_by_name": True, "extra": "ignore"}
 
@@ -119,6 +135,7 @@ class MultiDocEligibilityResultOut(BaseModel):
     missing_required_fields: Optional[List[str]] = Field(default_factory=list, alias="missingRequiredFields")
     profile_completion_status: Optional[str] = Field(None, alias="profileCompletionStatus") # "complete" | "incomplete"
     schemes: Optional[List[Dict[str, Any]]] = Field(None, alias="schemes")
+    scheme_details: Optional[Dict[str, Any]] = Field(None, alias="schemeDetails")
     queried_at: str = Field(..., alias="queriedAt")
 
     model_config = {"populate_by_name": True, "extra": "ignore"}
@@ -126,9 +143,12 @@ class MultiDocEligibilityResultOut(BaseModel):
 
 class RetrievedChunkOut(BaseModel):
     chunk_id: str = Field(..., alias="chunkId")
+    scheme_id: Optional[str] = Field(None, alias="schemeId")
     scheme_name: str = Field(..., alias="schemeName")
     excerpt: str
     official_url: str = Field(..., alias="officialUrl")
+    portal_url: Optional[str] = Field(None, alias="portalUrl")
+    guidelines_url: Optional[str] = Field(None, alias="guidelinesUrl")
 
     model_config = {"populate_by_name": True, "extra": "ignore"}
 
@@ -183,17 +203,26 @@ class SchemeQueryOut(BaseModel):
     model_config = {"populate_by_name": True, "from_attributes": True, "extra": "ignore"}
 
     @classmethod
-    def from_orm(cls, q, chunks: List[dict] = None) -> "SchemeQueryOut":
+    def from_orm(
+        cls,
+        q,
+        chunks: List[dict] = None,
+        follow_up_suggestions: Optional[List[str]] = None,
+    ) -> "SchemeQueryOut":
         ret_chunks = []
         raw_chunks = chunks or getattr(q, "retrieved_chunks", None) or []
         for c in raw_chunks:
             if isinstance(c, dict):
+                off_url = str(c.get("official_url", c.get("officialUrl", "")) or "https://pmjay.gov.in")
                 ret_chunks.append(
                     RetrievedChunkOut(
                         chunkId=str(c.get("chunk_id", c.get("chunkId", "chk_1"))),
+                        schemeId=c.get("scheme_id", c.get("schemeId")),
                         schemeName=str(c.get("scheme_name", c.get("schemeName", "Government Scheme"))),
                         excerpt=str(c.get("excerpt", "")),
-                        officialUrl=str(c.get("official_url", c.get("officialUrl", "")) or "https://pmjay.gov.in")
+                        officialUrl=off_url,
+                        portalUrl=c.get("portal_url", c.get("portalUrl")) or off_url,
+                        guidelinesUrl=c.get("guidelines_url", c.get("guidelinesUrl")) or off_url,
                     )
                 )
 
@@ -259,7 +288,14 @@ class SchemeQueryOut(BaseModel):
             retrievedChunks=ret_chunks,
             confidenceScore=conf_score,
             isLowConfidence=conf_score < 0.65,
-            followUpSuggestions=getattr(q, "follow_up_suggestions", None),
+            followUpSuggestions=(
+                follow_up_suggestions
+                if follow_up_suggestions is not None
+                else (
+                    getattr(q, "follow_up_suggestions", None)
+                    or (raw_elig.get("follow_up_suggestions") if isinstance(raw_elig, dict) else None)
+                )
+            ),
             eligibilityResult=elig_res,
             profileComplete=prof_complete,
             missingRequiredFields=missing_fields,
