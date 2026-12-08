@@ -1,0 +1,7 @@
+{
+  "text": "This information is for clinical reference guidance and does not constitute a diagnosis. Based on the provided guidelines, please note the following:\n\n*   **Red-Flag Warning Signs:** Immediate emergency evaluation is required for \"thunderclap\" headaches (instantaneous onset or peaking within 1 minute) [3]. Other critical red flags include fever, neck stiffness, confusion, non-blanching rash, focal neurological deficits, papilledema, or headache worsening with coughing, recumbency, or physical exertion [1, 2, 3, 4].\n*   **Triage Considerations:** Primary migraine is only assigned after excluding secondary causes, including thunderclap onset, systemic illness, and neurological deficits [1, 2]. The SNOOP4 framework (Systemic symptoms, Neurologic deficits, Onset, Older age, Pattern change, Papilledema, Positional worsening, Pregnancy) is used to screen for secondary causes [2].\n*   **Level of Care:** Hemodynamically stable patients matching typical migraine criteria without red flags may be triaged as NON_URGENT [1]. However, any patient presenting with fever, stiff neck, vomiting, or altered mental status requires immediate emergency navigation [4].\n*   **Return Precautions:** Patients should be advised to seek emergency care if they experience a recurrence of sudden severe headache, visual loss, limb weakness, confusion, fever, or neck stiffness [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1184,
+  "tokens_out": 290
+}

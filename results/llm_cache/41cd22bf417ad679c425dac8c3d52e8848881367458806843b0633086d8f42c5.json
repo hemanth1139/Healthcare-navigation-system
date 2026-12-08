@@ -1,0 +1,6 @@
+{
+  "text": "Should I get an X-ray if I am over fifty-five or cannot walk four steps right after hurting my leg?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

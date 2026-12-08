@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you can move around. When did the knee pain begin, and has it gotten better or worse since then?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1757,
+  "tokens_out": 184
+}

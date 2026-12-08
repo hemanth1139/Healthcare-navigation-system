@@ -1,0 +1,6 @@
+{
+  "text": "Is it safe to give my father his regular oral pills right now after his stroke, or do we need to wait for a swallow check first to prevent choking?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

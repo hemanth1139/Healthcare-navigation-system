@@ -1,0 +1,6 @@
+{
+  "text": "If I have a kidney stone but no fever or blood pressure issues, should I be seen by a doctor today for pain relief and scans?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

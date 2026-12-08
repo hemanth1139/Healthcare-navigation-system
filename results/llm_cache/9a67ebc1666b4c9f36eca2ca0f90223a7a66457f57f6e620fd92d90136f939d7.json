@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Are you feeling confused or dizzy?\",\"options\":null,\"symptoms\":[\"high_temperature\",\"shaking_chills\",\"blood_in_urine\",\"severe_left_flank_back_pain\",\"difficulty_urinating\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am expecting a child and have a bladder infection without a fever, what specific antibiotic options are safe to use, and do I need to follow up with a urine test afterwards?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 238,
+  "tokens_out": 37
+}

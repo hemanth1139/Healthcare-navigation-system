@@ -1,0 +1,7 @@
+{
+  "text": "What critical warning symptoms do I need to watch for after being sent home so I know when to immediately return to the emergency department?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 26
+}

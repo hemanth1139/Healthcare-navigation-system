@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Nammai Kaakkum 48 covers trauma care, accident injuries, and surgery for eligible medical emergencies.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme provides cashless emergency treatment and stabilization during the first 48 hours.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be received at a notified Government hospital or an empanelled private hospital in Tamil Nadu.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The hospital emergency desk registers the trauma or accident case immediately without demanding upfront payment or pre-approval.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Non-eligible cases are excluded from coverage.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment received outside the notified emergency period is excluded.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Non-approved services are excluded.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients are advised to verify specific exclusions with the scheme authority.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

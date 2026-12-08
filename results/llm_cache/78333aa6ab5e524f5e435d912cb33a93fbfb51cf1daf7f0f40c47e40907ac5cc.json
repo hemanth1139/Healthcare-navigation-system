@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"headache\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Priya, your sudden, severe headache is a red flag. Please seek emergency care immediately—call 112 or 108 and do not drive yourself. This is not a diagnosis, and urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"nausea\", \"dizziness\", \"phonophobia\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Neurologist\", \"General Physician\"],\n  \"message\": \"You described a gradually worsening, moderate pulsing headache lasting a day, with mild nausea, dizziness, and sensitivity to noise, but no fever, neck stiffness, visual changes, or neurological deficits. This pattern suggests a non‑urgent headache that should be evaluated by a doctor within the next few days, preferably a neurologist or general physician. Seek immediate care if the headache becomes sudden and severe, you develop vomiting, vision loss, weakness, or any other concerning changes. Please note this is not a diagnosis and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

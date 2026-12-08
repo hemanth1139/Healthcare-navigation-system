@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"dysuria\", \"urinary_urgency\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You have been feeling a burning or stinging sensation when you urinate and a frequent urge to go, which began two days ago. You have no fever, blood in the urine, or back pain, and you can still pass urine normally. This pattern suggests a urinary tract issue that should be checked by a doctor, preferably a urologist, within the next few days. If you develop fever, blood in the urine, severe pain, or difficulty passing urine, seek urgent medical care right away. This is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

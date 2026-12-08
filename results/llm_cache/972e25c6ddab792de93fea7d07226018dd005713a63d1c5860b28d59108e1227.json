@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"shortness_of_breath\",\"gasping\",\"lip_tingling\"],\"severity\":\"emergency\",\"specialists\":[\"Pulmonologist\"],\"message\":\"You are having severe breathing difficulty and tingling lips, which can be life‑threatening. Seek emergency care right now—call 112 or 108 and do not drive yourself. This is not a diagnosis, but urgent medical evaluation is needed. If symptoms worsen or you feel faint, go to the nearest emergency department immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1721,
+  "tokens_out": 609
+}

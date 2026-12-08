@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Any patient experiencing noisy, labored breathing, inspiratory stridor, or an inability to swallow saliva requires immediate emergency care (call 108 or 112).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Severe respiratory distress—defined as gasping for air, inability to speak full sentences, cyanosis, or confusion—mandates immediate emergency intervention.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Attempting home remedies or waiting for care when breathing feels constricted is strictly unsafe and may delay life‑saving airway management.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients with severe throat pain, trismus (inability to open the mouth), or fever who are currently able to breathe and swallow saliva require urgent, same‑day specialist evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If symptoms include syncope (fainting) or severe abdominal pain, immediate evaluation is required to rule out life‑threatening conditions such as ruptured ectopic pregnancy or other acute abdominal emergencies.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If you are struggling to breathe, seek emergency medical care immediately.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V023",
+  "claims_count": 6
+}

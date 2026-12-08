@@ -1,0 +1,7 @@
+{
+  "text": "What specific health details should I have ready to share with the ambulance crew to help the hospital staff treat me faster?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 235,
+  "tokens_out": 32
+}

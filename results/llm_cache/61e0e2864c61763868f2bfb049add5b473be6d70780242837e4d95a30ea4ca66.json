@@ -1,0 +1,7 @@
+{
+  "text": "Hi Mary, do you notice any discharge from your ear or trouble hearing?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

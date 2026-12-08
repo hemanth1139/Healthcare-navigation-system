@@ -1,0 +1,7 @@
+{
+  "text": "Should I seek immediate brain scans if my head pain gets worse when I lie down or if I start throwing up early in the day?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 27
+}

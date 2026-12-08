@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Coverage Status for ENT Emergency Airway Treatment and Hospitalization: The provided official records do not specifically mention ENT emergency airway treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme generally covers secondary and tertiary hospitalization for listed packages at empanelled public or private hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Your symptoms are marked as NON_URGENT (Throat Pain, Scratchiness) and appear to be routine in nature.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"The scheme explicitly excludes routine OPD treatments outside of approved packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme provides coverage of up to ₹5 lakh per eligible family per year for listed packages.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"You should verify whether your specific condition qualifies for hospitalization coverage by contacting the scheme helpline (14555 / 1800-11-4477) or checking with the Ayushman Mitra desk at an empanelled hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V081",
+  "claims_count": 6
+}

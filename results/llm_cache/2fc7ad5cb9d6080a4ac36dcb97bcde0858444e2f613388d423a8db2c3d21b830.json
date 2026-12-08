@@ -1,0 +1,7 @@
+{
+  "text": "I understand. Can you tell me where exactly the pain is and what it feels like?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 210
+}

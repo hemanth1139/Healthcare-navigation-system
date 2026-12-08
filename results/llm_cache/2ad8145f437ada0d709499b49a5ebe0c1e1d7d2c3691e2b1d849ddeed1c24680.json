@@ -1,0 +1,7 @@
+{
+  "text": "Under the Employees' State Insurance Scheme, can I get cashless medical care at network hospitals?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 127,
+  "tokens_out": 18
+}

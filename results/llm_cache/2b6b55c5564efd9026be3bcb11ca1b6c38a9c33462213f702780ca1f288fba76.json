@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"right_knee_pain\", \"right_knee_swelling\", \"fever\", \"right_knee_hot\", \"right_knee_red\", \"inability_to_bear_weight\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [],\n  \"message\": \"You should seek emergency care immediately. Call 112 or 108 and go to the nearest emergency department. Do not wait.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

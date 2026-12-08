@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"nausea\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\", \"Gastroenterologist\"],\n  \"message\": \"You reported mild nausea after breakfast without pain, fever, vomiting, or other concerning signs. This is likely a mild issue that can be monitored at home, but if it worsens, persists for several days, or you develop vomiting, abdominal pain, fever, or blood in stool, you should seek medical attention promptly. Consider seeing a general physician or gastroenterologist if the nausea does not improve. This is not a diagnosis and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1842,
+  "tokens_out": 390
+}

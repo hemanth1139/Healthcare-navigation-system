@@ -1,0 +1,7 @@
+{
+  "text": "If I am over fifty and experiencing a fresh head pain, what specific blood work should be ordered to rule out inflammation of the arteries, especially if I have jaw pain or sensitive skin on my head?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 40
+}

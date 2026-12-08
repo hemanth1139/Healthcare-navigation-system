@@ -1,0 +1,6 @@
+{
+  "text": "What should the digital tool do if I ask about a complex inherited condition that is not covered by the official triage instructions?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

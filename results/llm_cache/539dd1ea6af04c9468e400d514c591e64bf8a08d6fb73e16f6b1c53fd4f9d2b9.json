@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for sharing. Have you had any fever or felt feverish during these four days?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

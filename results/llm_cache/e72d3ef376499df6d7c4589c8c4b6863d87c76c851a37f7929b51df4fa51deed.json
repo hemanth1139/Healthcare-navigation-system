@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"chills\", \"neck_pain\", \"headache\", \"nausea\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You reported a high fever with chills, neck pain, a severe headache, and nausea. These signs can indicate a serious condition that needs immediate medical attention. Please call emergency services (e.g., 112 or 108) right away and do not drive yourself. This is not a diagnosis, and further evaluation by a doctor is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1719,
+  "tokens_out": 506
+}

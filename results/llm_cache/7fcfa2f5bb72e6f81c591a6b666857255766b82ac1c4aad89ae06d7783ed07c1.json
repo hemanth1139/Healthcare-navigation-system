@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pain\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You described a heavy crushing chest pain that began 30 minutes ago. This can be a sign of a serious heart problem and requires immediate medical attention. Please call emergency services (112 or 108) right away and do not drive or travel alone. This is not a diagnosis, but urgent evaluation is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

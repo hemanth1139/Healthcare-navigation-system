@@ -1,0 +1,7 @@
+{
+  "text": "If I experience a sudden change in my voice or noisy breathing following a bee sting, should I be given a shot of adrenaline right away?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 245,
+  "tokens_out": 28
+}

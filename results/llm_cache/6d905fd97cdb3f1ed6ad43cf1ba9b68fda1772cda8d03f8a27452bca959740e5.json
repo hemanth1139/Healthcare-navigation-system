@@ -1,0 +1,7 @@
+{
+  "text": "Is it safe to get a steroid shot in my severely swollen and hot knee before we get the lab results back from my joint fluid test to rule out a bacterial infection?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 210,
+  "tokens_out": 34
+}

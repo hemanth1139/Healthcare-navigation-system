@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\n  \"claims\": [\n    {\n      \"claim\": \"The provided official excerpts do not specifically name urology procedures or kidney treatment.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The scheme covers secondary and tertiary hospitalization and major surgeries at empanelled or government hospitals.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Coverage limit is up to ₹25 lakh per eligible family per year, announced in August 2026 with ongoing implementation.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Treatment must be taken at an empanelled or government hospital to avail cashless benefits.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The official helpline is 1800-425-3993.\",\n      \"label\": \"NOT_ENTAILED\"\n    }\n  ]\n}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

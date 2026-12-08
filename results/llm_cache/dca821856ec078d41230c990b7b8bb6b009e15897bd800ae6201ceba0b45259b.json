@@ -1,0 +1,7 @@
+{
+  "text": "My fifty-five-year-old husband has benign prostatic hyperplasia and suddenly cannot pass any urine after taking a cold medicine containing pseudoephedrine and drinking some beer at a party last night; could these substances have caused his inability to urinate?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 50
+}

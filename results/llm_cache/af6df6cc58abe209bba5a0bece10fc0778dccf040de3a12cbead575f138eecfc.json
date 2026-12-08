@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Did the fever start suddenly or gradually?\",\"options\":null,\"symptoms\":[\"low_grade_temperature\",\"feeling_tired\",\"mild_muscle_aches\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1741,
+  "tokens_out": 738
+}

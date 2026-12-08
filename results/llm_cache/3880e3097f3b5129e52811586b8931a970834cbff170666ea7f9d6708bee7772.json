@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"abdominal_pain\",\"right_lower_quadrant_pain\",\"fever\",\"nausea\",\"vomiting\",\"tenderness\"],\"severity\":\"severe\",\"specialists\":[\"General Physician\",\"Gastroenterologist\"],\"message\":\"You’re describing persistent abdominal pain that started near your belly button and moved to the lower right side, along with mild fever, nausea, and vomiting. This pattern can be concerning for a serious condition that may need prompt medical evaluation. If the pain worsens, you develop a high fever, blood in vomit or stool, or feel very unwell, seek emergency care right away. This is not a diagnosis, and further assessment by a doctor is recommended.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

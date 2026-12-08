@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you shared that. Have you been vomiting or noticed any blood in vomit or stool?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

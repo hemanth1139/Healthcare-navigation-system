@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"anuria\", \"abdominal_distension\", \"abdominal_pain\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Urologist\"],\n  \"message\": \"You need urgent medical care right away. Please call emergency services (e.g., 112) or go to the nearest emergency department and do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1779,
+  "tokens_out": 415
+}

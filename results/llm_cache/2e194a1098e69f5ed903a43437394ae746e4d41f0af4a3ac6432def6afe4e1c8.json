@@ -1,0 +1,7 @@
+{
+  "text": "If my throat infection assessment results in a high score, which specific medications should I take to reduce my illness duration and avoid potential heart complications?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 237,
+  "tokens_out": 32
+}

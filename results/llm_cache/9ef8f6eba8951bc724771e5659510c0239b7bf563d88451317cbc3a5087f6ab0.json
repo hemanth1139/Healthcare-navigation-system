@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"heartburn\", \"acid_reflux\", \"sour_taste\", \"burning_feeling\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Gastroenterologist\", \"General Physician\"],\n  \"message\": \"You reported heartburn and a burning sensation after spicy meals, with a sour taste and acid reflux when lying down, which improves with antacids and has no associated chest pain, shortness of breath, weight loss, vomiting, or swallowing problems. This pattern suggests a likely gastro‑esophageal reflux issue that is currently mild to moderate, so seeing a doctor within the next few days—preferably a gastroenterologist or your primary care physician—is advisable. Seek urgent care if you develop new chest pain, difficulty swallowing, vomiting, unexplained weight loss, or breathing problems. This is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1849,
+  "tokens_out": 808
+}

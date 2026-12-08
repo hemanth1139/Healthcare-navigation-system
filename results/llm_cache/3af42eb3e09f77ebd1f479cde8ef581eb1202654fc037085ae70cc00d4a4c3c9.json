@@ -1,0 +1,7 @@
+{
+  "text": "This information is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Clinical Presentation:** Acute bronchitis is typically a self-limiting viral condition characterized by a dry or productive cough that may persist for 2 to 3 weeks [1]. Yellow or green sputum is common due to airway shedding and does not indicate a need for antibiotics [1].\n*   **Triage and Management:** Uncomplicated cases in healthy patients without chest pain, shortness of breath, or high fever are triaged as non-urgent, with management focused on supportive care [1]. Routine antibiotic prescribing is advised against, as it provides minimal benefit and carries risks of adverse effects [3].\n*   **Red Flags Requiring Urgent/Emergency Care:** Seek immediate care for signs of severe respiratory distress, including gasping for air, inability to speak in full sentences, cyanosis, confusion, respiratory rate ≥30/min, or SpO2 <90–92% [2].\n*   **Further Evaluation:** Clinical evaluation (e.g., chest X-ray or sputum testing) is indicated if a cough persists beyond 2 weeks accompanied by fever, night sweats, weight loss, or blood-stained sputum, to rule out conditions such as tuberculosis [2, 3]. Early physician review is also warranted for patients with systemic toxicity or significant comorbidities (e.g., COPD, heart failure, or frailty) [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1116,
+  "tokens_out": 291
+}

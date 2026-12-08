@@ -1,0 +1,7 @@
+{
+  "text": "How have the throat pain, swallowing difficulty, and other symptoms changed since they started?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

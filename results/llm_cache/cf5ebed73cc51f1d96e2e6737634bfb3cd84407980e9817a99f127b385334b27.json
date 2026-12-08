@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency escalation (108/112) is required if you develop high fever (>38.5°C), stiff neck, confusion, extreme drowsiness, fainting, intractable vomiting, chest pressure, resting breathlessness, or neurological changes such as facial droop or slurred speech.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Although your current report is non-urgent, any escalation of pain to ≥8/10 or the development of systemic red flags necessitates immediate emergency care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Stable patients presenting with fatigue and body aches without airway compromise (e.g., stridor, inability to swallow) or systemic red flags are generally managed as NON_URGENT or ROUTINE.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"If symptoms do not improve within 48 to 72 hours, or if they worsen despite supportive measures, formal medical re-evaluation is required.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V069",
+  "claims_count": 4
+}

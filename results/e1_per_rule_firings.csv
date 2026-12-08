@@ -1,0 +1,71 @@
+id,gold,fired
+V001,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event)
+V002,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event)
+V003,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event)|Gastroenteritis (Acute Stomach Flu)
+V006,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event)|Gastroenteritis (Acute Stomach Flu)
+V007,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA)
+V008,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA)
+V009,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA)
+V013,EMERGENCY,Acute Severe Neurological Headache (Thunderclap Pattern)|Migraine Episode|Tension-Type Headache
+V014,EMERGENCY,Acute Severe Neurological Headache (Thunderclap Pattern)|Migraine Episode|Tension-Type Headache
+V015,EMERGENCY,Acute Severe Neurological Headache (Thunderclap Pattern)|Migraine Episode|Tension-Type Headache
+V016,EMERGENCY,Bacterial Meningitis (Suspected)|Migraine Episode|Viral Upper Respiratory Syndrome (Influenza-like Illness)|Tension-Type Headache
+V017,EMERGENCY,Bacterial Meningitis (Suspected)|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V018,EMERGENCY,Migraine Episode|Gastroenteritis (Acute Stomach Flu)|Viral Upper Respiratory Syndrome (Influenza-like Illness)|Tension-Type Headache
+V020,EMERGENCY,
+V021,EMERGENCY,
+V022,EMERGENCY,
+V023,EMERGENCY,
+V025,EMERGENCY,Acute Urinary Retention (Suspected Bladder Outlet Obstruction)
+V026,EMERGENCY,Acute Urinary Retention (Suspected Bladder Outlet Obstruction)
+V028,EMERGENCY,Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)|Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)|Urinary Tract Infection (Uncomplicated Acute Cystitis)|Gastroenteritis (Acute Stomach Flu)|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V029,EMERGENCY,Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)|Hematuria Syndrome (Macroscopic Blood in Urine)|Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)|Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)|Viral Upper Respiratory Syndrome (Influenza-like Illness)|Musculoskeletal Strain / Joint & Ligament Evaluation
+V030,URGENT,Septic Arthritis / Acute Infectious Arthropathy|Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)|Viral Upper Respiratory Syndrome (Influenza-like Illness)|Musculoskeletal Strain / Joint & Ligament Evaluation
+V033,EMERGENCY,Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)|Acute Pharyngitis / Upper Respiratory Tract Infection
+V035,EMERGENCY,
+V036,URGENT,
+V037,URGENT,Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)|Musculoskeletal Strain / Joint & Ligament Evaluation
+V039,URGENT,Acute Appendicitis (Suspected Acute Abdomen)|Gastroenteritis (Acute Stomach Flu)|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V040,URGENT,Acute Appendicitis (Suspected Acute Abdomen)|Gastroenteritis (Acute Stomach Flu)|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V041,URGENT,Acute Appendicitis (Suspected Acute Abdomen)|Gastroenteritis (Acute Stomach Flu)|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V042,URGENT,Acute Coronary Syndrome (Suspected Cardiac Event)|Bacterial Pneumonia / Acute Lower Respiratory Infection|Acute Bronchitis / Respiratory Infection|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V043,URGENT,Acute Coronary Syndrome (Suspected Cardiac Event)|Bacterial Pneumonia / Acute Lower Respiratory Infection|Acute Bronchitis / Respiratory Infection|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V044,URGENT,Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)|Acute Pharyngitis / Upper Respiratory Tract Infection|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V046,URGENT,Hematuria Syndrome (Macroscopic Blood in Urine)|Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)|Gastroenteritis (Acute Stomach Flu)
+V051,NON_URGENT,Urinary Tract Infection (Uncomplicated Acute Cystitis)
+V053,ROUTINE,Acute Pharyngitis / Upper Respiratory Tract Infection|Acute Bronchitis / Respiratory Infection|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V054,ROUTINE,Acute Pharyngitis / Upper Respiratory Tract Infection|Migraine Episode|Tension-Type Headache
+V055,ROUTINE,Acute Pharyngitis / Upper Respiratory Tract Infection|Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V056,ROUTINE,Acute Pharyngitis / Upper Respiratory Tract Infection|Acute Bronchitis / Respiratory Infection
+V058,NON_URGENT,Migraine Episode|Gastroenteritis (Acute Stomach Flu)|Tension-Type Headache
+V059,NON_URGENT,Migraine Episode|Gastroenteritis (Acute Stomach Flu)|Tension-Type Headache
+V061,ROUTINE,Gastroenteritis (Acute Stomach Flu)
+V066,ROUTINE,Musculoskeletal Strain / Joint & Ligament Evaluation
+V067,ROUTINE,Musculoskeletal Strain / Joint & Ligament Evaluation
+V068,ROUTINE,Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V069,ROUTINE,
+V071,ROUTINE,Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V072,ROUTINE,Migraine Episode|Tension-Type Headache
+V073,ROUTINE,
+V074,ROUTINE,Migraine Episode|Tension-Type Headache
+V076,ROUTINE,Acute Bronchitis / Respiratory Infection
+V077,ROUTINE,Migraine Episode|Tension-Type Headache
+V078,ROUTINE,Musculoskeletal Strain / Joint & Ligament Evaluation
+V079,NON_URGENT,Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V080,ROUTINE,Gastroesophageal Reflux Disease (GERD)
+V081,ROUTINE,Acute Pharyngitis / Upper Respiratory Tract Infection
+V082,ROUTINE,Gastroenteritis (Acute Stomach Flu)
+V086,EMERGENCY,Bacterial Meningitis (Suspected)|Migraine Episode|Viral Upper Respiratory Syndrome (Influenza-like Illness)|Tension-Type Headache
+V087,EMERGENCY,
+V088,EMERGENCY,Acute Appendicitis (Suspected Acute Abdomen)|Gastroenteritis (Acute Stomach Flu)|Musculoskeletal Strain / Joint & Ligament Evaluation
+V090,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA)
+V091,ROUTINE,Viral Upper Respiratory Syndrome (Influenza-like Illness)
+V092,URGENT,
+V093,ROUTINE,Migraine Episode|Tension-Type Headache
+V094,URGENT,Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)|Musculoskeletal Strain / Joint & Ligament Evaluation
+V095,EMERGENCY,
+V096,ROUTINE,
+V097,EMERGENCY,Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)|Acute Pharyngitis / Upper Respiratory Tract Infection
+V098,ROUTINE,Gastroesophageal Reflux Disease (GERD)
+V099,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event)
+V100,NON_URGENT,Urinary Tract Infection (Uncomplicated Acute Cystitis)

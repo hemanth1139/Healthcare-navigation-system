@@ -1,0 +1,7 @@
+{
+  "text": "Should I get a spinal scan if my recent back discomfort has lasted less than a month and I have no signs of nerve damage or serious illness?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 241,
+  "tokens_out": 29
+}

@@ -1,0 +1,7 @@
+{
+  "text": "When should I seek immediate medical attention if I am experiencing frequent vomiting or notice bloody diarrhea with a high temperature?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 230,
+  "tokens_out": 22
+}

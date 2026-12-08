@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis or medical advice.\n\n*   **Triage Classification:** Stable patients presenting with uncomplicated sore throat who can swallow liquids normally and breathe comfortably are categorized as NON_URGENT or ROUTINE, as 70–85% of adult sore throats are viral in origin [1, 4].\n*   **Red-Flag Warning Signs:** Immediate emergency care (108/112) is required if any of the following airway or systemic red flags develop: drooling, inability to swallow saliva, inspiratory stridor, noisy/labored breathing, facial swelling, trismus, severe one-sided tonsil swelling, or neck stiffness [1, 3].\n*   **Clinical Indicators:** Coryzal symptoms (runny nose, sneezing, hoarse voice, conjunctivitis, and cough) strongly favor a viral URI and argue against Group A beta-hemolytic streptococcal (GABHS) infection [1].\n*   **Urgency Escalation:** While viral pharyngitis is typically managed as NON_URGENT, conditions such as suspected peritonsillar infection (characterized by severe unilateral pain, trismus, and fever) require same-day urgent ENT evaluation [3, 4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1352,
+  "tokens_out": 263
+}

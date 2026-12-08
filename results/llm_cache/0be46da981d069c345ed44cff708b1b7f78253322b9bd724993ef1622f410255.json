@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for sharing. Have you noticed any swelling, redness, or warmth around the knee?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1743,
+  "tokens_out": 199
+}

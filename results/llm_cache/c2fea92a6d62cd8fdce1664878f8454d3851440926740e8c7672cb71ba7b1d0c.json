@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Immediate emergency evaluation is mandatory if you experience breathing difficulties at rest, cyanosis (bluish lips), hemoptysis (coughing up blood), or severe respiratory distress (e.g., inability to speak full sentences, SpO2 <90–92%, or respiratory rate ≥30/min) [1, 3].\n*   **Clinical Presentation:** Community-acquired pneumonia (CAP) is characterized by acute cough, fever, shortness of breath, fatigue, and pleuritic chest pain [1]. Exertional dyspnea or pleuritic chest discomfort differentiates lower-tract pneumonia from uncomplicated viral URI or bronchitis [1].\n*   **Differential Considerations:** Cough triggered by exercise or cold air may point toward asthma, while progressive exertional dyspnea in smokers aged 40+ may indicate COPD exacerbation [2]. Pink frothy sputum, orthopnea, and ankle edema are signs of potential heart failure requiring urgent care [2].\n*   **Recommended Level of Care:** While uncomplicated bronchitis may be managed with symptomatic relief (hydration, honey, avoiding irritants), any acute cough accompanied by new high fever, pleuritic chest pain, or resting shortness of breath requires prompt clinical evaluation, including chest auscultation and radiography [2, 3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1250,
+  "tokens_out": 288
+}

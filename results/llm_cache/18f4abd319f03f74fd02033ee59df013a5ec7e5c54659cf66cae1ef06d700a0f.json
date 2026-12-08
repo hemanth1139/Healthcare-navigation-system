@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\n  \"validation_status\": \"passed\",\n  \"violations\": null,\n  \"corrected_response\": null\n}\nThe symptoms you are describing—specifically pain starting around the belly button and shifting to the lower right quadrant of the abdomen—are classic warning signs for **appendicitis** (inflammation of the appendix). \n\n### When to Seek Emergency Care Immediately\nYou should go to the nearest emergency department or call emergency services right away if your pain is accompanied by any of the following \"red flag\" symptoms:\n*   Sudden, severe, or worsening abdominal pain\n*   Fever or chills\n*   Nausea, vomiting, or an inability to keep fluids down\n*   Inability to pass gas or have a bowel movement\n*   A rigid, hard, or extremely tender abdomen when touched\n\n### Important Precautions\n*   **Do not eat or drink anything** until you have been evaluated by a medical professional, as you may need surgery.\n*   **Do not take pain relievers, laxatives, or use heating pads** without consulting a doctor, as these can mask important symptoms or potentially cause an inflamed appendix to rupture.\n\n***\n\n*Disclaimer: I am an AI, not a doctor. Because lower right quadrant pain can indicate a serious surgical emergency like appendicitis, it is critical that you are evaluated in person by a healthcare professional immediately.*",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 149,
+  "tokens_out": 288
+}

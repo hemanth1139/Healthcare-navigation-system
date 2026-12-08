@@ -1,0 +1,7 @@
+{
+  "text": "Under the National Health Mission, what types of maternal and child healthcare services am I eligible to receive?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 109,
+  "tokens_out": 20
+}

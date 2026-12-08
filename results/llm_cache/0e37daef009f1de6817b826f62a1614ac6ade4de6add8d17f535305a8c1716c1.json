@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Thanks for sharing. Have you had any recent sexual activity or could you be pregnant?\",\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"frequent_urination\", \"lower_abdominal_discomfort\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1829,
+  "tokens_out": 611
+}

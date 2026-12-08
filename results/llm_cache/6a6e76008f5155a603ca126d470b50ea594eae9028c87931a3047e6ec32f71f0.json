@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"throat_pain\",\"drooling\",\"difficulty_swallowing\",\"breathing_difficulty\"],\"severity\":\"emergency\",\"specialists\":[\"ENT Specialist\"],\"message\":\"Your symptoms suggest a possible airway problem that needs immediate attention. Please seek emergency care right now and call 112 or 108. Do not drive or wait to see a doctor later. This is not a diagnosis, but urgent evaluation is essential.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1724,
+  "tokens_out": 297
+}

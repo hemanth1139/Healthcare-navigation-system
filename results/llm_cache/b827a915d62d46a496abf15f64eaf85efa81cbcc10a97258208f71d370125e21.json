@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice any obvious shape change or deformity in the knee?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1779,
+  "tokens_out": 288
+}

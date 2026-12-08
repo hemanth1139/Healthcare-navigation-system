@@ -1,0 +1,7 @@
+{
+  "text": "If I have a constantly leaking bladder and high kidney function test results, how much leftover fluid found during a bedside scan indicates I am at risk for a sudden blockage?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 24
+}

@@ -1,0 +1,6 @@
+{
+  "text": "If I live in a region with high antibiotic resistance, what initial intravenous medication should I receive for a kidney infection, and what specific health conditions would require me to be hospitalized instead of treated at home?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

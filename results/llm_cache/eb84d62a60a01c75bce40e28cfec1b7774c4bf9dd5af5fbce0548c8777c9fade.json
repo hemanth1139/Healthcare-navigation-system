@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **National Health Mission (NHM)**, here are the details regarding public health services and your query:\n\n* **Scheme Name:** National Health Mission (NHM)\n* **Coverage of Public Health Services:** The scheme covers public primary healthcare, maternal and child health, immunization, communicable diseases, and non-communicable diseases. \n* **Coverage Details and Limits:** \n  * Coverage is programme-specific, and there is no single insurance amount.\n  * Cashless treatment is available at empanelled or government hospitals.\n* **Eligibility for Your Profile:** \n  * The age group for the scheme is all ages (you are 45, which qualifies).\n  * The income limit varies by programme, but many public health services are not income-restricted (your annual income is ₹90,000).\n  * It is implemented in all states, including Tamil Nadu.\n* **Exclusions:** The provided records do not list specific exclusions other than noting that coverage is programme-specific.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 806,
+  "tokens_out": 220
+}

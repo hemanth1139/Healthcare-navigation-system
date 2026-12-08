@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The inability to pass urine for 8 to 12 hours or longer, combined with a painful, distended bladder, is classified as an immediate urological emergency requiring emergency department care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The development of fever, rigors, flank tenderness, or vomiting reclassifies urinary symptoms into urgent or emergency upper-tract or obstructive disease.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Symptoms such as bilateral leg weakness, saddle sensory loss, or fecal incontinence are indicators of cauda equina syndrome, which requires emergency spine MRI.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Delayed bladder decompression in cases of acute urinary retention poses risks of bladder wall ischemia, detrusor muscle decompensation, ascending urosepsis, hydronephrosis, and post-renal acute kidney injury.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate aseptic urethral catheterization or suprapubic cystostomy is indicated for rapid bladder decompression, with subsequent monitoring required for post-obstructive diuresis to prevent hypovolemia.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V087",
+  "claims_count": 5
+}

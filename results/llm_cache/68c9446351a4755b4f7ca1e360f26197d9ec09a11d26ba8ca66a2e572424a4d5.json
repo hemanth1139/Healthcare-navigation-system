@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Can you see any obvious shape change or deformity in your knee?\",\n  \"options\": null,\n  \"symptoms\": [\"knee_swelling\", \"unable_to_bear_weight\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

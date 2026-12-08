@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Pulmonologist\"],\n  \"message\": \"You described severe shortness of breath at rest and feeling like you are gasping for air. This can be a sign of a serious condition that needs immediate medical attention. Please call emergency services (e.g., 112) right away and do not drive yourself. This is not a diagnosis and further evaluation is required.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How would you rate the pain, and does it keep you from sleeping or doing normal activities?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

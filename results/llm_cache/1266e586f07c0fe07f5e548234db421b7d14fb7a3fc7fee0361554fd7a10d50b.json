@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Immediate emergency care is required for headaches accompanied by fever, neck stiffness, vomiting, confusion, non-blanching rash, or altered mental status [2]. Additionally, urgent evaluation is necessary for thunderclap onset, focal weakness, papilledema, or symptoms of acute angle-closure glaucoma (e.g., painful red eye, blurred vision, rainbow halos) [1].\n*   **Triage Considerations:** Patients who are hemodynamically stable and present with symptoms consistent with a typical migraine without the aforementioned red flags are triaged as NON_URGENT [1].\n*   **Clinical Differentiation:** Migraine is characterized by recurrent 4–72 hour attacks involving at least two of the following: unilateral site, pulsating quality, moderate-severe intensity, or exertion worsening, plus at least one of: nausea/vomiting or photophobia/phonophobia [3]. Tension-type headaches are typically bilateral, pressing/band-like, mild-to-moderate in severity, and are not worsened by routine physical activity [3].\n*   **Age-Specific Guidance:** For adults aged ≥50, new-onset headache requires urgent testing for giant cell arteritis, particularly if associated with scalp tenderness, jaw claudication, or vision loss [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 989,
+  "tokens_out": 283
+}

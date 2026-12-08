@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"nausea\", \"dizziness\", \"noise_sensitivity\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Neurologist\", \"General Physician\"],\n  \"message\": \"You have a moderate, gradually developing pulsing headache for one day, with mild nausea, dizziness and sensitivity to noise. There are no red‑flag signs such as sudden severe pain, fever, neck stiffness, or neurological changes, so emergency care isn’t needed right now. It’s advisable to see a doctor within the next few days, preferably a neurologist or a general physician, for further evaluation and management. If the headache worsens, you develop vomiting, visual changes, weakness, or any new concerning symptom, seek urgent medical attention.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

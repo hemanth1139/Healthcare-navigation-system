@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"This summary is provided as clinical reference guidance and does not constitute a diagnosis or medical advice.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency escalation is required if abdominal pain becomes sudden and unbearable, the abdomen becomes board‑hard, fainting occurs, or blood is present in vomit or stool.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Persistent localized abdominal pain accompanied by fever, nausea, or repeated vomiting warrants urgent general surgical and imaging evaluation (ultrasound/CT) within 4 to 6 hours.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Classic acute appendicitis often involves pain migrating to the right lower quadrant, anorexia, nausea, vomiting, low‑grade fever, and pain exacerbated by coughing or movement.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients with worsening abdominal pain must avoid self‑administering laxatives, enemas, or repeated unsupervised NSAIDs prior to a formal surgical assessment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"While uncomplicated gastroenteritis may resolve with supportive care, the presence of severe localized pain and fever necessitates a lower threshold for urgent medical evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V039",
+  "claims_count": 6
+}

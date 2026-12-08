@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice any vomiting, dizziness, or other symptoms accompanying the nausea?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1815,
+  "tokens_out": 419
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Should I rely on this digital tool for a diagnosis if my health concern involves a complex inherited condition that isn't covered by standard screening protocols?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 224,
+  "tokens_out": 29
+}

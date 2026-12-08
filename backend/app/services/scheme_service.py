@@ -279,6 +279,41 @@ class SchemeService:
                 profile = None
                 patient_ctx = None
 
+        # 0. Guardrail validation before RAG / LLM calls
+        from app.agents.guardrail_agent import GuardrailAgent
+        guard_res = await GuardrailAgent.validate_query(payload.query_text, allow_llm=False)
+        if guard_res.get("validation_status") == "failed":
+            refusal_msg = guard_res.get("corrected_response") or (
+                "I can only answer questions related to healthcare, hospitals, and government health schemes."
+            )
+            q_id = uuid4()
+            q_log = SchemeQuery(
+                query_id=q_id,
+                profile_id=profile.profile_id if profile else None,
+                conversation_id=None,
+                scheme_id=payload.scoped_scheme_id or "SCHEME_NOT_SUPPORTED",
+                user_question=payload.query_text,
+                ai_response=refusal_msg,
+                retrieved_chunks=[],
+                eligibility_result={
+                    "query_id": str(q_id),
+                    "queryId": str(q_id),
+                    "scheme_id": payload.scoped_scheme_id or "SCHEME_NOT_SUPPORTED",
+                    "scheme_name": "Out-of-Scope Query",
+                    "query_type": "GUARDRAIL_REFUSAL",
+                    "overall_status": "OUT_OF_SCOPE",
+                    "overall_explanation": refusal_msg,
+                    "criteria_breakdown": [],
+                    "missing_information": [],
+                    "structured_missing_criteria": [],
+                    "all_evidence_sources": [],
+                },
+                confidence_score=0.0,
+            )
+            db.add(q_log)
+            await db.flush()
+            return SchemeQueryOut.from_orm(q_log, [])
+
         # 1. Run RAG Pipeline query (vector similarity search + Gemini decomposition)
         try:
             raw_rag_res = await RAGPipeline.query(

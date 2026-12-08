@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance only and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Immediate emergency evaluation is required for patients presenting with fever (≥38°C), shaking chills, hemodynamic instability (hypotension/tachycardia), altered mental status, or an inability to pass urine [1, 2, 3]. Persistent vomiting that prevents oral hydration or refractory pain also mandates emergency department management [1, 2].\n*   **Clinical Presentation:** Acute renal colic is characterized by abrupt, severe, undulating flank pain radiating to the groin or genitalia, often accompanied by nausea, vomiting, and hematuria [1]. While uncomplicated, afebrile renal colic is triaged as URGENT for same-day imaging and analgesia [1], the presence of systemic symptoms (fever, rigors) or obstructive signs (anuria) reclassifies the condition as an emergency [1, 2, 3].\n*   **Evaluation Criteria:** Visible gross hematuria without classic cystitis symptoms requires urgent urological evaluation [3]. Conversely, uncomplicated cystitis is defined by the absence of systemic red flags (no fever, no flank pain, no vomiting) and is considered non-urgent [4].\n*   **Mandatory Escalation:** Any development of flank tenderness, vomiting, or sudden inability to pass urine necessitates immediate reclassification from a lower-tract issue to urgent or emergency upper-tract or obstructive disease [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1227,
+  "tokens_out": 301
+}

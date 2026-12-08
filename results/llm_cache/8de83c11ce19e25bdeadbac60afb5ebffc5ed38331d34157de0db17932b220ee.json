@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I’m sorry you’re feeling unwell. Where exactly is the abdominal pain and how would you describe it?\",\n  \"options\": null,\n  \"symptoms\": [\"abdominal_pain\", \"fatigue\", \"fever\", \"nausea\", \"vomiting\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 610
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Did anything happen to your knee recently, like a cut, bruise, or injury?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1775,
+  "tokens_out": 644
+}

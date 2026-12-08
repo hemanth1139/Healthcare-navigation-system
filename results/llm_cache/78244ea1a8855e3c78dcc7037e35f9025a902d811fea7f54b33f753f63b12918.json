@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"body_aches\", \"fever\", \"cough\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\", \"ENT Specialist\"],\n  \"message\": \"You have a sore, scratchy throat with mild body aches, a low-grade fever, and a dry cough that started yesterday. These signs suggest a likely viral upper‑respiratory infection, which is usually mild and can be managed at home with rest, fluids, and over‑the‑counter relief. If your fever rises above 38.5°C, you develop difficulty breathing, swallowing becomes painful, or symptoms worsen over the next few days, seek urgent medical care. Otherwise, consider seeing a general physician or ENT specialist within the next couple of days if you don’t improve.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1811,
+  "tokens_out": 574
+}

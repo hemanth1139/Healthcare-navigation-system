@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I understand. Can you describe where the pain is and what it feels like?\",\n  \"options\": null,\n  \"symptoms\": [\"abdominal_pain\", \"fatigue\", \"fever\", \"nausea\", \"vomiting\", \"inability_to_keep_food_down\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "I understand. Have you noticed any throat discomfort, coughing, or other breathing‑related symptoms?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1813,
+  "tokens_out": 349
+}

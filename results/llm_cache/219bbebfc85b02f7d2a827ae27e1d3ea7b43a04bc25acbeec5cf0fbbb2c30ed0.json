@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"How would you rate the pain and does it get worse when you move or cough?\",\n  \"options\": null,\n  \"symptoms\": [\"abdominal_pain\", \"fever\", \"nausea\", \"vomiting\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1786,
+  "tokens_out": 388
+}

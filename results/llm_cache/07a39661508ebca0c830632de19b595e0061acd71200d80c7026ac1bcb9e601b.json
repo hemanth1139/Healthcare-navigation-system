@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"shortness_of_breath\", \"dizziness\", \"jaw_pain\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You reported tight pressure in the center of your chest while resting, shortness of breath, dizziness, and pain spreading to your jaw. These signs can indicate a serious heart problem and need immediate medical attention. Please call emergency services (e.g., 112) right away and do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

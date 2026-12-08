@@ -1,0 +1,7 @@
+{
+  "text": "If I am over fifty and have high blood pressure, should I get a heart tracing done for my recent chest burning even if taking heartburn medication makes me feel better?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 229,
+  "tokens_out": 35
+}

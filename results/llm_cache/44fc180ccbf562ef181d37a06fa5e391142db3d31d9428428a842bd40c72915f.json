@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Emergency Red Flags: Symptoms including inspiratory stridor, drooling, inability to swallow saliva, noisy/labored breathing, or facial swelling require immediate emergency medical intervention (calling 108/112).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Anaphylaxis Indicators: Sudden throat tightness, lip or tongue swelling, hoarseness, stridor, or wheezing following an insect sting are signs of anaphylaxis, which requires immediate intramuscular epinephrine.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Airway Management: If acute airway obstruction or epiglottitis is suspected, the patient should be kept upright and calm; clinicians must avoid forcing the mouth open or laying the patient flat to prevent airway spasm.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Level of Care: Any patient experiencing the aforementioned airway compromise or anaphylactic symptoms requires immediate emergency department evaluation and mobilization of ENT/anesthesia teams.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V022",
+  "claims_count": 4
+}

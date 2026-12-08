@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"How is the headache affecting your daily activities or ability to work today?\",\"options\":null,\"symptoms\":[\"headache\",\"nausea\",\"photophobia\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

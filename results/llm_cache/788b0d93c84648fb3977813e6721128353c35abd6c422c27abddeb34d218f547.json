@@ -1,0 +1,6 @@
+{
+  "text": "Should I get an X-ray if I am at least fifty-five years old or have pain specifically at my kneecap or the top of my outer lower leg bone following a recent injury?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

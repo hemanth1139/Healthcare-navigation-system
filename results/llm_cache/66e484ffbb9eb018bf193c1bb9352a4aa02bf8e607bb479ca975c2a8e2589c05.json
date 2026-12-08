@@ -1,0 +1,7 @@
+{
+  "text": "What medication should I take for a mild lung infection if I have a history of kidney problems and have taken antibiotics recently?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 244,
+  "tokens_out": 24
+}

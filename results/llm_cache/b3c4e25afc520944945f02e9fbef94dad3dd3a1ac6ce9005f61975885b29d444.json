@@ -1,0 +1,7 @@
+{
+  "text": "If a senior citizen suddenly becomes disoriented or has trouble focusing, should they be treated as a medical emergency even if they lack other common illness symptoms?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 253,
+  "tokens_out": 30
+}

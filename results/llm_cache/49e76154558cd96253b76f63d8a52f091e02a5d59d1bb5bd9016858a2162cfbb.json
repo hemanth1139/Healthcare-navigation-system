@@ -1,0 +1,7 @@
+{
+  "text": "If I am waiting for a kidney stone to pass on its own, what are the specific signs or conditions that mean I need to have a procedure done right away instead?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 215,
+  "tokens_out": 34
+}

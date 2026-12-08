@@ -1,0 +1,6 @@
+{
+  "text": "If my current health issues do not get better or keep getting worse after three days of resting at home, should I schedule a professional check-up?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

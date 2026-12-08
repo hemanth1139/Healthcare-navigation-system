@@ -1,0 +1,7 @@
+{
+  "text": "Which government health facilities offer the Nalam 360 annual check-up, and do I need to be at least thirty years old to get those fourteen tests done?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 198,
+  "tokens_out": 35
+}

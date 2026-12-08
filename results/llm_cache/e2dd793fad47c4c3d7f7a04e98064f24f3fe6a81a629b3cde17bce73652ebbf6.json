@@ -1,0 +1,7 @@
+{
+  "text": "Is it safe for me to drink water or take my pills before a nurse checks if I have trouble swallowing after my recent brain attack?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 240,
+  "tokens_out": 36
+}

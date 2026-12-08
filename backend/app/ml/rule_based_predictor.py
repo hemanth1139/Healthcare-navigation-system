@@ -525,6 +525,8 @@ def extract_cumulative_symptoms(
             if not any(w in combined_text for w in ["swallow", "fluids", "saliva", "dysphagia"]):
                 unknown_findings.append("Ability to swallow fluids and manage oral secretions")
 
+    slot_info = extract_clinical_slots(messages, primary_symptom=primary_key, unknown_findings=unknown_findings)
+
     return {
         "primary_symptom": format_symptom_title(primary_key),
         "associated_symptoms": [format_symptom_title(s) for s in associated_keys],
@@ -536,6 +538,132 @@ def extract_cumulative_symptoms(
         "limitations": limitations,
         "original_complaint": original_complaint,
         "qa_history": qa_history,
+        "slots": slot_info["slots"],
+        "slot_completeness": slot_info["slot_completeness"],
+        "contradictions": slot_info["contradictions"],
+        "contradiction_question": slot_info["contradiction_question"],
+    }
+
+
+def extract_clinical_slots(
+    messages: List[Dict[str, str]],
+    primary_symptom: str = "",
+    unknown_findings: Optional[List[str]] = None,
+) -> Dict[str, Any]:
+    """Extract typed clinical slots, completeness C(V_t), and contradictions F_contra."""
+    user_texts = [m.get("content", "").strip() for m in messages if m.get("sender") == "user" and m.get("content")]
+    combined = " ".join(user_texts).lower()
+
+    # Onset
+    onset: Optional[str] = None
+    if re.search(r"\b(sudden|suddenly|abrupt|explosive|all of a sudden|within seconds|within minutes|thunderclap)\b", combined):
+        onset = "sudden"
+    elif re.search(r"\b(gradual|gradually|slowly|over days|over weeks|woke up with)\b", combined):
+        onset = "gradual"
+
+    # Duration
+    duration: Optional[str] = None
+    dur_match = re.search(
+        r"\b(\d+\s+(?:minute|minutes|min|hour|hours|hr|hrs|day|days|week|weeks|month|months)"
+        r"|since\s+(?:this\s+morning|last\s+night|yesterday|today|\w+\s+ago)"
+        r"|(?:for\s+)?(?:two|three|four|five|six|seven|several|a\s+few)\s+(?:hours|days|weeks|months)"
+        r"|today|yesterday|this morning|last night)\b",
+        combined,
+    )
+    if dur_match:
+        duration = dur_match.group(0).strip()
+
+    # Course / progression
+    course: Optional[str] = None
+    if re.search(r"\b(worse|worsening|getting worse|increasing|progressive|more severe|escalat\w*)\b", combined):
+        course = "worsening"
+    elif re.search(r"\b(improving|better|getting better|subsiding|easing|less painful)\b", combined):
+        course = "improving"
+    elif re.search(r"\b(same|about the same|constant|persistent|steady|unchanged)\b", combined):
+        course = "stable"
+
+    # Severity scale (1-10 or qualitative)
+    severity_scale: Optional[int] = None
+    num_match = re.search(r"\b(10|[1-9])\s*(?:/|out of)\s*10\b", combined)
+    if num_match:
+        severity_scale = int(num_match.group(1))
+    elif re.search(r"\b(worst ever|worst headache|unbearable|excruciating|crushing|agonizing)\b", combined):
+        severity_scale = 9
+    elif re.search(r"\b(severe|intense|profusely|burstingly|very painful)\b", combined):
+        severity_scale = 8
+    elif re.search(r"\b(moderate|uncomfortable|throbbing)\b", combined):
+        severity_scale = 5
+    elif re.search(r"\b(mild|slight|minor|light)\b", combined):
+        severity_scale = 3
+
+    # Frequency
+    frequency: Optional[str] = None
+    if re.search(r"\b(constant|continuous|all the time|persistent|nonstop)\b", combined):
+        frequency = "constant"
+    elif re.search(r"\b(intermittent|comes and goes|episodic|recurrent|repeated|often|every few minutes)\b", combined):
+        frequency = "intermittent"
+
+    # Radiation
+    radiation: Optional[str] = None
+    if re.search(r"\b(radiat\w*|spread\w*|shooting to)\b", combined):
+        radiation = "present"
+    elif re.search(r"\b(no radiation|does not spread|localized only|only in chest)\b", combined):
+        radiation = "absent"
+
+    # Triggers / modifiers
+    triggers: Optional[str] = None
+    trig_match = re.search(
+        r"\b(while\s+walking|after\s+eating|at\s+rest|when\s+swallowing|playing\s+\w+|after\s+a\s+fall|sudden\s+twist|movement|exertion)\b",
+        combined,
+    )
+    if trig_match:
+        triggers = trig_match.group(0).strip()
+
+    slots = {
+        "onset": onset,
+        "duration": duration,
+        "course": course,
+        "severity_scale": severity_scale,
+        "frequency": frequency,
+        "radiation": radiation,
+        "triggers": triggers,
+    }
+
+    # Contradiction detection F_contra
+    contradictions: List[str] = []
+    contradiction_question: Optional[str] = None
+    has_mild_word = bool(re.search(r"\b(mild|slight|minor)\b", combined))
+    has_severe_marker = bool(
+        (num_match and int(num_match.group(1)) >= 8)
+        or re.search(r"\b(worst ever|worst headache|unbearable|excruciating|crushing|agonizing)\b", combined)
+    )
+    if has_mild_word and has_severe_marker:
+        contradictions.append("severity_mild_vs_severe")
+        contradiction_question = (
+            "Earlier you mentioned mild discomfort as well as severe pain — how intense are your symptoms right now on a 1–10 scale?"
+        )
+
+    has_sudden = bool(re.search(r"\b(sudden|suddenly|abrupt|within seconds)\b", combined))
+    has_gradual = bool(re.search(r"\b(gradual|gradually|slowly over)\b", combined))
+    if has_sudden and has_gradual:
+        contradictions.append("onset_sudden_vs_gradual")
+        if not contradiction_question:
+            contradiction_question = (
+                "You mentioned both sudden and gradual onset — did the symptom peak within minutes or build up slowly over hours or days?"
+            )
+
+    # Slot completeness C(V_t): core slots (4) + unscreened red flags if missing
+    core_keys = ("onset", "duration", "course", "severity_scale")
+    populated_core = sum(1 for k in core_keys if slots.get(k) is not None)
+    unscreened_penalty = len(unknown_findings or [])
+    denom = len(core_keys) + min(unscreened_penalty, 2)
+    completeness = round(populated_core / denom, 3) if denom > 0 else 1.0
+
+    return {
+        "slots": slots,
+        "slot_completeness": completeness,
+        "contradictions": contradictions,
+        "contradiction_question": contradiction_question,
     }
 
 
@@ -1126,6 +1254,10 @@ def predict_disease(
 
     return {
         "predicted_disease": top_rule["disease"],
+        "fired_rules": [
+            {"disease": r["disease"], "urgency_tier": r["urgency_tier"], "confidence_score": c}
+            for c, r, _ in scored
+        ],
         "confidence_score": top_conf,
         "prediction_model": "Clinical Decision Rule Engine v2.5",
         "differential": differential,

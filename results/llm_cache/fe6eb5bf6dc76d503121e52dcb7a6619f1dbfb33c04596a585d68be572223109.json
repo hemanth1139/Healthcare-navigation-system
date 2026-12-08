@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"speech_garbled\",\"mouth_drooping\",\"right_arm_weakness\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms suggest a possible stroke. Please seek emergency care immediately—call 112 or 108 right away and do not drive yourself. This is not a diagnosis, but urgent evaluation is essential. If you notice worsening weakness, loss of consciousness, severe headache, or breathing difficulty, go to the nearest emergency department right now.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

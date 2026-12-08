@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"heartburn\", \"acid_reflux\", \"sour_taste\", \"burning_feeling\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Gastroenterologist\", \"General Physician\"],\n  \"message\": \"You reported heartburn and acid reflux, especially after spicy meals and when lying down, with a sour taste that improves with antacids. There are no warning signs such as chest pain radiating to the arm or jaw, difficulty breathing, swallowing problems, or sweating. Because the symptoms are recurring but not accompanied by alarm features, a moderate level of care is suggested—you should see a doctor within the next few days, preferably a gastroenterologist or a general physician. If you develop new chest pain, trouble swallowing, vomiting blood, or sudden worsening, seek urgent medical help right away. This is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1883,
+  "tokens_out": 910
+}

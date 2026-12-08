@@ -1,0 +1,7 @@
+{
+  "text": "If a young person has joint pain that moves around, inflamed tendons, and spots on their skin, what is the recommended intravenous medication and surgical procedure to clear the infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 226,
+  "tokens_out": 34
+}

@@ -1,0 +1,7 @@
+{
+  "text": "I understand. Have you noticed any headache, sore throat, nausea, or stomach upset?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1744,
+  "tokens_out": 284
+}

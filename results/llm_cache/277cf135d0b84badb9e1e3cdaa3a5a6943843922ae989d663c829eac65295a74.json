@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"facial_droop\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Please seek emergency care immediately. Call 112 or 108 right away and do not drive yourself. This could be a medical emergency.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

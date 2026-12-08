@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I see, thanks for sharing. When did you first notice the burning while urinating?\",\n  \"options\": null,\n  \"symptoms\": [\"dysuria\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1713,
+  "tokens_out": 294
+}

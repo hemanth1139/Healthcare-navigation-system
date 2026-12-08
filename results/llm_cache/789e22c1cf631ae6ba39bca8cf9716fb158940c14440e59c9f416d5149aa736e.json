@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"urinary_retention\"],\n  \"severity\": null,\n  \"specialists\": [\"Urologist\"],\n  \"message\": \"I’m really sorry you’re experiencing this. Not being able to urinate can become a medical emergency quickly. Please seek emergency care right away and call 112 (or your local emergency number). Do not drive yourself; have someone take you or call an ambulance.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1702,
+  "tokens_out": 412
+}

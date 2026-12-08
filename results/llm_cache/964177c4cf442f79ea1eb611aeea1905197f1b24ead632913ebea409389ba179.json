@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice any visual changes or aura before or during the headache?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1751,
+  "tokens_out": 317
+}

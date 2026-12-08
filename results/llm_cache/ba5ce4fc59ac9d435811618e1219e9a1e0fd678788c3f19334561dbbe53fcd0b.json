@@ -1,0 +1,7 @@
+{
+  "text": "If my pneumonia severity index is two, do I need to go to the emergency department today for imaging and potential admission?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 263,
+  "tokens_out": 24
+}

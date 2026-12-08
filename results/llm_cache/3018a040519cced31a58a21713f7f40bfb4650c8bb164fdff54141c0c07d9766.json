@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **Nammai Kaakkum 48** scheme, here are the details regarding your inquiry on orthopedic trauma and surgery:\n\n* **Coverage Status:** Yes, orthopedic trauma and surgery are covered under the scheme. The official guidelines explicitly list \"Surgery and trauma care\" and \"Accident injuries\" as covered conditions and services.\n* **Coverage Details:** \n  * The scheme provides cashless emergency treatment and stabilization during the first 48 hours for eligible road-traffic accidents and other notified emergencies.\n  * Treatment must be received at a notified Government or empanelled private hospital in Tamil Nadu.\n  * No upfront payment or pre-approval is required at the time of admission.\n* **Exclusions:** \n  * Non-eligible cases.\n  * Treatment received outside the notified emergency period.\n  * Non-approved services. \n  * *Note:* Patients are advised to verify specific exclusions directly with the scheme authority.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 918,
+  "tokens_out": 203
+}

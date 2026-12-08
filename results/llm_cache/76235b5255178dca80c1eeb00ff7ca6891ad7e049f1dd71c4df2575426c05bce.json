@@ -1,0 +1,7 @@
+{
+  "text": "Glad you can swallow okay. Have you noticed any fever or feeling unusually hot?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 142
+}

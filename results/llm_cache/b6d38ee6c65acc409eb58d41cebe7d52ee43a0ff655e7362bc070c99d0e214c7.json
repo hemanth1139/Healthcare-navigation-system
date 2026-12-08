@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"nausea\", \"dizziness\", \"noise_sensitivity\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Neurologist\", \"General Physician\"],\n  \"message\": \"You reported a moderate pulsing headache lasting one day, with mild nausea, dizziness and sensitivity to noise, but no fever, vision changes, weakness, or speech problems. Because the headache is persistent and accompanied by these symptoms, it’s advisable to see a doctor within the next few days, preferably a neurologist who can evaluate headache causes. Seek urgent care if the headache becomes sudden and severe, if you develop vomiting, vision loss, weakness, confusion, or any other new neurological signs. This guidance is not a diagnosis and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Is it safe to receive a steroid shot in my painful, inflamed knee before the lab results confirm there is no bacterial growth?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 212,
+  "tokens_out": 25
+}

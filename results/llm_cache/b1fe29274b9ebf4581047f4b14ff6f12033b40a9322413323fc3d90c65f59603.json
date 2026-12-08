@@ -1,0 +1,7 @@
+{
+  "text": "If I suddenly experience a severe headache while straining during exercise, can I rule out a brain bleed just because my neck feels fine and my doctor's physical checkup seems normal?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 36
+}

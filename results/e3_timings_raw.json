@@ -1,0 +1,3376 @@
+[
+  {
+    "experiment": "E3_integrated",
+    "id": "V001",
+    "total_ms": 1637.38,
+    "rag_ms": 697.66,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03599999945436139
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.742699999449542,
+        "vignette_id": "V001",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 931.507799999963,
+        "vignette_id": "V001"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.3966000003856607,
+        "vignette_id": "V001"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 108.10019999917131
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 586.7478000000119
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8285000003525056,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1727,
+        "tokens_out": 403,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1029,
+        "tokens_out": 214,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V002",
+    "total_ms": 1491.95,
+    "rag_ms": 750.28,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.050499998906161636
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3.194200000507408,
+        "vignette_id": "V002",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 737.6925000007759,
+        "vignette_id": "V002"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.13039999976172112,
+        "vignette_id": "V002"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 117.33349999849452
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 629.9094000005425
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8927999988372903,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1724,
+        "tokens_out": 576,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1007,
+        "tokens_out": 159,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V003",
+    "total_ms": 1392.21,
+    "rag_ms": 577.98,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03650000144261867
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.6673000009177485,
+        "vignette_id": "V003",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 811.8068999992829,
+        "vignette_id": "V003"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.22170000011101365,
+        "vignette_id": "V003"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 105.4375000003347
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 469.2156999990402
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.7263999996212078,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1718,
+        "tokens_out": 403,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1013,
+        "tokens_out": 240,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V006",
+    "total_ms": 950.11,
+    "rag_ms": 543.09,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.02320000021427404
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.5120999996725004,
+        "vignette_id": "V006",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 405.0019999995129,
+        "vignette_id": "V006"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09339999996882398,
+        "vignette_id": "V006"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 67.4343000009685
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 473.74459999991814
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.6670000002486631,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 511,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 924,
+        "tokens_out": 259,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V007",
+    "total_ms": 1088.07,
+    "rag_ms": 648.43,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.5687000011675991
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.8605999994179,
+        "vignette_id": "V007",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 436.61509999947157,
+        "vignette_id": "V007"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.07130000085453503,
+        "vignette_id": "V007"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 87.64130000054138
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 557.8150000001187
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8658000006107613,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 150,
+        "tokens_out": 28,
+        "cached": true
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1726,
+        "tokens_out": 248,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1041,
+        "tokens_out": 240,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V008",
+    "total_ms": 1134.38,
+    "rag_ms": 642.58,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 1.1551000006875256
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2.658299999893643,
+        "vignette_id": "V008",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 486.6075000009005,
+        "vignette_id": "V008"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.9649999992689118,
+        "vignette_id": "V008"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 85.36839999942458
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 554.9339999997756
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.6274000006669667,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 153,
+        "tokens_out": 28,
+        "cached": true
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1726,
+        "tokens_out": 722,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 995,
+        "tokens_out": 228,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V009",
+    "total_ms": 5139.99,
+    "rag_ms": 4635.74,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.021299998479662463
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.4750000009371433,
+        "vignette_id": "V009",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 500.2062000003207,
+        "vignette_id": "V009"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.820600000428385,
+        "vignette_id": "V009"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 83.90539999891189
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 555.7699000000866
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3986.3343000015448,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1722,
+        "tokens_out": 499,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1044,
+        "tokens_out": 198,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V013",
+    "total_ms": 966.65,
+    "rag_ms": 558.13,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03509999987727497
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2.2083000003476627,
+        "vignette_id": "V013",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 405.5159999988973,
+        "vignette_id": "V013"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.1740000006975606,
+        "vignette_id": "V013"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 70.12310000027355
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 485.35869999977876
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8095000011962838,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": null,
+        "tokens_out": null,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1270,
+        "tokens_out": 286,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V014",
+    "total_ms": 1310.69,
+    "rag_ms": 656.58,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.02330000097572338
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.3396999984252034,
+        "vignette_id": "V014",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 651.8142000004445,
+        "vignette_id": "V014"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.2359000009164447,
+        "vignette_id": "V014"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 85.85330000096292
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 567.1818999999232
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9850000005826587,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1716,
+        "tokens_out": 527,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 952,
+        "tokens_out": 297,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V015",
+    "total_ms": 1335.08,
+    "rag_ms": 645.18,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.032300000384566374
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3.321199999845703,
+        "vignette_id": "V015",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 685.4192999999213,
+        "vignette_id": "V015"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.23609999880136456,
+        "vignette_id": "V015"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 119.28860000080022
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 521.9954000003781
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8817999987513758,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1717,
+        "tokens_out": 368,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 972,
+        "tokens_out": 203,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V016",
+    "total_ms": 1187.13,
+    "rag_ms": 591.77,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03549999928509351
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2.4558999994042097,
+        "vignette_id": "V016",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 592.2362999990582,
+        "vignette_id": "V016"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.1474999990023207,
+        "vignette_id": "V016"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 97.43560000060825
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 491.80970000088564
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.7427000000461703,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1728,
+        "tokens_out": 428,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 906,
+        "tokens_out": 240,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V017",
+    "total_ms": 1026.89,
+    "rag_ms": 540.94,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.6290000001172302
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2.6455999995960156,
+        "vignette_id": "V017",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 480.94180000043707,
+        "vignette_id": "V017"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.1520000007294584,
+        "vignette_id": "V017"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 73.15589999961958
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 464.1479000001709
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.7903000005171634,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 28,
+        "cached": true
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1717,
+        "tokens_out": 395,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1153,
+        "tokens_out": 208,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V018",
+    "total_ms": 1154.99,
+    "rag_ms": 594.01,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.026499999876250513
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.6910000013012905,
+        "vignette_id": "V018",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 558.426599998711,
+        "vignette_id": "V018"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.23799999871698674,
+        "vignette_id": "V018"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 78.48100000046543
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 512.6626999990549
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.6850999998277985,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 506,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1439,
+        "tokens_out": 242,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V020",
+    "total_ms": 1153.9,
+    "rag_ms": 580.94,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.024499999199179
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.7544999991514487,
+        "vignette_id": "V020",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 568.8153999999486,
+        "vignette_id": "V020"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.4670999989903066,
+        "vignette_id": "V020"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 82.41590000034194
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 495.61050000011164
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9011000001919456,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1721,
+        "tokens_out": 609,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1195,
+        "tokens_out": 185,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V021",
+    "total_ms": 970.67,
+    "rag_ms": 543.2,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.043199999709031545
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.70829999842681,
+        "vignette_id": "V021",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 425.1440999996703,
+        "vignette_id": "V021"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.08239999988290947,
+        "vignette_id": "V021"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 61.404899999615736
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 479.81159999835654
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.6902999994053971,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1722,
+        "tokens_out": 456,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1341,
+        "tokens_out": 234,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V022",
+    "total_ms": 1077.22,
+    "rag_ms": 544.39,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.034199998481199145
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.635399998936919,
+        "vignette_id": "V022",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 524.7985999994853,
+        "vignette_id": "V022"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.330499999312451,
+        "vignette_id": "V022"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 70.72490000064136
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 470.7342999990942
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.925199999983306,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1721,
+        "tokens_out": 253,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1001,
+        "tokens_out": 201,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V023",
+    "total_ms": 4948.45,
+    "rag_ms": 4377.3,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.05030000102124177
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.9772000014199875,
+        "vignette_id": "V023",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 566.8273000010231,
+        "vignette_id": "V023"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.7767999995849095,
+        "vignette_id": "V023"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 94.82410000055097
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 626.7146999998658
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3646.6187999994872,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 409,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1297,
+        "tokens_out": 248,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V025",
+    "total_ms": 1348.04,
+    "rag_ms": 740.37,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04289999924367294
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 8.57920000089507,
+        "vignette_id": "V025",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 597.7247000009811,
+        "vignette_id": "V025"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.7011999987298623,
+        "vignette_id": "V025"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 93.62350000083097
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 642.394599999534
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8832000003167195,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 786,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1239,
+        "tokens_out": 319,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V026",
+    "total_ms": 1454.97,
+    "rag_ms": 814.76,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.02990000029967632
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.476199999160599,
+        "vignette_id": "V026",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 637.6441000011255,
+        "vignette_id": "V026"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.4031999997096136,
+        "vignette_id": "V026"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 120.81949999992503
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 689.2573000004631
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.921199998629163,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1718,
+        "tokens_out": 429,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1276,
+        "tokens_out": 297,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V028",
+    "total_ms": 1475.71,
+    "rag_ms": 766.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.028100001145503484
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.97530000070401,
+        "vignette_id": "V028",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 701.7400999993697,
+        "vignette_id": "V028"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.1644000003580004,
+        "vignette_id": "V028"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 106.05490000125428
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 656.617800001186
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9362999990116805,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1721,
+        "tokens_out": 416,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 994,
+        "tokens_out": 268,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V029",
+    "total_ms": 1325.51,
+    "rag_ms": 833.98,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.030900000638212077
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.847100001119543,
+        "vignette_id": "V029",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 485.1048999989871,
+        "vignette_id": "V029"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.14209999972081278,
+        "vignette_id": "V029"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 78.65259999925911
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 753.1018999998196
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.6916000002092915,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1716,
+        "tokens_out": 895,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 976,
+        "tokens_out": 225,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V030",
+    "total_ms": 1183.86,
+    "rag_ms": 715.79,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.021500000002561137
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.911599999511964,
+        "vignette_id": "V030",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 459.5785000001342,
+        "vignette_id": "V030"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.0113999996974599,
+        "vignette_id": "V030"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 98.5607999991771
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 613.4361999993416
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.2461000005714595,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1725,
+        "tokens_out": 615,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 936,
+        "tokens_out": 213,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V033",
+    "total_ms": 1136.88,
+    "rag_ms": 606.32,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.028899999961140566
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2.7812999996967847,
+        "vignette_id": "V033",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 526.281000000381,
+        "vignette_id": "V033"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.693199999659555,
+        "vignette_id": "V033"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 76.93289999951958
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 526.7694000012852
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.003600000331062,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1724,
+        "tokens_out": 297,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1354,
+        "tokens_out": 286,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V035",
+    "total_ms": 1084.55,
+    "rag_ms": 555.31,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03789999936998356
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2.03230000079202,
+        "vignette_id": "V035",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 525.7555999996839,
+        "vignette_id": "V035"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6677999990643002,
+        "vignette_id": "V035"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 83.15339999899152
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 469.6330000006128
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.0880999998335028,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1720,
+        "tokens_out": 554,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1577,
+        "tokens_out": 229,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V036",
+    "total_ms": 1534.46,
+    "rag_ms": 580.04,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03319999996165279
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.462299999635434,
+        "vignette_id": "V036",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 945.5066000009538,
+        "vignette_id": "V036"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 2.8044000009685988,
+        "vignette_id": "V036"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 70.97600000088278
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 504.90309999986493
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8428000001003966,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1751,
+        "tokens_out": 497,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1168,
+        "tokens_out": 285,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V037",
+    "total_ms": 1758.33,
+    "rag_ms": 605.36,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.027100000806967728
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4.786699999385746,
+        "vignette_id": "V037",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1146.9858000000386,
+        "vignette_id": "V037"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.534200000402052,
+        "vignette_id": "V037"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 69.26260000000184
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 532.0089000015287
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.2425000004441245,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1752,
+        "tokens_out": 623,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1171,
+        "tokens_out": 261,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V039",
+    "total_ms": 1880.13,
+    "rag_ms": 605.82,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.032699999792384915
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 7.326700000703568,
+        "vignette_id": "V039",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1266.083400001662,
+        "vignette_id": "V039"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.22420000095735304,
+        "vignette_id": "V039"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 75.51260000036564
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 526.8846999988455
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9570000001986045,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1750,
+        "tokens_out": 478,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1008,
+        "tokens_out": 230,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V040",
+    "total_ms": 1908.23,
+    "rag_ms": 679.93,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03259999903093558
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 7.320099999560625,
+        "vignette_id": "V040",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1218.9408000012918,
+        "vignette_id": "V040"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.3271000007080147,
+        "vignette_id": "V040"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 86.89899999990303
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 588.3707000011782
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.3992999993206467,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1744,
+        "tokens_out": 560,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1027,
+        "tokens_out": 301,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V041",
+    "total_ms": 2116.79,
+    "rag_ms": 641.79,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.02849999873433262
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4.691800000728108,
+        "vignette_id": "V041",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1468.7599999997474,
+        "vignette_id": "V041"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.0213000005023787,
+        "vignette_id": "V041"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 84.07869999973627
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 554.4167999996716
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.6916000002092915,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1742,
+        "tokens_out": 610,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1013,
+        "tokens_out": 240,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V042",
+    "total_ms": 2163.18,
+    "rag_ms": 595.93,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.022599999283556826
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.235200000242912,
+        "vignette_id": "V042",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1560.9839000007923,
+        "vignette_id": "V042"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.334399999701418,
+        "vignette_id": "V042"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 80.55719999902067
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 511.69340000160446
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.1126999997941311,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1753,
+        "tokens_out": 480,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1564,
+        "tokens_out": 289,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V043",
+    "total_ms": 1868.42,
+    "rag_ms": 656.42,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.11720000111381523
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 7.983399998920504,
+        "vignette_id": "V043",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1202.7689999995346,
+        "vignette_id": "V043"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.34109999978682026,
+        "vignette_id": "V043"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 96.41829999964102
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 555.4759000006015
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.003100000161794,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1749,
+        "tokens_out": 475,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1250,
+        "tokens_out": 288,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V044",
+    "total_ms": 1789.56,
+    "rag_ms": 647.15,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03710000055434648
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.5728000008675735,
+        "vignette_id": "V044",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1134.099700000661,
+        "vignette_id": "V044"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.9444999996048864,
+        "vignette_id": "V044"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 92.90459999829181
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 549.3134999996983
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.7805999996198807,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1748,
+        "tokens_out": 678,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1300,
+        "tokens_out": 281,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V046",
+    "total_ms": 2067.63,
+    "rag_ms": 700.02,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.024200000552809797
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3.783399999520043,
+        "vignette_id": "V046",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1362.367699999595,
+        "vignette_id": "V046"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.9838999994826736,
+        "vignette_id": "V046"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 87.42009999878064
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 608.8214000010339
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.7055999994918238,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1744,
+        "tokens_out": 599,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1227,
+        "tokens_out": 301,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V051",
+    "total_ms": 4926.87,
+    "rag_ms": 3797.76,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.023099999452824704
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.3103999998711515,
+        "vignette_id": "V051",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1121.7984999984765,
+        "vignette_id": "V051"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.3808999992761528,
+        "vignette_id": "V051"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 103.86839999955555
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 633.7346999989677
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3052.7941999989707,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 317,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 962,
+        "tokens_out": 244,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V053",
+    "total_ms": 1772.72,
+    "rag_ms": 830.21,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.024599999960628338
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 7.81259999894246,
+        "vignette_id": "V053",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 933.6745999989944,
+        "vignette_id": "V053"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.3871000008075498,
+        "vignette_id": "V053"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 162.94819999893662
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 663.408000000345
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.908900001377333,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1744,
+        "tokens_out": 456,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1312,
+        "tokens_out": 331,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V054",
+    "total_ms": 5296.52,
+    "rag_ms": 3742.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.023499998860643245
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.989100000282633,
+        "vignette_id": "V054",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1545.932700000776,
+        "vignette_id": "V054"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.24789999952190556,
+        "vignette_id": "V054"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 99.28779999972903
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 527.1769999999378
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3107.412599998497,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1737,
+        "tokens_out": 343,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1637,
+        "tokens_out": 269,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V055",
+    "total_ms": 1669.41,
+    "rag_ms": 851.63,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03690000085043721
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.654000000504311,
+        "vignette_id": "V055",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 811.1076999994111,
+        "vignette_id": "V055"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.18430000091029797,
+        "vignette_id": "V055"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 114.53460000120685
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 733.617799998683
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.0244000004604459,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1735,
+        "tokens_out": 578,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1556,
+        "tokens_out": 296,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V056",
+    "total_ms": 6132.61,
+    "rag_ms": 4821.95,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03529999958118424
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.319199999779812,
+        "vignette_id": "V056",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1300.8214000001317,
+        "vignette_id": "V056"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 2.3671999988437165,
+        "vignette_id": "V056"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 150.25690000038594
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 656.8776999993133
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 4004.0908999999374,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1748,
+        "tokens_out": 427,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1381,
+        "tokens_out": 328,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V058",
+    "total_ms": 4996.59,
+    "rag_ms": 4217.35,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04220000118948519
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 7.035500000711181,
+        "vignette_id": "V058",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 770.7105999998021,
+        "vignette_id": "V058"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.54679999993823,
+        "vignette_id": "V058"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 76.46329999988666
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 462.9698999997345
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3670.1880999989953,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1757,
+        "tokens_out": 331,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 781,
+        "tokens_out": 272,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V059",
+    "total_ms": 1653.27,
+    "rag_ms": 605.51,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.035000000934815034
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 10.121299999809708,
+        "vignette_id": "V059",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1035.3235000002314,
+        "vignette_id": "V059"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.8873000006133225,
+        "vignette_id": "V059"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 91.14290000070469
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 510.6904000003851
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.0937999995803693,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1750,
+        "tokens_out": 427,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 782,
+        "tokens_out": 262,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V061",
+    "total_ms": 4727.54,
+    "rag_ms": 3685.6,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04959999932907522
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 9.384200000567944,
+        "vignette_id": "V061",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1030.2772000013647,
+        "vignette_id": "V061"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.333399999566609,
+        "vignette_id": "V061"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 117.2167000004265
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 607.9377000005479
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 2952.0071000006283,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1740,
+        "tokens_out": 354,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 975,
+        "tokens_out": 283,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V066",
+    "total_ms": 1495.84,
+    "rag_ms": 617.0,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03909999941242859
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 9.538000000247848,
+        "vignette_id": "V066",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 868.4873000001971,
+        "vignette_id": "V066"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.08040000102482736,
+        "vignette_id": "V066"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 93.1678999986616
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 520.6374999997934
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9565999989717966,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 301,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1255,
+        "tokens_out": 245,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V067",
+    "total_ms": 5335.35,
+    "rag_ms": 4092.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.025800000003073364
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 9.884699999020086,
+        "vignette_id": "V067",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1231.2363000000914,
+        "vignette_id": "V067"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.9334999995189719,
+        "vignette_id": "V067"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 105.65979999955744
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 579.7998999987612
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3395.4460000004474,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1745,
+        "tokens_out": 501,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1263,
+        "tokens_out": 245,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V068",
+    "total_ms": 4813.39,
+    "rag_ms": 3878.23,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.039200000173877925
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.998000000749016,
+        "vignette_id": "V068",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 926.7939000001206,
+        "vignette_id": "V068"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.390200000765617,
+        "vignette_id": "V068"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 93.73969999978726
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 613.1738999993104
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3162.272599998687,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1754,
+        "tokens_out": 409,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 841,
+        "tokens_out": 306,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V069",
+    "total_ms": 5412.88,
+    "rag_ms": 4497.6,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 1.3834000001224922
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 9.51089999944088,
+        "vignette_id": "V069",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 903.1660999989981,
+        "vignette_id": "V069"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.08879999950295314,
+        "vignette_id": "V069"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 79.57820000046922
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 528.6804999996093
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3881.3442999999097,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 28,
+        "cached": true
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 738,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1608,
+        "tokens_out": 231,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V071",
+    "total_ms": 1857.02,
+    "rag_ms": 903.77,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04939999962516595
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 8.826600000247709,
+        "vignette_id": "V071",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 942.750199999864,
+        "vignette_id": "V071"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.11640000047918875,
+        "vignette_id": "V071"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 96.08090000074299
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 804.4360000003508
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 1.1966999991273042,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1737,
+        "tokens_out": 334,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 855,
+        "tokens_out": 174,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V072",
+    "total_ms": 2015.73,
+    "rag_ms": 658.18,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04909999915980734
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 8.198500001526554,
+        "vignette_id": "V072",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1348.0682000008528,
+        "vignette_id": "V072"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09080000018002465,
+        "vignette_id": "V072"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 97.09160000056727
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 557.448800000202
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9479000000283122,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1750,
+        "tokens_out": 386,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1165,
+        "tokens_out": 220,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V073",
+    "total_ms": 4535.84,
+    "rag_ms": 3490.39,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.8764000012888573
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.29139999889594,
+        "vignette_id": "V073",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1038.274900000033,
+        "vignette_id": "V073"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.1922999999806052,
+        "vignette_id": "V073"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 78.19179999933112
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 459.56070000102045
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 2944.745500000863,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 143,
+        "tokens_out": 28,
+        "cached": true
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1738,
+        "tokens_out": 221,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 989,
+        "tokens_out": 283,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V074",
+    "total_ms": 1710.45,
+    "rag_ms": 646.41,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.031100000342121348
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6.431100000554579,
+        "vignette_id": "V074",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1056.7549999996118,
+        "vignette_id": "V074"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.11610000001383014,
+        "vignette_id": "V074"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 89.30599999985134
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 554.2404000007082
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.9250000002793968,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1740,
+        "tokens_out": 339,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1184,
+        "tokens_out": 290,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V076",
+    "total_ms": 5661.78,
+    "rag_ms": 4345.76,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04140000055485871
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 8.327399998961482,
+        "vignette_id": "V076",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1306.3169000015478,
+        "vignette_id": "V076"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.51299999904586,
+        "vignette_id": "V076"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 116.49589999979071
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 551.2354999991658
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3670.2984999992623,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1752,
+        "tokens_out": 370,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1116,
+        "tokens_out": 291,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V077",
+    "total_ms": 7564.65,
+    "rag_ms": 6454.01,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.040299999454873614
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3.1885999997030012,
+        "vignette_id": "V077",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1106.389800001125,
+        "vignette_id": "V077"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.08899999920686241,
+        "vignette_id": "V077"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 104.66160000032687
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 540.2398999995057
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 5800.740200000291,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1749,
+        "tokens_out": 223,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1191,
+        "tokens_out": 279,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V078",
+    "total_ms": 5747.46,
+    "rag_ms": 4997.3,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.04960000114806462
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 10.484800000995165,
+        "vignette_id": "V078",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 738.4012999991683,
+        "vignette_id": "V078"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.5799000009574229,
+        "vignette_id": "V078"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 86.48900000116555
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 542.0286000007764
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 4361.194999999498,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1748,
+        "tokens_out": 188,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1194,
+        "tokens_out": 244,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V079",
+    "total_ms": 4930.42,
+    "rag_ms": 3736.88,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.023199998395284638
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 7.4112999991484685,
+        "vignette_id": "V079",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1184.4787000009092,
+        "vignette_id": "V079"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.9495000012975652,
+        "vignette_id": "V079"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 119.64390000139247
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 618.4733999998571
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 2990.835099999458,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 370,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 911,
+        "tokens_out": 265,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V080",
+    "total_ms": 5912.7,
+    "rag_ms": 5051.61,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.035600000046542846
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.439500000647968,
+        "vignette_id": "V080",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 854.1533000006893,
+        "vignette_id": "V080"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.10169999950448982,
+        "vignette_id": "V080"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 115.47070000051463
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 668.3240000002115
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 4260.709100000895,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1746,
+        "tokens_out": 358,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 771,
+        "tokens_out": 222,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V081",
+    "total_ms": 4741.77,
+    "rag_ms": 3927.87,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.051900000471505336
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 10.04809999903955,
+        "vignette_id": "V081",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 802.4115999996866,
+        "vignette_id": "V081"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.32980000105453655,
+        "vignette_id": "V081"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 75.8864999988873
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 575.9075000005396
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3268.145899999581,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1743,
+        "tokens_out": 319,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1323,
+        "tokens_out": 231,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V082",
+    "total_ms": 4686.91,
+    "rag_ms": 3875.31,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.03859999924316071
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 9.709899999506888,
+        "vignette_id": "V082",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 801.2166999997135,
+        "vignette_id": "V082"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.06690000009257346,
+        "vignette_id": "V082"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 80.92329999999492
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 550.0355000003765
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3238.660199998776,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 230,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1326,
+        "tokens_out": 283,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V086",
+    "total_ms": 1355.32,
+    "rag_ms": 632.07,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.08069999967119657
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3.0470000001514563,
+        "vignette_id": "V086",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 719.1547000002174,
+        "vignette_id": "V086"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.4039999985252507,
+        "vignette_id": "V086"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 82.02080000046408
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 546.7043999997259
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.8701999995537335,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1739,
+        "tokens_out": 415,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 915,
+        "tokens_out": 255,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V087",
+    "total_ms": 2097.21,
+    "rag_ms": 859.97,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.026300000172341242
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.3652999987243675,
+        "vignette_id": "V087",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1234.5851000009134,
+        "vignette_id": "V087"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.7659999992029043,
+        "vignette_id": "V087"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 115.78739999822574
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 739.3619000013132
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.818799999251496,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1740,
+        "tokens_out": 1123,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1032,
+        "tokens_out": 238,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V088",
+    "total_ms": 5254.28,
+    "rag_ms": 4185.45,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 0.028800001018680632
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5.6863999998313375,
+        "vignette_id": "V088",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1061.1516999997548,
+        "vignette_id": "V088"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6260999998630723,
+        "vignette_id": "V088"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 80.53259999906004
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 539.7042999993573
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 3557.7802999996493,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": null,
+        "tokens_out": null,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 1264,
+        "tokens_out": 268,
+        "cached": false,
+        "model": "gemini-3.1-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V090",
+    "total_ms": 1471.25,
+    "rag_ms": 620.11,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 1.2189999997644918
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1.9924999996874249,
+        "vignette_id": "V090",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 847.0301000015752,
+        "vignette_id": "V090"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.16739999955461826,
+        "vignette_id": "V090"
+      },
+      {
+        "stage": "guideline_retrieval",
+        "elapsed_ms": 85.00360000107321
+      },
+      {
+        "stage": "guideline_rerank",
+        "elapsed_ms": 532.1053000006941
+      },
+      {
+        "stage": "guideline_generation",
+        "elapsed_ms": 0.7472000015695812,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 141,
+        "tokens_out": 28,
+        "cached": true
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1732,
+        "tokens_out": 934,
+        "cached": true
+      },
+      {
+        "feature": "rag_clinical_guidelines",
+        "tokens_in": 984,
+        "tokens_out": 228,
+        "cached": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"AB-PMJAY covers secondary and tertiary hospitalization for listed packages up to ₹5 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Specific conditions such as respiratory hospitalization, pneumonia, cough, fever, and chest pain are not mentioned in the provided excerpts.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be taken at an empanelled public or private hospital for cashless benefits.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Implementation may vary by state.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided records do not contain information on specific exclusions.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 749,
+  "tokens_out": 146
+}

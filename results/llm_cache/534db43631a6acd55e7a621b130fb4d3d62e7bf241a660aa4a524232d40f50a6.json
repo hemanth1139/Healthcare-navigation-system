@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The answer discusses the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"CMCHIS covers major surgeries and secondary and tertiary hospitalization at empanelled or government hospitals for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"CMCHIS provides coverage up to ₹25 lakh per eligible family per year (as announced in August 2026).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Official exclusions under CMCHIS include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Official records do not mention PM-JAY or specific details regarding heartburn/acid reflux.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Coverage for heartburn/acid reflux must be verified directly with the scheme authority.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V080",
+  "claims_count": 6
+}

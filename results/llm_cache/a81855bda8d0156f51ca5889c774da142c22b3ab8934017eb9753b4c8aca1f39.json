@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance only and does not constitute a diagnosis or medical advice.\n\n*   **Red-Flag Warning Signs:** Symptoms such as central/substernal chest pressure lasting over 10–15 minutes, radiation to the jaw or arms, and autonomic symptoms (nausea, vomiting, or dyspnea) are hallmark indicators of potential acute coronary syndrome (ACS) [1].\n*   **Emergency Triage:** Patients presenting with these red flags are classified as Priority 1 EMERGENCY, requiring immediate cardiac monitoring and resuscitation bay care [2].\n*   **Required Action:** Patients must not drive themselves; immediate activation of emergency medical services (108 or 112) is required for transport equipped with defibrillation and resuscitation support [1, 2].\n*   **Differential Considerations:** While ACS is a primary concern, other life-threatening conditions such as aortic dissection, pulmonary embolism, tension pneumothorax, or esophageal perforation must be considered based on specific clinical presentations (e.g., tearing pain, pleuritic pain, or forceful vomiting) [3].\n*   **Exclusion Criteria:** Musculoskeletal causes (e.g., costochondritis) should only be considered after ischemic causes have been formally excluded [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 924,
+  "tokens_out": 259
+}

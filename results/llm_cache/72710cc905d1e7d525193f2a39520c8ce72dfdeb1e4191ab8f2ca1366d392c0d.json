@@ -1,0 +1,6 @@
+{
+  "text": "Should I quarantine a child lacking vaccinations who exhibits throat discomfort, slight pyrexia, significant cervical enlargement, and a stubborn ash-colored coating in the pharynx due to possible diphtheria?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

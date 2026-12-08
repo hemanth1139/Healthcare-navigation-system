@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"fever\", \"chills\", \"flank_pain\", \"vomiting\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You reported burning urination, a high fever with chills, sharp right flank pain, and vomiting. These signs suggest a possible kidney infection that should be evaluated promptly, ideally today, to prevent complications. If you develop worsening fever, severe pain, confusion, or difficulty breathing, seek urgent medical care immediately. This is not a diagnosis, and further evaluation by a specialist is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1797,
+  "tokens_out": 461
+}

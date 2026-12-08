@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pain\", \"radiating_arm\", \"sweating\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You have described a heavy crushing chest pain that started 30 minutes ago, spreading to your left arm and accompanied by profuse sweating. These signs can indicate a serious heart problem and require immediate medical attention. Please call emergency services (112 or 108) right away and do not drive yourself. This is not a diagnosis, and further evaluation by a doctor is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

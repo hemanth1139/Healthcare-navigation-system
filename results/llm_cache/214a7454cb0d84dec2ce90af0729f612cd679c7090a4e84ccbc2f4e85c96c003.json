@@ -1,0 +1,7 @@
+{
+  "text": "Does the ache interfere with your daily activities or sleep at all?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1778,
+  "tokens_out": 245
+}

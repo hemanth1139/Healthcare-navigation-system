@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"fatigue\", \"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"ENT Specialist\", \"General Physician\"],\n  \"message\": \"You have had a raw, sore throat for two days together with mild fatigue and a slight headache, but no fever, breathing trouble, or difficulty swallowing. This pattern suggests a mild condition that can often be managed with rest, hydration, and over‑the‑counter soothing measures. If the pain worsens, you develop a fever, or have trouble swallowing or breathing, seek medical care promptly. Otherwise, consider seeing an ENT specialist or your general physician within the next few days for further evaluation.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

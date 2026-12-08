@@ -1,0 +1,7 @@
+{
+  "text": "If my high temperature and rapid breathing do not settle after three days of taking my prescribed medication, should I have another scan of my lungs to check for hidden infections or collections of pus?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 229,
+  "tokens_out": 37
+}

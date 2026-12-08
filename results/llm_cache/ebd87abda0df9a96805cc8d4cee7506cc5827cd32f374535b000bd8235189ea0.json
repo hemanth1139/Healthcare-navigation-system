@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The official records do not explicitly list \\\"ENT emergency airway treatment\\\" or specific symptoms by name.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme does cover secondary and tertiary hospitalization.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme provides coverage of up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be taken at an empanelled public or private hospital to avail cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Routine outpatient department visits outside of packages, cosmetic procedures, and non-approved treatments are excluded from coverage.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Since specific emergency ENT package names are not detailed in the provided excerpts, you should verify specific package approvals with the Ayushman Mitra desk at an empanelled hospital or contact the scheme helpline at 14555 / 1800-11-4477 before or during admission.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V035",
+  "claims_count": 6
+}

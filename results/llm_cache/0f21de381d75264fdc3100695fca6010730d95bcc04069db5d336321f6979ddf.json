@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"General surgery and major surgeries are covered under CMCHIS, provided treatment is at an empanelled or government hospital for cashless benefits.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"Coverage up to ₹25 lakh per eligible family per year (as announced August 2026).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include routine outpatient department (OPD) visits outside of packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"As a resident of Tamil Nadu with an annual income of ₹90,000, you are eligible to apply for the scheme.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"rules\"]},{\"claim\":\"You can obtain an income certificate from the VAO/Tahsildar and complete biometric enrollment at a District CMCHIS Enrollment Kiosk, e-Sevai Centre, or through the CMCHIS Liaison Officer at an empanelled hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V039",
+  "claims_count": 5
+}

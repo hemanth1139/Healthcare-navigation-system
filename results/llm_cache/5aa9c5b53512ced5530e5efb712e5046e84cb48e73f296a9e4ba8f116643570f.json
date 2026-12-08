@@ -1,0 +1,7 @@
+{
+  "text": "{\"status\": \"INSUFFICIENT_INFORMATION\", \"criteria\": {\"state\": \"UNKNOWN\", \"age\": \"FAIL\", \"annual_income\": \"UNKNOWN\", \"employment_status\": \"UNKNOWN\", \"disability_status\": \"UNKNOWN\", \"pregnancy_status\": \"PASS\"}}",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "feature": "e4_rag_policy_single",
+  "key_index": 2
+}

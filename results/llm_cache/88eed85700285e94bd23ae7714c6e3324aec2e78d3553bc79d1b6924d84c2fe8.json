@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Hi, when did you first notice the slow stream?\",\"options\":null,\"symptoms\":[\"urinary_retention\",\"slow_urine_stream\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1702,
+  "tokens_out": 488
+}

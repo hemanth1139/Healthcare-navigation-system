@@ -1,0 +1,6 @@
+{
+  "text": "If I am currently receiving cancer treatment and develop a temperature of at least 100.4 degrees, how quickly should I receive intravenous medication to treat a potential infection?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

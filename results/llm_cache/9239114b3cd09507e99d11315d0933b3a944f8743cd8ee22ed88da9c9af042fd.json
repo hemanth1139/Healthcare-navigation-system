@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You reported a mild, gradual forehead headache that began after long screen time, without nausea, fever, vision changes, or other concerning signs. This appears mild and can often be managed with rest, screen breaks, hydration, and over‑the‑counter pain relief if needed, but you should see a doctor if it worsens or persists beyond a few days. Seek urgent care if you develop a sudden severe headache, vomiting, visual changes, neck stiffness, or any new alarming symptoms. This is not a diagnosis and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1857,
+  "tokens_out": 500
+}

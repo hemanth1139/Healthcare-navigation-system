@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Red-Flag Warning Signs: Clinical indicators requiring immediate attention include fever combined with any two of the following: severe headache, stiff neck, or altered sensorium [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Additional critical warning signs include repeated vomiting, photophobia, confusion, extreme lethargy, new seizures, or a rapidly spreading non-blanching purpuric rash [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Required Level of Care: The presence of these symptoms mandates immediate emergency triage and hospital navigation [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Triage discharge is considered unsafe without diagnostic exclusion when fever co-occurs with neck stiffness, severe headache, repeated vomiting, or altered mental status [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Emergency Stabilization: Suspected cases require immediate respiratory droplet isolation precautions [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Emergency management may involve isotonic fluid resuscitation, airway protection (if GCS ≤ 8), and seizure management [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Clinical Considerations: While classic signs like nuchal rigidity (stiff neck) and positive Kernig or Brudzinski signs suggest meningeal irritation, their absence does not exclude the possibility of meningitis [1].\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V016",
+  "claims_count": 7
+}

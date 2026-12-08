@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Public health services and primary care are covered under the National Health Mission (NHM).\", \"label\": \"ENTAILED\"}, {\"claim\": \"Covered services include public primary healthcare, communicable and non-communicable diseases, maternal and child health, and immunization.\", \"label\": \"ENTAILED\"}, {\"claim\": \"There is no single insurance amount; coverage is programme-specific under NHM.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be at an empanelled or government hospital for cashless benefit.\", \"label\": \"ENTAILED\"}, {\"claim\": \"You can access services by walking into a public health facility with basic identity proof and health records.\", \"label\": \"NOT_ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

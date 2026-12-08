@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"body_aches\", \"fever\", \"dry_cough\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You have a sore, scratchy throat with mild body aches, a low-grade fever, and a dry cough that started yesterday, and you can swallow and breathe normally. This pattern suggests a mild, likely viral illness. It would be reasonable to rest, stay hydrated, and monitor your symptoms, and see a general physician if they do not improve in a few days or if you develop higher fever, worsening throat pain, difficulty swallowing, or breathing problems. This is not a diagnosis, and uncertainty remains, so seek medical advice if you notice any concerning changes.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

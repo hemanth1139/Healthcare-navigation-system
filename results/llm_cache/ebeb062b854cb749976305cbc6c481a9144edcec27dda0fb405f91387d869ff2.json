@@ -1,0 +1,7 @@
+{
+  "text": "I understand. How have you been feeling besides the headache?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1783,
+  "tokens_out": 200
+}

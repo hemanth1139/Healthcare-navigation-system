@@ -1,0 +1,7 @@
+{
+  "text": "Do you ever wake up at night because of the heartburn or find it disturbing your sleep?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1816,
+  "tokens_out": 391
+}

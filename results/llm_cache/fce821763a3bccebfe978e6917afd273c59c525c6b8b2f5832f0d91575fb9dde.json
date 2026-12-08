@@ -1,0 +1,7 @@
+{
+  "text": "How strong is the burning feeling and how long does it usually last after you eat?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1794,
+  "tokens_out": 228
+}

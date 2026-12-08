@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Clinical Presentation:** Uncomplicated viral pharyngitis and upper respiratory infections (URI) typically present with sore throat, low-grade fever, nasal congestion, rhinorrhea, mild body aches, and cough [1]. Coryzal symptoms (runny nose, sneezing, cough) generally favor a viral etiology over Group A streptococcal infection [1].\n*   **Red Flags Requiring Emergency Care:** Seek immediate emergency care if you experience labored breathing, stridor, inability to swallow saliva, drooling, trismus, severe one-sided tonsil swelling, neck stiffness, confusion, or a non-blanching petechial rash [1, 4].\n*   **Supportive Care:** Stable patients who can swallow liquids and breathe comfortably may manage symptoms with warm saltwater gargles, throat lozenges, saline nasal sprays, adequate rest, and consistent oral hydration [1, 4].\n*   **Follow-up Criteria:** Schedule an outpatient physician follow-up within 48 to 72 hours if the sore throat worsens, fever remains above 38.5°C for more than 3 days, or pain significantly limits fluid intake [4].\n*   **Differentiating Lower-Tract Symptoms:** While viral URIs are typically self-limiting over 7 to 10 days, the presence of exertional dyspnea, pleuritic chest pain, or persistent cough and fever may indicate lower-tract involvement (e.g., pneumonia), which requires urgent clinical evaluation [3, 4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1312,
+  "tokens_out": 331
+}

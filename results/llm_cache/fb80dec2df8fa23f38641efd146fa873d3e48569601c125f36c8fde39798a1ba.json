@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Under ICHD-3 criteria, migraine is characterized by recurrent 4–72 hour attacks involving at least two of: unilateral location, pulsating quality, moderate-to-severe intensity, or worsening with exertion.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Associated features include nausea/vomiting or combined photophobia and phonophobia.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Tension-type headaches are typically bilateral, non-pulsating, and lack nausea/vomiting.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Primary headache diagnosis requires the absence of thunderclap onset, fever, neck stiffness, papilledema, and focal neurological weakness.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Additional red flags requiring further investigation include headaches that worsen steadily over weeks, are exacerbated by coughing or recumbency, or are accompanied by morning vomiting.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Hemodynamically stable patients presenting with symptoms consistent with migraine and lacking the aforementioned red flags are categorized as NON_URGENT.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For patients aged ≥50, new-onset headaches require urgent evaluation for giant cell arteritis, particularly if accompanied by scalp tenderness, jaw claudication, or vision loss.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V059",
+  "claims_count": 7
+}

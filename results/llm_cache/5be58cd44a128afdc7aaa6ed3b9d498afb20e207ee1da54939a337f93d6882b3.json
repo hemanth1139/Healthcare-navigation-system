@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"facial_droop\",\"slurred_speech\",\"arm_weakness\"],\"severity\":\"emergency\",\"specialists\":[\"Neurologist\"],\"message\":\"You are describing signs that could indicate a stroke. Please seek emergency care right now—call 112 or 108 and go to the nearest emergency department. Do not drive yourself. This is not a diagnosis, but urgent medical evaluation is essential. If you notice any worsening, call emergency services immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1732,
+  "tokens_out": 934
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"speech_difficulty\", \"facial_drooping\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"Your symptoms could indicate a serious condition such as a stroke. Please seek emergency care right away and call your local emergency number (e.g., 112 or 108) without delay.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

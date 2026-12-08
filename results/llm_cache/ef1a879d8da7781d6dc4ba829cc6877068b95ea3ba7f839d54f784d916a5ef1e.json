@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"knee_stiffness\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You mentioned mild knee stiffness/pain after jogging, with no swelling, fever, injury, locking, or difficulty bearing weight. This pattern suggests a mild issue that can often improve with rest, ice, and gentle movement. If the discomfort does not improve in a few days, worsens, or you develop swelling, locking, or inability to bear weight, please see an orthopedist (or a general physician) promptly. This is not a diagnosis, and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1931,
+  "tokens_out": 692
+}

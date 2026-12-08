@@ -1,0 +1,6 @@
+{
+  "text": "If my prostate questionnaire score is 20 and I am struggling to empty my bladder, which common non-prescription medications do I need to stop taking right away, and when should I head to the emergency department?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

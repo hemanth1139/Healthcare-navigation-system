@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"knee_stiffness\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You mentioned mild, dull knee pain and stiffness after climbing stairs, without swelling, locking, fever, or difficulty walking. This suggests a likely overuse issue that can often be managed with rest, gentle stretching, and possibly a short course of over-the-counter pain relief. If the pain worsens, becomes swollen, or limits your daily activities, consider seeing an orthopedist or a general physician within a few days. Remember, this is not a diagnosis, and if any new concerning symptoms appear, seek medical attention promptly.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1817,
+  "tokens_out": 430
+}

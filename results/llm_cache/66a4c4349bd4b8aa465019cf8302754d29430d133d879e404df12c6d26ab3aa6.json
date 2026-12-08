@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"urinary_retention\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You are describing acute urinary retention, which can be dangerous if not treated quickly. Please seek emergency care right now—call 112 or 108 and do not drive yourself. If you develop severe pain, fever, blood in urine, or any other worsening symptoms, go to the nearest emergency department immediately. This is not a diagnosis, and further evaluation is needed urgently.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

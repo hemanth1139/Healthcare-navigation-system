@@ -1,0 +1,7 @@
+{
+  "text": "What specific warning signs should prompt me to go back to the emergency room after being treated for a kidney infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 24
+}

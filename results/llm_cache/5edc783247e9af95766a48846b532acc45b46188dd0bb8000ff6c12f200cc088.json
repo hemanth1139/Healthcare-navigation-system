@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme covers trauma care and surgery as part of its eligible emergency care and accident injuries benefits.\", \"label\": \"ENTAILED\"}, {\"claim\": \"It provides cashless emergency treatment and stabilization during the first 48 hours.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be performed at a notified Government or empanelled private hospital in Tamil Nadu to qualify for the cashless benefit.\", \"label\": \"ENTAILED\"}, {\"claim\": \"It covers emergency stabilization, accident injuries, critical care, surgery, and trauma care.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include non-eligible cases.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include treatments outside the notified emergency period.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include non-approved services.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients are advised to verify specific exclusions with the scheme authority before treatment.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 681,
+  "tokens_out": 212
+}

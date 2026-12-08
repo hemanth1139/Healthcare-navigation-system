@@ -1,0 +1,7 @@
+{
+  "text": "If my heart tracing shows shifting ST-segment drops or temporary spikes, does that mean I need immediate specialist care for a potential heart attack?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 29
+}

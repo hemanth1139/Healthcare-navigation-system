@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The scheme discussed is Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The official records list covered conditions and services under CMCHIS as secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided excerpts do not explicitly mention emergency stroke or neurology hospitalization by name.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage is up to ₹25 lakh per eligible family per year at empanelled or government hospitals for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Because the excerpts do not explicitly list neurology or stroke care, patients should verify specific inclusions and exclusions with the scheme authority or the CMCHIS Liaison Officer at an empanelled hospital before treatment.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"You can also contact the helpline at 1800-425-3993.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not contain information regarding PM-JAY.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V007",
+  "claims_count": 8
+}

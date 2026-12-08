@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The provided records do not explicitly mention \\\"emergency stroke and neurology hospitalization\\\" by name.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization, major surgeries, and offers cashless treatment at empanelled or government hospitals for eligible procedures.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage is up to ₹25 lakh per eligible family per year (announced in August 2026; implementation ongoing).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions under CMCHIS include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients should verify specific inclusions and exclusions with the scheme authority or the CMCHIS Liaison Officer at an empanelled hospital before receiving treatment.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"The helpline number is 1800-425-3993.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V018",
+  "claims_count": 6
+}

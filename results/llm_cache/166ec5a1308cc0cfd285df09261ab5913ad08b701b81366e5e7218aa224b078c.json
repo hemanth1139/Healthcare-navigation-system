@@ -1,0 +1,6 @@
+{
+  "text": "If I am having chest pain, what specific safety checks must be completed before I am given a dose of aspirin to chew?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

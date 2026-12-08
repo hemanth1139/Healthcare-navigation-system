@@ -1,0 +1,7 @@
+{
+  "text": "When should I seek urgent medical attention if I notice my lips changing color or experience trouble catching my breath while sitting still?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 213,
+  "tokens_out": 24
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"How much does the headache bother you in your daily life?\",\"options\":null,\"symptoms\":[\"headache\",\"nausea\",\"photophobia\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1757,
+  "tokens_out": 331
+}

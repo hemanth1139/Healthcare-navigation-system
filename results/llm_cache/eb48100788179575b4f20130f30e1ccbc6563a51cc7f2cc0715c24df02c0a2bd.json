@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** Immediate emergency evaluation is mandatory for any patient experiencing shortness of breath at rest, chest pain, bluish lips, or coughing up blood [1, 4].\n*   **Cardiac Considerations:** Shortness of breath occurring at rest, especially when accompanied by autonomic symptoms like lightheadedness or nausea, is a potential indicator of acute coronary syndrome [2].\n*   **Triage Recommendation:** Patients presenting with these symptoms require immediate activation of emergency medical services rather than outpatient waiting or self-transport [2].\n*   **Differential Factors:** While acute bronchitis is a consideration for cough, symptoms such as resting dyspnea, pleuritic chest pain, or high fever necessitate prompt clinical assessment, including chest auscultation and radiography, to rule out conditions like heart failure, asthma, or COPD [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1195,
+  "tokens_out": 185
+}

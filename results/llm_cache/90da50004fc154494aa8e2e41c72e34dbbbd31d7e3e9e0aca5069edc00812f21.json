@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Trauma care and surgery are covered under Nammai Kaakkum 48.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme provides up to ₹2,00,000 for eligible treatment.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Cashless treatment must take place at a notified Government or empanelled private hospital in Tamil Nadu.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include non-eligible cases, treatments outside the notified emergency period, or non-approved services.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients should verify with the scheme authority via helpline 108 or 1800-425-3993 regarding specific conditions.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 710,
+  "tokens_out": 173
+}

@@ -1,0 +1,669 @@
+{
+  "experiment": "E5",
+  "status": "OK",
+  "label_status": "GOLD",
+  "n": 1000,
+  "split": "all",
+  "metrics": {
+    "haversine_error_m_mean": {
+      "value": 811.1606,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 1000
+    },
+    "haversine_error_m_median": {
+      "value": 546.0702,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 1000
+    },
+    "haversine_error_m_p95": {
+      "value": 2304.9469,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 1000
+    },
+    "haversine_error_m_max": {
+      "value": 3147.363,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 1000
+    },
+    "haversine_rel_error_pct_mean": {
+      "value": 0.274207,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 1000
+    },
+    "hospital_queries_with_hits": {
+      "value": 0.6,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 50
+    },
+    "hospital_overpass_fired_count": {
+      "value": 4,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 50
+    },
+    "osrm_road_route_fraction": {
+      "value": 0.1601,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 562
+    },
+    "hospital_latency_ms_mean": {
+      "value": 2018.3,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 50
+    },
+    "hospital_latency_ms_p95": {
+      "value": 15426.9,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 50
+    }
+  },
+  "notes": "Haversine vs geopy.distance.geodesic (WGS-84) on 1000 TN pairs; 50 HospitalService queries on seeded in-memory DB + live Overpass/OSRM.",
+  "errors": [],
+  "distance_stats": {
+    "n_pairs": 1000,
+    "abs_error_m_mean": 811.1606,
+    "abs_error_m_median": 546.0702,
+    "abs_error_m_p95": 2304.9469,
+    "abs_error_m_max": 3147.363,
+    "rel_error_pct_mean": 0.274207,
+    "rel_error_pct_median": 0.281521,
+    "rel_error_pct_p95": 0.520152,
+    "rel_error_pct_max": 0.537566
+  },
+  "hospital_search_stats": {
+    "n_queries": 50,
+    "seeded_local_catalogue_size": 88,
+    "total_results_returned": 562,
+    "mean_results_per_query": 11.24,
+    "queries_with_hits": 30,
+    "overpass_fallback_fired": 4,
+    "overpass_live_hits": 0,
+    "osrm_road_route_hospitals": 90,
+    "osrm_estimated_fallback_hospitals": 472,
+    "osrm_road_route_fraction": 0.1601,
+    "latency_ms_mean": 2018.3,
+    "latency_ms_p50": 594.11,
+    "latency_ms_p95": 15426.9,
+    "query_logs": [
+      {
+        "query_id": 1,
+        "location": "Chennai",
+        "specialty": "ALL",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 3078.01,
+        "error": null
+      },
+      {
+        "query_id": 2,
+        "location": "Chennai",
+        "specialty": "Cardiology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1175.42,
+        "error": null
+      },
+      {
+        "query_id": 3,
+        "location": "Chennai",
+        "specialty": "Neurology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 11.9,
+        "error": null
+      },
+      {
+        "query_id": 4,
+        "location": "Chennai",
+        "specialty": "Orthopedics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1545.48,
+        "error": null
+      },
+      {
+        "query_id": 5,
+        "location": "Chennai",
+        "specialty": "Pediatrics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1500.76,
+        "error": null
+      },
+      {
+        "query_id": 6,
+        "location": "Thandalam",
+        "specialty": "ALL",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 2247.5,
+        "error": null
+      },
+      {
+        "query_id": 7,
+        "location": "Thandalam",
+        "specialty": "Cardiology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 3025.55,
+        "error": null
+      },
+      {
+        "query_id": 8,
+        "location": "Thandalam",
+        "specialty": "Neurology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1520.24,
+        "error": null
+      },
+      {
+        "query_id": 9,
+        "location": "Thandalam",
+        "specialty": "Orthopedics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1289.46,
+        "error": null
+      },
+      {
+        "query_id": 10,
+        "location": "Thandalam",
+        "specialty": "Pediatrics",
+        "results_count": 17,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 14,
+        "latency_ms": 1671.15,
+        "error": null
+      },
+      {
+        "query_id": 11,
+        "location": "Porur",
+        "specialty": "ALL",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 2489.01,
+        "error": null
+      },
+      {
+        "query_id": 12,
+        "location": "Porur",
+        "specialty": "Cardiology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1755.14,
+        "error": null
+      },
+      {
+        "query_id": 13,
+        "location": "Porur",
+        "specialty": "Neurology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 11.99,
+        "error": null
+      },
+      {
+        "query_id": 14,
+        "location": "Porur",
+        "specialty": "Orthopedics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 11.91,
+        "error": null
+      },
+      {
+        "query_id": 15,
+        "location": "Porur",
+        "specialty": "Pediatrics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 10.6,
+        "error": null
+      },
+      {
+        "query_id": 16,
+        "location": "Poonamallee",
+        "specialty": "ALL",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1816.94,
+        "error": null
+      },
+      {
+        "query_id": 17,
+        "location": "Poonamallee",
+        "specialty": "Cardiology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 2681.05,
+        "error": null
+      },
+      {
+        "query_id": 18,
+        "location": "Poonamallee",
+        "specialty": "Neurology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 10.27,
+        "error": null
+      },
+      {
+        "query_id": 19,
+        "location": "Poonamallee",
+        "specialty": "Orthopedics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 15.59,
+        "error": null
+      },
+      {
+        "query_id": 20,
+        "location": "Poonamallee",
+        "specialty": "Pediatrics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 9.23,
+        "error": null
+      },
+      {
+        "query_id": 21,
+        "location": "Tambaram",
+        "specialty": "ALL",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1744.08,
+        "error": null
+      },
+      {
+        "query_id": 22,
+        "location": "Tambaram",
+        "specialty": "Cardiology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1960.2,
+        "error": null
+      },
+      {
+        "query_id": 23,
+        "location": "Tambaram",
+        "specialty": "Neurology",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 12.75,
+        "error": null
+      },
+      {
+        "query_id": 24,
+        "location": "Tambaram",
+        "specialty": "Orthopedics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 11.59,
+        "error": null
+      },
+      {
+        "query_id": 25,
+        "location": "Tambaram",
+        "specialty": "Pediatrics",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1417.92,
+        "error": null
+      },
+      {
+        "query_id": 26,
+        "location": "Sriperumbudur",
+        "specialty": "ALL",
+        "results_count": 20,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 17,
+        "latency_ms": 1445.94,
+        "error": null
+      },
+      {
+        "query_id": 27,
+        "location": "Sriperumbudur",
+        "specialty": "Cardiology",
+        "results_count": 10,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 7,
+        "latency_ms": 2226.95,
+        "error": null
+      },
+      {
+        "query_id": 28,
+        "location": "Sriperumbudur",
+        "specialty": "Neurology",
+        "results_count": 10,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 7,
+        "latency_ms": 1172.63,
+        "error": null
+      },
+      {
+        "query_id": 29,
+        "location": "Sriperumbudur",
+        "specialty": "Orthopedics",
+        "results_count": 15,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 12,
+        "latency_ms": 1210.92,
+        "error": null
+      },
+      {
+        "query_id": 30,
+        "location": "Sriperumbudur",
+        "specialty": "Pediatrics",
+        "results_count": 10,
+        "data_source": "cached",
+        "road_route_count": 3,
+        "estimated_count": 7,
+        "latency_ms": 2322.29,
+        "error": null
+      },
+      {
+        "query_id": 31,
+        "location": "Vellore",
+        "specialty": "ALL",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 15456.86,
+        "error": null
+      },
+      {
+        "query_id": 32,
+        "location": "Vellore",
+        "specialty": "Cardiology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 12.37,
+        "error": null
+      },
+      {
+        "query_id": 33,
+        "location": "Vellore",
+        "specialty": "Neurology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 9.04,
+        "error": null
+      },
+      {
+        "query_id": 34,
+        "location": "Vellore",
+        "specialty": "Orthopedics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 7.69,
+        "error": null
+      },
+      {
+        "query_id": 35,
+        "location": "Vellore",
+        "specialty": "Pediatrics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 7.87,
+        "error": null
+      },
+      {
+        "query_id": 36,
+        "location": "Coimbatore",
+        "specialty": "ALL",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 15426.9,
+        "error": null
+      },
+      {
+        "query_id": 37,
+        "location": "Coimbatore",
+        "specialty": "Cardiology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 11.33,
+        "error": null
+      },
+      {
+        "query_id": 38,
+        "location": "Coimbatore",
+        "specialty": "Neurology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 9.59,
+        "error": null
+      },
+      {
+        "query_id": 39,
+        "location": "Coimbatore",
+        "specialty": "Orthopedics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 8.02,
+        "error": null
+      },
+      {
+        "query_id": 40,
+        "location": "Coimbatore",
+        "specialty": "Pediatrics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 7.76,
+        "error": null
+      },
+      {
+        "query_id": 41,
+        "location": "Madurai",
+        "specialty": "ALL",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 15019.19,
+        "error": null
+      },
+      {
+        "query_id": 42,
+        "location": "Madurai",
+        "specialty": "Cardiology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 12.55,
+        "error": null
+      },
+      {
+        "query_id": 43,
+        "location": "Madurai",
+        "specialty": "Neurology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 9.13,
+        "error": null
+      },
+      {
+        "query_id": 44,
+        "location": "Madurai",
+        "specialty": "Orthopedics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 7.77,
+        "error": null
+      },
+      {
+        "query_id": 45,
+        "location": "Madurai",
+        "specialty": "Pediatrics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 13.36,
+        "error": null
+      },
+      {
+        "query_id": 46,
+        "location": "Tiruchirappalli",
+        "specialty": "ALL",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 15460.17,
+        "error": null
+      },
+      {
+        "query_id": 47,
+        "location": "Tiruchirappalli",
+        "specialty": "Cardiology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 9.34,
+        "error": null
+      },
+      {
+        "query_id": 48,
+        "location": "Tiruchirappalli",
+        "specialty": "Neurology",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 9.1,
+        "error": null
+      },
+      {
+        "query_id": 49,
+        "location": "Tiruchirappalli",
+        "specialty": "Orthopedics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 6.89,
+        "error": null
+      },
+      {
+        "query_id": 50,
+        "location": "Tiruchirappalli",
+        "specialty": "Pediatrics",
+        "results_count": 0,
+        "data_source": "fallback",
+        "road_route_count": 0,
+        "estimated_count": 0,
+        "latency_ms": 7.8,
+        "error": null
+      }
+    ]
+  }
+}

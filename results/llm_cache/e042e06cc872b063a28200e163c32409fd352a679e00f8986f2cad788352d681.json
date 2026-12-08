@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"chills\",\"neck_pain\",\"headache\",\"nausea\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms—high fever, chills, stiff neck, severe headache, and nausea—could indicate a serious infection like meningitis. Please seek emergency care right now by calling 112 (or your local emergency number) and go to the nearest emergency department. If you develop breathing difficulty, loss of consciousness, or severe confusion, call emergency services immediately. This is not a diagnosis, and urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

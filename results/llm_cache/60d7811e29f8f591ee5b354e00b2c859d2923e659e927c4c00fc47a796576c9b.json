@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"nausea\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You mentioned mild nausea after breakfast without abdominal pain, fever, vomiting, dizziness, or blood in stool. This pattern suggests a low‑severity issue that can often be managed with self‑care, but you should see a doctor if it persists for several days or worsens. Seek urgent care if you develop severe vomiting, intense abdominal pain, fever, or blood in stool. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1767,
+  "tokens_out": 463
+}

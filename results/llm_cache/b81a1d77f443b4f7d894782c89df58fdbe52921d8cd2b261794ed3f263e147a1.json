@@ -1,0 +1,6 @@
+{
+  "text": "If an elderly person with a history of atrial fibrillation experiences intense stomach pain that seems much worse than what is found during a gentle physical exam, should they immediately get a CT angiogram to check for a blocked blood supply to the intestines?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"urinary_frequency\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You reported a mild burning sensation when you urinate and increased frequency that began today, without fever, blood, flank pain, or difficulty passing urine. This pattern suggests a urinary irritation that should be evaluated by a healthcare professional within the next 1‑3 days. If you develop fever, back or side pain, blood in the urine, inability to urinate, or the symptoms worsen rapidly, seek urgent medical care. Please note this is not a diagnosis; a clinician can determine the exact cause and appropriate treatment.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1881,
+  "tokens_out": 692
+}

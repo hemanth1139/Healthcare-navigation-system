@@ -1,0 +1,7 @@
+{
+  "text": "If my doctor is unsure whether I have a chest infection or pneumonia, how should my blood inflammation test results influence whether I receive a medication for bacteria?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 247,
+  "tokens_out": 30
+}

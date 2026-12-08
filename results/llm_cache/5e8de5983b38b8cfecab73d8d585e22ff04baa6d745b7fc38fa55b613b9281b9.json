@@ -1,0 +1,7 @@
+{
+  "text": "How is the cough affecting your sleep or daily activities?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1790,
+  "tokens_out": 275
+}

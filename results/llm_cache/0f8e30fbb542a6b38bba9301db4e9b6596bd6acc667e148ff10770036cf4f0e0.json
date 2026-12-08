@@ -1,0 +1,7 @@
+{
+  "text": "How do I find out if I am eligible to enroll in the Employees' State Insurance Scheme?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 142,
+  "tokens_out": 19
+}

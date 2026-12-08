@@ -1,0 +1,7 @@
+{
+  "text": "Under the Tamil Nadu New Health Insurance Scheme for employees, what is the maximum coverage amount available for specified illnesses?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 155,
+  "tokens_out": 22
+}

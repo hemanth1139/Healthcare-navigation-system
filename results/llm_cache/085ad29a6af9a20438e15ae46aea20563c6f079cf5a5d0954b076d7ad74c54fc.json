@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"How much does the knee pain limit your daily activities?\",\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"fever\", \"joint_redness\", \"joint_heat\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1747,
+  "tokens_out": 518
+}

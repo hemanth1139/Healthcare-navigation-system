@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"CMCHIS provides cashless hospitalization insurance for eligible Tamil Nadu resident families at empanelled or government hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS covers secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS coverage is up to ₹25 lakh per eligible family per year, announced in August 2026 with implementation ongoing.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The income ceiling for CMCHIS is less than ₹120000 per family per year under existing eligibility documentation.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official website and application portal for CMCHIS is https://www.cmchistn.com/.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS is administered by the Health and Family Welfare Department, Government of Tamil Nadu.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 948,
+  "tokens_out": 210
+}

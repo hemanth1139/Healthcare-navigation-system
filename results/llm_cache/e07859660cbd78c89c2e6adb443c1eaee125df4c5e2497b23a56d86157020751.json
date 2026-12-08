@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"eye_strain\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\", \"Ophthalmologist\"],\n  \"message\": \"You have a mild, gradually developing headache that feels like eye strain, without fever, neck stiffness, vomiting, vision changes, dizziness, or weakness. This pattern suggests a low‑risk issue that can often be managed with rest, hydration, and eye‑care measures, but you should see a doctor if it does not improve in a few days or gets worse. Seek urgent care if you develop a sudden severe headache, fever, neck stiffness, vomiting, visual disturbances, or confusion. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1867,
+  "tokens_out": 481
+}

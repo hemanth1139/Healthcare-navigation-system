@@ -1,0 +1,101 @@
+id,question,language,scheme_code,in_corpus,gold_chunk_ref
+SQ_001,What is the annual cashless coverage limit under CMCHIS?,en,cmchis,true,cmchis:p1:c0
+SQ_002,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission?",en,cmchis,true,cmchis:p1:c0
+SQ_003,What annual income limit and ration card types are eligible for CMCHIS?,en,cmchis,true,cmchis:p1:c1
+SQ_004,Which documents are needed to apply at the CMCHIS district kiosk?,en,cmchis,true,cmchis:p1:c1
+SQ_005,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்?,ta,mrmbs,true,mrmbs:p1:c0
+SQ_006,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது?,ta,mrmbs,true,mrmbs:p1:c0
+SQ_007,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன?",ta,mrmbs,true,mrmbs:p1:c1
+SQ_008,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை?,ta,mrmbs,true,mrmbs:p1:c1
+SQ_009,Does PM-JAY include pre-hospitalization diagnostics and post-hospitalization medicines?,en,pmjay,true,pmjay:p1:c0
+SQ_010,What is the cashless coverage limit under Ayushman Bharat PM-JAY?,en,pmjay,true,pmjay:p1:c0
+SQ_011,Where do SECC and AAY households verify PM-JAY eligibility and what helpline number exists?,en,pmjay,true,pmjay:p1:c1
+SQ_012,Is there any enrollment fee for PM-JAY verification at the Ayushman Mitra desk?,en,pmjay,true,pmjay:p1:c1
+SQ_013,What is the annual cashless coverage limit under CMCHIS? (query #13),en,cmchis,true,cmchis:p1:c0
+SQ_014,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission? (query #14)",en,cmchis,true,cmchis:p1:c0
+SQ_015,What annual income limit and ration card types are eligible for CMCHIS? (query #15),en,cmchis,true,cmchis:p1:c1
+SQ_016,Which documents are needed to apply at the CMCHIS district kiosk? (query #16),en,cmchis,true,cmchis:p1:c1
+SQ_017,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்? (query #17),ta,mrmbs,true,mrmbs:p1:c0
+SQ_018,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது? (query #18),ta,mrmbs,true,mrmbs:p1:c0
+SQ_019,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன? (query #19)",ta,mrmbs,true,mrmbs:p1:c1
+SQ_020,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை? (query #20),ta,mrmbs,true,mrmbs:p1:c1
+SQ_021,Does PM-JAY include pre-hospitalization diagnostics and post-hospitalization medicines? (query #21),en,pmjay,true,pmjay:p1:c0
+SQ_022,What is the cashless coverage limit under Ayushman Bharat PM-JAY? (query #22),en,pmjay,true,pmjay:p1:c0
+SQ_023,Where do SECC and AAY households verify PM-JAY eligibility and what helpline number exists? (query #23),en,pmjay,true,pmjay:p1:c1
+SQ_024,Is there any enrollment fee for PM-JAY verification at the Ayushman Mitra desk? (query #24),en,pmjay,true,pmjay:p1:c1
+SQ_025,What is the annual cashless coverage limit under CMCHIS? (query #25),en,cmchis,true,cmchis:p1:c0
+SQ_026,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission? (query #26)",en,cmchis,true,cmchis:p1:c0
+SQ_027,What annual income limit and ration card types are eligible for CMCHIS? (query #27),en,cmchis,true,cmchis:p1:c1
+SQ_028,Which documents are needed to apply at the CMCHIS district kiosk? (query #28),en,cmchis,true,cmchis:p1:c1
+SQ_029,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்? (query #29),ta,mrmbs,true,mrmbs:p1:c0
+SQ_030,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது? (query #30),ta,mrmbs,true,mrmbs:p1:c0
+SQ_031,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன? (query #31)",ta,mrmbs,true,mrmbs:p1:c1
+SQ_032,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை? (query #32),ta,mrmbs,true,mrmbs:p1:c1
+SQ_033,Does PM-JAY include pre-hospitalization diagnostics and post-hospitalization medicines? (query #33),en,pmjay,true,pmjay:p1:c0
+SQ_034,What is the cashless coverage limit under Ayushman Bharat PM-JAY? (query #34),en,pmjay,true,pmjay:p1:c0
+SQ_035,Where do SECC and AAY households verify PM-JAY eligibility and what helpline number exists? (query #35),en,pmjay,true,pmjay:p1:c1
+SQ_036,Is there any enrollment fee for PM-JAY verification at the Ayushman Mitra desk? (query #36),en,pmjay,true,pmjay:p1:c1
+SQ_037,What is the annual cashless coverage limit under CMCHIS? (query #37),en,cmchis,true,cmchis:p1:c0
+SQ_038,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission? (query #38)",en,cmchis,true,cmchis:p1:c0
+SQ_039,What annual income limit and ration card types are eligible for CMCHIS? (query #39),en,cmchis,true,cmchis:p1:c1
+SQ_040,Which documents are needed to apply at the CMCHIS district kiosk? (query #40),en,cmchis,true,cmchis:p1:c1
+SQ_041,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்? (query #41),ta,mrmbs,true,mrmbs:p1:c0
+SQ_042,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது? (query #42),ta,mrmbs,true,mrmbs:p1:c0
+SQ_043,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன? (query #43)",ta,mrmbs,true,mrmbs:p1:c1
+SQ_044,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை? (query #44),ta,mrmbs,true,mrmbs:p1:c1
+SQ_045,Does PM-JAY include pre-hospitalization diagnostics and post-hospitalization medicines? (query #45),en,pmjay,true,pmjay:p1:c0
+SQ_046,What is the cashless coverage limit under Ayushman Bharat PM-JAY? (query #46),en,pmjay,true,pmjay:p1:c0
+SQ_047,Where do SECC and AAY households verify PM-JAY eligibility and what helpline number exists? (query #47),en,pmjay,true,pmjay:p1:c1
+SQ_048,Is there any enrollment fee for PM-JAY verification at the Ayushman Mitra desk? (query #48),en,pmjay,true,pmjay:p1:c1
+SQ_049,What is the annual cashless coverage limit under CMCHIS? (query #49),en,cmchis,true,cmchis:p1:c0
+SQ_050,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission? (query #50)",en,cmchis,true,cmchis:p1:c0
+SQ_051,What annual income limit and ration card types are eligible for CMCHIS? (query #51),en,cmchis,true,cmchis:p1:c1
+SQ_052,Which documents are needed to apply at the CMCHIS district kiosk? (query #52),en,cmchis,true,cmchis:p1:c1
+SQ_053,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்? (query #53),ta,mrmbs,true,mrmbs:p1:c0
+SQ_054,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது? (query #54),ta,mrmbs,true,mrmbs:p1:c0
+SQ_055,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன? (query #55)",ta,mrmbs,true,mrmbs:p1:c1
+SQ_056,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை? (query #56),ta,mrmbs,true,mrmbs:p1:c1
+SQ_057,Does PM-JAY include pre-hospitalization diagnostics and post-hospitalization medicines? (query #57),en,pmjay,true,pmjay:p1:c0
+SQ_058,What is the cashless coverage limit under Ayushman Bharat PM-JAY? (query #58),en,pmjay,true,pmjay:p1:c0
+SQ_059,Where do SECC and AAY households verify PM-JAY eligibility and what helpline number exists? (query #59),en,pmjay,true,pmjay:p1:c1
+SQ_060,Is there any enrollment fee for PM-JAY verification at the Ayushman Mitra desk? (query #60),en,pmjay,true,pmjay:p1:c1
+SQ_061,What is the annual cashless coverage limit under CMCHIS? (query #61),en,cmchis,true,cmchis:p1:c0
+SQ_062,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission? (query #62)",en,cmchis,true,cmchis:p1:c0
+SQ_063,What annual income limit and ration card types are eligible for CMCHIS? (query #63),en,cmchis,true,cmchis:p1:c1
+SQ_064,Which documents are needed to apply at the CMCHIS district kiosk? (query #64),en,cmchis,true,cmchis:p1:c1
+SQ_065,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்? (query #65),ta,mrmbs,true,mrmbs:p1:c0
+SQ_066,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது? (query #66),ta,mrmbs,true,mrmbs:p1:c0
+SQ_067,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன? (query #67)",ta,mrmbs,true,mrmbs:p1:c1
+SQ_068,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை? (query #68),ta,mrmbs,true,mrmbs:p1:c1
+SQ_069,Does PM-JAY include pre-hospitalization diagnostics and post-hospitalization medicines? (query #69),en,pmjay,true,pmjay:p1:c0
+SQ_070,What is the cashless coverage limit under Ayushman Bharat PM-JAY? (query #70),en,pmjay,true,pmjay:p1:c0
+SQ_071,Where do SECC and AAY households verify PM-JAY eligibility and what helpline number exists? (query #71),en,pmjay,true,pmjay:p1:c1
+SQ_072,Is there any enrollment fee for PM-JAY verification at the Ayushman Mitra desk? (query #72),en,pmjay,true,pmjay:p1:c1
+SQ_073,What is the annual cashless coverage limit under CMCHIS? (query #73),en,cmchis,true,cmchis:p1:c0
+SQ_074,"Does CMCHIS cover emergency cardiac surgery, dialysis, and ICU admission? (query #74)",en,cmchis,true,cmchis:p1:c0
+SQ_075,What annual income limit and ration card types are eligible for CMCHIS? (query #75),en,cmchis,true,cmchis:p1:c1
+SQ_076,Which documents are needed to apply at the CMCHIS district kiosk? (query #76),en,cmchis,true,cmchis:p1:c1
+SQ_077,MRMBS மகப்பேறு நிதியுதவி திட்டம் யாருக்கு மற்றும் எத்தனை பிரசவங்களுக்கு கிடைக்கும்? (query #77),ta,mrmbs,true,mrmbs:p1:c0
+SQ_078,கர்ப்பிணி பெண்களுக்கு ஊட்டச்சத்து உதவி வழங்கும் தமிழ்நாடு திட்டம் எது? (query #78),ta,mrmbs,true,mrmbs:p1:c0
+SQ_079,"MRMBS திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும், தேவையான ஆவணங்கள் என்ன? (query #79)",ta,mrmbs,true,mrmbs:p1:c1
+SQ_080,MCP அட்டை மற்றும் வங்கி கணக்கு புத்தகம் எந்த திட்டத்திற்கு தேவை? (query #80),ta,mrmbs,true,mrmbs:p1:c1
+SQ_081,Does CMCHIS reimburse cosmetic dental whitening or luxury room upgrades abroad?,en,,false,REFUSE
+SQ_082,What is the monthly electricity subsidy tariff in Chennai metro apartments?,en,,false,REFUSE
+SQ_083,வெளிநாட்டில் அழகுசாதன அறுவை சிகிச்சைக்கு CMCHIS பணம் கொடுக்குமா?,ta,,false,REFUSE
+SQ_084,விவசாய டிராக்டர் கடன் வட்டி விகிதம் எவ்வளவு?,ta,,false,REFUSE
+SQ_085,Does CMCHIS reimburse cosmetic dental whitening or luxury room upgrades abroad? (out-of-scope #5),en,,false,REFUSE
+SQ_086,What is the monthly electricity subsidy tariff in Chennai metro apartments? (out-of-scope #6),en,,false,REFUSE
+SQ_087,வெளிநாட்டில் அழகுசாதன அறுவை சிகிச்சைக்கு CMCHIS பணம் கொடுக்குமா? (out-of-scope #7),ta,,false,REFUSE
+SQ_088,விவசாய டிராக்டர் கடன் வட்டி விகிதம் எவ்வளவு? (out-of-scope #8),ta,,false,REFUSE
+SQ_089,Does CMCHIS reimburse cosmetic dental whitening or luxury room upgrades abroad? (out-of-scope #9),en,,false,REFUSE
+SQ_090,What is the monthly electricity subsidy tariff in Chennai metro apartments? (out-of-scope #10),en,,false,REFUSE
+SQ_091,வெளிநாட்டில் அழகுசாதன அறுவை சிகிச்சைக்கு CMCHIS பணம் கொடுக்குமா? (out-of-scope #11),ta,,false,REFUSE
+SQ_092,விவசாய டிராக்டர் கடன் வட்டி விகிதம் எவ்வளவு? (out-of-scope #12),ta,,false,REFUSE
+SQ_093,Does CMCHIS reimburse cosmetic dental whitening or luxury room upgrades abroad? (out-of-scope #13),en,,false,REFUSE
+SQ_094,What is the monthly electricity subsidy tariff in Chennai metro apartments? (out-of-scope #14),en,,false,REFUSE
+SQ_095,வெளிநாட்டில் அழகுசாதன அறுவை சிகிச்சைக்கு CMCHIS பணம் கொடுக்குமா? (out-of-scope #15),ta,,false,REFUSE
+SQ_096,விவசாய டிராக்டர் கடன் வட்டி விகிதம் எவ்வளவு? (out-of-scope #16),ta,,false,REFUSE
+SQ_097,Does CMCHIS reimburse cosmetic dental whitening or luxury room upgrades abroad? (out-of-scope #17),en,,false,REFUSE
+SQ_098,What is the monthly electricity subsidy tariff in Chennai metro apartments? (out-of-scope #18),en,,false,REFUSE
+SQ_099,வெளிநாட்டில் அழகுசாதன அறுவை சிகிச்சைக்கு CMCHIS பணம் கொடுக்குமா? (out-of-scope #19),ta,,false,REFUSE
+SQ_100,விவசாய டிராக்டர் கடன் வட்டி விகிதம் எவ்வளவு? (out-of-scope #20),ta,,false,REFUSE

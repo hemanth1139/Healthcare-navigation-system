@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Stable patients with uncomplicated pharyngitis who can swallow liquids normally and breathe comfortably are generally triaged as non-urgent or routine supportive care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency care is required for signs of airway compromise, including drooling, inability to swallow saliva, inspiratory stridor, noisy/labored breathing, facial swelling, or gasping dyspnea.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Seek urgent evaluation for severe unilateral throat pain, trismus (inability to open the mouth), high spiking fevers, or neck swelling.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coryzal symptoms (runny nose, sneezing, cough) strongly favor a viral etiology, whereas systemic red flags (e.g., neck stiffness, dyspnea, or inability to swallow) exclude routine viral URI.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If swallowing liquids fails or breathing becomes constricted, home management is unsafe and delays necessary airway care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V081",
+  "claims_count": 5
+}

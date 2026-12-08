@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"hematuria\", \"lower_abdominal_pain\", \"urinary_frequency\", \"blood_clots_in_urine\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You reported visible blood and small clots in your urine, mild lower abdominal pain, and increased frequency, without fever, flank pain, or difficulty emptying your bladder. This pattern suggests a urinary tract issue that should be evaluated by a urologist (and possibly a nephrologist) within the next few days. Seek urgent care if you develop fever, severe pain, inability to urinate, or worsening bleeding. Please note this is not a diagnosis and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1885,
+  "tokens_out": 505
+}

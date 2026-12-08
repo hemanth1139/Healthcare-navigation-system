@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Coverage Status: Yes, orthopedic trauma and surgery are covered under the scheme.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The official guidelines explicitly list \\\"Surgery and trauma care\\\" and \\\"Accident injuries\\\" as covered conditions and services.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme provides cashless emergency treatment and stabilization during the first 48 hours for eligible road-traffic accidents and other notified emergencies.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be received at a notified Government or empanelled private hospital in Tamil Nadu.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"No upfront payment or pre-approval is required at the time of admission.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Non-eligible cases.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Treatment received outside the notified emergency period.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Non-approved services.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients are advised to verify specific exclusions directly with the scheme authority.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V036",
+  "claims_count": 9
+}

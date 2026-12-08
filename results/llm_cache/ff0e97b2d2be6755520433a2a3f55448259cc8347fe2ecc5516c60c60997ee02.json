@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"drooling\", \"difficulty_swallowing\", \"gasping\", \"difficulty_breathing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"Your symptoms suggest a possible airway emergency. Please call emergency services (e.g., 112) and go to the nearest hospital right away; do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

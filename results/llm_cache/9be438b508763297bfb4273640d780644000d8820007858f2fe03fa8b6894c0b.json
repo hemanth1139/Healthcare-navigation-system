@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"lower_right_abdominal_pain\", \"fever\", \"nausea\", \"vomiting\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"General Physician\", \"Gastroenterologist\"],\n  \"message\": \"You have reported lower right abdominal pain that started yesterday, accompanied by fever, nausea and a bout of vomiting, and the pain gets worse when you cough or move. This combination can indicate a condition that needs prompt medical evaluation today, such as an infection or inflammation in the abdomen. Please see a doctor as soon as possible; if the pain becomes very intense, you develop a high fever, cannot keep fluids down, or notice any new symptoms like severe tenderness, seek urgent care right away. This is not a diagnosis, and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1850,
+  "tokens_out": 851
+}

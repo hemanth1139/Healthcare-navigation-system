@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"claims\": [\n    {\n      \"claim\": \"The scheme discussed is the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The official excerpts do not explicitly mention urology procedures or kidney treatment as covered under CMCHIS.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"CMCHIS provides coverage up to ₹25 lakh per eligible family per year for cashless treatment at empanelled or government hospitals.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"Routine OPD outside packages, cosmetic procedures, and non-approved treatments are excluded from CMCHIS coverage.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"Patients should verify coverage details directly with the scheme authority via the helpline (1800-425-3993) or consult the CMCHIS Liaison Officer at an empanelled hospital.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    }\n  ]\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V025",
+  "claims_count": 5
+}

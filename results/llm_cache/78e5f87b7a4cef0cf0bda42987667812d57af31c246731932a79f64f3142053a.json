@@ -1,0 +1,7 @@
+{
+  "text": "This summary provides clinical reference guidance based on the provided guidelines and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** Immediate emergency care is required for patients exhibiting severe respiratory distress, such as gasping for air, inability to speak in full sentences, cyanosis, confusion, a respiratory rate ≥30/min, or oxygen saturation <90–92% [4].\n*   **Cardiac Considerations:** Unexplained dyspnea can be an anginal equivalent for acute coronary syndrome (ACS), particularly in patients with diabetes [1]. Autonomic symptoms accompanying dyspnea—such as cold diaphoresis, lightheadedness, nausea, or vomiting—are considered immediate cardiac red flags [1].\n*   **Triage Recommendation:** Any patient with suspected ACS requires immediate activation of emergency medical services rather than outpatient waiting or self-transport [1].\n*   **Respiratory Considerations:** Community-acquired pneumonia may present with acute shortness of breath, tachypnea, pleuritic chest pain, and fever [4]. Persistent dyspnea or pleuritic chest discomfort differentiates lower-tract pneumonia from uncomplicated viral upper respiratory infections [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1341,
+  "tokens_out": 234
+}

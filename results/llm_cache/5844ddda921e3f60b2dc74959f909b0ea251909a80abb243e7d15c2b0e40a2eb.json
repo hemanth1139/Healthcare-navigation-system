@@ -1,0 +1,7 @@
+{
+  "text": "When did the headache and fatigue begin, and how have they changed since then?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1776,
+  "tokens_out": 81
+}

@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Immediate emergency care is required if there is gross joint deformity, knee dislocation, absent pedal pulses, or foot paresthesia [1]. Urgent same-day orthopedic evaluation is indicated for patients with acute knee trauma presenting with rapid swelling, mechanical locking, or an inability to bear weight [1, 4].\n*   **Trauma Assessment:** An audible pop during a pivoting sports injury followed by rapid swelling suggests potential anterior cruciate ligament (ACL) rupture [4]. Inability to perform an active straight-leg raise indicates potential extensor mechanism disruption [4].\n*   **Ottawa Knee Rule:** Plain radiographs are indicated if the patient is 55 or older, has isolated patellar or fibular head tenderness, cannot flex the knee to 90 degrees, or cannot bear weight for four steps [1].\n*   **Infectious Considerations:** While the absence of fever is noted, any acutely painful, warm, or swollen joint requires clinical vigilance; if fever were present, it would necessitate immediate emergency department routing to rule out septic arthritis [3].\n*   **Management:** If plain radiographs are negative but the patient exhibits persistent large joint effusion, instability, or mechanical locking, guidelines suggest knee immobilization, non-weight-bearing with crutches, and outpatient MRI [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1168,
+  "tokens_out": 285
+}

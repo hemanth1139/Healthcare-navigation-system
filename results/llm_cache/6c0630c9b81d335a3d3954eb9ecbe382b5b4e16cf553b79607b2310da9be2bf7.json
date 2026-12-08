@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Thanks for sharing. How would you describe the pain in your throat?\",\"options\":null,\"symptoms\":[\"sore_throat\",\"body_aches\",\"fever\",\"dry_cough\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

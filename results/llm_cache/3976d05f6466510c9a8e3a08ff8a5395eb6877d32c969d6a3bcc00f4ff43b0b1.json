@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I understand. How much does the headache interfere with your daily tasks or work?\",\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"nausea\", \"dizziness\", \"phonophobia\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1887,
+  "tokens_out": 838
+}

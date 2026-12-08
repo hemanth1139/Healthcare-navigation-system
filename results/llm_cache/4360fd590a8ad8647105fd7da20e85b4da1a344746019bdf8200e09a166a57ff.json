@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"sudden_numbness\",\"weakness\"],\"severity\":\"emergency\",\"specialists\":[\"Neurologist\"],\"message\":\"You should seek emergency care immediately. Call 112 or 108 and go to the nearest emergency department right away. Do not wait or drive yourself if you feel unwell. This is not a diagnosis, but these symptoms could indicate a serious condition that needs urgent evaluation.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

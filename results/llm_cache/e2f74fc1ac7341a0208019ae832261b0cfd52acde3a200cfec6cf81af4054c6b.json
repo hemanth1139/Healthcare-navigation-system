@@ -1,0 +1,7 @@
+{
+  "text": "Have you noticed any blood or pink color in your urine?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1851,
+  "tokens_out": 401
+}

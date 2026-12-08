@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for telling me. Do you see any blood in your urine?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

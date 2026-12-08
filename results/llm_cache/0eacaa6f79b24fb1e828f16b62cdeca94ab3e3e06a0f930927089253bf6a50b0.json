@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Can you describe how painful the headache feels and whether it limits your usual tasks?\",\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"fatigue\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1814,
+  "tokens_out": 459
+}

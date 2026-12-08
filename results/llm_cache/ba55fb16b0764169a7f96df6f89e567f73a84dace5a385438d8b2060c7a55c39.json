@@ -1,0 +1,7 @@
+{
+  "text": "If I have already had my throat abscess drained, what specific warning signs should prompt me to seek immediate emergency medical help?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 233,
+  "tokens_out": 32
+}

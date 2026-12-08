@@ -1,0 +1,7 @@
+{
+  "text": "If my joint pain started a few weeks after a stomach bug or STI and my tests show no bacteria, could this be a condition that causes swelling in my lower legs and eyes?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 227,
+  "tokens_out": 36
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am admitted with a serious kidney infection or blood poisoning, how quickly should I receive my first dose of medication through an IV?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 218,
+  "tokens_out": 34
+}

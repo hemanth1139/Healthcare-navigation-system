@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency care is required for severe respiratory distress, including gasping for air, inability to speak full sentences, cyanosis, confusion, or a respiratory rate ≥30/min.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Any patient experiencing inspiratory stridor, drooling, or an inability to swallow saliva must seek immediate emergency medical attention.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Symptoms of breathing difficulty or feeling like you might pass out require immediate emergency evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Pneumonia may present with shortness of breath and fever.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Deep neck infections can cause airway compromise.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Presence of respiratory distress and potential syncope necessitates urgent professional assessment to ensure airway stability and hemodynamic safety.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V023",
+  "claims_count": 6
+}

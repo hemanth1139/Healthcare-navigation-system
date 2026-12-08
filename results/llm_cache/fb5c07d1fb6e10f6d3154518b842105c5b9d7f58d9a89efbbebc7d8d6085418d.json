@@ -1,0 +1,7 @@
+{
+  "text": "If I am a fifty-year-old with high blood pressure experiencing sudden chest discomfort, should I get a heart tracing test instead of assuming it is just acid reflux?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 234,
+  "tokens_out": 42
+}

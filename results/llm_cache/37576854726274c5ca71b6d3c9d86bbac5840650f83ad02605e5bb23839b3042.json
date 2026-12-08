@@ -1,0 +1,7 @@
+{
+  "text": "When did you first notice the knee ache, and what were you doing at that time?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1817,
+  "tokens_out": 357
+}

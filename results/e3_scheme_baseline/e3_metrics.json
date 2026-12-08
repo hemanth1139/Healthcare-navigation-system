@@ -1,0 +1,200 @@
+{
+  "experiment": "E3",
+  "status": "PARTIAL",
+  "label_status": "GOLD",
+  "n": 216,
+  "split": "test",
+  "metrics": {
+    "best_alpha": {
+      "value": 0.6,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 93
+    },
+    "best_tau_abstain": {
+      "value": 0.3,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 93
+    },
+    "tuned_test_coverage": {
+      "value": 1.0,
+      "ci95": [
+        0.979976,
+        1.0
+      ],
+      "n": 188
+    },
+    "tuned_test_overall_abstention_acc": {
+      "value": 0.768519,
+      "ci95": [
+        0.707875,
+        0.819778
+      ],
+      "n": 216
+    },
+    "integrated_citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.987357,
+        1.0
+      ],
+      "n": 300
+    },
+    "integrated_faithfulness": {
+      "value": 0.927171,
+      "ci95": [
+        0.895429,
+        0.949818
+      ],
+      "n": 357,
+      "method": "llm_judge"
+    }
+  },
+  "notes": "Repo uses 1 public scheme RAG corpus (269 chunks across 20 schemes in healthcare_schemes.json), not I_guide (300 chunks) or 3 collections. Used all 269 chunks in isolated eval store.",
+  "errors": [],
+  "ablation_test": {
+    "dense": {
+      "n": 188,
+      "p5": 0.142553,
+      "r5": 0.712766,
+      "r20": 0.893617,
+      "mrr": 0.526072,
+      "mrr_ci95": [
+        0.471637,
+        0.585021
+      ],
+      "ndcg5": 0.556686,
+      "ndcg5_ci95": [
+        0.498785,
+        0.613953
+      ],
+      "mean_ms": 17.625,
+      "p95_ms": 20.291
+    },
+    "bm25": {
+      "n": 188,
+      "p5": 0.124468,
+      "r5": 0.62234,
+      "r20": 0.845745,
+      "mrr": 0.454599,
+      "mrr_ci95": [
+        0.392974,
+        0.512348
+      ],
+      "ndcg5": 0.476064,
+      "ndcg5_ci95": [
+        0.411389,
+        0.534555
+      ],
+      "mean_ms": 0.946,
+      "p95_ms": 1.52
+    },
+    "hybrid": {
+      "n": 188,
+      "p5": 0.148936,
+      "r5": 0.744681,
+      "r20": 0.893617,
+      "mrr": 0.548236,
+      "mrr_ci95": [
+        0.490771,
+        0.602838
+      ],
+      "ndcg5": 0.583134,
+      "ndcg5_ci95": [
+        0.524223,
+        0.638514
+      ],
+      "mean_ms": 25.711,
+      "p95_ms": 35.654
+    },
+    "hybrid_rerank": {
+      "n": 188,
+      "p5": 0.159574,
+      "r5": 0.797872,
+      "r20": 0.893617,
+      "mrr": 0.607814,
+      "mrr_ci95": [
+        0.549384,
+        0.661895
+      ],
+      "ndcg5": 0.648883,
+      "ndcg5_ci95": [
+        0.591151,
+        0.702329
+      ],
+      "mean_ms": 1641.459,
+      "p95_ms": 2245.103
+    }
+  },
+  "tuned_test_retrieval": {
+    "n": 188,
+    "p5": 0.148936,
+    "r5": 0.744681,
+    "r20": 0.893617,
+    "mrr": 0.548236,
+    "mrr_ci95": [
+      0.490771,
+      0.602838
+    ],
+    "ndcg5": 0.583134,
+    "ndcg5_ci95": [
+      0.524223,
+      0.638514
+    ],
+    "mean_ms": 28.943,
+    "p95_ms": 45.303
+  },
+  "best_alpha": 0.6,
+  "best_tau_abstain": 0.3,
+  "integrated": {
+    "n_vignettes": 60,
+    "citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.987357,
+        1.0
+      ],
+      "n": 300
+    },
+    "faithfulness": {
+      "value": 0.927171,
+      "ci95": [
+        0.895429,
+        0.949818
+      ],
+      "n": 357,
+      "method": "llm_judge"
+    }
+  },
+  "query_overlap_stats": {
+    "four_gram_zero_pct": 0.4721,
+    "mean_unigram_jaccard": 0.1692
+  },
+  "oos_absent_grep_counts": {
+    "huntington": 0,
+    "cystic fibrosis": 0,
+    "marfan": 0,
+    "phenylketonuria": 0,
+    "amyloidosis": 0,
+    "ebola": 0,
+    "mpox": 0,
+    "zika": 0,
+    "guillain": 0,
+    "myasthenia": 0,
+    "wilson disease": 0,
+    "addison": 0,
+    "pheochromocytoma": 0,
+    "acromegaly": 0,
+    "sarcoidosis": 0,
+    "brugada": 0,
+    "kawasaki": 0,
+    "tay-sachs": 0,
+    "ehlers-danlos": 0,
+    "rett syndrome": 0
+  }
+}

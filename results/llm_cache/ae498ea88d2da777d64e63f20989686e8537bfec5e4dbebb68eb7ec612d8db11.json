@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"cough_productive\", \"fever_high\", \"shortness_of_breath\", \"chest_pain\", \"body_aches\", \"fatigue\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Pulmonologist\", \"General Physician\"],\n  \"message\": \"You have had a productive cough, high fever for three days, shortness of breath when walking, dull chest pain when coughing, body aches and fatigue. These findings suggest a moderate respiratory infection that should be evaluated by a doctor within the next day or two, preferably a pulmonologist or a general physician. If you notice worsening shortness of breath at rest, chest pain spreading to the arm or jaw, sweating, confusion, or any sudden severe symptoms, seek emergency care right away. This is not a diagnosis and further medical assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1889,
+  "tokens_out": 859
+}

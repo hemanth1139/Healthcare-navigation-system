@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Discussed: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Status for Urology and Kidney Treatments: The provided official records do not explicitly list \\\"urology procedures\\\" or \\\"kidney treatment\\\" by name.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Limits: Up to ₹25 lakh per eligible family per year (announced August 2026; implementation ongoing) for cashless treatment at empanelled or government hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Routine Outpatient Department (OPD) care outside of packages, cosmetic procedures, and non-approved treatments are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Because symptoms may fall under routine outpatient care or require specific diagnostic verification, patients are advised to verify exclusions and package approvals directly with the scheme authority or at an empanelled hospital desk before undergoing treatment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V051",
+  "claims_count": 6
+}

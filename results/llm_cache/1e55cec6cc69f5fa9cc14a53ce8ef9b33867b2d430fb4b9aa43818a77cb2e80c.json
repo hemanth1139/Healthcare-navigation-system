@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I’m sorry you’re experiencing that; can you tell me how much pain or discomfort you feel right now?\",\n  \"options\": null,\n  \"symptoms\": [\"urinary_retention\", \"bladder_fullness\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

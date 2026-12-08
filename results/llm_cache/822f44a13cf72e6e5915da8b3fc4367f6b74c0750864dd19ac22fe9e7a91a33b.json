@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"CMCHIS covers secondary and tertiary hospitalization, and major surgeries at empanelled or government hospitals on a cashless basis.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS coverage is up to \\u20b925 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions listed for CMCHIS include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided context mentions user eligibility based on an annual income of \\u20b990,000 and a VAO certificate.\", \"label\": \"NOT_ENTAILED\"}, {\"claim\": \"The provided context details application steps via a District Collectorate CMCHIS Kiosk, e-Sevai Centre, or ration card.\", \"label\": \"NOT_ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

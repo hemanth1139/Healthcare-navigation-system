@@ -1,0 +1,6 @@
+{
+  "text": "If my leg looks misshapen after an injury and I cannot feel a pulse in my foot, should I seek urgent medical attention for possible nerve or blood vessel damage?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

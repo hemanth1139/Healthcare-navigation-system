@@ -1,0 +1,7 @@
+{
+  "text": "What specific documents do I need to bring when I arrive at the hospital to receive free maternity care under the Janani Shishu Suraksha Karyakram?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 270,
+  "tokens_out": 32
+}

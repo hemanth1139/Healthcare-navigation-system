@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Sudden onset of facial drooping and slurred speech are recognized as critical indicators of an acute stroke.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"These symptoms, along with unilateral weakness or gait ataxia, are classified as emergency triggers requiring immediate action.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients exhibiting these neurological deficits must not wait for symptoms to resolve; you should call emergency services (108 or 112) immediately for transport to a stroke-ready center.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Establishing the exact \\\"last known well\\\" (LKW) timestamp is critical, as eligibility for time-sensitive reperfusion treatments depends on the elapsed time from symptom onset.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Contacting emergency services allows for prehospital notification, which alerts the hospital stroke team to minimize delays in diagnostic imaging and treatment.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V009",
+  "claims_count": 5
+}

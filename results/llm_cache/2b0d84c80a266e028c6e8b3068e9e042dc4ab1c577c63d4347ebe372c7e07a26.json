@@ -1,0 +1,7 @@
+{
+  "text": "* **Red-Flag Warning Signs:** Fever combined with stiff neck, severe headache, confusion, repeated vomiting, dizziness, and a severity rating of 8/10 indicate critical meningeal or parenchymal brain inflammation [1, 3]. Rapidly spreading petechial or non-blanching purpuric rash signals imminent risk of refractory shock [1].\n* **Recommended Level of Care:** Immediate emergency triage and hospital navigation (via 108 or 112) is mandatory for patients presenting with high fever, stiff neck, vomiting, confusion, or escalating pain $\\ge$8/10 [2, 3]. \n* **Safety-Netting & Restrictions:** Triage discharge without diagnostic exclusion is strictly unsafe when fever co-occurs with neck stiffness, severe headache, repeated vomiting, or altered mental status [2]. Suspected meningococcal meningitis requires immediate respiratory droplet isolation precautions and aggressive sepsis stabilization [2].\n\n*Disclaimer: This is clinical reference guidance, not a diagnosis.*",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.0,
+  "tokens_in": 1153,
+  "tokens_out": 208
+}

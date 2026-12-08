@@ -1,0 +1,7 @@
+{
+  "text": "If I have a scratchy throat and a runny nose but can still drink fluids and breathe without difficulty, should I seek immediate medical attention or just manage my symptoms at home?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 241,
+  "tokens_out": 35
+}

@@ -1,0 +1,2692 @@
+[
+  {
+    "query_id": "Q_scheme_TN09__c6",
+    "type": "in_corpus",
+    "query": "Which office should I visit to update my dependent information and photographs for the Tamil Nadu New Health Insurance Scheme for pensioners?",
+    "gold_chunk_id": "scheme_TN09__c6",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1579,
+    "unigram_jaccard": 0.1875
+  },
+  {
+    "query_id": "Q_scheme_TN09__c12",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to submit to enroll in the Tamil Nadu New Health Insurance Scheme for pensioners?",
+    "gold_chunk_id": "scheme_TN09__c12",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.16
+  },
+  {
+    "query_id": "Q_scheme_C09__c0",
+    "type": "in_corpus",
+    "query": "Under the Janani Shishu Suraksha Karyakram, are meals provided at no cost during my hospital stay for childbirth?",
+    "gold_chunk_id": "scheme_C09__c0",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0667,
+    "unigram_jaccard": 0.087
+  },
+  {
+    "query_id": "Q_scheme_TN08__c3",
+    "type": "in_corpus",
+    "query": "What specific paperwork do I need to submit to enroll my dependents under the Tamil Nadu New Health Insurance Scheme for employees?",
+    "gold_chunk_id": "scheme_TN08__c3",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1579,
+    "unigram_jaccard": 0.1455
+  },
+  {
+    "query_id": "Q_scheme_C01__c5",
+    "type": "in_corpus",
+    "query": "Are cosmetic procedures covered for patients under the AB-PMJAY scheme?",
+    "gold_chunk_id": "scheme_C01__c5",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2647
+  },
+  {
+    "query_id": "Q_scheme_TN07__c7",
+    "type": "in_corpus",
+    "query": "Am I allowed to register for the Chief Minister's Elderly Health Insurance Scheme if I currently live outside of Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN07__c7",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2105,
+    "unigram_jaccard": 0.2381
+  },
+  {
+    "query_id": "Q_scheme_TN09__c0",
+    "type": "in_corpus",
+    "query": "What is the base coverage amount for retirees under the Tamil Nadu New Health Insurance Scheme (Pensioners)?",
+    "gold_chunk_id": "scheme_TN09__c0",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2857,
+    "unigram_jaccard": 0.1552
+  },
+  {
+    "query_id": "Q_scheme_TN06__c0",
+    "type": "in_corpus",
+    "query": "At what age are people in Tamil Nadu eligible to receive the yearly medical screening through the Nalam 360 initiative?",
+    "gold_chunk_id": "scheme_TN06__c0",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0882
+  },
+  {
+    "query_id": "Q_scheme_C01__c9",
+    "type": "in_corpus",
+    "query": "Under the Ayushman Bharat PM-JAY initiative, will my family and I have to pay out of pocket for secondary hospital care at listed private facilities?",
+    "gold_chunk_id": "scheme_C01__c9",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1268
+  },
+  {
+    "query_id": "Q_scheme_TN08__c6",
+    "type": "in_corpus",
+    "query": "How do I submit my dependents' details and Aadhaar for the Tamil Nadu New Health Insurance Scheme for employees?",
+    "gold_chunk_id": "scheme_TN08__c6",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.1772
+  },
+  {
+    "query_id": "Q_scheme_TN06__c12",
+    "type": "in_corpus",
+    "query": "What paperwork must I bring when attending my Nalam 360 annual wellness screening?",
+    "gold_chunk_id": "scheme_TN06__c12",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1389
+  },
+  {
+    "query_id": "Q_scheme_C04__c7",
+    "type": "in_corpus",
+    "query": "How do I find out if I am eligible to enroll in the Employees' State Insurance Scheme?",
+    "gold_chunk_id": "scheme_C04__c7",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.1333
+  },
+  {
+    "query_id": "Q_scheme_TN09__c18",
+    "type": "in_corpus",
+    "query": "Do I need to fill out an option form to enroll in the Tamil Nadu New Health Insurance Scheme for pensioners, or is the process done automatically?",
+    "gold_chunk_id": "scheme_TN09__c18",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0625
+  },
+  {
+    "query_id": "Q_scheme_TN07__c4",
+    "type": "in_corpus",
+    "query": "Can I get cashless coverage for my organ transplant if I go to an empanelled facility through the Chief Minister's Elderly Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN07__c4",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.1818,
+    "unigram_jaccard": 0.24
+  },
+  {
+    "query_id": "Q_scheme_TN04__c8",
+    "type": "in_corpus",
+    "query": "Are individuals aged thirty and older eligible for the free health screenings provided through the Amma Arokiya Scheme?",
+    "gold_chunk_id": "scheme_TN04__c8",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1429
+  },
+  {
+    "query_id": "Q_scheme_TN05__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Nammai Kaakkum 48 program if I get injured in an accident, regardless of my household income?",
+    "gold_chunk_id": "scheme_TN05__c2",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.186
+  },
+  {
+    "query_id": "Q_scheme_TN07__c8",
+    "type": "in_corpus",
+    "query": "Under the Chief Minister's Elderly Health Insurance Scheme, is there an upper age limit required for senior citizens living in Tamil Nadu to qualify for coverage?",
+    "gold_chunk_id": "scheme_TN07__c8",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.1667,
+    "unigram_jaccard": 0.2593
+  },
+  {
+    "query_id": "Q_scheme_TN09__c15",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for Pensioners, what is the maximum coverage available for specified illnesses?",
+    "gold_chunk_id": "scheme_TN09__c15",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.2245
+  },
+  {
+    "query_id": "Q_scheme_TN06__c1",
+    "type": "in_corpus",
+    "query": "Can I get cashless medical care at approved facilities through the Nalam 360 annual wellness program?",
+    "gold_chunk_id": "scheme_TN06__c1",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1429
+  },
+  {
+    "query_id": "Q_scheme_TN09__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Tamil Nadu New Health Insurance Scheme as a retired state teacher receiving my pension from the state consolidated fund?",
+    "gold_chunk_id": "scheme_TN09__c2",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1429,
+    "unigram_jaccard": 0.3125
+  },
+  {
+    "query_id": "Q_scheme_TN06__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring for my Nalam 360 - Annual Free Health Check-up for All appointment?",
+    "gold_chunk_id": "scheme_TN06__c3",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 6,
+    "four_gram_overlap_ratio": 0.375,
+    "unigram_jaccard": 0.2432
+  },
+  {
+    "query_id": "Q_scheme_C10__c6",
+    "type": "in_corpus",
+    "query": "How do I link my bank account to receive cash assistance under the Janani Suraksha Yojana?",
+    "gold_chunk_id": "scheme_C10__c6",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1266
+  },
+  {
+    "query_id": "Q_scheme_TN08__c12",
+    "type": "in_corpus",
+    "query": "What paperwork must I submit to enroll my dependents in the Tamil Nadu New Health Insurance Scheme for employees?",
+    "gold_chunk_id": "scheme_TN08__c12",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.1698
+  },
+  {
+    "query_id": "Q_scheme_C06__c5",
+    "type": "in_corpus",
+    "query": "Can a family above the poverty line apply for financial assistance through Rashtriya Arogya Nidhi?",
+    "gold_chunk_id": "scheme_C06__c5",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.093
+  },
+  {
+    "query_id": "Q_scheme_C05__c10",
+    "type": "in_corpus",
+    "query": "What is the yearly fee under the Niramaya Health Insurance Scheme if my family is not classified as below the poverty line?",
+    "gold_chunk_id": "scheme_C05__c10",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.037
+  },
+  {
+    "query_id": "Q_scheme_C02__c9",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Ayushman Vay Vandana Card if I am already seventy-two years old?",
+    "gold_chunk_id": "scheme_C02__c9",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_C10__c7",
+    "type": "in_corpus",
+    "query": "Where can I find the enrollment details for the Janani Suraksha Yojana in Tamil Nadu?",
+    "gold_chunk_id": "scheme_C10__c7",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2564
+  },
+  {
+    "query_id": "Q_scheme_C05__c9",
+    "type": "in_corpus",
+    "query": "Does the Niramaya Health Insurance Scheme provide coverage for individuals who have officially recognized disabilities?",
+    "gold_chunk_id": "scheme_C05__c9",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1053
+  },
+  {
+    "query_id": "Q_scheme_TN07__c0",
+    "type": "in_corpus",
+    "query": "Am I eligible for free cancer treatment under the Chief Minister's Elderly Health Insurance Scheme if I live in Tamil Nadu and am over seventy years old?",
+    "gold_chunk_id": "scheme_TN07__c0",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.16,
+    "unigram_jaccard": 0.2133
+  },
+  {
+    "query_id": "Q_scheme_C06__c11",
+    "type": "in_corpus",
+    "query": "Where does the government send the financial help for the Rashtriya Arogya Nidhi program?",
+    "gold_chunk_id": "scheme_C06__c11",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1111
+  },
+  {
+    "query_id": "Q_scheme_TN01__c6",
+    "type": "in_corpus",
+    "query": "What specific documents do I need to bring to the district center when applying for the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c6",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2,
+    "unigram_jaccard": 0.1222
+  },
+  {
+    "query_id": "Q_scheme_C01__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring for my Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana verification?",
+    "gold_chunk_id": "scheme_C01__c3",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2857,
+    "unigram_jaccard": 0.1778
+  },
+  {
+    "query_id": "Q_scheme_C11__c4",
+    "type": "in_corpus",
+    "query": "If I get treated for a non-communicable disease at an empanelled hospital, will the National Health Mission cover it cashless?",
+    "gold_chunk_id": "scheme_C11__c4",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.275
+  },
+  {
+    "query_id": "Q_scheme_TN04__c5",
+    "type": "in_corpus",
+    "query": "Am I allowed to get specialist care outside the screening service through the Amma Arokiya Scheme?",
+    "gold_chunk_id": "scheme_TN04__c5",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0769,
+    "unigram_jaccard": 0.2286
+  },
+  {
+    "query_id": "Q_scheme_TN08__c11",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme, can my family members also receive coverage if they are listed as my dependents?",
+    "gold_chunk_id": "scheme_TN08__c11",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1579,
+    "unigram_jaccard": 0.1887
+  },
+  {
+    "query_id": "Q_scheme_TN09__c16",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme, what are the exact starting and ending dates for the pensioner component in 2026?",
+    "gold_chunk_id": "scheme_TN09__c16",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1071
+  },
+  {
+    "query_id": "Q_scheme_TN08__c15",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for employees, what is the maximum coverage amount available for specified illnesses?",
+    "gold_chunk_id": "scheme_TN08__c15",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1765,
+    "unigram_jaccard": 0.2115
+  },
+  {
+    "query_id": "Q_scheme_TN08__c14",
+    "type": "in_corpus",
+    "query": "Where do I need to go to apply for the Tamil Nadu New Health Insurance Scheme 2026 as a state employee?",
+    "gold_chunk_id": "scheme_TN08__c14",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2222,
+    "unigram_jaccard": 0.1964
+  },
+  {
+    "query_id": "Q_scheme_C10__c5",
+    "type": "in_corpus",
+    "query": "Are duplicate claims permitted under the Janani Suraksha Yojana benefits?",
+    "gold_chunk_id": "scheme_C10__c5",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2121
+  },
+  {
+    "query_id": "Q_scheme_TN08__c8",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme, is the maximum coverage increased for certain major medical conditions, and if so, how much is provided?",
+    "gold_chunk_id": "scheme_TN08__c8",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1364,
+    "unigram_jaccard": 0.1552
+  },
+  {
+    "query_id": "Q_scheme_C01__c4",
+    "type": "in_corpus",
+    "query": "Under the Ayushman Bharat PM-JAY initiative, will I be able to get cashless coverage for my heart procedure if I go to a private facility?",
+    "gold_chunk_id": "scheme_C01__c4",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1154
+  },
+  {
+    "query_id": "Q_scheme_C06__c10",
+    "type": "in_corpus",
+    "query": "To qualify for financial assistance under the Rashtriya Arogya Nidhi program, must my household be officially classified as below the poverty line?",
+    "gold_chunk_id": "scheme_C06__c10",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_TN09__c8",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for pensioners, what is the maximum coverage amount available for specified illnesses?",
+    "gold_chunk_id": "scheme_TN09__c8",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1765,
+    "unigram_jaccard": 0.2245
+  },
+  {
+    "query_id": "Q_scheme_TN05__c8",
+    "type": "in_corpus",
+    "query": "What is the maximum financial coverage provided for eligible medical treatments under the Nammai Kaakkum 48 program?",
+    "gold_chunk_id": "scheme_TN05__c8",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1739
+  },
+  {
+    "query_id": "Q_scheme_C05__c5",
+    "type": "in_corpus",
+    "query": "What documents do I need to make sure I have so my disability treatments aren't rejected under the Niramaya Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_C05__c5",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.05,
+    "unigram_jaccard": 0.1818
+  },
+  {
+    "query_id": "Q_scheme_C07__c5",
+    "type": "in_corpus",
+    "query": "Am I able to receive payments from the Pradhan Mantri Matru Vandana Yojana if I am already getting financial help for a second child from another similar maternal welfare program?",
+    "gold_chunk_id": "scheme_C07__c5",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.0741,
+    "unigram_jaccard": 0.1481
+  },
+  {
+    "query_id": "Q_scheme_C11__c6",
+    "type": "in_corpus",
+    "query": "What identity documents should I bring to my local primary health facility when registering for maternal care through the National Health Mission?",
+    "gold_chunk_id": "scheme_C11__c6",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1299
+  },
+  {
+    "query_id": "Q_scheme_TN06__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Nalam 360 annual check-up at a public clinic if I am thirty-five years old and live in Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN06__c2",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2553
+  },
+  {
+    "query_id": "Q_scheme_TN02__c0",
+    "type": "in_corpus",
+    "query": "How many total rupees and nutrition kits are given to eligible mothers through the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c0",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1765,
+    "unigram_jaccard": 0.1967
+  },
+  {
+    "query_id": "Q_scheme_C03__c10",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Central Government Health Scheme if I am currently retired from my federal job?",
+    "gold_chunk_id": "scheme_C03__c10",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.087
+  },
+  {
+    "query_id": "Q_scheme_C07__c9",
+    "type": "in_corpus",
+    "query": "Will I receive maternity financial assistance directly into my bank account under the Pradhan Mantri Matru Vandana Yojana?",
+    "gold_chunk_id": "scheme_C07__c9",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0909
+  },
+  {
+    "query_id": "Q_scheme_TN07__c1",
+    "type": "in_corpus",
+    "query": "Can I get cashless medical care at approved facilities under the Chief Minister's Elderly Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN07__c1",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2667,
+    "unigram_jaccard": 0.2778
+  },
+  {
+    "query_id": "Q_scheme_C04__c1",
+    "type": "in_corpus",
+    "query": "Under the Employees' State Insurance Scheme, can I get cashless medical care at network hospitals?",
+    "gold_chunk_id": "scheme_C04__c1",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0833,
+    "unigram_jaccard": 0.2424
+  },
+  {
+    "query_id": "Q_scheme_C11__c7",
+    "type": "in_corpus",
+    "query": "Where can I find enrollment details to sign up for the National Health Mission?",
+    "gold_chunk_id": "scheme_C11__c7",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.175
+  },
+  {
+    "query_id": "Q_scheme_TN09__c11",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for pensioners, am I still eligible to receive coverage if my household is not classified below the poverty line?",
+    "gold_chunk_id": "scheme_TN09__c11",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.125,
+    "unigram_jaccard": 0.1525
+  },
+  {
+    "query_id": "Q_scheme_TN04__c9",
+    "type": "in_corpus",
+    "query": "Where can I go to get preventive screening through the Amma Arokiya plan?",
+    "gold_chunk_id": "scheme_TN04__c9",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2778
+  },
+  {
+    "query_id": "Q_scheme_C04__c4",
+    "type": "in_corpus",
+    "query": "Do I need to go to a designated government facility to get cashless medical care through the Employees' State Insurance Scheme?",
+    "gold_chunk_id": "scheme_C04__c4",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0556,
+    "unigram_jaccard": 0.1522
+  },
+  {
+    "query_id": "Q_scheme_C09__c8",
+    "type": "in_corpus",
+    "query": "Under the Janani Shishu Suraksha Karyakram, are there any out-of-pocket costs for newborns receiving care at public facilities?",
+    "gold_chunk_id": "scheme_C09__c8",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0588,
+    "unigram_jaccard": 0.1493
+  },
+  {
+    "query_id": "Q_scheme_C08__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring with me for my Pradhan Mantri Surakshit Matritva Abhiyan visit?",
+    "gold_chunk_id": "scheme_C08__c3",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1429,
+    "unigram_jaccard": 0.1463
+  },
+  {
+    "query_id": "Q_scheme_C02__c7",
+    "type": "in_corpus",
+    "query": "Where can I find the enrollment details to sign up for the Ayushman Vay Vandana Card?",
+    "gold_chunk_id": "scheme_C02__c7",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0769,
+    "unigram_jaccard": 0.1739
+  },
+  {
+    "query_id": "Q_scheme_TN05__c0",
+    "type": "in_corpus",
+    "query": "What financial assistance does the Nammai Kaakkum 48 program provide for victims during the initial hours following a qualifying road accident?",
+    "gold_chunk_id": "scheme_TN05__c0",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1061
+  },
+  {
+    "query_id": "Q_scheme_C09__c2",
+    "type": "in_corpus",
+    "query": "Do I need to be below the poverty line to get free care for my newborn under the Janani Shishu Suraksha Karyakram?",
+    "gold_chunk_id": "scheme_C09__c2",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0526,
+    "unigram_jaccard": 0.1373
+  },
+  {
+    "query_id": "Q_scheme_TN06__c4",
+    "type": "in_corpus",
+    "query": "Am I able to get my blood pressure screening and lipid profile done without paying out of pocket through the Nalam 360 annual health check program?",
+    "gold_chunk_id": "scheme_TN06__c4",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1864
+  },
+  {
+    "query_id": "Q_scheme_C08__c8",
+    "type": "in_corpus",
+    "query": "Are expectant mothers required to pay anything for their antenatal services under the Pradhan Mantri Surakshit Matritva Abhiyan?",
+    "gold_chunk_id": "scheme_C08__c8",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1333,
+    "unigram_jaccard": 0.14
+  },
+  {
+    "query_id": "Q_scheme_C02__c1",
+    "type": "in_corpus",
+    "query": "What is the total annual medical coverage amount provided for an elderly family unit under the Ayushman Vay Vandana Card program?",
+    "gold_chunk_id": "scheme_C02__c1",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0556,
+    "unigram_jaccard": 0.2564
+  },
+  {
+    "query_id": "Q_scheme_C05__c4",
+    "type": "in_corpus",
+    "query": "Under the Niramaya Health Insurance Scheme, are physiotherapy sessions and dental care included in the covered services?",
+    "gold_chunk_id": "scheme_C05__c4",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.4286
+  },
+  {
+    "query_id": "Q_scheme_C07__c4",
+    "type": "in_corpus",
+    "query": "Am I able to get maternity financial assistance for my childbirth and pregnancy registration through the Pradhan Mantri Matru Vandana Yojana?",
+    "gold_chunk_id": "scheme_C07__c4",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1111,
+    "unigram_jaccard": 0.2432
+  },
+  {
+    "query_id": "Q_scheme_C11__c10",
+    "type": "in_corpus",
+    "query": "Under the National Health Mission, what types of maternal and child healthcare services am I eligible to receive?",
+    "gold_chunk_id": "scheme_C11__c10",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1481
+  },
+  {
+    "query_id": "Q_scheme_TN04__c0",
+    "type": "in_corpus",
+    "query": "Am I eligible for basic wellness screenings under the Amma Arokiya Scheme if I am thirty-five years old?",
+    "gold_chunk_id": "scheme_TN04__c0",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1034
+  },
+  {
+    "query_id": "Q_scheme_TN06__c15",
+    "type": "in_corpus",
+    "query": "At what age am I eligible to get the free screening services under the Nalam 360 annual health check-up program?",
+    "gold_chunk_id": "scheme_TN06__c15",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1961
+  },
+  {
+    "query_id": "Q_scheme_TN05__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring for my emergency treatment under the Nammai Kaakkum 48 program?",
+    "gold_chunk_id": "scheme_TN05__c3",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1463
+  },
+  {
+    "query_id": "Q_scheme_C01__c10",
+    "type": "in_corpus",
+    "query": "What is the maximum annual financial limit for medical expenses provided per eligible household under the AB-PMJAY program?",
+    "gold_chunk_id": "scheme_C01__c10",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1556
+  },
+  {
+    "query_id": "Q_scheme_C06__c4",
+    "type": "in_corpus",
+    "query": "Am I eligible for financial assistance under the Rashtriya Arogya Nidhi program if I need major medical procedures for a serious cancer diagnosis at a public health facility?",
+    "gold_chunk_id": "scheme_C06__c4",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1458
+  },
+  {
+    "query_id": "Q_scheme_TN06__c8",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Nalam 360 program if I am thirty-five years old, and does it cover screening costs without any out-of-pocket expenses?",
+    "gold_chunk_id": "scheme_TN06__c8",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1186
+  },
+  {
+    "query_id": "Q_scheme_C01__c7",
+    "type": "in_corpus",
+    "query": "Where can I check my enrollment details for the PM-JAY health program?",
+    "gold_chunk_id": "scheme_C01__c7",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.125
+  },
+  {
+    "query_id": "Q_scheme_C02__c10",
+    "type": "in_corpus",
+    "query": "Am I eligible to get a separate Ayushman Vay Vandana Card once I turn seventy?",
+    "gold_chunk_id": "scheme_C02__c10",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1579
+  },
+  {
+    "query_id": "Q_scheme_C11__c5",
+    "type": "in_corpus",
+    "query": "Can I get reimbursed for unauthorized private treatment under the National Health Mission?",
+    "gold_chunk_id": "scheme_C11__c5",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2059
+  },
+  {
+    "query_id": "Q_scheme_C04__c2",
+    "type": "in_corpus",
+    "query": "What is the monthly earnings threshold for a disabled worker to qualify for the Employees' State Insurance Scheme?",
+    "gold_chunk_id": "scheme_C04__c2",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0667,
+    "unigram_jaccard": 0.1277
+  },
+  {
+    "query_id": "Q_scheme_C11__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring to my National Health Mission appointment?",
+    "gold_chunk_id": "scheme_C11__c3",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0833
+  },
+  {
+    "query_id": "Q_scheme_C01__c2",
+    "type": "in_corpus",
+    "query": "Under the Ayushman Bharat PM-JAY initiative, is there a fixed maximum salary threshold that applies to everyone, or are qualification rules based on specific socioeconomic database listings?",
+    "gold_chunk_id": "scheme_C01__c2",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0448
+  },
+  {
+    "query_id": "Q_scheme_TN03__c9",
+    "type": "in_corpus",
+    "query": "What items are included in the Amma Baby Care Kit provided in Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN03__c9",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.3889
+  },
+  {
+    "query_id": "Q_scheme_TN03__c8",
+    "type": "in_corpus",
+    "query": "Am I eligible to receive the Amma Baby Care Kit if my child is born in a government hospital in Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN03__c8",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0526,
+    "unigram_jaccard": 0.1923
+  },
+  {
+    "query_id": "Q_scheme_C06__c8",
+    "type": "in_corpus",
+    "query": "What is the income threshold required to qualify for financial assistance under the Rashtriya Arogya Nidhi scheme?",
+    "gold_chunk_id": "scheme_C06__c8",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.102
+  },
+  {
+    "query_id": "Q_scheme_C08__c11",
+    "type": "in_corpus",
+    "query": "Does the Pradhan Mantri Surakshit Matritva Abhiyan provide financial coverage for hospital stay expenses?",
+    "gold_chunk_id": "scheme_C08__c11",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0476
+  },
+  {
+    "query_id": "Q_scheme_TN02__c4",
+    "type": "in_corpus",
+    "query": "Does the Muthulakshmi Reddy Maternity Benefit Scheme provide financial assistance for my prenatal checkups and baby's shots?",
+    "gold_chunk_id": "scheme_TN02__c4",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1333,
+    "unigram_jaccard": 0.1538
+  },
+  {
+    "query_id": "Q_scheme_TN05__c11",
+    "type": "in_corpus",
+    "query": "What documents does the Nammai Kaakkum 48 program require to process and approve my medical bills?",
+    "gold_chunk_id": "scheme_TN05__c11",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0417
+  },
+  {
+    "query_id": "Q_scheme_C09__c1",
+    "type": "in_corpus",
+    "query": "Is there a maximum budget or spending cap for maternity care under the Janani Shishu Suraksha Karyakram?",
+    "gold_chunk_id": "scheme_C09__c1",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.1714
+  },
+  {
+    "query_id": "Q_scheme_TN09__c7",
+    "type": "in_corpus",
+    "query": "Am I eligible to enroll in the Tamil Nadu New Health Insurance Scheme for Pensioners if I currently live outside the state?",
+    "gold_chunk_id": "scheme_TN09__c7",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1579,
+    "unigram_jaccard": 0.2195
+  },
+  {
+    "query_id": "Q_scheme_C01__c19",
+    "type": "in_corpus",
+    "query": "Which regions currently offer the Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana benefits?",
+    "gold_chunk_id": "scheme_C01__c19",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_TN05__c5",
+    "type": "in_corpus",
+    "query": "Am I still covered under the Nammai Kaakkum 48 program if my medical treatment happens outside the officially notified emergency time frame?",
+    "gold_chunk_id": "scheme_TN05__c5",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2564
+  },
+  {
+    "query_id": "Q_scheme_C06__c9",
+    "type": "in_corpus",
+    "query": "Will my Rashtriya Arogya Nidhi coverage renew every year or is it a single payment?",
+    "gold_chunk_id": "scheme_C06__c9",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.04
+  },
+  {
+    "query_id": "Q_scheme_C09__c11",
+    "type": "in_corpus",
+    "query": "Does the Janani Shishu Suraksha Karyakram guarantee government-provided services instead of functioning as a cash payout insurance plan?",
+    "gold_chunk_id": "scheme_C09__c11",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1481
+  },
+  {
+    "query_id": "Q_scheme_C07__c1",
+    "type": "in_corpus",
+    "query": "Under the Pradhan Mantri Matru Vandana Yojana scheme, what is the cash benefit amount provided if my second child happens to be a girl?",
+    "gold_chunk_id": "scheme_C07__c1",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.0952,
+    "unigram_jaccard": 0.375
+  },
+  {
+    "query_id": "Q_scheme_C03__c6",
+    "type": "in_corpus",
+    "query": "Where should a retired central government employee go to submit their CGHS card application?",
+    "gold_chunk_id": "scheme_C03__c6",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1169
+  },
+  {
+    "query_id": "Q_scheme_TN04__c1",
+    "type": "in_corpus",
+    "query": "Does the Amma Arokiya Scheme require me to pay for screening services or are they completely covered by the government?",
+    "gold_chunk_id": "scheme_TN04__c1",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2059
+  },
+  {
+    "query_id": "Q_scheme_C01__c13",
+    "type": "in_corpus",
+    "query": "Under the Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana, are cosmetic procedures and routine outpatient visits outside of established packages eligible for coverage?",
+    "gold_chunk_id": "scheme_C01__c13",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2,
+    "unigram_jaccard": 0.375
+  },
+  {
+    "query_id": "Q_scheme_C08__c7",
+    "type": "in_corpus",
+    "query": "How do I sign up for the Pradhan Mantri Surakshit Matritva Abhiyan in my local area?",
+    "gold_chunk_id": "scheme_C08__c7",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1538,
+    "unigram_jaccard": 0.2045
+  },
+  {
+    "query_id": "Q_scheme_C02__c2",
+    "type": "in_corpus",
+    "query": "Do I need to meet any specific financial threshold or be on the BPL list to qualify for the Ayushman Vay Vandana Card if I am over seventy years old?",
+    "gold_chunk_id": "scheme_C02__c2",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.037,
+    "unigram_jaccard": 0.1346
+  },
+  {
+    "query_id": "Q_scheme_C11__c0",
+    "type": "in_corpus",
+    "query": "Does the National Health Mission provide free medical services for mothers and children in rural areas?",
+    "gold_chunk_id": "scheme_C11__c0",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1379
+  },
+  {
+    "query_id": "Q_scheme_C05__c8",
+    "type": "in_corpus",
+    "query": "Under the Niramaya Health Insurance Scheme, can I claim up to one lakh rupees annually through reimbursement for someone of any age?",
+    "gold_chunk_id": "scheme_C05__c8",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0526,
+    "unigram_jaccard": 0.2034
+  },
+  {
+    "query_id": "Q_scheme_C03__c1",
+    "type": "in_corpus",
+    "query": "How is treatment cost handled at approved facilities when using the Central Government Health Scheme?",
+    "gold_chunk_id": "scheme_C03__c1",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0833,
+    "unigram_jaccard": 0.25
+  },
+  {
+    "query_id": "Q_scheme_TN03__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring to receive the Amma Baby Care Kit?",
+    "gold_chunk_id": "scheme_TN03__c3",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.1081
+  },
+  {
+    "query_id": "Q_scheme_TN08__c18",
+    "type": "in_corpus",
+    "query": "How is my enrollment handled under the Tamil Nadu New Health Insurance Scheme for employees?",
+    "gold_chunk_id": "scheme_TN08__c18",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0435
+  },
+  {
+    "query_id": "Q_scheme_C01__c0",
+    "type": "in_corpus",
+    "query": "Am I able to receive cashless treatment for a hospital stay through the AB-PMJAY program at an authorized medical facility?",
+    "gold_chunk_id": "scheme_C01__c0",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0658
+  },
+  {
+    "query_id": "Q_scheme_TN03__c4",
+    "type": "in_corpus",
+    "query": "Under the Amma Baby Care Kit guidelines, are newborn hygiene products included in the maternal and child health support?",
+    "gold_chunk_id": "scheme_TN03__c4",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.5185
+  },
+  {
+    "query_id": "Q_scheme_TN07__c9",
+    "type": "in_corpus",
+    "query": "Am I eligible for coverage under the Chief Minister's Elderly Health Insurance Scheme now that I've turned seventy-one?",
+    "gold_chunk_id": "scheme_TN07__c9",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_TN07__c10",
+    "type": "in_corpus",
+    "query": "Under the Chief Minister's Elderly Health Insurance Scheme, is there a maximum earnings limit to qualify for free care at network hospitals?",
+    "gold_chunk_id": "scheme_TN07__c10",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0968
+  },
+  {
+    "query_id": "Q_scheme_C03__c5",
+    "type": "in_corpus",
+    "query": "Are purely elective, non-medically necessary procedures eligible for coverage under the Central Government Health Scheme?",
+    "gold_chunk_id": "scheme_C03__c5",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1538,
+    "unigram_jaccard": 0.3125
+  },
+  {
+    "query_id": "Q_scheme_TN01__c11",
+    "type": "in_corpus",
+    "query": "Will my current Chief Minister's Comprehensive Health Insurance Scheme card still work while the updated coverage is being prepared?",
+    "gold_chunk_id": "scheme_TN01__c11",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.069
+  },
+  {
+    "query_id": "Q_scheme_TN03__c11",
+    "type": "in_corpus",
+    "query": "How are the records for deliveries and mother-child health used when distributing the Amma Baby Care Kit?",
+    "gold_chunk_id": "scheme_TN03__c11",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0667,
+    "unigram_jaccard": 0.25
+  },
+  {
+    "query_id": "Q_scheme_C07__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for financial support under the Pradhan Mantri Matru Vandana Yojana if I am expecting my first child, and is there a strict household income limit I need to meet?",
+    "gold_chunk_id": "scheme_C07__c2",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.069,
+    "unigram_jaccard": 0.1923
+  },
+  {
+    "query_id": "Q_scheme_TN09__c4",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for pensioners, do I need to visit a listed hospital to get cashless coverage for a super-speciality critical care procedure?",
+    "gold_chunk_id": "scheme_TN09__c4",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1154,
+    "unigram_jaccard": 0.3137
+  },
+  {
+    "query_id": "Q_scheme_C03__c2",
+    "type": "in_corpus",
+    "query": "Are family members and dependents of retired federal workers covered under the CGHS?",
+    "gold_chunk_id": "scheme_C03__c2",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0857
+  },
+  {
+    "query_id": "Q_scheme_TN06__c11",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Nalam 360 annual wellness evaluation if I live in Tamil Nadu and just turned thirty-one?",
+    "gold_chunk_id": "scheme_TN06__c11",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1458
+  },
+  {
+    "query_id": "Q_scheme_TN02__c7",
+    "type": "in_corpus",
+    "query": "As someone living in another state, am I eligible to apply for the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c7",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.2093
+  },
+  {
+    "query_id": "Q_scheme_C09__c9",
+    "type": "in_corpus",
+    "query": "Under the JSSK scheme, can I get a cesarean operation done at a government hospital without having to pay?",
+    "gold_chunk_id": "scheme_C09__c9",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0357
+  },
+  {
+    "query_id": "Q_scheme_TN02__c1",
+    "type": "in_corpus",
+    "query": "How much financial assistance and nutrition support will I receive if I am eligible for the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c1",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1579,
+    "unigram_jaccard": 0.2381
+  },
+  {
+    "query_id": "Q_scheme_TN03__c0",
+    "type": "in_corpus",
+    "query": "What documentation do I need to receive the Amma Baby Care Kit after giving birth at a public medical center in Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN03__c0",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.05,
+    "unigram_jaccard": 0.1607
+  },
+  {
+    "query_id": "Q_scheme_TN06__c9",
+    "type": "in_corpus",
+    "query": "Which government health facilities offer the Nalam 360 annual check-up, and do I need to be at least thirty years old to get those fourteen tests done?",
+    "gold_chunk_id": "scheme_TN06__c9",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1791
+  },
+  {
+    "query_id": "Q_scheme_TN08__c1",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for employees, what is the maximum coverage amount available for specified illnesses?",
+    "gold_chunk_id": "scheme_TN08__c1",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1765,
+    "unigram_jaccard": 0.4242
+  },
+  {
+    "query_id": "Q_scheme_TN08__c7",
+    "type": "in_corpus",
+    "query": "As someone living outside of Tamil Nadu, am I eligible to enroll in the New Health Insurance Scheme for state employees?",
+    "gold_chunk_id": "scheme_TN08__c7",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0556,
+    "unigram_jaccard": 0.2439
+  },
+  {
+    "query_id": "Q_scheme_C10__c4",
+    "type": "in_corpus",
+    "query": "Am I eligible for antenatal and postnatal care linkage under the Janani Suraksha Yojana?",
+    "gold_chunk_id": "scheme_C10__c4",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1818,
+    "unigram_jaccard": 0.3
+  },
+  {
+    "query_id": "Q_scheme_C09__c6",
+    "type": "in_corpus",
+    "query": "What specific documents do I need to bring when I arrive at the hospital to receive free maternity care under the Janani Shishu Suraksha Karyakram?",
+    "gold_chunk_id": "scheme_C09__c6",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0455,
+    "unigram_jaccard": 0.1
+  },
+  {
+    "query_id": "Q_scheme_C06__c2",
+    "type": "in_corpus",
+    "query": "Under the Rashtriya Arogya Nidhi program, do I need to be below the poverty line to get financial help for a critical illness?",
+    "gold_chunk_id": "scheme_C06__c2",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.093
+  },
+  {
+    "query_id": "Q_scheme_C10__c8",
+    "type": "in_corpus",
+    "query": "Under the Janani Suraksha Yojana, does the cash assistance amount remain the same across every state and region, or does it vary?",
+    "gold_chunk_id": "scheme_C10__c8",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1111
+  },
+  {
+    "query_id": "Q_scheme_C03__c0",
+    "type": "in_corpus",
+    "query": "Is medical hospitalization for retired federal workers covered under the Central Government Health Scheme?",
+    "gold_chunk_id": "scheme_C03__c0",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.1875
+  },
+  {
+    "query_id": "Q_scheme_TN01__c4",
+    "type": "in_corpus",
+    "query": "Where do I need to go for my oncology treatment to use the cashless benefits under the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c4",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.1905,
+    "unigram_jaccard": 0.2791
+  },
+  {
+    "query_id": "Q_scheme_TN09__c5",
+    "type": "in_corpus",
+    "query": "Am I able to claim reimbursement for outpatient care under the Tamil Nadu New Health Insurance Scheme for Pensioners?",
+    "gold_chunk_id": "scheme_TN09__c5",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.2174
+  },
+  {
+    "query_id": "Q_scheme_TN03__c6",
+    "type": "in_corpus",
+    "query": "Where do I pick up the Amma Baby Care Kit after my delivery at a state government hospital?",
+    "gold_chunk_id": "scheme_TN03__c6",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1333,
+    "unigram_jaccard": 0.1471
+  },
+  {
+    "query_id": "Q_scheme_C08__c6",
+    "type": "in_corpus",
+    "query": "What documents should I bring with me when visiting my local health centre for the Pradhan Mantri Surakshit Matritva Abhiyan check-up?",
+    "gold_chunk_id": "scheme_C08__c6",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1053,
+    "unigram_jaccard": 0.1327
+  },
+  {
+    "query_id": "Q_scheme_TN06__c17",
+    "type": "in_corpus",
+    "query": "Under the Nalam 360 wellness plan, how many routine diagnostic procedures can I get done each year at no cost?",
+    "gold_chunk_id": "scheme_TN06__c17",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0345
+  },
+  {
+    "query_id": "Q_scheme_TN08__c2",
+    "type": "in_corpus",
+    "query": "Are government workers and their family members eligible for coverage under the Tamil Nadu New Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN08__c2",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.2,
+    "unigram_jaccard": 0.2553
+  },
+  {
+    "query_id": "Q_scheme_TN08__c4",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for employees, do I have to go to an empanelled facility to get cashless coverage for my day-care procedure?",
+    "gold_chunk_id": "scheme_TN08__c4",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.12,
+    "unigram_jaccard": 0.2692
+  },
+  {
+    "query_id": "Q_scheme_TN07__c11",
+    "type": "in_corpus",
+    "query": "Are senior citizens covered under the Chief Minister's Elderly Health Insurance Scheme eligible for the Nalam 360 wellness program and related policy reforms?",
+    "gold_chunk_id": "scheme_TN07__c11",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2143
+  },
+  {
+    "query_id": "Q_scheme_C02__c8",
+    "type": "in_corpus",
+    "query": "Is there an income limit for my grandparents to qualify for the Ayushman Vay Vandana Card?",
+    "gold_chunk_id": "scheme_C02__c8",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0769,
+    "unigram_jaccard": 0.1228
+  },
+  {
+    "query_id": "Q_scheme_TN09__c17",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for pensioners, what is the maximum coverage amount provided for specified illnesses?",
+    "gold_chunk_id": "scheme_TN09__c17",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1379
+  },
+  {
+    "query_id": "Q_scheme_TN07__c6",
+    "type": "in_corpus",
+    "query": "Where do I need to go to complete my registration for the Chief Minister's Elderly Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN07__c6",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.25,
+    "unigram_jaccard": 0.1585
+  },
+  {
+    "query_id": "Q_scheme_C10__c10",
+    "type": "in_corpus",
+    "query": "What financial assistance can I expect from the Janani Suraksha Yojana based on my state of residence?",
+    "gold_chunk_id": "scheme_C10__c10",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0833
+  },
+  {
+    "query_id": "Q_scheme_C11__c2",
+    "type": "in_corpus",
+    "query": "Am I required to be below the poverty line to use public health services under the National Health Mission?",
+    "gold_chunk_id": "scheme_C11__c2",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1429
+  },
+  {
+    "query_id": "Q_scheme_TN01__c8",
+    "type": "in_corpus",
+    "query": "What is the maximum yearly financial protection my household can receive for medical care under the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c8",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2,
+    "unigram_jaccard": 0.129
+  },
+  {
+    "query_id": "Q_scheme_TN08__c17",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme, what is the maximum financial limit provided for specified illnesses?",
+    "gold_chunk_id": "scheme_TN08__c17",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0667
+  },
+  {
+    "query_id": "Q_scheme_TN06__c5",
+    "type": "in_corpus",
+    "query": "Are private services outside authorization covered when I use the Nalam 360 annual free health check-up?",
+    "gold_chunk_id": "scheme_TN06__c5",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 5,
+    "four_gram_overlap_ratio": 0.3571,
+    "unigram_jaccard": 0.3333
+  },
+  {
+    "query_id": "Q_scheme_TN08__c9",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme 2026, what is the maximum coverage amount available if I need treatment for a specified illness?",
+    "gold_chunk_id": "scheme_TN08__c9",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.1905,
+    "unigram_jaccard": 0.2
+  },
+  {
+    "query_id": "Q_scheme_C09__c5",
+    "type": "in_corpus",
+    "query": "If I go to a private hospital for my delivery, will the Janani Shishu Suraksha Karyakram cover those costs?",
+    "gold_chunk_id": "scheme_C09__c5",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0625,
+    "unigram_jaccard": 0.1042
+  },
+  {
+    "query_id": "Q_scheme_TN01__c9",
+    "type": "in_corpus",
+    "query": "How much has the annual family coverage limit increased to under the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c9",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1429
+  },
+  {
+    "query_id": "Q_scheme_TN06__c13",
+    "type": "in_corpus",
+    "query": "Are private services outside authorization excluded from the Nalam 360 annual free health check-up?",
+    "gold_chunk_id": "scheme_TN06__c13",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 5,
+    "four_gram_overlap_ratio": 0.4167,
+    "unigram_jaccard": 0.3158
+  },
+  {
+    "query_id": "Q_scheme_TN09__c1",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for pensioners, what is the maximum coverage amount available for specified illnesses?",
+    "gold_chunk_id": "scheme_TN09__c1",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1765,
+    "unigram_jaccard": 0.4516
+  },
+  {
+    "query_id": "Q_scheme_C05__c7",
+    "type": "in_corpus",
+    "query": "How do I sign up for the Niramaya Health Insurance Scheme in my area?",
+    "gold_chunk_id": "scheme_C05__c7",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.1667
+  },
+  {
+    "query_id": "Q_scheme_C03__c3",
+    "type": "in_corpus",
+    "query": "What paperwork must I bring along when using my Central Government Health Scheme benefits?",
+    "gold_chunk_id": "scheme_C03__c3",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.122
+  },
+  {
+    "query_id": "Q_scheme_TN06__c18",
+    "type": "in_corpus",
+    "query": "How do I download the Nalam 360 mobile app to access my yearly wellness screening?",
+    "gold_chunk_id": "scheme_TN06__c18",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.125
+  },
+  {
+    "query_id": "Q_scheme_C03__c4",
+    "type": "in_corpus",
+    "query": "Am I able to receive cashless treatment for hospitalization under the Central Government Health Scheme if I go to a private facility?",
+    "gold_chunk_id": "scheme_C03__c4",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0526,
+    "unigram_jaccard": 0.2432
+  },
+  {
+    "query_id": "Q_scheme_TN06__c14",
+    "type": "in_corpus",
+    "query": "What papers do I need to bring when I go to my district hospital to apply for the Nalam 360 annual check-up?",
+    "gold_chunk_id": "scheme_TN06__c14",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1864
+  },
+  {
+    "query_id": "Q_scheme_C08__c9",
+    "type": "in_corpus",
+    "query": "Am I able to receive a no-cost antenatal checkup on the ninth day of the month under the PMSMA program?",
+    "gold_chunk_id": "scheme_C08__c9",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.25
+  },
+  {
+    "query_id": "Q_scheme_C10__c11",
+    "type": "in_corpus",
+    "query": "Does the Janani Suraksha Yojana provide coverage for hospital admission costs, or is it strictly a cash transfer for expecting mothers?",
+    "gold_chunk_id": "scheme_C10__c11",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1538
+  },
+  {
+    "query_id": "Q_scheme_TN02__c5",
+    "type": "in_corpus",
+    "query": "Will I be denied coverage under the Dr. Muthulakshmi Reddy Maternity Benefit Scheme if my application turns out to be a duplicate?",
+    "gold_chunk_id": "scheme_TN02__c5",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1579,
+    "unigram_jaccard": 0.2381
+  },
+  {
+    "query_id": "Q_scheme_TN02__c9",
+    "type": "in_corpus",
+    "query": "What total financial aid and nutrition packages does the Dr. Muthulakshmi Reddy Maternity Benefit Scheme provide for expecting mothers?",
+    "gold_chunk_id": "scheme_TN02__c9",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1111
+  },
+  {
+    "query_id": "Q_scheme_TN01__c5",
+    "type": "in_corpus",
+    "query": "Are cosmetic procedures eligible for coverage under the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c5",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.3333,
+    "unigram_jaccard": 0.3235
+  },
+  {
+    "query_id": "Q_scheme_C04__c10",
+    "type": "in_corpus",
+    "query": "Under the Employees' State Insurance Scheme, do both the company and the staff member have to make financial contributions?",
+    "gold_chunk_id": "scheme_C04__c10",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.25
+  },
+  {
+    "query_id": "Q_scheme_TN09__c9",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for Pensioners starting in July 2026, what is the maximum coverage limit available for specified illnesses?",
+    "gold_chunk_id": "scheme_TN09__c9",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1429,
+    "unigram_jaccard": 0.2679
+  },
+  {
+    "query_id": "Q_scheme_TN04__c6",
+    "type": "in_corpus",
+    "query": "Which local government health center should I visit for free blood pressure and diabetes screenings under the Amma Arokiya Scheme?",
+    "gold_chunk_id": "scheme_TN04__c6",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1806
+  },
+  {
+    "query_id": "Q_scheme_C08__c10",
+    "type": "in_corpus",
+    "query": "Under the Pradhan Mantri Surakshit Matritva Abhiyan, how does early detection of dangerous pregnancies help lower the rate of mothers dying during childbirth?",
+    "gold_chunk_id": "scheme_C08__c10",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0667
+  },
+  {
+    "query_id": "Q_scheme_C07__c0",
+    "type": "in_corpus",
+    "query": "Which government ministry is responsible for administering the Pradhan Mantri Matru Vandana Yojana maternity benefits?",
+    "gold_chunk_id": "scheme_C07__c0",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1667,
+    "unigram_jaccard": 0.2041
+  },
+  {
+    "query_id": "Q_scheme_C01__c8",
+    "type": "in_corpus",
+    "query": "Under the Ayushman Bharat PM-JAY initiative, what is the maximum financial coverage provided annually for an eligible household?",
+    "gold_chunk_id": "scheme_C01__c8",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0667
+  },
+  {
+    "query_id": "Q_scheme_TN05__c10",
+    "type": "in_corpus",
+    "query": "Under the Nammai Kaakkum 48 program, what is the updated financial limit for medical coverage?",
+    "gold_chunk_id": "scheme_TN05__c10",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0385
+  },
+  {
+    "query_id": "Q_scheme_C01__c14",
+    "type": "in_corpus",
+    "query": "Which documents should I bring when applying for the AB-PMJAY health coverage?",
+    "gold_chunk_id": "scheme_C01__c14",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1034
+  },
+  {
+    "query_id": "Q_scheme_C07__c3",
+    "type": "in_corpus",
+    "query": "What specific paperwork do I need to submit to successfully apply for the Pradhan Mantri Matru Vandana Yojana maternity benefits?",
+    "gold_chunk_id": "scheme_C07__c3",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1176,
+    "unigram_jaccard": 0.1277
+  },
+  {
+    "query_id": "Q_scheme_TN08__c13",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme 2026, can I use my coverage to pay for outpatient doctor visits?",
+    "gold_chunk_id": "scheme_TN08__c13",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2353,
+    "unigram_jaccard": 0.2041
+  },
+  {
+    "query_id": "Q_scheme_TN01__c2",
+    "type": "in_corpus",
+    "query": "Is my family eligible for the Chief Minister's Comprehensive Health Insurance Scheme if our annual household income is under 120,000 rupees and we live in Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN01__c2",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.1538,
+    "unigram_jaccard": 0.2778
+  },
+  {
+    "query_id": "Q_scheme_TN02__c11",
+    "type": "in_corpus",
+    "query": "What paperwork must I provide to receive my financial aid through the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c11",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_C06__c1",
+    "type": "in_corpus",
+    "query": "Under the Rashtriya Arogya Nidhi scheme, will my financial assistance be provided as a direct transfer or a fixed sum?",
+    "gold_chunk_id": "scheme_C06__c1",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2286
+  },
+  {
+    "query_id": "Q_scheme_TN05__c4",
+    "type": "in_corpus",
+    "query": "Can I get cashless surgery and trauma care at a private facility under the Nammai Kaakkum 48 program?",
+    "gold_chunk_id": "scheme_TN05__c4",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0667,
+    "unigram_jaccard": 0.2778
+  },
+  {
+    "query_id": "Q_scheme_C10__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Janani Suraksha Yojana benefits if I am pregnant and fall under the Below Poverty Line category?",
+    "gold_chunk_id": "scheme_C10__c2",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1818
+  },
+  {
+    "query_id": "Q_scheme_TN04__c11",
+    "type": "in_corpus",
+    "query": "Is the Amma Arokiya Scheme a fixed-sum insurance policy or a screening service?",
+    "gold_chunk_id": "scheme_TN04__c11",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.5
+  },
+  {
+    "query_id": "Q_scheme_C05__c6",
+    "type": "in_corpus",
+    "query": "What website do I visit to apply for the Niramaya Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_C05__c6",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.1,
+    "unigram_jaccard": 0.1125
+  },
+  {
+    "query_id": "Q_scheme_C11__c8",
+    "type": "in_corpus",
+    "query": "Are services under the National Health Mission limited to individuals below a specific age, or can patients of any age receive care?",
+    "gold_chunk_id": "scheme_C11__c8",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1356
+  },
+  {
+    "query_id": "Q_scheme_C03__c11",
+    "type": "in_corpus",
+    "query": "Where should I go to receive medical care using my Central Government Health Scheme benefits?",
+    "gold_chunk_id": "scheme_C03__c11",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_TN05__c1",
+    "type": "in_corpus",
+    "query": "What is the maximum financial coverage provided for eligible treatments under the Nammai Kaakkum 48 program?",
+    "gold_chunk_id": "scheme_TN05__c1",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.3
+  },
+  {
+    "query_id": "Q_scheme_TN02__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to prepare when applying for the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c3",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.2143,
+    "unigram_jaccard": 0.1522
+  },
+  {
+    "query_id": "Q_scheme_C01__c18",
+    "type": "in_corpus",
+    "query": "Under the Ayushman Bharat PM-JAY initiative, what is the maximum yearly financial protection provided to a qualifying household for approved medical procedures?",
+    "gold_chunk_id": "scheme_C01__c18",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0909
+  },
+  {
+    "query_id": "Q_scheme_TN03__c1",
+    "type": "in_corpus",
+    "query": "What specific items are included in the Amma Baby Care Kit provided by the Tamil Nadu Government?",
+    "gold_chunk_id": "scheme_TN03__c1",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.2424
+  },
+  {
+    "query_id": "Q_scheme_TN03__c10",
+    "type": "in_corpus",
+    "query": "Amara is wondering if she can receive the Amma Baby Care Kit after giving birth at a public medical facility.",
+    "gold_chunk_id": "scheme_TN03__c10",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_TN08__c16",
+    "type": "in_corpus",
+    "query": "What are the exact active dates for pensioners under the NHIS 2026?",
+    "gold_chunk_id": "scheme_TN08__c16",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1905
+  },
+  {
+    "query_id": "Q_scheme_C06__c0",
+    "type": "in_corpus",
+    "query": "Am I eligible to receive a one-time medical grant through the Rashtriya Arogya Nidhi program if I am below the poverty line and undergoing treatment for a severe illness at a government facility?",
+    "gold_chunk_id": "scheme_C06__c0",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1538
+  },
+  {
+    "query_id": "Q_scheme_TN03__c7",
+    "type": "in_corpus",
+    "query": "Are people who live outside of Tamil Nadu allowed to receive the Amma Baby Care Kit?",
+    "gold_chunk_id": "scheme_TN03__c7",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0769,
+    "unigram_jaccard": 0.175
+  },
+  {
+    "query_id": "Q_scheme_C04__c9",
+    "type": "in_corpus",
+    "query": "Does the Employees' State Insurance Scheme provide medical coverage for my dependents?",
+    "gold_chunk_id": "scheme_C04__c9",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0526
+  },
+  {
+    "query_id": "Q_scheme_C07__c10",
+    "type": "in_corpus",
+    "query": "Under the Pradhan Mantri Matru Vandana Yojana, what specific medical milestones do I need to reach in order to receive my financial benefits?",
+    "gold_chunk_id": "scheme_C07__c10",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0667
+  },
+  {
+    "query_id": "Q_scheme_C08__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Pradhan Mantri Surakshit Matritva Abhiyan services if I am currently in my second trimester of pregnancy?",
+    "gold_chunk_id": "scheme_C08__c2",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1111,
+    "unigram_jaccard": 0.225
+  },
+  {
+    "query_id": "Q_scheme_C03__c9",
+    "type": "in_corpus",
+    "query": "Under the Central Government Health Scheme, am I covered for full medical treatment instead of having a capped financial payout?",
+    "gold_chunk_id": "scheme_C03__c9",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0345
+  },
+  {
+    "query_id": "Q_scheme_C08__c1",
+    "type": "in_corpus",
+    "query": "Are there any fixed financial caps on the free prenatal care provided through the Pradhan Mantri Surakshit Matritva Abhiyan?",
+    "gold_chunk_id": "scheme_C08__c1",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.125,
+    "unigram_jaccard": 0.2121
+  },
+  {
+    "query_id": "Q_scheme_TN02__c10",
+    "type": "in_corpus",
+    "query": "What conditions regarding pregnancy registration and childbirth must I fulfill to qualify for the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c10",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1923
+  },
+  {
+    "query_id": "Q_scheme_C10__c0",
+    "type": "in_corpus",
+    "query": "Under the Janani Suraksha Yojana, what financial aid can I expect for having my baby at a hospital?",
+    "gold_chunk_id": "scheme_C10__c0",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0625
+  },
+  {
+    "query_id": "Q_scheme_TN08__c0",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme for employees, what is the maximum coverage amount available if I need treatment for a specified illness?",
+    "gold_chunk_id": "scheme_TN08__c0",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1364,
+    "unigram_jaccard": 0.194
+  },
+  {
+    "query_id": "Q_scheme_TN07__c5",
+    "type": "in_corpus",
+    "query": "Can seniors younger than seventy years old get coverage under the Chief Minister's Elderly Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN07__c5",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2667,
+    "unigram_jaccard": 0.2143
+  },
+  {
+    "query_id": "Q_scheme_C02__c5",
+    "type": "in_corpus",
+    "query": "Am I allowed to use my Ayushman Vay Vandana Card for routine outpatient consultations outside of the approved treatment packages?",
+    "gold_chunk_id": "scheme_C02__c5",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0588,
+    "unigram_jaccard": 0.275
+  },
+  {
+    "query_id": "Q_scheme_C05__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to submit to enroll in the Niramaya Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_C05__c3",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0833,
+    "unigram_jaccard": 0.1026
+  },
+  {
+    "query_id": "Q_scheme_TN06__c10",
+    "type": "in_corpus",
+    "query": "Can I get cashless medical care at approved facilities through the Nalam 360 annual wellness program?",
+    "gold_chunk_id": "scheme_TN06__c10",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1429
+  },
+  {
+    "query_id": "Q_scheme_C06__c6",
+    "type": "in_corpus",
+    "query": "How can I submit my documents through the Rashtriya Arogya Nidhi program once I have the cost estimate from my doctor?",
+    "gold_chunk_id": "scheme_C06__c6",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1299
+  },
+  {
+    "query_id": "Q_scheme_TN05__c9",
+    "type": "in_corpus",
+    "query": "Will the Nammai Kaakkum 48 program cover my emergency medical bills without requiring any upfront payment during the initial two days?",
+    "gold_chunk_id": "scheme_TN05__c9",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.24
+  },
+  {
+    "query_id": "Q_scheme_C05__c2",
+    "type": "in_corpus",
+    "query": "Do I need to be below a certain income level to qualify for the Niramaya Health Insurance Scheme if I already have a disability certificate?",
+    "gold_chunk_id": "scheme_C05__c2",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0455,
+    "unigram_jaccard": 0.1818
+  },
+  {
+    "query_id": "Q_scheme_TN03__c5",
+    "type": "in_corpus",
+    "query": "Am I allowed to receive a second Amma Baby Care Kit if I already collected one previously?",
+    "gold_chunk_id": "scheme_TN03__c5",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.0952
+  },
+  {
+    "query_id": "Q_scheme_TN07__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Chief Minister's Elderly Health Insurance Scheme if I live in Tamil Nadu and just turned seventy?",
+    "gold_chunk_id": "scheme_TN07__c2",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2105,
+    "unigram_jaccard": 0.2683
+  },
+  {
+    "query_id": "Q_scheme_C01__c17",
+    "type": "in_corpus",
+    "query": "Are secondary and tertiary hospital stays covered under the Ayushman Bharat PMJAY health program?",
+    "gold_chunk_id": "scheme_C01__c17",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2727
+  },
+  {
+    "query_id": "Q_scheme_TN04__c4",
+    "type": "in_corpus",
+    "query": "Where can I get my diabetes screening done under the Amma Arokiya Scheme to ensure I receive cashless treatment?",
+    "gold_chunk_id": "scheme_TN04__c4",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2051
+  },
+  {
+    "query_id": "Q_scheme_C04__c5",
+    "type": "in_corpus",
+    "query": "Am I allowed to receive coverage under the Employees' State Insurance Scheme if my salary happens to surpass the standard wage limit?",
+    "gold_chunk_id": "scheme_C04__c5",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0526,
+    "unigram_jaccard": 0.175
+  },
+  {
+    "query_id": "Q_scheme_TN01__c7",
+    "type": "in_corpus",
+    "query": "Am I able to apply for the Chief Minister's Comprehensive Health Insurance Scheme if I currently live outside of Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN01__c7",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2105,
+    "unigram_jaccard": 0.2619
+  },
+  {
+    "query_id": "Q_scheme_C08__c0",
+    "type": "in_corpus",
+    "query": "Can I get free antenatal care at government facilities every month through the Pradhan Mantri Surakshit Matritva Abhiyan?",
+    "gold_chunk_id": "scheme_C08__c0",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1333,
+    "unigram_jaccard": 0.2745
+  },
+  {
+    "query_id": "Q_scheme_TN02__c6",
+    "type": "in_corpus",
+    "query": "How early do I need to register my pregnancy on the PICME portal to qualify for the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c6",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.15,
+    "unigram_jaccard": 0.1494
+  },
+  {
+    "query_id": "Q_scheme_TN02__c8",
+    "type": "in_corpus",
+    "query": "What is the total financial assistance provided to eligible expectant mothers under the Muthulakshmi Reddy Maternity Benefit Scheme?",
+    "gold_chunk_id": "scheme_TN02__c8",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1333,
+    "unigram_jaccard": 0.1636
+  },
+  {
+    "query_id": "Q_scheme_C06__c7",
+    "type": "in_corpus",
+    "query": "Where can I find enrollment instructions for the Rashtriya Arogya Nidhi program?",
+    "gold_chunk_id": "scheme_C06__c7",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1463
+  },
+  {
+    "query_id": "Q_scheme_TN01__c1",
+    "type": "in_corpus",
+    "query": "What is the annual financial coverage limit for my household under the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c1",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.25,
+    "unigram_jaccard": 0.2632
+  },
+  {
+    "query_id": "Q_scheme_C02__c0",
+    "type": "in_corpus",
+    "query": "As someone who just turned seventy, am I eligible to get the dedicated Ayushman Vay Vandana Card for free cashless hospital treatments in India?",
+    "gold_chunk_id": "scheme_C02__c0",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0476,
+    "unigram_jaccard": 0.1515
+  },
+  {
+    "query_id": "Q_scheme_C08__c4",
+    "type": "in_corpus",
+    "query": "Can I get cashless treatment for blood tests and ultrasound through Pradhan Mantri Surakshit Matritva Abhiyan if I go to a government hospital?",
+    "gold_chunk_id": "scheme_C08__c4",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1,
+    "unigram_jaccard": 0.3415
+  },
+  {
+    "query_id": "Q_scheme_C02__c11",
+    "type": "in_corpus",
+    "query": "Can I use my Ayushman Vay Vandana Card at any medical facility already covered by the standard PM-JAY hospital network?",
+    "gold_chunk_id": "scheme_C02__c11",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0556,
+    "unigram_jaccard": 0.1923
+  },
+  {
+    "query_id": "Q_scheme_C11__c9",
+    "type": "in_corpus",
+    "query": "Does the National Health Mission provide financial support for medical care throughout public facilities in India?",
+    "gold_chunk_id": "scheme_C11__c9",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1304
+  },
+  {
+    "query_id": "Q_scheme_C10__c1",
+    "type": "in_corpus",
+    "query": "Under the Janani Suraksha Yojana scheme, how is the financial assistance amount determined for eligible beneficiaries?",
+    "gold_chunk_id": "scheme_C10__c1",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1282
+  },
+  {
+    "query_id": "Q_scheme_TN04__c10",
+    "type": "in_corpus",
+    "query": "At what age can individuals begin participating in the Amma Arokiya Scheme?",
+    "gold_chunk_id": "scheme_TN04__c10",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0476
+  },
+  {
+    "query_id": "Q_scheme_C01__c11",
+    "type": "in_corpus",
+    "query": "Under the AB-PMJAY program, is there a specific minimum age requirement for vulnerable household members to qualify?",
+    "gold_chunk_id": "scheme_C01__c11",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0909
+  },
+  {
+    "query_id": "Q_scheme_TN08__c5",
+    "type": "in_corpus",
+    "query": "Am I allowed to claim reimbursement for Ayurveda care under the Tamil Nadu New Health Insurance Scheme for employees?",
+    "gold_chunk_id": "scheme_TN08__c5",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.1915
+  },
+  {
+    "query_id": "Q_scheme_C05__c11",
+    "type": "in_corpus",
+    "query": "How do I sign up for the Niramaya Health Insurance Scheme through a registered disability organization?",
+    "gold_chunk_id": "scheme_C05__c11",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1429
+  },
+  {
+    "query_id": "Q_scheme_TN09__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to prepare to enroll in the Tamil Nadu New Health Insurance Scheme for pensioners?",
+    "gold_chunk_id": "scheme_TN09__c3",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1875,
+    "unigram_jaccard": 0.1633
+  },
+  {
+    "query_id": "Q_scheme_C07__c8",
+    "type": "in_corpus",
+    "query": "Under the Pradhan Mantri Matru Vandana Yojana, what is the total financial benefit provided if my second child happens to be a girl?",
+    "gold_chunk_id": "scheme_C07__c8",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1,
+    "unigram_jaccard": 0.2167
+  },
+  {
+    "query_id": "Q_scheme_TN09__c10",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme 2026 for pensioners, what is the maximum financial coverage available if I am diagnosed with a specified illness?",
+    "gold_chunk_id": "scheme_TN09__c10",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.1739,
+    "unigram_jaccard": 0.359
+  },
+  {
+    "query_id": "Q_scheme_C07__c11",
+    "type": "in_corpus",
+    "query": "What documentation do I need to provide to enroll in the Pradhan Mantri Matru Vandana Yojana?",
+    "gold_chunk_id": "scheme_C07__c11",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0
+  },
+  {
+    "query_id": "Q_scheme_C02__c4",
+    "type": "in_corpus",
+    "query": "Can I get cashless coverage for my heart procedure at a network hospital using the Ayushman Vay Vandana Card?",
+    "gold_chunk_id": "scheme_C02__c4",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0625,
+    "unigram_jaccard": 0.186
+  },
+  {
+    "query_id": "Q_scheme_C08__c5",
+    "type": "in_corpus",
+    "query": "Are regular non-antenatal visits included in the coverage of the Pradhan Mantri Surakshit Matritva Abhiyan?",
+    "gold_chunk_id": "scheme_C08__c5",
+    "gold_parent_id": "scheme_C08",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1538,
+    "unigram_jaccard": 0.2105
+  },
+  {
+    "query_id": "Q_scheme_C02__c3",
+    "type": "in_corpus",
+    "query": "What paperwork is needed to apply for the Ayushman Vay Vandana Card for seniors?",
+    "gold_chunk_id": "scheme_C02__c3",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0909,
+    "unigram_jaccard": 0.1351
+  },
+  {
+    "query_id": "Q_scheme_C02__c6",
+    "type": "in_corpus",
+    "query": "What digital platform do I need to visit to get my Ayushman Vay Vandana Card for senior citizen coverage?",
+    "gold_chunk_id": "scheme_C02__c6",
+    "gold_parent_id": "scheme_C02",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0625,
+    "unigram_jaccard": 0.12
+  },
+  {
+    "query_id": "Q_scheme_C07__c6",
+    "type": "in_corpus",
+    "query": "Which local health worker should I approach to submit my Pradhan Mantri Matru Vandana Yojana application form?",
+    "gold_chunk_id": "scheme_C07__c6",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1429,
+    "unigram_jaccard": 0.1519
+  },
+  {
+    "query_id": "Q_scheme_TN05__c7",
+    "type": "in_corpus",
+    "query": "Am I eligible for the Nammai Kaakkum 48 program if I currently live outside of Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN05__c7",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1795
+  },
+  {
+    "query_id": "Q_scheme_C04__c11",
+    "type": "in_corpus",
+    "query": "Can I use the Employees' State Insurance Scheme for medical care if I live in one of the covered districts?",
+    "gold_chunk_id": "scheme_C04__c11",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0435
+  },
+  {
+    "query_id": "Q_scheme_C03__c7",
+    "type": "in_corpus",
+    "query": "Where can I find the registration guidelines for the Central Government Health Scheme operating in Tamil Nadu?",
+    "gold_chunk_id": "scheme_C03__c7",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.2368
+  },
+  {
+    "query_id": "Q_scheme_TN08__c10",
+    "type": "in_corpus",
+    "query": "Under the Tamil Nadu New Health Insurance Scheme 2026, what is the maximum coverage amount available for employees diagnosed with specified illnesses?",
+    "gold_chunk_id": "scheme_TN08__c10",
+    "gold_parent_id": "scheme_TN08",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2105,
+    "unigram_jaccard": 0.4167
+  },
+  {
+    "query_id": "Q_scheme_C07__c7",
+    "type": "in_corpus",
+    "query": "Where can I find the registration guidelines for the Pradhan Mantri Matru Vandana Yojana?",
+    "gold_chunk_id": "scheme_C07__c7",
+    "gold_parent_id": "scheme_C07",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.1818,
+    "unigram_jaccard": 0.1628
+  },
+  {
+    "query_id": "Q_scheme_C09__c4",
+    "type": "in_corpus",
+    "query": "Will the Janani Shishu Suraksha Karyakram cover my upcoming Caesarean delivery without any out-of-pocket payment?",
+    "gold_chunk_id": "scheme_C09__c4",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.1395
+  },
+  {
+    "query_id": "Q_scheme_TN04__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for preventative screenings through the Amma Arokiya Scheme if I live in Tamil Nadu and just turned thirty years old?",
+    "gold_chunk_id": "scheme_TN04__c2",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2045
+  },
+  {
+    "query_id": "Q_scheme_C03__c8",
+    "type": "in_corpus",
+    "query": "Under the Central Government Health Scheme, is there a specific yearly financial cap for my medical coverage, or is it managed differently?",
+    "gold_chunk_id": "scheme_C03__c8",
+    "gold_parent_id": "scheme_C03",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0526,
+    "unigram_jaccard": 0.1034
+  },
+  {
+    "query_id": "Q_scheme_TN06__c6",
+    "type": "in_corpus",
+    "query": "What identity documentation do I need to bring for registration under the Nalam 360 annual check-up?",
+    "gold_chunk_id": "scheme_TN06__c6",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1099
+  },
+  {
+    "query_id": "Q_scheme_TN05__c6",
+    "type": "in_corpus",
+    "query": "Which website should I visit to view the guidelines for the Nammai Kaakkum 48 program?",
+    "gold_chunk_id": "scheme_TN05__c6",
+    "gold_parent_id": "scheme_TN05",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1013
+  },
+  {
+    "query_id": "Q_scheme_C01__c1",
+    "type": "in_corpus",
+    "query": "How much financial coverage does my household get each year for medical treatments under the AB-PMJAY scheme?",
+    "gold_chunk_id": "scheme_C01__c1",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1304
+  },
+  {
+    "query_id": "Q_scheme_TN07__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to prepare to register for the Chief Minister's Elderly Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN07__c3",
+    "gold_parent_id": "scheme_TN07",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2667,
+    "unigram_jaccard": 0.2051
+  },
+  {
+    "query_id": "Q_scheme_TN06__c7",
+    "type": "in_corpus",
+    "query": "Am I eligible to apply for the Nalam 360 annual medical examination if my permanent residence is outside Tamil Nadu?",
+    "gold_chunk_id": "scheme_TN06__c7",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2
+  },
+  {
+    "query_id": "Q_scheme_TN09__c13",
+    "type": "in_corpus",
+    "query": "Will my outpatient hospital visits be paid for under the Tamil Nadu New Health Insurance Scheme 2026 for pensioners?",
+    "gold_chunk_id": "scheme_TN09__c13",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.25,
+    "unigram_jaccard": 0.2391
+  },
+  {
+    "query_id": "Q_scheme_TN01__c10",
+    "type": "in_corpus",
+    "query": "To qualify for the Chief Minister's Comprehensive Health Insurance Scheme, what are the specific residency and income requirements I need to meet?",
+    "gold_chunk_id": "scheme_TN01__c10",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1071
+  },
+  {
+    "query_id": "Q_scheme_TN09__c14",
+    "type": "in_corpus",
+    "query": "Where do I go to submit my paperwork for the Tamil Nadu New Health Insurance Scheme 2026 if I am retired?",
+    "gold_chunk_id": "scheme_TN09__c14",
+    "gold_parent_id": "scheme_TN09",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2222,
+    "unigram_jaccard": 0.1754
+  },
+  {
+    "query_id": "Q_scheme_C05__c0",
+    "type": "in_corpus",
+    "query": "Does the Niramaya Health Insurance Scheme cover outpatient department and therapy expenses for individuals with cerebral palsy?",
+    "gold_chunk_id": "scheme_C05__c0",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0714,
+    "unigram_jaccard": 0.193
+  },
+  {
+    "query_id": "Q_scheme_C09__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring to the hospital to receive benefits under the Janani Shishu Suraksha Karyakram?",
+    "gold_chunk_id": "scheme_C09__c3",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0625,
+    "unigram_jaccard": 0.093
+  },
+  {
+    "query_id": "Q_scheme_C11__c11",
+    "type": "in_corpus",
+    "query": "Under the National Health Mission, is there a fixed monetary coverage limit or unified policy for treatment?",
+    "gold_chunk_id": "scheme_C11__c11",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1111
+  },
+  {
+    "query_id": "Q_scheme_TN04__c3",
+    "type": "in_corpus",
+    "query": "What official screening records do I need to bring for my Amma Arokiya Scheme visit?",
+    "gold_chunk_id": "scheme_TN04__c3",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1765
+  },
+  {
+    "query_id": "Q_scheme_TN03__c2",
+    "type": "in_corpus",
+    "query": "Are newborns delivered at approved Tamil Nadu government health centers automatically qualified to receive the Amma Baby Care Kit?",
+    "gold_chunk_id": "scheme_TN03__c2",
+    "gold_parent_id": "scheme_TN03",
+    "four_gram_overlap_count": 2,
+    "four_gram_overlap_ratio": 0.125,
+    "unigram_jaccard": 0.2041
+  },
+  {
+    "query_id": "Q_scheme_TN04__c7",
+    "type": "in_corpus",
+    "query": "As someone living outside of Tamil Nadu, am I allowed to sign up for the Amma Arokiya Scheme, or should I look into my own local health coverage instead?",
+    "gold_chunk_id": "scheme_TN04__c7",
+    "gold_parent_id": "scheme_TN04",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.2128
+  },
+  {
+    "query_id": "Q_scheme_C04__c6",
+    "type": "in_corpus",
+    "query": "What documents do I need to submit to link my family and get my ESIC e-Pehchan Card?",
+    "gold_chunk_id": "scheme_C04__c6",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0667,
+    "unigram_jaccard": 0.1169
+  },
+  {
+    "query_id": "Q_scheme_TN01__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring to enroll in the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c3",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2667,
+    "unigram_jaccard": 0.1556
+  },
+  {
+    "query_id": "Q_scheme_C01__c6",
+    "type": "in_corpus",
+    "query": "What documents do I need to bring to an empanelled hospital for cashless admission under the AB-PMJAY scheme?",
+    "gold_chunk_id": "scheme_C01__c6",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0625,
+    "unigram_jaccard": 0.1084
+  },
+  {
+    "query_id": "Q_scheme_TN02__c2",
+    "type": "in_corpus",
+    "query": "Am I eligible for financial assistance under the Dr. Muthulakshmi Reddy Maternity Benefit Scheme if my household does not meet the Below Poverty Line threshold?",
+    "gold_chunk_id": "scheme_TN02__c2",
+    "gold_parent_id": "scheme_TN02",
+    "four_gram_overlap_count": 3,
+    "four_gram_overlap_ratio": 0.1364,
+    "unigram_jaccard": 0.1923
+  },
+  {
+    "query_id": "Q_scheme_C11__c1",
+    "type": "in_corpus",
+    "query": "Can I get cashless medical care at approved facilities through the National Health Mission?",
+    "gold_chunk_id": "scheme_C11__c1",
+    "gold_parent_id": "scheme_C11",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1786
+  },
+  {
+    "query_id": "Q_scheme_C10__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring to qualify for the Janani Suraksha Yojana benefits?",
+    "gold_chunk_id": "scheme_C10__c3",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0952
+  },
+  {
+    "query_id": "Q_scheme_C09__c7",
+    "type": "in_corpus",
+    "query": "How do I sign up for the Janani Shishu Suraksha Karyakram program locally?",
+    "gold_chunk_id": "scheme_C09__c7",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.1,
+    "unigram_jaccard": 0.1395
+  },
+  {
+    "query_id": "Q_scheme_C04__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to bring to enroll in the Employees' State Insurance Scheme?",
+    "gold_chunk_id": "scheme_C04__c3",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0833,
+    "unigram_jaccard": 0.1053
+  },
+  {
+    "query_id": "Q_scheme_C01__c15",
+    "type": "in_corpus",
+    "query": "Can I sign up for the AB-PMJAY healthcare program locally in my current state, or do the enrollment steps change depending on where I live?",
+    "gold_chunk_id": "scheme_C01__c15",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0909
+  },
+  {
+    "query_id": "Q_scheme_C01__c16",
+    "type": "in_corpus",
+    "query": "Under the AB-PMJAY program, what is the maximum financial coverage provided for listed medical packages per family annually?",
+    "gold_chunk_id": "scheme_C01__c16",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.1111
+  },
+  {
+    "query_id": "Q_scheme_TN06__c16",
+    "type": "in_corpus",
+    "query": "Am I eligible for the annual free health check-up through the Nalam 360 initiative?",
+    "gold_chunk_id": "scheme_TN06__c16",
+    "gold_parent_id": "scheme_TN06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0435
+  },
+  {
+    "query_id": "Q_scheme_C04__c0",
+    "type": "in_corpus",
+    "query": "Are maternity and hospitalization expenses for organized-sector workers covered under the Employees' State Insurance Scheme?",
+    "gold_chunk_id": "scheme_C04__c0",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0769,
+    "unigram_jaccard": 0.1887
+  },
+  {
+    "query_id": "Q_scheme_C04__c8",
+    "type": "in_corpus",
+    "query": "As a worker with a disability making twenty-four thousand monthly, am I eligible to receive medical coverage through the Employees' State Insurance Scheme?",
+    "gold_chunk_id": "scheme_C04__c8",
+    "gold_parent_id": "scheme_C04",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0476,
+    "unigram_jaccard": 0.1159
+  },
+  {
+    "query_id": "Q_scheme_C06__c3",
+    "type": "in_corpus",
+    "query": "What paperwork do I need to submit when applying for financial assistance through the Rashtriya Arogya Nidhi program?",
+    "gold_chunk_id": "scheme_C06__c3",
+    "gold_parent_id": "scheme_C06",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.087
+  },
+  {
+    "query_id": "Q_scheme_C09__c10",
+    "type": "in_corpus",
+    "query": "Under the Janani Shishu Suraksha Karyakram, are meals provided to patients during their hospital stay?",
+    "gold_chunk_id": "scheme_C09__c10",
+    "gold_parent_id": "scheme_C09",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0435
+  },
+  {
+    "query_id": "Q_scheme_C10__c9",
+    "type": "in_corpus",
+    "query": "Will I get any money to help cover the costs if I choose to give birth at a hospital through the Janani Suraksha Yojana?",
+    "gold_chunk_id": "scheme_C10__c9",
+    "gold_parent_id": "scheme_C10",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0357
+  },
+  {
+    "query_id": "Q_scheme_TN01__c0",
+    "type": "in_corpus",
+    "query": "How much monetary coverage does my family get each year for cashless hospital stays under the Chief Minister's Comprehensive Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_TN01__c0",
+    "gold_parent_id": "scheme_TN01",
+    "four_gram_overlap_count": 4,
+    "four_gram_overlap_ratio": 0.2,
+    "unigram_jaccard": 0.1875
+  },
+  {
+    "query_id": "Q_scheme_C01__c12",
+    "type": "in_corpus",
+    "query": "What original paperwork do I need to bring to qualify for the Ayushman Bharat PM-JAY medical coverage?",
+    "gold_chunk_id": "scheme_C01__c12",
+    "gold_parent_id": "scheme_C01",
+    "four_gram_overlap_count": 0,
+    "four_gram_overlap_ratio": 0.0,
+    "unigram_jaccard": 0.0816
+  },
+  {
+    "query_id": "Q_scheme_C05__c1",
+    "type": "in_corpus",
+    "query": "What is the maximum yearly reimbursement limit provided for under the Niramaya Health Insurance Scheme?",
+    "gold_chunk_id": "scheme_C05__c1",
+    "gold_parent_id": "scheme_C05",
+    "four_gram_overlap_count": 1,
+    "four_gram_overlap_ratio": 0.0833,
+    "unigram_jaccard": 0.1935
+  }
+]

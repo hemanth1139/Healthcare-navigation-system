@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you feel a full bladder or have trouble starting or stopping urination?\",\"options\":null,\"symptoms\":[\"flank_pain\",\"radiating_pain\",\"hematuria\",\"nausea\",\"pain_waves\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

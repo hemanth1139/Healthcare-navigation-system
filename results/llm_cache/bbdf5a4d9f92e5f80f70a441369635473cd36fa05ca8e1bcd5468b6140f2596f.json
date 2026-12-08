@@ -1,0 +1,7 @@
+{
+  "text": "Could I still have an infected joint requiring emergency care if I don't have a high temperature, given that I take steroids and have diabetes?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 213,
+  "tokens_out": 29
+}

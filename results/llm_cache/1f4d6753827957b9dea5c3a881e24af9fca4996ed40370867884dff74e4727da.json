@@ -1,0 +1,7 @@
+{
+  "text": "This summary provides clinical reference guidance based on the provided guidelines and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Any headache with \"thunderclap\" onset (peaking within 1 minute) requires immediate emergency evaluation to exclude subarachnoid hemorrhage, regardless of the absence of neck stiffness or a normal initial neurological exam [2, 4]. Other red flags requiring urgent or emergency attention include fever, stiff neck, vomiting, confusion, non-blanching rash, focal neurological deficits, papilledema, or headache worsening with coughing or recumbency [1, 3, 4].\n*   **Triage Considerations:** Primary migraine is only considered after excluding secondary causes, including thunderclap onset, meningeal signs, and other red flags [1, 4]. While hemodynamically stable patients matching typical migraine without red flags may be triaged as non-urgent, the presence of sudden, severe onset necessitates emergency screening [1, 2].\n*   **Emergency Navigation:** Patients presenting with high fever, stiff neck, vomiting, confusion, or non-blanching rash must be navigated immediately to an emergency hospital [3].\n*   **Return Precautions:** Patients discharged with a headache diagnosis should be provided with strict emergency return warnings for symptoms including fever, stiff neck, visual loss, limb weakness, confusion, or any recurrence of sudden, severe headache [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1191,
+  "tokens_out": 287
+}

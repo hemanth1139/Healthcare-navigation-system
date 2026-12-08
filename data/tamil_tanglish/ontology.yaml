@@ -1,0 +1,1043 @@
+version: 1
+states:
+  - present
+  - absent
+  - unknown
+items:
+  # --- Breathing / Respiratory (10) ---
+  - id: not_breathing
+    label_en: Not breathing or gasping
+    label_ta:
+      text: மூச்சு விடவில்லை அல்லது திணறுகிறார்
+      review: needed
+    synonyms_en: [stopped breathing, not breathing, apnea, gasping only]
+    synonyms_ta:
+      - term: மூச்சு இல்லை
+        review: needed
+      - term: மூச்சு நின்றுவிட்டது
+        review: needed
+    synonyms_tanglish:
+      - term: moochu illai
+        review: needed
+      - term: moochu nindruvittathu
+        review: needed
+    body_system: respiratory
+
+  - id: shortness_of_breath
+    label_en: Difficulty breathing or shortness of breath
+    label_ta:
+      text: மூச்சுத்திணறல்
+      review: needed
+    synonyms_en: [shortness of breath, difficulty breathing, breathless, dyspnoea, gasping for air]
+    synonyms_ta:
+      - term: மூச்சு திணறல்
+        review: needed
+      - term: மூச்சு விட சிரமம்
+        review: needed
+    synonyms_tanglish:
+      - term: moochu thinaral
+        review: needed
+      - term: moochu vida kashtam
+        review: needed
+    body_system: respiratory
+
+  - id: choking_airway_obstruction
+    label_en: Choking or blocked airway
+    label_ta:
+      text: தொண்டையில் அடைப்பு / புரையேறுதல்
+      review: needed
+    synonyms_en: [choking, airway blocked, cannot swallow saliva, food stuck in airway]
+    synonyms_ta:
+      - term: தொண்டை அடைப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: thondai adaippu
+        review: needed
+    body_system: respiratory
+
+  - id: stridor
+    label_en: High-pitched noisy breathing (stridor)
+    label_ta:
+      text: மூச்சு விடும்போது சத்தம் (ஸ்ட்ரைடர்)
+      review: needed
+    synonyms_en: [stridor, noisy harsh breathing, barking cough with noise]
+    synonyms_ta:
+      - term: மூச்சு சத்தம்
+        review: needed
+    synonyms_tanglish:
+      - term: moochu satham
+        review: needed
+    body_system: respiratory
+
+  - id: cyanosis_blue_lips
+    label_en: Blue or grey lips or tongue
+    label_ta:
+      text: உதடு அல்லது நாக்கு நீல நிறமாக மாறுதல்
+      review: needed
+    synonyms_en: [blue lips, blue tongue, cyanosis, turning blue]
+    synonyms_ta:
+      - term: உதடு நீலம்
+        review: needed
+    synonyms_tanglish:
+      - term: udhadu neelam
+        review: needed
+    body_system: respiratory
+
+  - id: unable_to_speak_sentences
+    label_en: Unable to speak full sentences due to breathlessness
+    label_ta:
+      text: மூச்சுத்திணறலால் முழுமையாக பேச முடியவில்லை
+      review: needed
+    synonyms_en: [cannot speak full sentences, speaking in single words, too breathless to talk]
+    synonyms_ta:
+      - term: பேச முடியவில்லை
+        review: needed
+    synonyms_tanglish:
+      - term: pesa mudiyavillai
+        review: needed
+    body_system: respiratory
+
+  - id: wheezing
+    label_en: Wheezing or whistling chest sound
+    label_ta:
+      text: மார்பில் விசில் சத்தம் / வீசிங்
+      review: needed
+    synonyms_en: [wheezing, whistling breath, asthma attack]
+    synonyms_ta:
+      - term: இளைப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: ilaippu
+        review: needed
+      - term: wheezing
+        review: needed
+    body_system: respiratory
+
+  - id: coughing_blood
+    label_en: Coughing up blood
+    label_ta:
+      text: இருமலில் ரத்தம்
+      review: needed
+    synonyms_en: [coughing blood, hemoptysis, blood in sputum]
+    synonyms_ta:
+      - term: சளியில் ரத்தம்
+        review: needed
+    synonyms_tanglish:
+      - term: irumalil ratham
+        review: needed
+    body_system: respiratory
+
+  - id: fast_breathing
+    label_en: Fast or rapid breathing
+    label_ta:
+      text: வேகமாக மூச்சு விடுதல்
+      review: needed
+    synonyms_en: [fast breathing, rapid breathing, tachypnea]
+    synonyms_ta:
+      - term: வேகமான மூச்சு
+        review: needed
+    synonyms_tanglish:
+      - term: vegamaga moochu
+        review: needed
+    body_system: respiratory
+
+  - id: chest_indrawing
+    label_en: Lower chest wall pulling inward while breathing
+    label_ta:
+      text: மூச்சு விடும்போது நெஞ்சு உள்ளே இழுத்தல்
+      review: needed
+    synonyms_en: [chest indrawing, ribs pulling in, retractions]
+    synonyms_ta:
+      - term: நெஞ்சு உள்ளே இழுக்குது
+        review: needed
+    synonyms_tanglish:
+      - term: nenju ulle izhukuthu
+        review: needed
+    body_system: respiratory
+
+  # --- Chest / Cardiovascular (8) ---
+  - id: chest_pain
+    label_en: Chest pain or pressure
+    label_ta:
+      text: நெஞ்சு வலி
+      review: needed
+    synonyms_en: [chest pain, central chest pain, crushing chest pain, chest tightness]
+    synonyms_ta:
+      - term: நெஞ்சு வலி
+        review: needed
+      - term: மார்பு வலி
+        review: needed
+    synonyms_tanglish:
+      - term: nenju vali
+        review: needed
+      - term: maarbu vali
+        review: needed
+    body_system: cardiovascular
+
+  - id: pain_radiating_arm_jaw
+    label_en: Pain spreading to left arm, jaw, neck, or back
+    label_ta:
+      text: கை, தாடை அல்லது முதுகுக்கு பரவும் வலி
+      review: needed
+    synonyms_en: [pain radiating to arm, jaw pain with chest pain, left arm pain]
+    synonyms_ta:
+      - term: இடது கை வலி
+        review: needed
+    synonyms_tanglish:
+      - term: idathu kai vali
+        review: needed
+    body_system: cardiovascular
+
+  - id: cold_sweat
+    label_en: Cold sweats or clammy skin
+    label_ta:
+      text: குளிர்ந்த வியர்வை
+      review: needed
+    synonyms_en: [cold sweat, sweating profusely, diaphoresis, clammy]
+    synonyms_ta:
+      - term: வியர்த்து கொட்டுது
+        review: needed
+    synonyms_tanglish:
+      - term: vervai kottuthu
+        review: needed
+      - term: kulirntha viyarvai
+        review: needed
+    body_system: cardiovascular
+
+  - id: palpitations
+    label_en: Rapid or irregular heartbeat
+    label_ta:
+      text: நெஞ்சு படபடப்பு
+      review: needed
+    synonyms_en: [palpitations, racing heart, pounding heart]
+    synonyms_ta:
+      - term: நெஞ்சு படபடப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: nenju padapadappu
+        review: needed
+    body_system: cardiovascular
+
+  - id: fainting_syncope
+    label_en: Fainting or brief loss of consciousness
+    label_ta:
+      text: மயக்கம் போட்டு விழுதல்
+      review: needed
+    synonyms_en: [fainted, fainting, passed out, syncope, collapsed]
+    synonyms_ta:
+      - term: மயக்கம்
+        review: needed
+      - term: மயங்கி விழுந்தார்
+        review: needed
+    synonyms_tanglish:
+      - term: mayakkam
+        review: needed
+      - term: mayangi vizhunthar
+        review: needed
+    body_system: cardiovascular
+
+  - id: severe_dizziness
+    label_en: Severe dizziness or lightheadedness
+    label_ta:
+      text: கடுமையான தலைசுற்றல்
+      review: needed
+    synonyms_en: [severe dizziness, spinning head, lightheaded]
+    synonyms_ta:
+      - term: தலை சுற்றல்
+        review: needed
+    synonyms_tanglish:
+      - term: thalai sutral
+        review: needed
+    body_system: cardiovascular
+
+  - id: sudden_leg_swelling
+    label_en: Sudden painful swelling of one leg
+    label_ta:
+      text: ஒரு காலில் திடீர் வீக்கம் மற்றும் வலி
+      review: needed
+    synonyms_en: [one leg swollen, painful swollen calf]
+    synonyms_ta:
+      - term: கால் வீக்கம்
+        review: needed
+    synonyms_tanglish:
+      - term: kaal veekkam
+        review: needed
+    body_system: cardiovascular
+
+  - id: known_heart_disease
+    label_en: Known heart condition or hypertension
+    label_ta:
+      text: இதய நோய் அல்லது இரத்த அழுத்தம் உள்ளது
+      review: needed
+    synonyms_en: [heart patient, coronary disease, high bp, cardiac history]
+    synonyms_ta:
+      - term: இதய நோய்
+        review: needed
+    synonyms_tanglish:
+      - term: heart patient
+        review: needed
+    body_system: cardiovascular
+
+  # --- Brain / Neurological (10) ---
+  - id: unresponsive
+    label_en: Unconscious or unresponsive
+    label_ta:
+      text: சுயநினைவின்மை / பேசினால் பதிலளிக்கவில்லை
+      review: needed
+    synonyms_en: [unconscious, unresponsive, not waking up, coma]
+    synonyms_ta:
+      - term: சுயநினைவு இல்லை
+        review: needed
+      - term: உணர்வு இல்லை
+        review: needed
+    synonyms_tanglish:
+      - term: suyaninaivu illai
+        review: needed
+      - term: unarvu illai
+        review: needed
+    body_system: neurological
+
+  - id: seizure_fits
+    label_en: Seizure, convulsions, or fits
+    label_ta:
+      text: வலிப்பு
+      review: needed
+    synonyms_en: [seizure, fits, convulsions, jerking body]
+    synonyms_ta:
+      - term: வலிப்பு
+        review: needed
+      - term: காக்கை வலிப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: valippu
+        review: needed
+      - term: fits
+        review: needed
+    body_system: neurological
+
+  - id: face_droop
+    label_en: Sudden facial droop on one side
+    label_ta:
+      text: முகம் ஒரு பக்கமாக கோணுதல்
+      review: needed
+    synonyms_en: [face droop, facial asymmetry, crooked smile]
+    synonyms_ta:
+      - term: முகம் கோணுதல்
+        review: needed
+    synonyms_tanglish:
+      - term: mugam konuthal
+        review: needed
+    body_system: neurological
+
+  - id: one_sided_weakness
+    label_en: Sudden weakness or numbness in one arm or leg
+    label_ta:
+      text: ஒரு பக்க கை அல்லது கால் பலவீனம்
+      review: needed
+    synonyms_en: [arm weakness, leg weakness, paralysis, one side numb, cannot lift arm]
+    synonyms_ta:
+      - term: கை கால் செயலிழப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: kai kaal velai seiyavillai
+        review: needed
+    body_system: neurological
+
+  - id: slurred_speech
+    label_en: Sudden slurred speech or difficulty speaking
+    label_ta:
+      text: திடீரென பேச்சு குளறுதல்
+      review: needed
+    synonyms_en: [slurred speech, trouble speaking, confused speech, aphasia]
+    synonyms_ta:
+      - term: பேச்சு குளறுது
+        review: needed
+    synonyms_tanglish:
+      - term: pechu kularuthu
+        review: needed
+    body_system: neurological
+
+  - id: sudden_severe_headache
+    label_en: Sudden worst-ever severe headache
+    label_ta:
+      text: திடீர் கடுமையான தலைவலி
+      review: needed
+    synonyms_en: [thunderclap headache, worst headache, sudden severe headache]
+    synonyms_ta:
+      - term: கடுமையான தலைவலி
+        review: needed
+    synonyms_tanglish:
+      - term: kadumaiyana thalaivali
+        review: needed
+    body_system: neurological
+
+  - id: neck_stiffness
+    label_en: Stiff neck with pain on bending forward
+    label_ta:
+      text: கழுத்து விறைப்பு
+      review: needed
+    synonyms_en: [stiff neck, neck stiffness, cannot bend neck]
+    synonyms_ta:
+      - term: கழுத்து விறைப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: kazhuthu viraippu
+        review: needed
+    body_system: neurological
+
+  - id: confusion_agitation
+    label_en: New confusion, disorientation, or drowsiness
+    label_ta:
+      text: குழப்பம் அல்லது அதிக மந்தநிலை
+      review: needed
+    synonyms_en: [confused, disoriented, delirious, unusually drowsy]
+    synonyms_ta:
+      - term: குழப்பம்
+        review: needed
+    synonyms_tanglish:
+      - term: kuzhappam
+        review: needed
+    body_system: neurological
+
+  - id: photophobia
+    label_en: Painful sensitivity to bright light
+    label_ta:
+      text: வெளிச்சம் பார்க்க முடியாமை
+      review: needed
+    synonyms_en: [photophobia, light hurts eyes]
+    synonyms_ta:
+      - term: வெளிச்சம் பார்க்க கஷ்டம்
+        review: needed
+    synonyms_tanglish:
+      - term: velicham paarka kashtam
+        review: needed
+    body_system: neurological
+
+  - id: sudden_vision_loss
+    label_en: Sudden blurred or lost vision
+    label_ta:
+      text: திடீர் பார்வை மங்குதல் அல்லது இழப்பு
+      review: needed
+    synonyms_en: [sudden vision loss, sudden blurry vision, double vision]
+    synonyms_ta:
+      - term: பார்வை மங்குதல்
+        review: needed
+    synonyms_tanglish:
+      - term: paarvai manguthal
+        review: needed
+    body_system: neurological
+
+  # --- Bleeding / Injury / Trauma (10) ---
+  - id: severe_bleeding
+    label_en: Heavy or uncontrolled bleeding
+    label_ta:
+      text: அதிக இரத்தப்போக்கு
+      review: needed
+    synonyms_en: [severe bleeding, heavy bleeding, spurting blood, uncontrolled bleeding]
+    synonyms_ta:
+      - term: அதிக ரத்தப்போக்கு
+        review: needed
+      - term: ரத்தம் நிற்கவில்லை
+        review: needed
+    synonyms_tanglish:
+      - term: adhiga rathapokku
+        review: needed
+      - term: ratham nirkavillai
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: major_trauma
+    label_en: Major road accident, fall from height, or crush injury
+    label_ta:
+      text: பெரும் விபத்து அல்லது உயரத்திலிருந்து விழுதல்
+      review: needed
+    synonyms_en: [road accident, fall from height, severe injury, major trauma]
+    synonyms_ta:
+      - term: பெரிய விபத்து
+        review: needed
+    synonyms_tanglish:
+      - term: periya vibathu
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: head_injury
+    label_en: Head injury
+    label_ta:
+      text: தலையில் அடி
+      review: needed
+    synonyms_en: [head injury, hit head, scalp wound]
+    synonyms_ta:
+      - term: தலையில் அடி
+        review: needed
+    synonyms_tanglish:
+      - term: thalaiyil adi
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: loc_after_injury
+    label_en: Loss of consciousness or vomiting after head injury
+    label_ta:
+      text: அடிபட்ட பின் மயக்கம் அல்லது வாந்தி
+      review: needed
+    synonyms_en: [blacked out after fall, vomiting after head hit]
+    synonyms_ta:
+      - term: அடிபட்டு மயக்கம்
+        review: needed
+    synonyms_tanglish:
+      - term: adipattu mayakkam
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: deep_large_burn
+    label_en: Large, deep, or face/hand/airway burn
+    label_ta:
+      text: பெரிய அல்லது ஆழமான தீக்காயம்
+      review: needed
+    synonyms_en: [severe burn, large burn, burn on face, chemical burn]
+    synonyms_ta:
+      - term: பெரிய தீக்காயம்
+        review: needed
+    synonyms_tanglish:
+      - term: periya theekayam
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: suspected_fracture
+    label_en: Suspected broken bone or limb deformity
+    label_ta:
+      text: எலும்பு முறிவு சந்தேகம்
+      review: needed
+    synonyms_en: [broken bone, fracture, deformed limb, cannot move limb]
+    synonyms_ta:
+      - term: எலும்பு முறிவு
+        review: needed
+    synonyms_tanglish:
+      - term: elumbu murivu
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: vomiting_blood
+    label_en: Vomiting blood or coffee-ground material
+    label_ta:
+      text: ரத்த வாந்தி
+      review: needed
+    synonyms_en: [vomiting blood, hematemesis, blood in vomit]
+    synonyms_ta:
+      - term: ரத்த வாந்தி
+        review: needed
+    synonyms_tanglish:
+      - term: ratha vaanthi
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: black_tarry_stool
+    label_en: Black tarry stool or blood in stool
+    label_ta:
+      text: கருப்பு மலம் அல்லது மலத்தில் ரத்தம்
+      review: needed
+    synonyms_en: [black stool, tarry stool, blood in stool, rectal bleeding]
+    synonyms_ta:
+      - term: மலத்தில் ரத்தம்
+        review: needed
+    synonyms_tanglish:
+      - term: malathil ratham
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: deep_wound_needing_stitches
+    label_en: Deep cut or wound needing stitches
+    label_ta:
+      text: தையல் தேவைப்படும் ஆழமான காயம்
+      review: needed
+    synonyms_en: [deep cut, gaping wound, needs stitches]
+    synonyms_ta:
+      - term: ஆழமான வெட்டு காயம்
+        review: needed
+    synonyms_tanglish:
+      - term: aazhamana vettu kayam
+        review: needed
+    body_system: trauma_bleeding
+
+  - id: penetrating_eye_injury
+    label_en: Serious eye injury or chemical splash in eye
+    label_ta:
+      text: கண்ணில் கடுமையான காயம்
+      review: needed
+    synonyms_en: [eye injury, chemical in eye, cut on eye]
+    synonyms_ta:
+      - term: கண்ணில் காயம்
+        review: needed
+    synonyms_tanglish:
+      - term: kannil kayam
+        review: needed
+    body_system: trauma_bleeding
+
+  # --- Pregnancy / Obstetric (8) ---
+  - id: vaginal_bleeding_pregnancy
+    label_en: Vaginal bleeding during pregnancy
+    label_ta:
+      text: கர்ப்ப காலத்தில் இரத்தப்போக்கு
+      review: needed
+    synonyms_en: [bleeding in pregnancy, pregnant and bleeding]
+    synonyms_ta:
+      - term: கர்ப்பத்தில் ரத்தப்போக்கு
+        review: needed
+    synonyms_tanglish:
+      - term: karpathil rathapokku
+        review: needed
+    body_system: obstetric
+
+  - id: severe_abdominal_pain_pregnancy
+    label_en: Severe abdominal or pelvic pain during pregnancy
+    label_ta:
+      text: கர்ப்ப காலத்தில் கடுமையான வயிற்று வலி
+      review: needed
+    synonyms_en: [severe belly pain pregnant, contractions preterm]
+    synonyms_ta:
+      - term: கர்ப்பத்தில் வயிற்று வலி
+        review: needed
+    synonyms_tanglish:
+      - term: karpathil vayiru vali
+        review: needed
+    body_system: obstetric
+
+  - id: reduced_fetal_movement
+    label_en: Decreased or absent baby movements in pregnancy
+    label_ta:
+      text: குழந்தையின் அசைவு குறைதல்
+      review: needed
+    synonyms_en: [baby not moving, reduced fetal movements]
+    synonyms_ta:
+      - term: குழந்தை அசைவு இல்லை
+        review: needed
+    synonyms_tanglish:
+      - term: kuzhanthai asaivu illai
+        review: needed
+    body_system: obstetric
+
+  - id: pregnancy_preeclampsia_signs
+    label_en: Severe headache, blurred vision, or upper belly pain in pregnancy
+    label_ta:
+      text: கர்ப்பத்தில் தலைவலி மற்றும் பார்வை மங்குதல்
+      review: needed
+    synonyms_en: [preeclampsia signs, blurred vision pregnant, swelling face pregnant]
+    synonyms_ta:
+      - term: கர்ப்பத்தில் முகம் வீக்கம்
+        review: needed
+    synonyms_tanglish:
+      - term: karpathil mugam veekkam
+        review: needed
+    body_system: obstetric
+
+  - id: preterm_water_break
+    label_en: Fluid leaking or water breaking before term
+    label_ta:
+      text: பனிக்குடம் உடைதல்
+      review: needed
+    synonyms_en: [water broke, fluid leaking pregnant]
+    synonyms_ta:
+      - term: பனிக்குடம் உடைந்தது
+        review: needed
+    synonyms_tanglish:
+      - term: panikudam udainthathu
+        review: needed
+    body_system: obstetric
+
+  - id: postpartum_heavy_bleeding
+    label_en: Heavy bleeding after childbirth
+    label_ta:
+      text: பிரசவத்திற்கு பின் அதிக இரத்தப்போக்கு
+      review: needed
+    synonyms_en: [postpartum hemorrhage, heavy bleeding after delivery]
+    synonyms_ta:
+      - term: பிரசவத்திற்கு பின் ரத்தப்போக்கு
+        review: needed
+    synonyms_tanglish:
+      - term: prasavam pin rathapokku
+        review: needed
+    body_system: obstetric
+
+  - id: postpartum_fever
+    label_en: Fever or foul-smelling discharge after childbirth
+    label_ta:
+      text: பிரசவத்திற்கு பின் காய்ச்சல்
+      review: needed
+    synonyms_en: [fever after delivery, postpartum infection]
+    synonyms_ta:
+      - term: பிரசவ காய்ச்சல்
+        review: needed
+    synonyms_tanglish:
+      - term: prasava kaichal
+        review: needed
+    body_system: obstetric
+
+  - id: labour_pain_active
+    label_en: Regular painful labour contractions
+    label_ta:
+      text: பிரசவ வலி
+      review: needed
+    synonyms_en: [labour pains, contractions every 5 minutes]
+    synonyms_ta:
+      - term: பிரசவ வலி
+        review: needed
+    synonyms_tanglish:
+      - term: prasava vali
+        review: needed
+    body_system: obstetric
+
+  # --- Child Under 5 / Pediatric (8) ---
+  - id: unable_to_drink_breastfeed
+    label_en: Child unable to drink or breastfeed
+    label_ta:
+      text: குழந்தை பால் குடிக்க அல்லது தண்ணீர் குடிக்க முடியவில்லை
+      review: needed
+    synonyms_en: [unable to breastfeed, cannot drink, refuses feeds]
+    synonyms_ta:
+      - term: பால் குடிக்கவில்லை
+        review: needed
+    synonyms_tanglish:
+      - term: paal kudikkavillai
+        review: needed
+    body_system: pediatric
+
+  - id: vomits_everything
+    label_en: Child vomits everything taken in
+    label_ta:
+      text: எதை கொடுத்தாலும் வாந்தி எடுத்தல்
+      review: needed
+    synonyms_en: [vomits everything, cannot keep fluids down]
+    synonyms_ta:
+      - term: எல்லாம் வாந்தி
+        review: needed
+    synonyms_tanglish:
+      - term: ellam vaanthi
+        review: needed
+    body_system: pediatric
+
+  - id: child_lethargic
+    label_en: Child unusually sleepy, floppy, or hard to wake
+    label_ta:
+      text: குழந்தை மிகவும் சோர்வாக அல்லது மந்தமாக இருத்தல்
+      review: needed
+    synonyms_en: [lethargic child, floppy baby, difficult to wake]
+    synonyms_ta:
+      - term: குழந்தை சோர்வு
+        review: needed
+    synonyms_tanglish:
+      - term: kuzhanthai sorvu
+        review: needed
+    body_system: pediatric
+
+  - id: sunken_eyes_dehydration
+    label_en: Sunken eyes, dry mouth, or no tears / urine (dehydration)
+    label_ta:
+      text: கண்கள் குழி விழுதல் / நீர்ச்சத்து குறைபாடு
+      review: needed
+    synonyms_en: [sunken eyes, severe dehydration, no wet diapers, dry mouth]
+    synonyms_ta:
+      - term: கண் குழி விழுந்தது
+        review: needed
+    synonyms_tanglish:
+      - term: neer sathu kuraivu
+        review: needed
+    body_system: pediatric
+
+  - id: inconsolable_crying
+    label_en: Persistent high-pitched inconsolable crying
+    label_ta:
+      text: நிறுத்த முடியாத தொடர் அழுகை
+      review: needed
+    synonyms_en: [inconsolable crying, high pitched cry, won't stop crying]
+    synonyms_ta:
+      - term: விடாமல் அழுகை
+        review: needed
+    synonyms_tanglish:
+      - term: vidaamal azhugai
+        review: needed
+    body_system: pediatric
+
+  - id: non_blanching_rash
+    label_en: Rash that does not fade when pressed with glass
+    label_ta:
+      text: அழுத்தினால் மறையாத தோல் தடிப்பு
+      review: needed
+    synonyms_en: [non blanching rash, purple spots, petechial rash]
+    synonyms_ta:
+      - term: மறையாத தடிப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: maraiyatha thadippu
+        review: needed
+    body_system: pediatric
+
+  - id: ear_pain_discharge_child
+    label_en: Ear pain or pus discharge in child
+    label_ta:
+      text: காது வலி அல்லது சீழ் வடிதல்
+      review: needed
+    synonyms_en: [ear pain, ear discharge, pulling ear]
+    synonyms_ta:
+      - term: காது வலி
+        review: needed
+    synonyms_tanglish:
+      - term: kaadhu vali
+        review: needed
+    body_system: pediatric
+
+  - id: umbilical_redness_newborn
+    label_en: Newborn umbilicus red or draining pus
+    label_ta:
+      text: பச்சிளம் குழந்தையின் தொப்புள்கொடி சிவப்பு அல்லது சீழ்
+      review: needed
+    synonyms_en: [umbilical infection, red belly button newborn]
+    synonyms_ta:
+      - term: தொப்புள் சிவப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: thoppul sivappu
+        review: needed
+    body_system: pediatric
+
+  # --- Poisoning / Bites / Anaphylaxis (6) ---
+  - id: snake_bite
+    label_en: Snake bite
+    label_ta:
+      text: பாம்பு கடி
+      review: needed
+    synonyms_en: [snake bite, snakebite, bitten by snake]
+    synonyms_ta:
+      - term: பாம்பு கடி
+        review: needed
+      - term: பாம்பு கடித்துவிட்டது
+        review: needed
+    synonyms_tanglish:
+      - term: paambu kadi
+        review: needed
+      - term: pambu kadi
+        review: needed
+    body_system: toxicology
+
+  - id: poison_ingestion
+    label_en: Swallowed poison, pesticide, or toxic chemical
+    label_ta:
+      text: விஷம் அல்லது பூச்சிக்கொல்லி குடித்தல்
+      review: needed
+    synonyms_en: [poison, pesticide, rat poison, swallowed chemical, insecticide]
+    synonyms_ta:
+      - term: விஷம்
+        review: needed
+      - term: பூச்சி மருந்து
+        review: needed
+    synonyms_tanglish:
+      - term: visham
+        review: needed
+      - term: poochi marunthu
+        review: needed
+    body_system: toxicology
+
+  - id: drug_overdose
+    label_en: Suspected medication overdose
+    label_ta:
+      text: அதிக அளவு மாத்திரை உட்கொள்ளுதல்
+      review: needed
+    synonyms_en: [overdose, took too many pills, tablet overdose]
+    synonyms_ta:
+      - term: அதிக மாத்திரை
+        review: needed
+    synonyms_tanglish:
+      - term: adhiga maathirai
+        review: needed
+    body_system: toxicology
+
+  - id: scorpion_sting
+    label_en: Scorpion sting
+    label_ta:
+      text: தேள் கடி
+      review: needed
+    synonyms_en: [scorpion sting, stung by scorpion]
+    synonyms_ta:
+      - term: தேள் கடி
+        review: needed
+    synonyms_tanglish:
+      - term: thel kadi
+        review: needed
+    body_system: toxicology
+
+  - id: animal_bite
+    label_en: Dog, monkey, or mammal bite/scratch
+    label_ta:
+      text: நாய் அல்லது விலங்கு கடி
+      review: needed
+    synonyms_en: [dog bite, stray dog bite, animal bite, monkey bite]
+    synonyms_ta:
+      - term: நாய் கடி
+        review: needed
+    synonyms_tanglish:
+      - term: naai kadi
+        review: needed
+    body_system: toxicology
+
+  - id: anaphylaxis_swelling
+    label_en: Sudden swelling of lips, tongue, or throat with hives/breathing trouble
+    label_ta:
+      text: உதடு அல்லது தொண்டை வீக்கத்துடன் ஒவ்வாமை
+      review: needed
+    synonyms_en: [anaphylaxis, throat swelling, swollen tongue, severe allergic reaction]
+    synonyms_ta:
+      - term: தொண்டை வீக்கம்
+        review: needed
+    synonyms_tanglish:
+      - term: thondai veekkam
+        review: needed
+    body_system: toxicology
+
+  # --- Other / General / GI / Urinary / Mild (10) ---
+  - id: high_fever
+    label_en: High fever
+    label_ta:
+      text: அதிக காய்ச்சல்
+      review: needed
+    synonyms_en: [high fever, burning up, temperature over 102, severe fever]
+    synonyms_ta:
+      - term: அதிக காய்ச்சல்
+        review: needed
+      - term: காய்ச்சல்
+        review: needed
+    synonyms_tanglish:
+      - term: adhiga kaichal
+        review: needed
+      - term: kaichal
+        review: needed
+    body_system: infectious_general
+
+  - id: persistent_vomiting
+    label_en: Persistent vomiting
+    label_ta:
+      text: தொடர் வாந்தி
+      review: needed
+    synonyms_en: [persistent vomiting, repeated vomiting, frequent vomiting]
+    synonyms_ta:
+      - term: தொடர் வாந்தி
+        review: needed
+    synonyms_tanglish:
+      - term: thodar vaanthi
+        review: needed
+    body_system: gastrointestinal
+
+  - id: severe_abdominal_pain
+    label_en: Severe abdominal pain
+    label_ta:
+      text: கடுமையான வயிற்று வலி
+      review: needed
+    synonyms_en: [severe stomach pain, severe abdominal pain, unbearable belly pain]
+    synonyms_ta:
+      - term: கடுமையான வயிற்று வலி
+        review: needed
+    synonyms_tanglish:
+      - term: kadumaiyana vayiru vali
+        review: needed
+    body_system: gastrointestinal
+
+  - id: watery_diarrhea
+    label_en: Frequent watery diarrhea
+    label_ta:
+      text: அதிக வயிற்றுப்போக்கு
+      review: needed
+    synonyms_en: [watery diarrhea, loose motions, frequent loose stools]
+    synonyms_ta:
+      - term: வயிற்றுப்போக்கு
+        review: needed
+    synonyms_tanglish:
+      - term: vayitrupokku
+        review: needed
+      - term: loose motion
+        review: needed
+    body_system: gastrointestinal
+
+  - id: unable_to_pass_urine
+    label_en: Unable to pass urine with bladder pain
+    label_ta:
+      text: சிறுநீர் கழிக்க முடியாமை
+      review: needed
+    synonyms_en: [cannot urinate, urinary retention, no urine output]
+    synonyms_ta:
+      - term: சிறுநீர் வரவில்லை
+        review: needed
+    synonyms_tanglish:
+      - term: siruneer varavillai
+        review: needed
+    body_system: urinary
+
+  - id: blood_in_urine
+    label_en: Blood in urine or painful urination with fever
+    label_ta:
+      text: சிறுநீரில் ரத்தம் அல்லது எரிச்சல்
+      review: needed
+    synonyms_en: [blood in urine, hematuria, burning urination with fever]
+    synonyms_ta:
+      - term: சிறுநீரில் ரத்தம்
+        review: needed
+    synonyms_tanglish:
+      - term: siruneeril ratham
+        review: needed
+    body_system: urinary
+
+  - id: jaundice_yellow_eyes
+    label_en: Yellowing of eyes or skin (jaundice)
+    label_ta:
+      text: மஞ்சள் காமாலை
+      review: needed
+    synonyms_en: [jaundice, yellow eyes, yellow skin]
+    synonyms_ta:
+      - term: மஞ்சள் காமாலை
+        review: needed
+    synonyms_tanglish:
+      - term: manjal kamalai
+        review: needed
+    body_system: gastrointestinal
+
+  - id: mild_cough_cold
+    label_en: Mild cough or runny nose without breathing difficulty
+    label_ta:
+      text: லேசான சளி மற்றும் இருமல்
+      review: needed
+    synonyms_en: [mild cold, runny nose, mild cough, common cold]
+    synonyms_ta:
+      - term: சளி
+        review: needed
+      - term: லேசான இருமல்
+        review: needed
+    synonyms_tanglish:
+      - term: sali
+        review: needed
+      - term: lesana irumal
+        review: needed
+    body_system: infectious_general
+
+  - id: mild_sore_throat
+    label_en: Mild sore throat without swallowing obstruction
+    label_ta:
+      text: லேசான தொண்டை வலி
+      review: needed
+    synonyms_en: [mild sore throat, scratchy throat]
+    synonyms_ta:
+      - term: தொண்டை கரகரப்பு
+        review: needed
+    synonyms_tanglish:
+      - term: thondai vali
+        review: needed
+    body_system: infectious_general
+
+  - id: mild_body_ache
+    label_en: Mild body ache or mild headache
+    label_ta:
+      text: லேசான உடல் வலி
+      review: needed
+    synonyms_en: [mild body ache, mild headache, mild fatigue]
+    synonyms_ta:
+      - term: லேசான உடல் வலி
+        review: needed
+    synonyms_tanglish:
+      - term: lesana udambu vali
+        review: needed
+    body_system: infectious_general

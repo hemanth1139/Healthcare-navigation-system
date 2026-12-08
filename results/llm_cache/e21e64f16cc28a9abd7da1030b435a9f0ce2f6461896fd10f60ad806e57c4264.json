@@ -1,0 +1,7 @@
+{
+  "text": "At what point should I be concerned that my child's flu-like illness has developed into a secondary bacterial infection requiring medical attention?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 230,
+  "tokens_out": 40
+}

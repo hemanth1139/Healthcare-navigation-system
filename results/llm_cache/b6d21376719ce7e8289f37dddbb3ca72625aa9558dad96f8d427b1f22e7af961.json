@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"facial_droop\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your sudden facial droop is a medical emergency. Please seek immediate emergency care right now—call 112 or 108 and do not drive yourself. This is not a diagnosis, but urgent evaluation is needed to rule out serious conditions.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\n  \"status\": \"POSSIBLY_ELIGIBLE\",\n  \"criteria\": {\n    \"state\": \"PASS\",\n    \"age\": \"PASS\",\n    \"annual_income\": \"UNKNOWN\"\n  }\n}\n```",
+  "model": "gemini-3.8-flash",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

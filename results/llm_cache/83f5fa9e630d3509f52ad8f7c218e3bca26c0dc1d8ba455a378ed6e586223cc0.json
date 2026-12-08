@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"body_pain\", \"fatigue\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You mentioned feeling slightly warm, having mild body aches and feeling run down for about a day, without fever, headache, stomach upset, rash, or breathing problems. This pattern suggests a mild, likely self‑limiting illness, but if symptoms worsen, persist beyond a few days, or new concerning signs appear (such as high fever, severe pain, or breathing difficulty), you should seek medical attention promptly. Please consider resting, staying hydrated, and monitoring your condition. This is not a diagnosis, and uncertainty remains, so a check‑up with a general physician is advisable if you do not improve.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1808,
+  "tokens_out": 607
+}

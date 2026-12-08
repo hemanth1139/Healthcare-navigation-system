@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"eye_strain\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Ophthalmologist\", \"General Physician\"],\n  \"message\": \"You mentioned a mild, gradually developing headache that feels like eye strain, without fever, vomiting, vision changes, dizziness, or weakness. This pattern suggests a non‑urgent issue that can often be managed with rest, proper lighting, and possibly an eye check. If the pain worsens, becomes persistent, or new symptoms such as visual changes or severe discomfort appear, seek medical attention promptly. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1825,
+  "tokens_out": 397
+}

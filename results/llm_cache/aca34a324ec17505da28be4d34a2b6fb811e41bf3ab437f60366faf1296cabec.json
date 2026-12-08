@@ -1,0 +1,7 @@
+{
+  "text": "Under the Ayushman Bharat PM-JAY initiative, what is the maximum financial coverage provided annually for an eligible household?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 211,
+  "tokens_out": 24
+}

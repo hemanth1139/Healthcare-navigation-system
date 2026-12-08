@@ -1,0 +1,7 @@
+{
+  "text": "Got it. Have you noticed any unusual discharge from the penis?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

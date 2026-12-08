@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The scheme name is Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization and major surgeries at empanelled or government hospitals for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The official excerpts do not specifically list emergency stroke or neurology hospitalization procedures.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage limit is up to ₹25 lakh per eligible family per year, announced in August 2026.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"You should verify these specific packages and exclusions directly with the scheme authority or the CMCHIS Liaison Officer at an empanelled hospital before treatment.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"The official helpline number is 1800-425-3993.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V013",
+  "claims_count": 7
+}

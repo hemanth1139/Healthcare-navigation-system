@@ -1,0 +1,7 @@
+{
+  "text": "On a scale of 1 to 10, how strong is the burning sensation?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1851,
+  "tokens_out": 349
+}

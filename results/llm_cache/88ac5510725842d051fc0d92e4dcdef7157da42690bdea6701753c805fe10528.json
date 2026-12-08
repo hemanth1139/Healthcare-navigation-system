@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Hospitalization and major surgeries are covered under CMCHIS.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Secondary and tertiary hospitalization are included when performed at an empanelled or government hospital for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage up to ₹25 lakh per eligible family per year (as announced in August 2026, with implementation ongoing).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Routine OPD outside packages, cosmetic procedures, and non-approved treatments are not covered.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"You reside in Tamil Nadu and have an annual income of ₹90,000, so you are within the income ceiling and qualify as a Tamil Nadu resident to apply for the scheme.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"numbers\",\"rules\"]},{\"claim\":\"You can apply by obtaining an Income Certificate from the VAO/Tahsildar and visiting a District CMCHIS Enrollment Kiosk, e-Sevai Centre, or an empanelled hospital desk with your Tamil Nadu family/ration card, income certificate, Aadhaar, and residence proof.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not contain information regarding PM-JAY; therefore, details for PM-JAY have been omitted.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V082",
+  "claims_count": 7
+}

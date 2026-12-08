@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice needing to urinate more often or feeling an urgent need to go?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1789,
+  "tokens_out": 259
+}

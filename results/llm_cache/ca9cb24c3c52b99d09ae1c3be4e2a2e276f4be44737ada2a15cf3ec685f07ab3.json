@@ -1,0 +1,7 @@
+{
+  "text": "If I have minor discomfort in my knee after climbing steps but no injury, puffiness, or trouble standing, should I schedule a standard doctor's visit?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 41
+}

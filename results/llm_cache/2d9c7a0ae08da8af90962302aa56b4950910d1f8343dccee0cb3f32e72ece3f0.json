@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You described a sudden, severe thunderclap headache at the back of your head. This can be a sign of a serious condition that needs immediate medical attention. Please call emergency services (e.g., 112) right away and go to the nearest emergency department. This is not a diagnosis and further evaluation is required.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1744,
+  "tokens_out": 421
+}

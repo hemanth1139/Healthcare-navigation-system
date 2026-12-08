@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Orthopedic trauma and surgery are covered under the scheme.\", \"label\": \"NOT_ENTAILED\"}, {\"claim\": \"Surgery and trauma care and Accident injuries are listed as covered conditions and services.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme provides cashless emergency treatment and stabilization during the first 48 hours for eligible road-traffic accidents and other notified emergencies.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be received at a notified Government or empanelled private hospital in Tamil Nadu.\", \"label\": \"ENTAILED\"}, {\"claim\": \"No upfront payment or pre-approval is required at the time of admission.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include non-eligible cases, treatment outside the notified emergency period, and non-approved services.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients are advised to verify specific exclusions directly with the scheme authority.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

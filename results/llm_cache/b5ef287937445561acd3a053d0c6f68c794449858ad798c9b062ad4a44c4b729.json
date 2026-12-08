@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** The presence of fever is a significant red flag that, when combined with severe headache, necessitates immediate emergency evaluation to rule out serious conditions such as meningitis [2, 4]. Additionally, radiation of pain to the left arm and the presence of nausea are identified as cardiac red flags that elevate the probability of acute myocardial ischemia, requiring immediate activation of emergency medical services [5].\n*   **Exclusion Criteria:** Primary migraine cannot be assigned if red flags such as fever are present [1, 3]. Clinical guidelines mandate that fever co-occurring with severe headache, neck stiffness, or altered mental status must be navigated to an emergency department [2, 4].\n*   **Triage Recommendation:** Due to the combination of fever, severe headache (8/10), and left arm radiation, this presentation requires immediate emergency triage rather than routine or non-urgent care [2, 4, 5].\n*   **Emergency Return Warnings:** Patients should be advised that any sudden recurrence of severe headache, limb weakness, confusion, or visual loss requires immediate emergency intervention [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1439,
+  "tokens_out": 242
+}

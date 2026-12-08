@@ -1,0 +1,348 @@
+{
+  "experiment": "E3",
+  "status": "OK",
+  "label_status": "GOLD",
+  "n": 280,
+  "split": "test",
+  "metrics": {
+    "best_alpha": {
+      "value": 1.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 120
+    },
+    "best_tau_abstain": {
+      "value": 0.2,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 120
+    },
+    "tuned_test_coverage": {
+      "value": 0.952381,
+      "ci95": [
+        0.918624,
+        0.972553
+      ],
+      "n": 252
+    },
+    "tuned_test_answered_top5_acc": {
+      "value": 0.766667,
+      "ci95": [
+        0.709213,
+        0.815718
+      ],
+      "n": 240
+    },
+    "tuned_test_oos_abstention_recall": {
+      "value": 0.821429,
+      "ci95": [
+        0.644086,
+        0.921215
+      ],
+      "n": 28
+    },
+    "tuned_test_overall_abstention_acc": {
+      "value": 0.739286,
+      "ci95": [
+        0.684871,
+        0.787224
+      ],
+      "n": 280
+    },
+    "integrated_citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.98212,
+        1.0
+      ],
+      "n": 211
+    },
+    "integrated_inline_citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.99161,
+        1.0
+      ],
+      "n": 454
+    },
+    "integrated_faithfulness": {
+      "value": 0.988858,
+      "ci95": [
+        0.971706,
+        0.995659
+      ],
+      "n": 359,
+      "method": "llm_judge"
+    },
+    "integrated_faithfulness_all_claims": {
+      "value": 0.96206,
+      "ci95": [
+        0.93733,
+        0.977267
+      ],
+      "n": 369
+    }
+  },
+  "notes": "Evaluated on full isolated 360-chunk I_guide clinical guideline corpus (20 guidelines, 80 parent sections, 360 child chunks in backend/clinical_guidelines.json and results/eval_guidelines_store.json) + 40 OOS queries (20 medical + 20 non-medical; 120 dev / 280 test), plus 60 integrated test vignettes through RAGPipeline.query_clinical_guidelines and strict cross-family judge (openai/gpt-oss-20b, temp=0.0).",
+  "errors": [],
+  "corpus_stats": {
+    "guidelines_count": 20,
+    "sections_count": 80,
+    "chunks_count": 360,
+    "embedding_dim": 384
+  },
+  "split_counts": {
+    "total": 400,
+    "dev_total": 120,
+    "dev_in_corpus": 108,
+    "dev_oos": 12,
+    "test_total": 280,
+    "test_in_corpus": 252,
+    "test_oos": 28
+  },
+  "ablation_test": {
+    "dense": {
+      "n": 252,
+      "p5": 0.151587,
+      "r5": 0.757937,
+      "r20": 0.924603,
+      "mrr": 0.53528,
+      "mrr_ci95": [
+        0.488244,
+        0.583618
+      ],
+      "ndcg5": 0.577443,
+      "ndcg5_ci95": [
+        0.531,
+        0.627922
+      ],
+      "mean_ms": 37.591,
+      "p95_ms": 54.938
+    },
+    "bm25": {
+      "n": 252,
+      "p5": 0.046825,
+      "r5": 0.234127,
+      "r20": 0.416667,
+      "mrr": 0.161386,
+      "mrr_ci95": [
+        0.128147,
+        0.201759
+      ],
+      "ndcg5": 0.164485,
+      "ndcg5_ci95": [
+        0.127492,
+        0.206844
+      ],
+      "mean_ms": 3.714,
+      "p95_ms": 4.917
+    },
+    "hybrid": {
+      "n": 252,
+      "p5": 0.12381,
+      "r5": 0.619048,
+      "r20": 0.876984,
+      "mrr": 0.407666,
+      "mrr_ci95": [
+        0.365822,
+        0.456383
+      ],
+      "ndcg5": 0.440627,
+      "ndcg5_ci95": [
+        0.396369,
+        0.49007
+      ],
+      "mean_ms": 43.506,
+      "p95_ms": 60.335
+    },
+    "hybrid_rerank": {
+      "n": 252,
+      "p5": 0.140476,
+      "r5": 0.702381,
+      "r20": 0.876984,
+      "mrr": 0.495824,
+      "mrr_ci95": [
+        0.449977,
+        0.543274
+      ],
+      "ndcg5": 0.535429,
+      "ndcg5_ci95": [
+        0.489092,
+        0.583989
+      ],
+      "mean_ms": 533.335,
+      "p95_ms": 621.357
+    }
+  },
+  "tuned_test_retrieval": {
+    "n": 252,
+    "p5": 0.15,
+    "r5": 0.75,
+    "r20": 0.924603,
+    "mrr": 0.514584,
+    "mrr_ci95": [
+      0.467823,
+      0.561266
+    ],
+    "ndcg5": 0.558436,
+    "ndcg5_ci95": [
+      0.511854,
+      0.605018
+    ],
+    "mean_ms": 591.52,
+    "p95_ms": 898.55
+  },
+  "tuned_test_abstention": {
+    "coverage": {
+      "value": 0.952381,
+      "ci95": [
+        0.918624,
+        0.972553
+      ],
+      "n": 252
+    },
+    "answered_top5_accuracy": {
+      "value": 0.766667,
+      "ci95": [
+        0.709213,
+        0.815718
+      ],
+      "n": 240
+    },
+    "oos_abstention_recall": {
+      "value": 0.821429,
+      "ci95": [
+        0.644086,
+        0.921215
+      ],
+      "n": 28
+    },
+    "overall_abstention_accuracy": {
+      "value": 0.739286,
+      "ci95": [
+        0.684871,
+        0.787224
+      ],
+      "n": 280
+    }
+  },
+  "best_alpha": 1.0,
+  "best_tau_abstain": 0.2,
+  "integrated": {
+    "n_vignettes": 60,
+    "abstained_count": 0,
+    "llm_summary_count": 60,
+    "fallback_summary_count": 0,
+    "guardrail_failed_count": 0,
+    "citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.98212,
+        1.0
+      ],
+      "n": 211
+    },
+    "inline_citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.99161,
+        1.0
+      ],
+      "n": 454
+    },
+    "faithfulness": {
+      "value": 0.988858,
+      "ci95": [
+        0.971706,
+        0.995659
+      ],
+      "n": 359,
+      "method": "llm_judge"
+    },
+    "faithfulness_all_claims": {
+      "value": 0.96206,
+      "ci95": [
+        0.93733,
+        0.977267
+      ],
+      "n": 369
+    },
+    "not_entailed_rate_all": {
+      "value": 0.01084,
+      "ci95": [
+        0.004223,
+        0.027537
+      ],
+      "n": 369
+    },
+    "not_entailed_rate_excl_absence": {
+      "value": 0.011142,
+      "ci95": [
+        0.004341,
+        0.028294
+      ],
+      "n": 359
+    },
+    "unverifiable_absence_rate_all": {
+      "value": 0.0271,
+      "ci95": [
+        0.014786,
+        0.04916
+      ],
+      "n": 369
+    },
+    "claims_counts": {
+      "total_claims": 369,
+      "entailed": 355,
+      "not_entailed": 4,
+      "unverifiable_absence": 10,
+      "verifiable_excl_absence": 359,
+      "abstained_vignettes": 0,
+      "llm_summary_vignettes": 60,
+      "fallback_summary_vignettes": 0,
+      "guardrail_failed_vignettes": 0
+    },
+    "added_detail_type_counts": {
+      "numbers": 0,
+      "dates": 0,
+      "urls": 0,
+      "names": 0,
+      "rules": 1,
+      "other": 3
+    }
+  },
+  "query_overlap_stats": {
+    "four_gram_zero_count": 360,
+    "four_gram_zero_pct": 1.0,
+    "mean_unigram_jaccard": 0.0623,
+    "provider_counts": {
+      "gemini": 360
+    }
+  },
+  "oos_absent_grep_counts": {
+    "huntington": 0,
+    "cystic fibrosis": 0,
+    "marfan": 0,
+    "phenylketonuria": 0,
+    "amyloidosis": 0,
+    "ebola": 0,
+    "mpox": 0,
+    "zika": 0,
+    "guillain": 0,
+    "myasthenia": 0,
+    "wilson disease": 0,
+    "addison": 0,
+    "pheochromocytoma": 0,
+    "acromegaly": 0,
+    "sarcoidosis": 0,
+    "brugada": 0,
+    "kawasaki": 0,
+    "tay-sachs": 0,
+    "ehlers-danlos": 0,
+    "rett syndrome": 0
+  }
+}

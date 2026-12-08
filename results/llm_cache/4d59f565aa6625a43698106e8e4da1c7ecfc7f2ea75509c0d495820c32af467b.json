@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Hi, thanks for sharing. Are you having trouble turning your neck or feeling stiffness?\",\"options\":null,\"symptoms\":[\"fever\",\"chills\",\"neck_pain\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1706,
+  "tokens_out": 386
+}

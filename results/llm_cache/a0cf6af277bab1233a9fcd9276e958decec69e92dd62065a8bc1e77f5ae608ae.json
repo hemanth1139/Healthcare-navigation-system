@@ -1,0 +1,7 @@
+{
+  "text": "If an elderly patient with an irregular heartbeat reports intense stomach discomfort that seems much worse than what the doctor feels during a physical exam, should they receive an urgent scan to check for blood flow issues in the gut?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 263,
+  "tokens_out": 21
+}

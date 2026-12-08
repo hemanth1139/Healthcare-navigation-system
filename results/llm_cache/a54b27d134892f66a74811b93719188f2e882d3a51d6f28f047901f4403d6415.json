@@ -1,0 +1,7 @@
+{
+  "text": "Have you noticed any changes in your vision, like blurriness, spots, or light sensitivity?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1871,
+  "tokens_out": 177
+}

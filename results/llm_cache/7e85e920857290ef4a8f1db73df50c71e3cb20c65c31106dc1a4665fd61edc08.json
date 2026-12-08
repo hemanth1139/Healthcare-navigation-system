@@ -1,0 +1,6 @@
+{
+  "text": "What blood pressure medication and target level are required prior to giving alteplase to an ischemic stroke patient who arrived within the 4.5-hour treatment window?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Gradual-onset mild knee soreness without trauma, swelling, warmth, locking, or inability to bear weight is classified as ROUTINE care\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Seek immediate emergency evaluation if you experience foot numbness or coldness, severe calf swelling, new fever, a hot/red joint, or a sudden inability to walk\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Emergency care is also required for gross joint deformity, absent pedal pulses, or foot paresthesia\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Mild soreness may be associated with mechanical strain, clinicians should consider referred pain from the hip or, if unilateral calf swelling and deep tenderness are present, the possibility of deep vein thrombosis (DVT)\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For Ottawa-negative mechanical strains, management includes relative load modification, ice packs, elevation, and short-course NSAIDs\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If pain persists, swelling develops, or the knee feels unstable, follow-up with a primary care provider or orthopedist within 7 to 10 days is recommended\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V078",
+  "claims_count": 6
+}

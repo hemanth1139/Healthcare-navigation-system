@@ -1,0 +1,7 @@
+{
+  "text": "Which government ministry is responsible for administering the Pradhan Mantri Matru Vandana Yojana maternity benefits?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 186,
+  "tokens_out": 20
+}

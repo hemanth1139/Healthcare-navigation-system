@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\", \"nausea\", \"dizziness\", \"phonophobia\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Neurologist\", \"General Physician\"],\n  \"message\": \"You reported a moderate, pulsing headache for one day with mild nausea, dizziness, and sensitivity to noise, which improves when resting in a dark room. This pattern suggests a primary headache such as migraine, but we haven't identified any urgent warning signs like sudden severe pain, neurological deficits, or fever. It's advisable to see a doctor within the next few days, preferably a neurologist, to evaluate and manage your symptoms. If the headache becomes suddenly severe, you develop vision changes, weakness, or vomiting, seek emergency care right away.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

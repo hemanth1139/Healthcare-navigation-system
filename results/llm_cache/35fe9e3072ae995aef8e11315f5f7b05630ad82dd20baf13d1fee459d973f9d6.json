@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_swelling\", \"inability_to_bear_weight\", \"knee_pain\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You mentioned a swollen left knee after twisting it while playing basketball, and you cannot bear weight or walk on it. This suggests a potentially serious knee injury that should be evaluated by an orthopedist today. If you notice rapidly increasing swelling, severe pain, visible deformity, numbness, tingling, or fever, seek urgent medical care right away. Please remember this is not a diagnosis, and a healthcare professional will need to examine you to determine the exact cause.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1863,
+  "tokens_out": 670
+}

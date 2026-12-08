@@ -1,0 +1,7 @@
+{
+  "text": "Will the Nammai Kaakkum 48 program cover my emergency medical bills without requiring any upfront payment during the initial two days?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 110,
+  "tokens_out": 28
+}

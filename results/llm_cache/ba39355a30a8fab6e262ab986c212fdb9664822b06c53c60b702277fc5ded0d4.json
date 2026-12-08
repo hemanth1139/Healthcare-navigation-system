@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\n    \"right_knee_pain\",\n    \"right_knee_swelling\",\n    \"fever\",\n    \"redness\",\n    \"hotness\",\n    \"inability_to_bear_weight\"\n  ],\n  \"severity\": \"emergency\",\n  \"specialists\": [\n    \"Orthopedist\"\n  ],\n  \"message\": \"You have a high fever, a hot, red, swollen knee, and you cannot bear weight. This could be a serious infection such as septic arthritis. Seek emergency care right away—call 112 or 108 and go to the nearest emergency department. If you feel worse or develop breathing trouble, go straight to the ER. This is not a diagnosis, and further evaluation is needed urgently.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

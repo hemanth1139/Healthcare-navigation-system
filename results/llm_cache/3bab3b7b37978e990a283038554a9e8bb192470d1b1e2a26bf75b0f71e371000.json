@@ -1,0 +1,6 @@
+{
+  "text": "Under what specific circumstances should a patient with sudden urinary retention be admitted to the hospital instead of being sent home with a catheter?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

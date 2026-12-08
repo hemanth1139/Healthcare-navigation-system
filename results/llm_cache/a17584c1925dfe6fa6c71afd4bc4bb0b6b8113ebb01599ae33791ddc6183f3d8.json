@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"claims\": [\n    {\n      \"claim\": \"Triage Classification: Uncomplicated acute pharyngitis and viral upper respiratory infections (URI) in stable patients who can swallow liquids and breathe comfortably are categorized as NON_URGENT or ROUTINE\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"Supportive Care: Management for URI symptoms includes warm saltwater gargles, throat lozenges, saline nasal sprays, adequate rest, and consistent oral hydration\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"Red-Flag Warning Signs: Immediate emergency escalation is required if you experience labored breathing, inability to swallow saliva, a non-blanching petechial rash, stiff neck, confusion, or severe one-sided tonsil swelling\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"Follow-Up Triggers: Outpatient physician follow-up is recommended within 48 to 72 hours if the sore throat worsens, fever (if present) exceeds 38.5°C for more than 3 days, or if pain significantly limits fluid intake\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"Clinical Context: Coryzal symptoms (runny nose, sneezing, cough) typically favor a viral URI rather than a bacterial infection\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    }\n  ]\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V054",
+  "claims_count": 5
+}

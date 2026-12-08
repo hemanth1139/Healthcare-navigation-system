@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"headache\",\"neck_stiffness\",\"vomiting\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You may be experiencing a serious condition that requires immediate medical attention. Please seek emergency care right now and call 112 (or your local emergency number). Do not wait or try to drive yourself if you feel unwell. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1753,
+  "tokens_out": 213
+}

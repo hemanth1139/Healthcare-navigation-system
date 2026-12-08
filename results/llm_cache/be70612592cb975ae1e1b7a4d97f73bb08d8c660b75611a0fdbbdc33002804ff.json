@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you feel pain or burning when you try to urinate?\",\"options\":null,\"symptoms\":[\"fever\",\"shaking_chills\",\"blood_in_urine\",\"left_flank_pain\",\"difficulty_urinating\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

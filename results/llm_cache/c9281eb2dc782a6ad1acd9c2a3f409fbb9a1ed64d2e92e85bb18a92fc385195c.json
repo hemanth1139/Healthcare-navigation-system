@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"thunderclap_headache\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have described a thunderclap headache, which can be a sign of a serious condition. Please seek emergency care right now by calling 112 or 108 and going to the nearest emergency department. If you develop confusion, weakness, or trouble speaking, call emergency services immediately. This is not a diagnosis, and further evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1703,
+  "tokens_out": 959
+}

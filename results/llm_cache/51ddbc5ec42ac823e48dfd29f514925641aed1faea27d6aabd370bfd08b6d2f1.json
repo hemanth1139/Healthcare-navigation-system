@@ -1,0 +1,7 @@
+{
+  "text": "Are you having trouble passing urine, like a weak stream or feeling you can’t empty your bladder?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

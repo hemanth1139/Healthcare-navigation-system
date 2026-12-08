@@ -1,0 +1,7 @@
+{
+  "text": "Might my chronic hacking, fever, and nocturnal perspiration necessitate a TB diagnostic evaluation plus thoracic imaging?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 234,
+  "tokens_out": 19
+}

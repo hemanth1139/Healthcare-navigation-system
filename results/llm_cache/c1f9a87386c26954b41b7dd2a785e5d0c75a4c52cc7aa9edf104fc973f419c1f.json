@@ -1,0 +1,7 @@
+{
+  "text": "What specific warning signs should I watch for after leaving the hospital that would require me to go back to the emergency department?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 224,
+  "tokens_out": 24
+}

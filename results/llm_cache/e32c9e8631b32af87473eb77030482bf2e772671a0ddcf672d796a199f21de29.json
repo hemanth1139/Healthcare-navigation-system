@@ -1,0 +1,7 @@
+{
+  "text": "Under the Tamil Nadu New Health Insurance Scheme, is the maximum coverage increased for certain major medical conditions, and if so, how much is provided?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 193,
+  "tokens_out": 29
+}

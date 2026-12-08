@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"cough\", \"throat_tickling\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"ENT Specialist\", \"General Physician\"],\n  \"message\": \"You have had a mild cough with a slight throat tickle for two days, without fever, chest pain, shortness of breath, or any impact on sleep. This pattern suggests a low‑severity issue that can often be managed with self‑care, but you should see a doctor if it does not improve in a few days or if new symptoms appear. Seek urgent care if you develop fever, difficulty breathing, chest pain, or notice blood in your mucus. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1864,
+  "tokens_out": 489
+}

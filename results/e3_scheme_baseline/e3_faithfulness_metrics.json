@@ -1,0 +1,75 @@
+{
+  "experiment": "E3_faithfulness",
+  "status": "OK",
+  "label_status": "LLM_JUDGE",
+  "seed": 42,
+  "temperature": 0.0,
+  "generator_model": "gemini-3.5-flash-lite",
+  "judge_model": "openai/gpt-oss-20b",
+  "n_vignettes": 60,
+  "n_claims": 459,
+  "part_c_triggered": false,
+  "metrics": {
+    "entailed_rate_excl_absence": {
+      "value": 0.959906,
+      "ci95": [
+        0.936734,
+        0.974819
+      ],
+      "n": 424
+    },
+    "not_entailed_rate_all": {
+      "value": 0.037037,
+      "ci95": [
+        0.023251,
+        0.058508
+      ],
+      "n": 459
+    },
+    "not_entailed_rate_excl_absence": {
+      "value": 0.040094,
+      "ci95": [
+        0.025181,
+        0.063266
+      ],
+      "n": 424
+    },
+    "unverifiable_absence_rate_all": {
+      "value": 0.076253,
+      "ci95": [
+        0.055336,
+        0.104203
+      ],
+      "n": 459
+    }
+  },
+  "counts": {
+    "total_claims": 459,
+    "entailed": 407,
+    "not_entailed": 17,
+    "unverifiable_absence": 35,
+    "verifiable_excl_absence": 424
+  },
+  "added_detail_type_counts": {
+    "numbers": 3,
+    "dates": 0,
+    "urls": 0,
+    "names": 0,
+    "rules": 3,
+    "other": 13
+  },
+  "before_comparison": {
+    "before_faithfulness": {
+      "value": 0.927171,
+      "ci95": [
+        0.895429,
+        0.949818
+      ],
+      "n": 357,
+      "method": "llm_judge"
+    },
+    "before_notes": "Old judge used same-family Gemini on truncated top-5 chunk excerpts without action_block/patient_info/criteria_breakdown and without separating UNVERIFIABLE_ABSENCE claims."
+  },
+  "notes": "Strict cross-family judge (openai/gpt-oss-20b, temp=0.0) over all 60 cached gemini-3.5-flash-lite integrated answers with full untruncated generator context. Switched from openai/gpt-oss-120b because all 4 Groq keys hit 200k TPD cap on 120b. NOT_ENTAILED rate is 3.70% (17/459) all-claims and 4.01% (17/424) excl. absence, below the 10% threshold so Part C generator re-prompting was not triggered.",
+  "errors": []
+}

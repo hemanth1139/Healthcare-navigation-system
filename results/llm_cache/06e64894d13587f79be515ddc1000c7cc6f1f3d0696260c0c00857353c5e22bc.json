@@ -1,0 +1,7 @@
+{
+  "text": "Have you had any recent contact with sick people, travel, or started new medications?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1838,
+  "tokens_out": 210
+}

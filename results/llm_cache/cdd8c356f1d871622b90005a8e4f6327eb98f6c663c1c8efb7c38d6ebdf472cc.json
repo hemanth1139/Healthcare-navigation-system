@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Name: Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Status for ENT Emergency Airway Treatment and Hospitalization: the official scheme records do not contain specific information or list packages regarding ENT emergency airway treatment or mild symptoms such as throat pain, body aches, and cough, and therefore do not confirm coverage for this specific procedure.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures up to ₹5 lakh per eligible family per year for listed packages.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be taken at an empanelled public or private hospital to avail cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Routine OPD outside packages.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Cosmetic procedures.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients are advised to verify specific exclusions with the scheme authority before treatment.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V053",
+  "claims_count": 8
+}

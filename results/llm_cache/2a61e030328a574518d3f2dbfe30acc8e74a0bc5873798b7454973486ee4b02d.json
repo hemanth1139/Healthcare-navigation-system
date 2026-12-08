@@ -1,0 +1,6 @@
+{
+  "text": "Given my father's uncontrolled diabetes and persistent back pain plus elevated temperatures despite seventy-two hours of IV therapy, could he have a necrotizing renal condition or an abscess requiring urgent intervention?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

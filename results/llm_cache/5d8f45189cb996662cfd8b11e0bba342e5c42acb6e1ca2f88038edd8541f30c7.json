@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Discussed: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Urology Procedures and Kidney Treatment: The provided official excerpts do not specifically mention urology procedures or kidney treatments by name.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization and major surgeries at empanelled or government hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Routine Outpatient Department (OPD) care outside of approved packages, cosmetic procedures, and non-approved treatments are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Your symptoms involve \\\"Routine\\\" urgency and \\\"Burning When Peeing,\\\" which may fall under routine OPD if not requiring hospitalization.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"Coverage Limits: Up to ₹25 lakh per eligible family per year for cashless treatment at empanelled hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not contain information regarding PM-JAY.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V079",
+  "claims_count": 7
+}

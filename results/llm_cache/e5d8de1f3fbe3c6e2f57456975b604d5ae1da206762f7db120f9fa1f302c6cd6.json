@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"shortness_of_breath\", \"nausea\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"Your symptoms of chest pressure, breathlessness, and feeling like vomiting could indicate a serious heart problem. Please seek emergency medical care right now and call 112 (or 108 in India) without delay.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

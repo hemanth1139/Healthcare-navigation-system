@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Have you been vomiting or feeling like you can't keep food down?\",\"options\":null,\"symptoms\":[\"upset_stomach\",\"nausea\",\"loose_stools\",\"mild_belly_ache\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 354
+}

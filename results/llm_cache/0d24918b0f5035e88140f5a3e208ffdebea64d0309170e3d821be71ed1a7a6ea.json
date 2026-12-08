@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\", \"feeling_of_fainting\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": \"You are experiencing serious breathing difficulty and feel like you may pass out. Please seek emergency care right away and call 112 (or 108 in India). Do not drive yourself or wait for someone else to bring you; get help immediately.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

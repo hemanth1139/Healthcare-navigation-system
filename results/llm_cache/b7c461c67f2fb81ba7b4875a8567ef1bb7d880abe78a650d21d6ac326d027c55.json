@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"neck_stiffness\"],\n  \"severity\": null,\n  \"specialists\": [\"Pediatrician\"],\n  \"message\": \"You have a high fever of 103°F and severe neck stiffness. This can be a sign of a serious infection and needs immediate medical attention. Please go to the nearest emergency department right away or call 112 (or 108 in India) for help. Do not drive yourself or wait for symptoms to improve.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

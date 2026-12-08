@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"inability_to_urinate\", \"bladder_distension\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Urologist\"],\n  \"message\": \"You mentioned a sudden inability to urinate with a very full bladder, which can be an acute urinary retention needing immediate treatment. Please go to the nearest emergency department right away or call 112 (or 108 in India) for help. Do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

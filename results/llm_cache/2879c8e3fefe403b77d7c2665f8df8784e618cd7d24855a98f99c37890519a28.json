@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"breathlessness\", \"nausea\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You reported persistent chest pressure, difficulty breathing, and feeling like you might vomit. These signs can indicate a serious condition that needs immediate medical attention. Please call emergency services (e.g., 112) right away and do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1743,
+  "tokens_out": 351
+}

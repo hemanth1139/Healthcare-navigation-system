@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"dysuria\", \"urinary_urgency\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Pediatrician\"],\n  \"message\": \"You have been experiencing a stinging sensation when you urinate and a frequent urge to go, which started two days ago and is not accompanied by fever, pain in the back, or blood in the urine. This pattern suggests a urinary issue that should be evaluated by a doctor soon, ideally within the next day or two. If you develop fever, worsening pain, blood in the urine, or any difficulty passing urine, seek medical care promptly. Please note this is not a diagnosis; a healthcare professional can assess you further.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

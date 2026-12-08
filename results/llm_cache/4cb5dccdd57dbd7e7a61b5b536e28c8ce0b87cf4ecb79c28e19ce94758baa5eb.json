@@ -1,0 +1,7 @@
+{
+  "text": "If I have bladder infection signs but also notice soreness or fluid coming from my private area, should I be checked for a different condition instead of just a standard urinary issue?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 219,
+  "tokens_out": 34
+}

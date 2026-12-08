@@ -1,0 +1,7 @@
+{
+  "text": "If my sudden neurological issues disappear on their own, should I still seek emergency medical evaluation today to prevent a potential future brain attack?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 26
+}

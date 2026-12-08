@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you can speak comfortably. What does the mucus you’re coughing up look like, and have you noticed any blood?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1813,
+  "tokens_out": 275
+}

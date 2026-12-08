@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shoulder_pain\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You reported a mild ache in your left shoulder after sleeping awkwardly, without swelling, redness, fever, or difficulty moving the arm. This sounds like a simple muscle strain that is likely manageable with rest, gentle stretching, and over‑the‑counter pain relief if needed. If the pain worsens, spreads, or starts to limit your daily activities, consider seeing an orthopedist or a general physician soon. This is not a diagnosis, and if you notice new concerning signs such as sudden severe pain, numbness, or loss of function, seek medical care promptly.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1853,
+  "tokens_out": 599
+}

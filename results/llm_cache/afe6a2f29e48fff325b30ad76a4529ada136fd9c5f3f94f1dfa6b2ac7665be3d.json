@@ -1,0 +1,7 @@
+{
+  "text": "If I have a fever along with tenderness when someone taps on my spine, should I be urgently checked for a spinal abscess?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 238,
+  "tokens_out": 25
+}

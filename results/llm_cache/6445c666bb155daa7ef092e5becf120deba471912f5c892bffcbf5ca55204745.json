@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Did you notice any swelling, redness, or warmth around the knee?\",\"options\":null,\"symptoms\":[\"knee_injury\",\"stiffness\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1749,
+  "tokens_out": 389
+}

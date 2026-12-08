@@ -1,0 +1,6 @@
+{
+  "text": "If I am experiencing a minor muscle pull in my back but my description of the discomfort seems inconsistent, should I be categorized under the standard care level?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

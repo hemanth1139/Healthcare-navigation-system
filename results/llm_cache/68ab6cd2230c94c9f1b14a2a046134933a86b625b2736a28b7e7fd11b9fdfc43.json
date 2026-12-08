@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"headache\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your sudden, severe headache sounds like a medical emergency. Please seek emergency care right now and call 112 or 108 (India). Do not drive yourself or wait to see if it improves. This is not a diagnosis, and you should get urgent medical evaluation.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

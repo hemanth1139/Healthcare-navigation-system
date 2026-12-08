@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Sorry to hear that. Are you having any trouble breathing or swelling that makes swallowing hard?\",\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"painful_swallowing\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1705,
+  "tokens_out": 383
+}

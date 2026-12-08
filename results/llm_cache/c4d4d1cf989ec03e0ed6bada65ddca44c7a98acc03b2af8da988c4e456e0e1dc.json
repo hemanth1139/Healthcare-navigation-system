@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel any pain or burning when you urinate?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1777,
+  "tokens_out": 390
+}

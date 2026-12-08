@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance only and does not constitute a diagnosis.\n\n*   **Triage Status:** Stable patients with uncomplicated acute pharyngitis or viral URI who can swallow liquids normally and breathe comfortably are typically triaged as non-urgent or routine [1].\n*   **Red-Flag Warning Signs:** Seek immediate emergency care if you experience drooling, inability to swallow saliva, stridor (noisy breathing), trismus (difficulty opening the mouth), severe one-sided tonsil swelling, neck stiffness, confusion, or labored breathing [1, 5].\n*   **Recommended Level of Care:** \n    *   **Routine:** Supportive care (rest, hydration, and warm saltwater gargles) is appropriate for uncomplicated symptoms [1, 2].\n    *   **Follow-up:** Consult a physician within 48 to 72 hours if the sore throat worsens, fever remains above 38.5°C for more than 3 days, or pain prevents adequate fluid intake [2].\n    *   **Emergency:** Any difficulty breathing, inability to swallow liquids, or signs of airway compromise require immediate emergency medical attention [5].\n*   **Clinical Context:** Most adult sore throats are viral in origin; symptoms such as runny nose, sneezing, and hoarse voice strongly favor a viral URI over a bacterial infection [1]. Uncomplicated viral illnesses typically resolve within 7 to 10 days [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1556,
+  "tokens_out": 296
+}

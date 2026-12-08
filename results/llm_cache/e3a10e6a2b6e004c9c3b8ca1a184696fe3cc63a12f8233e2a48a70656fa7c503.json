@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"headache\", \"stiff_neck\", \"vomiting\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You have a high fever, a pounding headache, a very stiff neck, and vomiting. These signs can indicate a serious condition that needs immediate medical attention. Please call emergency services (e.g., 112 or 108) right away and go to the nearest emergency department; do not drive yourself. This is not a diagnosis, and further evaluation by a doctor is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

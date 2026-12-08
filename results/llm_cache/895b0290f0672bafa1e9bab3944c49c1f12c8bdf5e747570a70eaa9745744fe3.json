@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\", \"gasping\"],\n  \"severity\": null,\n  \"specialists\": [\"Pulmonologist\"],\n  \"message\": \"You are experiencing severe difficulty breathing at rest. Please seek emergency medical care right away and call 112 (or 108 in India) immediately.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

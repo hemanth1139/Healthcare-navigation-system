@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Red-Flag Warning Signs: the presence of fever combined with any two of severe headache, stiff neck, or altered sensorium (confusion) mandates immediate emergency care\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Additional critical warning signs include repeated vomiting, photophobia, extreme lethargy, new seizures, or a rapidly spreading non-blanching purpuric rash\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients presenting with these symptoms require immediate emergency triage and stabilization\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Triage discharge is considered unsafe without diagnostic exclusion when fever co-occurs with neck stiffness, severe headache, repeated vomiting, or altered mental status\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Suspected cases require immediate navigation to an emergency hospital\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Clinical management for suspected cases includes respiratory droplet isolation precautions and aggressive stabilization, such as fluid resuscitation and airway protection if the Glasgow Coma Scale drops to 8 or below\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"While classic symptoms suggest bacterial meningitis, fever accompanied by confusion, personality changes, or focal neurological deficits may also suggest viral encephalitis or other intracranial processes, requiring urgent clinical evaluation\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V086",
+  "claims_count": 7
+}

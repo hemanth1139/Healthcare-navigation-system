@@ -1,0 +1,5 @@
+{
+  "text": "{\"status\": \"NOT_ELIGIBLE\", \"criteria\": {\"state\": \"FAIL\", \"age\": \"PASS\", \"annual_income\": \"PASS\", \"employment_status\": \"UNKNOWN\", \"disability_status\": \"UNKNOWN\", \"pregnancy_status\": \"UNKNOWN\"}}",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

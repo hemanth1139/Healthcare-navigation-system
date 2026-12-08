@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"facial_droop\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"Your sudden facial droop could be a sign of a serious condition. Please seek emergency care right away and call 112 (or 108 in India) without delay.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

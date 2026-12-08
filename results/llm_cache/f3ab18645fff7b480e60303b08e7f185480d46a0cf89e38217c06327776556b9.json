@@ -1,0 +1,7 @@
+{
+  "text": "Are family members and dependents of retired federal workers covered under the CGHS?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 137,
+  "tokens_out": 15
+}

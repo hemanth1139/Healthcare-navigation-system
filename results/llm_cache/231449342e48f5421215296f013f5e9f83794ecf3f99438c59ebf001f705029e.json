@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The provided official records do not contain specific mentions of \\\"ENT emergency airway treatment.\\\"\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"The scheme generally covers secondary and tertiary hospitalization for eligible beneficiaries, provided the treatment falls under listed packages.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme provides up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"To utilize the benefits for urgent hospitalization, the treatment must be received at an empanelled public or private hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Routine OPD outside packages, cosmetic procedures, and non-approved treatments are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V044",
+  "claims_count": 5
+}

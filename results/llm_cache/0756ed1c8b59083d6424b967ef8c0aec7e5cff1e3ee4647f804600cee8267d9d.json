@@ -1,0 +1,7 @@
+{
+  "text": "How strong is the ache and does it limit your movement or daily activities?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1737,
+  "tokens_out": 257
+}

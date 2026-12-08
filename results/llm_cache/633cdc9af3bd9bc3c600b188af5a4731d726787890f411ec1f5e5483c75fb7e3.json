@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\n  \"claims\": [\n    {\n      \"claim\": \"The scheme discussed is the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The official records do not specifically mention emergency stroke and neurology hospitalization by name.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The scheme covers secondary and tertiary hospitalization.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The scheme covers major surgeries.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Treatment must be at an empanelled or government hospital for cashless benefits.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Coverage is up to \\u20b925 lakh per eligible family per year, announced in August 2026 with implementation ongoing.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Routine OPD outside packages, cosmetic procedures, and non-approved treatments are excluded.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Patients should verify specific exclusions with the scheme authority before treatment.\",\n      \"label\": \"ENTAILED\"\n    }\n  ]\n}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 611,
+  "tokens_out": 307
+}

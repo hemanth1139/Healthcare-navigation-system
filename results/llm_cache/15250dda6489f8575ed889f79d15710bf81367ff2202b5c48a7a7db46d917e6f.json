@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"CMCHIS covers secondary and tertiary hospitalization and major surgeries.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme provides coverage up to \\\\u20b925 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be received at an empanelled or government hospital to qualify for cashless benefits.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Routine out-patient department visits outside approved packages, cosmetic procedures, and non-approved treatments are excluded.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Specific exclusions should be verified with the scheme authority before treatment.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided official records do not contain details regarding PM-JAY coverage for this procedure.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

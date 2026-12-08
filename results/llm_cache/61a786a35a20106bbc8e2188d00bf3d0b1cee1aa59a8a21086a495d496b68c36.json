@@ -1,0 +1,7 @@
+{
+  "text": "Does the pressure feel like it spreads to your arm, jaw, or back?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

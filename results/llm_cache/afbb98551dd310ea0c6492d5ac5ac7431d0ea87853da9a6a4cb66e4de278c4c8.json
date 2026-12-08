@@ -1,0 +1,7 @@
+{
+  "text": "Are regular non-antenatal visits included in the coverage of the Pradhan Mantri Surakshit Matritva Abhiyan?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 144,
+  "tokens_out": 18
+}

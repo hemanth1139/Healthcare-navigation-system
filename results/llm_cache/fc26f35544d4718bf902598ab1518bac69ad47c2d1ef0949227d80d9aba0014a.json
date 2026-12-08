@@ -1,0 +1,6 @@
+{
+  "text": "If I am coughing up colored phlegm but my breathing, pulse, and oxygen levels are all within normal ranges, is it necessary for me to take medication to kill bacteria?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

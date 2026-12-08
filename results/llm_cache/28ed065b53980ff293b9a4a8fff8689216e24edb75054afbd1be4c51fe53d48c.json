@@ -1,0 +1,7 @@
+{
+  "text": "This information is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** Immediate emergency care is required for severe respiratory distress, including gasping for air, inability to speak full sentences, cyanosis, confusion, or a respiratory rate ≥30/min [3]. Additionally, any patient experiencing inspiratory stridor, drooling, or an inability to swallow saliva must seek immediate emergency medical attention [1].\n*   **Level of Care:** Symptoms of breathing difficulty or feeling like you might pass out require immediate emergency evaluation [1, 3].\n*   **Clinical Context:** While pneumonia may present with shortness of breath and fever [3], and deep neck infections can cause airway compromise [1, 2], the presence of respiratory distress and potential syncope (feeling like you might pass out) necessitates urgent professional assessment to ensure airway stability and hemodynamic safety [1, 3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1297,
+  "tokens_out": 186
+}

@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** An acutely painful, swollen, warm, and erythematous joint accompanied by fever or chills is considered septic arthritis until proven otherwise [2]. Inability to bear weight and intense pain with minimal joint motion are strong indicators of intra-articular sepsis [2].\n*   **Required Level of Care:** Any patient presenting with acute joint pain, fever, and either joint warmth, redness, or inability to bear weight must be routed immediately to an emergency department [2].\n*   **Trauma Considerations:** If the symptoms follow acute blunt or twisting trauma, the presence of rapid swelling, mechanical locking, or inability to bear weight requires urgent same-day orthopedic evaluation and imaging [3].\n*   **Differential Exclusions:** The absence of fever does not exclude septic arthritis, particularly in immunosuppressed or elderly patients [2]. Conversely, the absence of fever, joint warmth, and erythema helps differentiate simple overuse strains from acute infectious arthritis [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 936,
+  "tokens_out": 213
+}

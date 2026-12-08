@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The provided official records do not contain specific mentions of respiratory hospitalization or pneumonia.\", \"label\": \"ENTAILED\"}, {\"claim\": \"AB-PMJAY provides cashless secondary and tertiary hospitalization cover up to \\u20b95 lakh per eligible family per year for listed packages.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Cashless treatment is available at empanelled public and private hospitals across India.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be taken at an empanelled or government hospital to avail of cashless benefits.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 635,
+  "tokens_out": 133
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am sixty-five or older and have a lung infection but no confusion or low blood pressure, can I safely take pills at home if my breathing is steady and my oxygen levels are fine?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 255,
+  "tokens_out": 40
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"When did you first notice the queasiness?\",\"options\":null,\"symptoms\":[\"queasy_stomach\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1711,
+  "tokens_out": 247
+}

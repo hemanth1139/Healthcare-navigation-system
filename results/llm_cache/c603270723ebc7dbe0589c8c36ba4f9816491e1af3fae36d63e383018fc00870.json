@@ -1,0 +1,7 @@
+{
+  "text": "If I have ongoing belly discomfort along with throwing up and a high temperature, how quickly should I be seen by a specialist or get medical scans to avoid my appendix bursting?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 220,
+  "tokens_out": 34
+}

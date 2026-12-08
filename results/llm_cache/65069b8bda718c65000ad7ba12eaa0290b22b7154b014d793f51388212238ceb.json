@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"headache\", \"stiff_neck\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": \"You have fever, headache and a stiff neck, which can indicate a serious infection such as meningitis. Please seek emergency medical care right away and call 112 (or 108 in India). Do not drive yourself and get to the nearest emergency department as soon as possible.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1789,
+  "tokens_out": 580
+}

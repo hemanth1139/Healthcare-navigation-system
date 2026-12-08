@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The National Health Mission (NHM) covers public primary healthcare, maternal and child health, immunization, communicable diseases, and non-communicable diseases.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage under NHM is programme-specific, with no single insurance amount.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Cashless treatment is available at empanelled or government hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The age group for the NHM scheme is all ages.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The income limit varies by programme, and many public health services are not income-restricted.\", \"label\": \"ENTAILED\"}, {\"claim\": \"NHM is implemented in all states, including Tamil Nadu.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided records do not list specific exclusions other than noting that coverage is programme-specific.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

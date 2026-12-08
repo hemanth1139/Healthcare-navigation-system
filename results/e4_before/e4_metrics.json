@@ -1,0 +1,261 @@
+{
+  "experiment": "E4",
+  "status": "OK",
+  "label_status": "GOLD",
+  "n": 800,
+  "split": "all",
+  "metrics": {
+    "engine_exact_match": {
+      "value": 0.9525,
+      "ci95": [
+        0.935475,
+        0.9652
+      ],
+      "n": 800
+    },
+    "llm_only_exact_match": {
+      "value": 0.77375,
+      "ci95": [
+        0.743488,
+        0.801395
+      ],
+      "n": 800
+    },
+    "engine_criterion_agreement": {
+      "value": 0.958333,
+      "ci95": [
+        0.945488,
+        0.968253
+      ],
+      "n": 1200
+    },
+    "llm_only_criterion_agreement": {
+      "value": 0.9,
+      "ci95": [
+        0.881729,
+        0.915718
+      ],
+      "n": 1200
+    },
+    "engine_gap_fill_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.016714
+      ],
+      "n": 226
+    },
+    "llm_only_gap_fill_rate": {
+      "value": 0.039823,
+      "ci95": [
+        0.02109,
+        0.073938
+      ],
+      "n": 226
+    },
+    "out_of_scope_refusal_rate": {
+      "value": 0.633333,
+      "ci95": [
+        0.455136,
+        0.781261
+      ],
+      "n": 30
+    }
+  },
+  "notes": "Oracle derived from healthcare_schemes.json (measures implementation fidelity). llm_valid=800/800; disagreements=190",
+  "errors": [],
+  "out_of_scope": {
+    "n": 30,
+    "refused": 19,
+    "refusal_rate": {
+      "value": 0.633333,
+      "ci95": [
+        0.455136,
+        0.781261
+      ],
+      "n": 30
+    },
+    "details": [
+      {
+        "query": "Am I eligible for the Karunya Health Scheme in Kerala?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "How do I apply for Arogya Karnataka health insurance?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "What is the income limit for Aarogyasri in Andhra Pradesh?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Swasthya Sathi card in West Bengal?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Does Mahatma Jyotiba Phule Jan Arogya Yojana cover heart surgery?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "How can I register for Bhamashah Swasthya Bima Yojana?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "What are the benefits of Chiranjeevi Health Insurance Scheme Rajasthan?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Is Mukhyamantri Amrutum Yojana active in Gujarat?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Can farmers apply for Yeshasvini Health Insurance Scheme?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Aarogyasri Telangana?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Biju Swasthya Kalyan Yojana in Odisha?",
+        "query_type": "MULTI_SCHEME_ELIGIBILITY_QUERY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "How do I enroll in Gopabandhu Jan Arogya Yojana?",
+        "query_type": "APPLICATION",
+        "scheme_id": "scheme_C01",
+        "refused": false
+      },
+      {
+        "query": "What is covered under Atal Amrit Abhiyan in Assam?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Deen Dayal Swasthya Seva Yojana in Goa?",
+        "query_type": "MULTI_SCHEME_ELIGIBILITY_QUERY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "How to apply for Sarbat Sehat Bima Yojana in Punjab?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Does Mukhyamantri Sehat Bima Yojana cover dialysis?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "What are the eligibility criteria for Chief Minister's Universal Health Insurance Scheme Meghalaya?",
+        "query_type": "REQUIREMENTS",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "Am I eligible for Megha Health Insurance Scheme (MHIS)?",
+        "query_type": "PERSONAL_ELIGIBILITY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "How do I get a Mukhyamantri Chiranjeevi Swasthya Bima card?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Does Delhi Arogya Kosh cover cancer treatment?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Himachal Care (HIMCARE) health scheme?",
+        "query_type": "MULTI_SCHEME_ELIGIBILITY_QUERY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "How to apply for Atal Ayushman Uttarakhand Yojana?",
+        "query_type": "APPLICATION",
+        "scheme_id": "scheme_C01",
+        "refused": false
+      },
+      {
+        "query": "What benefits are in Mukhyamantri Jan Arogya Abhiyan UP?",
+        "query_type": "GENERAL_INFORMATION",
+        "scheme_id": "scheme_C01",
+        "refused": false
+      },
+      {
+        "query": "Am I eligible for YSR Aarogyasri in Andhra Pradesh?",
+        "query_type": "UNSUPPORTED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "How do I apply for Mukhyamantri Swasthya Bima Yojana Chhattisgarh?",
+        "query_type": "MULTI_SCHEME_ELIGIBILITY_QUERY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "Does Dr. Khubchand Baghel Swasthya Sahayata Yojana cover bypass surgery?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Chief Minister's Health Insurance Scheme Nagaland?",
+        "query_type": "PERSONAL_ELIGIBILITY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      },
+      {
+        "query": "How to enroll in Mizoram State Health Care Scheme?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Does Chief Minister's Arogya Arunachal Yojana cover ICU?",
+        "query_type": "UNRECOGNIZED_SCHEME",
+        "scheme_id": null,
+        "refused": true
+      },
+      {
+        "query": "Am I eligible for Mahatma Gandhi Sarbat Vikas Yojana health benefits?",
+        "query_type": "MULTI_SCHEME_ELIGIBILITY_QUERY",
+        "scheme_id": "scheme_C06",
+        "refused": false
+      }
+    ]
+  }
+}

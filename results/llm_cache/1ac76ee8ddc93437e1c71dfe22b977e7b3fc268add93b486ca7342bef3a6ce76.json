@@ -1,0 +1,6 @@
+{
+  "text": "If my sore throat score is only 1 out of 5 on the FeverPAIN scale and I have no other severe issues, do I need a throat swab test or an antibiotic prescription, or should I just manage the pain at home?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

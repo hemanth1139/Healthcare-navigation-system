@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The official records do not contain specific package details for emergency stroke or neurology hospitalization (such as symptoms of headache, fever, and stiff neck).\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"CMCHIS provides cashless hospitalization for secondary and tertiary hospitalization, major surgeries, oncology, and cardiac procedures.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage is up to ₹25 lakh per eligible family per year (announced in August 2026, with implementation ongoing).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be received at an empanelled or government hospital to qualify for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Routine out‑patient department (OPD) visits outside of approved packages are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cosmetic procedures are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Non‑approved treatments are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients are advised to verify specific exclusions with the scheme authority before undergoing treatment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not contain information regarding PM‑JAY.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V086",
+  "claims_count": 9
+}

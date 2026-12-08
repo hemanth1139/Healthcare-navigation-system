@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You mentioned a mild band-like tightness around your head that started after a night of poor sleep, without fever, vomiting, vision changes, dizziness, or neck stiffness. This pattern is most consistent with a tension-type headache, which is usually mild and can often improve with rest, hydration, and sleep. I recommend seeing a general physician within the next few days if the tightness does not improve or worsens, or sooner if you develop new symptoms such as severe pain, vomiting, visual changes, or fever. Please remember this is not a medical diagnosis and you should seek professional evaluation if you are concerned.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1889,
+  "tokens_out": 731
+}

@@ -1,0 +1,6 @@
+{
+  "text": "If I arrive at the emergency room with signs of a brain infection, should the doctors wait for my brain scan results before starting my IV medication?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

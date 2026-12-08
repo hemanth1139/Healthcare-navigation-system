@@ -1,0 +1,7 @@
+{
+  "text": "How does your knee feel when you try to move or put weight on it?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1789,
+  "tokens_out": 185
+}

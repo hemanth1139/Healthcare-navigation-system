@@ -1,0 +1,7 @@
+{
+  "text": "How much fluid have you been able to keep down, and are you feeling dizzy or light‑headed?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1785,
+  "tokens_out": 254
+}

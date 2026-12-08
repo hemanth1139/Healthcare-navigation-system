@@ -1,0 +1,7 @@
+{
+  "text": "Under the Ayushman Bharat PM-JAY initiative, will my family and I have to pay out of pocket for secondary hospital care at listed private facilities?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 200,
+  "tokens_out": 31
+}

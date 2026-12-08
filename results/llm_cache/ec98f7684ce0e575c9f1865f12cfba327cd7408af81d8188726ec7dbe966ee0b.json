@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis or medical advice.\n\n*   **Emergency Red Flags:** Sudden onset of unilateral facial asymmetry, arm drift, hemiparesis, dysarthria, aphasia, gait ataxia, or acute monocular vision loss are recognized as acute stroke red flags [1]. Facial droop and slurred speech are explicitly categorized as organ-specific escalation triggers requiring immediate emergency care [2].\n*   **Required Action:** Patients exhibiting these BE-FAST neurological deficits must not wait for symptoms to resolve; they should call emergency services (108 or 112) immediately for transport to a stroke-ready center [1].\n*   **Clinical Triage:** Establishing the exact \"last known well\" (LKW) timestamp is critical, as eligibility for time-sensitive reperfusion treatments depends on the elapsed time from symptom onset [1].\n*   **TIA Considerations:** Even if neurological deficits resolve spontaneously, the patient remains at high risk for recurrent stroke within 48 hours and requires urgent same-day neuroimaging and vascular workup [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 984,
+  "tokens_out": 228
+}

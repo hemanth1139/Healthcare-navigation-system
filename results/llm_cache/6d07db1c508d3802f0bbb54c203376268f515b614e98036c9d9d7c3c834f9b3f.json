@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Can you tell me if you’ve been feeling nauseous or have vomited?\",\"options\":null,\"symptoms\":[\"fever\",\"chills\",\"hematuria\",\"flank_pain\",\"dysuria\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -21,6 +21,8 @@ STORE_PATH = os.path.join(STORE_DIR, "vector_store.json")
 
 def _cosine_similarity(a: List[float], b: List[float]) -> float:
     """Pure Python cosine similarity between two vectors."""
+    if not a or not b:
+        return 0.0
     dot = sum(x * y for x, y in zip(a, b))
     norm_a = math.sqrt(sum(x * x for x in a))
     norm_b = math.sqrt(sum(x * x for x in b))
@@ -71,6 +73,8 @@ class BM25Index:
     
     def search(self, query: str, k: int = 5) -> List[Tuple[int, float]]:
         """Search using BM25 scoring."""
+        if self.n_docs == 0 or self.avg_doc_len <= 0:
+            return []
         query_tokens = _tokenize(query)
         scores = []
         
@@ -103,6 +107,7 @@ class VectorStore:
         self.documents: List[Dict[str, Any]] = []
         self.bm25_index: Optional[BM25Index] = None
         self._loaded_mtime: Optional[float] = None
+        self._last_hybrid_signals: Optional[Tuple[int, Dict[Tuple[str, int], Tuple[float, float]]]] = None
         self.load()
 
     @classmethod
@@ -113,6 +118,13 @@ class VectorStore:
         user_store_path = os.path.join(base_dir, "user_docs", f"{safe_profile_id}.json")
         return cls(store_path=user_store_path)
 
+    @classmethod
+    def for_guidelines(cls) -> "VectorStore":
+        """Dedicated clinical guidelines vector store (I_guide) isolated from scheme & patient docs."""
+        base_dir = os.path.abspath(settings.VECTOR_STORE_DIRECTORY)
+        guidelines_store_path = os.path.join(base_dir, "guidelines_store.json")
+        return cls(store_path=guidelines_store_path)
+
     def _ensure_store_dir(self):
         if not os.path.exists(self.store_dir):
             os.makedirs(self.store_dir, exist_ok=True)
@@ -122,7 +134,8 @@ class VectorStore:
         if os.path.exists(self.store_path):
             try:
                 with open(self.store_path, "r", encoding="utf-8") as f:
-                    self.documents = json.load(f)
+                    loaded = json.load(f)
+                self.documents = loaded if isinstance(loaded, list) else []
                 print(f"[INFO] Vector store loaded: {len(self.documents)} chunks.")
                 self._build_bm25_index()
                 self._loaded_mtime = os.path.getmtime(self.store_path)
@@ -149,7 +162,7 @@ class VectorStore:
         """Build BM25 index for keyword search."""
         self.bm25_index = BM25Index()
         for idx, doc in enumerate(self.documents):
-            self.bm25_index.add_document(idx, doc["text"])
+            self.bm25_index.add_document(idx, doc.get("text", "") or "")
         self.bm25_index.build_idf()
 
     def save(self):
@@ -222,21 +235,21 @@ class VectorStore:
         
         return scores[:k]
 
-    def hybrid_search(
-        self, 
-        query_embedding: List[float], 
-        query_text: str, 
+    def hybrid_search_with_signals(
+        self,
+        query_embedding: List[float],
+        query_text: str,
         k: int = 5,
         alpha: float = 0.5,
         exclude_patient_docs: bool = True,
-    ) -> List[Tuple[str, Dict[str, Any], float]]:
+    ) -> List[Tuple[str, Dict[str, Any], float, float, float]]:
         """
         Hybrid search combining vector similarity and BM25 keyword search.
-        alpha: weight for vector search (0-1), (1-alpha) for BM25
-        Returns top-k (chunk_text, metadata, combined_score) tuples.
+        Returns top-k (chunk_text, metadata, combined_score, raw_cosine, norm_bm25) tuples
+        with normalized combined_score and norm_bm25 in [0.0, 1.0].
         Never returns patient document chunks when exclude_patient_docs=True.
         """
-        if not self.documents:
+        if not self.documents or k <= 0:
             return []
 
         eligible_indices = [
@@ -248,40 +261,90 @@ class VectorStore:
 
         # Vector search scores
         vector_scores = {
-            idx: _cosine_similarity(query_embedding, self.documents[idx]["embedding"])
+            idx: _cosine_similarity(query_embedding, self.documents[idx].get("embedding") or [])
             for idx in eligible_indices
         }
 
         # BM25 search scores
-        bm25_scores = {}
+        bm25_scores: Dict[int, float] = {}
         if self.bm25_index:
             bm25_results = self.bm25_index.search(query_text, k=len(self.documents))
             eligible_set = set(eligible_indices)
             bm25_scores = {doc_id: score for doc_id, score in bm25_results if doc_id in eligible_set}
 
-        # If vector scores are very low (embedding mismatch), use BM25-only
         max_vec = max(vector_scores.values()) if vector_scores else 0.0
-        if max_vec < 0.3 and bm25_scores:
+        max_bm25 = max(bm25_scores.values()) if bm25_scores else 0.0
+
+        # If vector scores are very low (embedding mismatch), use normalized BM25-only search
+        if max_vec < 0.3 and bm25_scores and max_bm25 > 0:
             logger.info("[VECTORSTORE] Low vector scores detected, using BM25-only search")
             sorted_bm25 = sorted(bm25_scores.items(), key=lambda x: x[1], reverse=True)[:k]
-            return [(self.documents[idx]["text"], self.documents[idx]["metadata"], score) for idx, score in sorted_bm25]
+            fallback_results: List[Tuple[str, Dict[str, Any], float, float, float]] = []
+            for idx, score in sorted_bm25:
+                doc = self.documents[idx]
+                norm_bm25 = max(0.0, min(1.0, float(score) / max_bm25))
+                raw_cos = float(vector_scores.get(idx, 0.0))
+                fallback_results.append((
+                    doc.get("text", ""),
+                    doc.get("metadata") or {},
+                    norm_bm25,
+                    raw_cos,
+                    norm_bm25,
+                ))
+            return fallback_results
 
-        # Combine scores
-        max_bm25 = max(bm25_scores.values()) if bm25_scores else 1.0
-        combined_scores = []
+        # Combine normalized vector and BM25 signals
+        combined_scores: List[Tuple[str, Dict[str, Any], float, float, float]] = []
         for idx in eligible_indices:
             doc = self.documents[idx]
-            vec_score = vector_scores.get(idx, 0.0)
-            bm25_score = bm25_scores.get(idx, 0.0)
-            
-            norm_vec = vec_score / max_vec if max_vec > 0 else 0.0
-            norm_bm25 = bm25_score / max_bm25 if max_bm25 > 0 else 0.0
-            
-            combined_score = alpha * norm_vec + (1 - alpha) * norm_bm25
-            combined_scores.append((doc["text"], doc["metadata"], combined_score))
+            raw_cos = float(vector_scores.get(idx, 0.0))
+            bm25_score = float(bm25_scores.get(idx, 0.0))
 
-        combined_scores.sort(key=lambda x: x[2], reverse=True)
+            if max_vec >= 0.3:
+                norm_vec = max(0.0, raw_cos) / max_vec
+            else:
+                norm_vec = max(0.0, min(1.0, raw_cos))
+            norm_bm25 = (bm25_score / max_bm25) if max_bm25 > 0 else 0.0
+
+            combined_score = max(0.0, min(1.0, alpha * norm_vec + (1.0 - alpha) * norm_bm25))
+            combined_scores.append((
+                doc.get("text", ""),
+                doc.get("metadata") or {},
+                combined_score,
+                raw_cos,
+                norm_bm25,
+            ))
+
+        combined_scores.sort(key=lambda x: (x[2], x[3]), reverse=True)
         return combined_scores[:k]
+
+    def hybrid_search(
+        self,
+        query_embedding: List[float],
+        query_text: str,
+        k: int = 5,
+        alpha: float = 0.5,
+        exclude_patient_docs: bool = True,
+    ) -> List[Tuple[str, Dict[str, Any], float]]:
+        """
+        Hybrid search combining vector similarity and BM25 keyword search.
+        alpha: weight for vector search (0-1), (1-alpha) for BM25
+        Returns top-k (chunk_text, metadata, combined_score) tuples.
+        Never returns patient document chunks when exclude_patient_docs=True.
+        """
+        rows = self.hybrid_search_with_signals(
+            query_embedding=query_embedding,
+            query_text=query_text,
+            k=k,
+            alpha=alpha,
+            exclude_patient_docs=exclude_patient_docs,
+        )
+        result = [(text, meta, combined_score) for text, meta, combined_score, _, _ in rows]
+        self._last_hybrid_signals = (
+            id(result),
+            {(text, id(meta)): (raw_cos, norm_bm25) for text, meta, _, raw_cos, norm_bm25 in rows},
+        )
+        return result
 
     def _iter_user_doc_store_paths(self) -> List[str]:
         base_dir = os.path.abspath(settings.VECTOR_STORE_DIRECTORY)

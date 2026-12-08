@@ -1,0 +1,7 @@
+{
+  "text": "If my blood tests for inflammation come back within the normal range, can I still have a bacterial joint infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 227,
+  "tokens_out": 32
+}

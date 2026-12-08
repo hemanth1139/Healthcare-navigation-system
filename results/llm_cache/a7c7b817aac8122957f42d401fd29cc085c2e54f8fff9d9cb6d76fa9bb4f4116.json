@@ -1,0 +1,7 @@
+{
+  "text": "How bad is the pain on a scale of 1‑10, and does it stop you from doing your usual daily activities?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You have mild knee soreness after standing, without swelling, redness, fever, locking, or difficulty bearing weight. This is likely a low‑severity issue that can be managed with rest, gentle stretching, and monitoring. If the pain worsens, swelling appears, you develop difficulty walking, or new symptoms arise, seek medical care promptly. This advice is not a diagnosis; consider seeing an orthopedist or your primary doctor if it does not improve in a few days.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1890,
+  "tokens_out": 661
+}

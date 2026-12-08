@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You mentioned a mild ache at the back of your head that started this morning, without fever, nausea, sound sensitivity, or any neurological signs. This sounds like a mild, likely tension-type headache. It would be reasonable to monitor it and see a general physician within the next few days if it doesn’t improve or if new symptoms appear. Seek urgent care if you develop a sudden severe headache, visual changes, vomiting, fever, weakness, or any other concerning signs. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1816,
+  "tokens_out": 708
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I’m sorry you’re in pain. How much urine are you able to pass right now?\",\n  \"options\": null,\n  \"symptoms\": [\"high_temperature\", \"shaking_chills\", \"blood_in_urine\", \"left_flank_pain\", \"difficulty_urinating\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1781,
+  "tokens_out": 665
+}

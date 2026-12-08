@@ -1,0 +1,7 @@
+{
+  "text": "If I have a fever, throwing up, and sharp discomfort in my lower right belly, how quickly should I get to the emergency room instead of staying home until morning?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 212,
+  "tokens_out": 34
+}

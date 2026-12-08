@@ -1,0 +1,7 @@
+{
+  "text": "Got it. What other symptoms, if any, have you noticed along with the sore throat?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1774,
+  "tokens_out": 308
+}

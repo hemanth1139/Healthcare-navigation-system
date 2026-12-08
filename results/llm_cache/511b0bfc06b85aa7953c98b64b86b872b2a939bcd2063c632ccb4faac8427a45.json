@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"sore_throat\",\"body_aches\",\"low_grade_fever\",\"dry_cough\"],\"severity\":\"mild\",\"specialists\":[\"General Physician\"],\"message\":\"You’re experiencing a sore throat, mild body aches, low‑grade fever, and a dry cough that started yesterday. These symptoms are mild and can often be managed with rest, fluids, and over‑the‑counter relief. If you develop trouble breathing, high fever, severe pain, or the symptoms worsen, seek urgent care. This is not a diagnosis, and further evaluation may be needed if symptoms persist or change.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

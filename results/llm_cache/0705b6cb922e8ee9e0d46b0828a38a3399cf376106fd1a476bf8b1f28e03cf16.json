@@ -1,0 +1,7 @@
+{
+  "text": "What is the recommended first-line scan for a young person who frequently gets kidney stones and wants to avoid exposure to X-rays?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 216,
+  "tokens_out": 27
+}

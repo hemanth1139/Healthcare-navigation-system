@@ -1,0 +1,7 @@
+{
+  "text": "When did the headache and fatigue start, and have they gotten better, worse, or stayed the same?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1768,
+  "tokens_out": 147
+}

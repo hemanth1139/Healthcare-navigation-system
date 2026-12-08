@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for **Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)**, here are the details regarding your query:\n\n* **Coverage for Respiratory Hospitalization and Pneumonia:** The provided official records do not explicitly list specific treatments for respiratory hospitalization or pneumonia. The scheme broadly covers secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures. \n* **General Coverage Limits:** \n  * The scheme provides coverage of up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary).\n* **Exclusions:** The provided official records do not contain specific exclusion details regarding respiratory conditions or pneumonia.\n* **How to Avail Treatment:** \n  * Treatment must be taken at an empanelled public or private hospital for cashless benefits.\n  * You can check your eligibility and complete verification on the official beneficiary portal (beneficiary.nha.gov.in) or via a Common Service Centre (CSC) or Ayushman Mitra desk at an empanelled hospital.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 883,
+  "tokens_out": 220
+}

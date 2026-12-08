@@ -1,0 +1,7 @@
+{
+  "text": "If I am being evaluated for sudden stomach pain, is it safe to take pain medication through my veins before the doctors finish their examination?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 216,
+  "tokens_out": 27
+}

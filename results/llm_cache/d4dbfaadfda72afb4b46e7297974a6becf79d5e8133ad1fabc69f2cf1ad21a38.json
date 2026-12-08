@@ -1,0 +1,6 @@
+{
+  "text": "If a patient with a weakened immune system has been suffering from a lingering fever and head pain for several weeks along with nerve issues in the face, should they be checked for a specific type of brain infection?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

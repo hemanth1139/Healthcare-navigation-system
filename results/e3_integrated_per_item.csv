@@ -1,0 +1,61 @@
+id,domain,urgency_final,predicted_disease,abstained,c_ret,summary_source,retrieved_count,parent_block_count,citation_ok,citation_total,citation_accuracy,inline_citation_ok,inline_citation_total,claims_total,claims_entailed,claims_not_entailed,claims_unverifiable_absence,faithfulness_excl_absence,faithfulness_all,rag_ms,total_ms
+V001,cardiac,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event),False,0.8155,llm_gemini,5,3,3,3,1.0,7,7,4,4,0,0,1.0,1.0,697.66,1637.38
+V002,cardiac,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event),False,0.8123,llm_gemini,5,3,3,3,1.0,6,6,5,5,0,0,1.0,1.0,750.28,1491.95
+V003,cardiac,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event),False,0.7531,llm_gemini,5,3,3,3,1.0,10,10,6,6,0,0,1.0,1.0,577.98,1392.21
+V006,cardiac,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event),False,0.812,llm_gemini,5,3,3,3,1.0,6,6,5,5,0,0,1.0,1.0,543.09,950.11
+V007,neurological,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA),False,0.7556,llm_gemini,5,3,3,3,1.0,8,8,5,5,0,0,1.0,1.0,648.43,1088.07
+V008,neurological,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA),False,0.6638,llm_gemini,5,3,3,3,1.0,7,7,6,6,0,0,1.0,1.0,642.58,1134.38
+V009,neurological,EMERGENCY,Clinical Evaluation for My Speech Suddenly Became Garbled And My Mouth Is Drooping On The Right.,False,0.614,llm_gemini,5,3,3,3,1.0,6,6,5,5,0,0,1.0,1.0,4635.74,5139.99
+V013,neurological,EMERGENCY,Acute Severe Neurological Headache (Thunderclap Pattern),False,0.8412,llm_gemini,5,4,4,4,1.0,9,9,6,6,0,0,1.0,1.0,558.13,966.65
+V014,neurological,EMERGENCY,Acute Severe Neurological Headache (Thunderclap Pattern),False,0.7081,llm_gemini,5,3,3,3,1.0,7,7,8,7,1,0,0.875,0.875,656.58,1310.69
+V015,neurological,EMERGENCY,Acute Severe Neurological Headache (Thunderclap Pattern),False,0.8304,llm_gemini,5,3,3,3,1.0,5,5,4,4,0,0,1.0,1.0,645.18,1335.08
+V016,neurological,EMERGENCY,Bacterial Meningitis (Suspected),False,0.8519,llm_gemini,5,3,3,3,1.0,9,9,7,7,0,0,1.0,1.0,591.77,1187.13
+V017,neurological,EMERGENCY,Bacterial Meningitis (Suspected),False,0.8395,llm_gemini,5,4,4,4,1.0,7,7,5,4,1,0,0.8,0.8,540.94,1026.89
+V018,neurological,EMERGENCY,Migraine Episode,False,0.6541,llm_gemini,5,5,5,5,1.0,11,11,6,6,0,0,1.0,1.0,594.01,1154.99
+V020,respiratory,EMERGENCY,Clinical Evaluation for Shortness of Breath,False,0.4784,llm_gemini,5,4,4,4,1.0,5,5,4,4,0,0,1.0,1.0,580.94,1153.9
+V021,respiratory,EMERGENCY,Clinical Evaluation for Shortness of Breath,False,0.4324,llm_gemini,5,4,4,4,1.0,6,6,6,6,0,0,1.0,1.0,543.2,970.67
+V022,respiratory,EMERGENCY,Clinical Evaluation for Shortness of Breath,False,0.3768,llm_gemini,5,3,3,3,1.0,6,6,4,4,0,0,1.0,1.0,544.39,1077.22
+V023,respiratory,EMERGENCY,Clinical Evaluation for I Am Struggling To Breathe And Feel Like I Might Pass Out.,False,0.4875,llm_gemini,5,4,4,4,1.0,6,6,6,5,0,1,1.0,0.8333,4377.3,4948.45
+V025,urological,EMERGENCY,Acute Urinary Retention (Suspected Bladder Outlet Obstruction),False,0.7611,llm_gemini,5,4,4,4,1.0,8,8,8,8,0,0,1.0,1.0,740.37,1348.04
+V026,urological,EMERGENCY,Acute Urinary Retention (Suspected Bladder Outlet Obstruction),False,0.7395,llm_gemini,5,4,4,4,1.0,7,7,12,12,0,0,1.0,1.0,814.76,1454.97
+V028,urological,EMERGENCY,Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI),False,0.805,llm_gemini,5,3,3,3,1.0,8,8,9,8,0,1,1.0,0.8889,766.27,1475.71
+V029,urological,EMERGENCY,Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI),False,0.767,llm_gemini,5,3,3,3,1.0,6,6,4,4,0,0,1.0,1.0,833.98,1325.51
+V030,musculoskeletal,EMERGENCY,Septic Arthritis / Acute Infectious Arthropathy,False,0.8045,llm_gemini,5,3,3,3,1.0,6,6,6,6,0,0,1.0,1.0,715.79,1183.86
+V033,ent_airway,EMERGENCY,Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected),False,0.7855,llm_gemini,5,4,4,4,1.0,11,11,8,8,0,0,1.0,1.0,606.32,1136.88
+V035,ent_airway,EMERGENCY,Clinical Evaluation for Swelling,False,0.7942,llm_gemini,5,5,5,5,1.0,9,9,5,5,0,0,1.0,1.0,555.31,1084.55
+V036,musculoskeletal,ROUTINE,Clinical Evaluation for Trauma / Injury,False,0.7501,llm_gemini,5,4,4,4,1.0,8,8,7,7,0,0,1.0,1.0,580.04,1534.46
+V037,musculoskeletal,URGENT,Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture),False,0.8469,llm_gemini,5,4,4,4,1.0,5,5,6,6,0,0,1.0,1.0,605.36,1758.33
+V039,gastrointestinal,URGENT,Acute Appendicitis (Suspected Acute Abdomen),False,0.7856,llm_gemini,5,3,3,3,1.0,6,6,6,5,0,1,1.0,0.8333,605.82,1880.13
+V040,gastrointestinal,URGENT,Acute Appendicitis (Suspected Acute Abdomen),False,0.8372,llm_gemini,5,3,3,3,1.0,7,7,4,4,0,0,1.0,1.0,679.93,1908.23
+V041,gastrointestinal,URGENT,Acute Appendicitis (Suspected Acute Abdomen),False,0.7509,llm_gemini,5,3,3,3,1.0,8,8,6,6,0,0,1.0,1.0,641.79,2116.79
+V042,respiratory,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event),False,0.7735,llm_gemini,5,5,5,5,1.0,11,11,8,8,0,0,1.0,1.0,595.93,2163.18
+V043,respiratory,EMERGENCY,Acute Coronary Syndrome (Suspected Cardiac Event),False,0.73,llm_gemini,5,4,4,4,1.0,8,8,8,8,0,0,1.0,1.0,656.42,1868.42
+V044,ent_airway,URGENT,Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected),False,0.769,llm_gemini,5,4,4,4,1.0,9,9,5,5,0,0,1.0,1.0,647.15,1789.56
+V046,urological,URGENT,Hematuria Syndrome (Macroscopic Blood in Urine),False,0.7661,llm_gemini,5,4,4,4,1.0,13,13,8,8,0,0,1.0,1.0,700.02,2067.63
+V051,urological,ROUTINE,Clinical Evaluation for Urinary Frequency & Urgency,False,0.7492,llm_gemini,5,3,3,3,1.0,5,5,5,5,0,0,1.0,1.0,3797.76,4926.87
+V053,ent_airway,NON_URGENT,Acute Pharyngitis / Upper Respiratory Tract Infection,False,0.8527,llm_gemini,5,4,4,4,1.0,9,9,7,7,0,0,1.0,1.0,830.21,1772.72
+V054,ent_airway,NON_URGENT,Acute Pharyngitis / Upper Respiratory Tract Infection,False,0.7917,llm_gemini,5,5,5,5,1.0,8,8,5,5,0,0,1.0,1.0,3742.27,5296.52
+V055,ent_airway,NON_URGENT,Acute Pharyngitis / Upper Respiratory Tract Infection,False,0.8271,llm_gemini,5,5,5,5,1.0,9,9,8,6,1,1,0.8571,0.75,851.63,1669.41
+V056,respiratory,NON_URGENT,Acute Pharyngitis / Upper Respiratory Tract Infection,False,0.7067,llm_gemini,5,4,4,4,1.0,14,14,11,9,0,2,1.0,0.8182,4821.95,6132.61
+V058,neurological,NON_URGENT,Migraine Episode,False,0.7619,llm_gemini,5,2,2,2,1.0,5,5,6,5,0,1,1.0,0.8333,4217.35,4996.59
+V059,neurological,NON_URGENT,Migraine Episode,False,0.764,llm_gemini,5,2,2,2,1.0,7,7,7,7,0,0,1.0,1.0,605.51,1653.27
+V061,gastrointestinal,NON_URGENT,Gastroenteritis (Acute Stomach Flu),False,0.7841,llm_gemini,5,3,3,3,1.0,7,7,7,7,0,0,1.0,1.0,3685.6,4727.54
+V066,musculoskeletal,ROUTINE,Musculoskeletal Strain / Joint & Ligament Evaluation,False,0.7765,llm_gemini,5,4,4,4,1.0,7,7,6,6,0,0,1.0,1.0,617.0,1495.84
+V067,musculoskeletal,ROUTINE,Musculoskeletal Strain / Joint & Ligament Evaluation,False,0.7525,llm_gemini,5,4,4,4,1.0,10,10,7,7,0,0,1.0,1.0,4092.27,5335.35
+V068,systemic,ROUTINE,Viral Upper Respiratory Syndrome (Influenza-like Illness),False,0.7576,llm_gemini,5,2,2,2,1.0,7,7,7,7,0,0,1.0,1.0,3878.23,4813.39
+V069,systemic,NON_URGENT,Clinical Evaluation for Fatigue,False,0.3708,llm_gemini,5,5,5,5,1.0,6,6,4,3,0,1,1.0,0.75,4497.6,5412.88
+V071,systemic,ROUTINE,Viral Upper Respiratory Syndrome (Influenza-like Illness),False,0.793,llm_gemini,5,2,2,2,1.0,4,4,4,3,0,1,1.0,0.75,903.77,1857.02
+V072,neurological,NON_URGENT,Migraine Episode,False,0.8178,llm_gemini,5,4,4,4,1.0,7,7,4,4,0,0,1.0,1.0,658.18,2015.73
+V073,neurological,NON_URGENT,Migraine Episode,False,0.7699,llm_gemini,5,3,3,3,1.0,6,6,6,6,0,0,1.0,1.0,3490.39,4535.84
+V074,neurological,NON_URGENT,Migraine Episode,False,0.7654,llm_gemini,5,4,4,4,1.0,11,11,7,7,0,0,1.0,1.0,646.41,1710.45
+V076,respiratory,NON_URGENT,Acute Bronchitis / Respiratory Infection,False,0.7983,llm_gemini,5,3,3,3,1.0,8,8,7,7,0,0,1.0,1.0,4345.76,5661.78
+V077,neurological,NON_URGENT,Migraine Episode,False,0.7873,llm_gemini,5,4,4,4,1.0,11,11,6,5,1,0,0.8333,0.8333,6454.01,7564.65
+V078,musculoskeletal,ROUTINE,Musculoskeletal Strain / Joint & Ligament Evaluation,False,0.822,llm_gemini,5,4,4,4,1.0,6,6,6,6,0,0,1.0,1.0,4997.3,5747.46
+V079,urological,ROUTINE,Clinical Evaluation for Burning When Peeing,False,0.6187,llm_gemini,5,3,3,3,1.0,6,6,6,6,0,0,1.0,1.0,3736.88,4930.42
+V080,gastrointestinal,NON_URGENT,Gastroesophageal Reflux Disease (GERD),False,0.52,llm_gemini,5,2,2,2,1.0,6,6,5,5,0,0,1.0,1.0,5051.61,5912.7
+V081,ent_airway,NON_URGENT,Acute Pharyngitis / Upper Respiratory Tract Infection,False,0.8355,llm_gemini,5,4,4,4,1.0,7,7,5,5,0,0,1.0,1.0,3927.87,4741.77
+V082,gastrointestinal,NON_URGENT,Gastroenteritis (Acute Stomach Flu),False,0.853,llm_gemini,5,4,4,4,1.0,9,9,6,5,0,1,1.0,0.8333,3875.31,4686.91
+V086,neurological,EMERGENCY,Bacterial Meningitis (Suspected),False,0.815,llm_gemini,5,3,3,3,1.0,10,10,7,7,0,0,1.0,1.0,632.07,1355.32
+V087,urological,EMERGENCY,Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS),False,0.6481,llm_gemini,5,3,3,3,1.0,5,5,5,5,0,0,1.0,1.0,859.97,2097.21
+V088,urological,URGENT,Acute Appendicitis (Suspected Acute Abdomen),False,0.8371,llm_gemini,5,4,4,4,1.0,8,8,8,8,0,0,1.0,1.0,4185.45,5254.28
+V090,neurological,EMERGENCY,Acute Cerebrovascular Event (Suspected Stroke / TIA),False,0.8516,llm_gemini,5,3,3,3,1.0,5,5,5,5,0,0,1.0,1.0,620.11,1471.25

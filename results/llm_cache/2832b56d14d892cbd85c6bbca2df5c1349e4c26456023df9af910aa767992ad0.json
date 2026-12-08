@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Did you fall or bump your knee before it got painful?\",\n  \"options\": null,\n  \"symptoms\": [\"right_knee_pain\", \"right_knee_swelling\", \"fever\", \"right_knee_hot\", \"right_knee_red\", \"cannot_bear_weight\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

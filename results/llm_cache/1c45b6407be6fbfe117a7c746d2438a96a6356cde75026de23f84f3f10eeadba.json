@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"anuria\", \"lower_abdominal_pain\", \"abdominal_distension\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You reported no urine output for 14 hours and a painful, distended lower belly. This pattern suggests a possible urinary blockage or acute kidney problem that needs prompt medical evaluation today. Please see a urologist (or a nephrologist) as soon as possible; if you develop worsening pain, fever, vomiting, or any new symptoms, go to the emergency department immediately. This is not a diagnosis, and further assessment is required.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1847,
+  "tokens_out": 638
+}

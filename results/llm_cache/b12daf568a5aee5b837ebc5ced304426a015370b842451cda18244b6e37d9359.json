@@ -1,0 +1,7 @@
+{
+  "text": "How many times do you usually urinate during the day and at night?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1823,
+  "tokens_out": 363
+}

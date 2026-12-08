@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Classification:** Uncomplicated acute pharyngitis and viral upper respiratory infections (URI) in stable patients who can swallow liquids and breathe comfortably are categorized as NON_URGENT or ROUTINE [1, 4].\n*   **Supportive Care:** Management for URI symptoms includes warm saltwater gargles, throat lozenges, saline nasal sprays, adequate rest, and consistent oral hydration [3].\n*   **Red-Flag Warning Signs:** Immediate emergency escalation is required if you experience labored breathing, inability to swallow saliva, a non-blanching petechial rash, stiff neck, confusion, or severe one-sided tonsil swelling [1, 3].\n*   **Follow-Up Triggers:** Outpatient physician follow-up is recommended within 48 to 72 hours if the sore throat worsens, fever (if present) exceeds 38.5°C for more than 3 days, or if pain significantly limits fluid intake [3].\n*   **Clinical Context:** Coryzal symptoms (runny nose, sneezing, cough) typically favor a viral URI rather than a bacterial infection [1]. Uncomplicated viral colds generally resolve progressively within 7 to 10 days [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1637,
+  "tokens_out": 269
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"How much does the cough or throat tickle bother you or affect your daily activities or sleep?\",\n  \"options\": null,\n  \"symptoms\": [\"cough\", \"throat_tick\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1824,
+  "tokens_out": 352
+}

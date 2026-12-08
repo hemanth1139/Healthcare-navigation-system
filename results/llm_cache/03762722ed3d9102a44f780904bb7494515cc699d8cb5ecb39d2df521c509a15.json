@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"inability_to_urinate\", \"full_bladder\", \"urinary_retention\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\"],\n  \"message\": \"You reported a sudden inability to pass urine with a feeling of a very full bladder and no other symptoms. This suggests acute urinary retention, which can become serious if not treated promptly, often requiring catheter placement. Please seek urgent medical care today, such as an emergency department or urgent‑care clinic, and do not wait to see if it improves on its own. If you develop fever, severe pain, blood in the urine, or vomiting, seek emergency care immediately. This is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1785,
+  "tokens_out": 532
+}

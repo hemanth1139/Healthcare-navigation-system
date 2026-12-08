@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"AB-PMJAY provides up to ₹5 lakh per eligible family per year for listed packages with state-wise implementation variations.\", \"label\": \"ENTAILED\"}, {\"claim\": \"AB-PMJAY covers secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be at an empanelled or government hospital for cashless benefit.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official website includes https://pmjay.gov.in/.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

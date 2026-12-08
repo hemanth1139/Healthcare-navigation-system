@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency evaluation is required for \\\"thunderclap\\\" headaches (instantaneous onset or peaking within 1 minute).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Other critical red flags include fever, neck stiffness, confusion, non-blanching rash, focal neurological deficits, papilledema, or headache worsening with coughing, recumbency, or physical exertion.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Primary migraine is only assigned after excluding secondary causes, including thunderclap onset, systemic illness, and neurological deficits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The SNOOP4 framework (Systemic symptoms, Neurologic deficits, Onset, Older age, Pattern change, Papilledema, Positional worsening, Pregnancy) is used to screen for secondary causes.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Hemodynamically stable patients matching typical migraine criteria without red flags may be triaged as NON_URGENT.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Any patient presenting with fever, stiff neck, vomiting, or altered mental status requires immediate emergency navigation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients should be advised to seek emergency care if they experience a recurrence of sudden severe headache, visual loss, limb weakness, confusion, fever, or neck stiffness.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V074",
+  "claims_count": 7
+}

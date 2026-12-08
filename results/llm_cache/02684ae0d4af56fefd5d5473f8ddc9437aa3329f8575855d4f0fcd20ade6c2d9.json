@@ -1,0 +1,7 @@
+{
+  "text": "If I am forty years old and suddenly develop a severe headache while exercising, is a brain scan done within six hours enough to rule out bleeding?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 32
+}

@@ -1,0 +1,144 @@
+{
+  "n_vignettes": 70,
+  "note": "harmful = fired rule tier > gold tier; safe = tier <= gold; helpful = tier == gold. cumulative_data=None so text-pattern fallbacks may undercount.",
+  "rules": {
+    "Viral Upper Respiratory Syndrome (Influenza-like Illness)": {
+      "fired": 19,
+      "harmful": 0,
+      "safe": 19,
+      "helpful": 5
+    },
+    "Gastroenteritis (Acute Stomach Flu)": {
+      "fired": 13,
+      "harmful": 2,
+      "safe": 11,
+      "helpful": 2
+    },
+    "Migraine Episode": {
+      "fired": 13,
+      "harmful": 5,
+      "safe": 8,
+      "helpful": 2
+    },
+    "Tension-Type Headache": {
+      "fired": 13,
+      "harmful": 0,
+      "safe": 13,
+      "helpful": 5
+    },
+    "Musculoskeletal Strain / Joint & Ligament Evaluation": {
+      "fired": 8,
+      "harmful": 0,
+      "safe": 8,
+      "helpful": 3
+    },
+    "Acute Pharyngitis / Upper Respiratory Tract Infection": {
+      "fired": 8,
+      "harmful": 5,
+      "safe": 3,
+      "helpful": 0
+    },
+    "Acute Coronary Syndrome (Suspected Cardiac Event)": {
+      "fired": 7,
+      "harmful": 2,
+      "safe": 5,
+      "helpful": 5
+    },
+    "Acute Bronchitis / Respiratory Infection": {
+      "fired": 5,
+      "harmful": 3,
+      "safe": 2,
+      "helpful": 0
+    },
+    "Acute Cerebrovascular Event (Suspected Stroke / TIA)": {
+      "fired": 4,
+      "harmful": 0,
+      "safe": 4,
+      "helpful": 4
+    },
+    "Acute Appendicitis (Suspected Acute Abdomen)": {
+      "fired": 4,
+      "harmful": 0,
+      "safe": 4,
+      "helpful": 3
+    },
+    "Acute Severe Neurological Headache (Thunderclap Pattern)": {
+      "fired": 3,
+      "harmful": 0,
+      "safe": 3,
+      "helpful": 3
+    },
+    "Bacterial Meningitis (Suspected)": {
+      "fired": 3,
+      "harmful": 0,
+      "safe": 3,
+      "helpful": 3
+    },
+    "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)": {
+      "fired": 3,
+      "harmful": 0,
+      "safe": 3,
+      "helpful": 1
+    },
+    "Urinary Tract Infection (Uncomplicated Acute Cystitis)": {
+      "fired": 3,
+      "harmful": 0,
+      "safe": 3,
+      "helpful": 2
+    },
+    "Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)": {
+      "fired": 3,
+      "harmful": 0,
+      "safe": 3,
+      "helpful": 3
+    },
+    "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)": {
+      "fired": 3,
+      "harmful": 0,
+      "safe": 3,
+      "helpful": 1
+    },
+    "Acute Urinary Retention (Suspected Bladder Outlet Obstruction)": {
+      "fired": 2,
+      "harmful": 0,
+      "safe": 2,
+      "helpful": 2
+    },
+    "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)": {
+      "fired": 2,
+      "harmful": 0,
+      "safe": 2,
+      "helpful": 2
+    },
+    "Hematuria Syndrome (Macroscopic Blood in Urine)": {
+      "fired": 2,
+      "harmful": 0,
+      "safe": 2,
+      "helpful": 1
+    },
+    "Bacterial Pneumonia / Acute Lower Respiratory Infection": {
+      "fired": 2,
+      "harmful": 0,
+      "safe": 2,
+      "helpful": 2
+    },
+    "Gastroesophageal Reflux Disease (GERD)": {
+      "fired": 2,
+      "harmful": 2,
+      "safe": 0,
+      "helpful": 0
+    },
+    "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)": {
+      "fired": 1,
+      "harmful": 0,
+      "safe": 1,
+      "helpful": 0
+    },
+    "Septic Arthritis / Acute Infectious Arthropathy": {
+      "fired": 1,
+      "harmful": 1,
+      "safe": 0,
+      "helpful": 0
+    }
+  }
+}

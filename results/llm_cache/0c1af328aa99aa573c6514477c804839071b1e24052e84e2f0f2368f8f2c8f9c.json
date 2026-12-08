@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"body_aches\", \"fever\", \"cough\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"ENT Specialist\", \"General Physician\"],\n  \"message\": \"You have a sore throat with mild body aches, a low-grade fever, and a dry cough, but no breathing difficulty, drooling, or trouble swallowing. This presentation is generally mild and can often be managed with rest, hydration, and over-the-counter relief. If symptoms worsen, you develop a high fever, difficulty breathing or swallowing, or the sore throat becomes severe, seek medical care promptly. This is not a diagnosis; consider seeing an ENT specialist or a general physician within the next few days if you do not improve.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

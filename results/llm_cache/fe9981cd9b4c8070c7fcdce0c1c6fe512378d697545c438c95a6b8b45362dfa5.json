@@ -1,0 +1,5 @@
+{
+  "text": "missing field UNKNOWN or PASS? Usually, if age is \"All Ages\", any value (or null) means age",
+  "model": "gemini-3.6-flash",
+  "temperature": 0.0
+}

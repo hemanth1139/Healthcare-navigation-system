@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"headache\",\"nausea\",\"dizziness\",\"phonophobia\"],\"severity\":\"moderate\",\"specialists\":[\"Neurologist\",\"General Physician\"],\"message\":\"You described a moderate pulsing headache that started a day ago, with mild nausea, dizziness, and sensitivity to noise. This is not an emergency, but you should see a doctor within a few days if the headache worsens, if you notice vision changes, weakness, or severe pain. This is not a diagnosis, and further evaluation may be needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

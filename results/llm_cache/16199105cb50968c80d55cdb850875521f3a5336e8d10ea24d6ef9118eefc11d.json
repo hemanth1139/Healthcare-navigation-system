@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"weak_urine_stream\", \"urinary_hesitancy\", \"lower_abdominal_pain\", \"nocturia\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You have been experiencing a weak urine stream, hesitancy, lower abdominal pain, and waking up several times at night to urinate for about a week, without fever or blood in the urine. This pattern suggests a possible urinary tract obstruction or prostate-related issue that should be evaluated by a doctor soon, ideally a urologist, within the next few days. If you develop sudden inability to urinate, severe pain, fever, or notice blood in your urine, seek urgent medical care right away. This is not a diagnosis; further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1916,
+  "tokens_out": 687
+}

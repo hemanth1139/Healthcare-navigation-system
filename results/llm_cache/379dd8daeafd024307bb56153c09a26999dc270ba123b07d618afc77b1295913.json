@@ -1,0 +1,7 @@
+{
+  "text": "How much urine are you able to pass, and do you notice any difficulty or pain while urinating?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1795,
+  "tokens_out": 196
+}

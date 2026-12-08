@@ -1,0 +1,6 @@
+{
+  "text": "Which medications are recommended as initial options to stop frequent migraines, and what specific lifestyle factors should I track in my log to find what sets off my attacks?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

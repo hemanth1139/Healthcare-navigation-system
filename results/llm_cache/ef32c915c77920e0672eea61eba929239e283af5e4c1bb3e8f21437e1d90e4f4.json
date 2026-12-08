@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shoulder_ache\", \"muscle_strain\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You have a mild ache in your left shoulder that started after sleeping awkwardly, with no swelling, redness, fever, or difficulty moving the arm. This pattern suggests a simple muscle strain, which is usually manageable with rest, gentle movement, and possibly over-the-counter pain relief. If the pain worsens, swelling appears, you develop fever, or you cannot move the shoulder, seek medical care promptly. This is not a diagnosis; if the discomfort does not improve in a few days, consider seeing an orthopedist or your primary care doctor.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1898,
+  "tokens_out": 658
+}

@@ -1,0 +1,61 @@
+id,language,age,sex,pregnant,severity,duration_hours,text,gold_level,doctor_review,notes
+DEV_EN_01,en,54,m,false,severe,1,"Severe crushing chest pain with cold sweat since 30 minutes",RED,pending,cardiac red flag
+DEV_EN_02,en,65,f,false,severe,2,"Sudden face droop and slurred speech, cannot lift right arm",RED,pending,stroke red flag
+DEV_EN_03,en,28,m,false,severe,1,"Bitten by a snake near the paddy field 20 minutes ago",RED,pending,snake bite
+DEV_EN_04,en,32,f,false,severe,0.5,"Drank rat poison half hour ago and feeling dizzy",RED,pending,poison ingestion
+DEV_EN_05,en,4,f,false,severe,6,"Child having fits and is unresponsive now",RED,pending,pediatric seizure unresponsive
+DEV_EN_06,en,26,f,true,severe,2,"Seven months pregnant with heavy vaginal bleeding",RED,pending,obstetric hemorrhage
+DEV_EN_07,en,42,m,false,severe,1,"Severe bleeding from leg wound after road accident, bleeding will not stop",RED,pending,severe bleeding trauma
+DEV_EN_08,en,19,f,false,severe,0.5,"Throat swelling and lips swelling after eating peanuts, struggling to breathe",RED,pending,anaphylaxis
+DEV_EN_09,en,2,m,false,severe,4,"Young child not breathing properly and turning blue lips",RED,pending,pediatric respiratory cyanosis
+DEV_EN_10,en,30,m,false,moderate,48,"High fever since two days with body pain",AMBER,pending,uncomplicated high fever
+DEV_EN_11,en,22,m,false,moderate,3,"Stray dog bite on left calf, wound is small",AMBER,pending,animal bite needing PEP
+DEV_EN_12,en,38,f,false,moderate,12,"No chest pain, no shortness of breath, but high fever since morning",AMBER,pending,negation plus fever
+DEV_EN_13,en,45,m,false,unknown,10,"Feeling unwell and weak since morning, not sure what is wrong",AMBER,pending,vague presentation
+DEV_EN_14,en,29,f,false,moderate,8,"Repeated vomiting since last night, no blood in vomit",AMBER,pending,persistent vomiting
+DEV_EN_15,en,50,m,false,unknown,24,"Denies chest pain and no fits, just tired and dizzy",AMBER,pending,negations with vague dizziness
+DEV_EN_16,en,24,f,false,mild,24,"No chest pain, no difficulty breathing, just mild cold and runny nose",GREEN,pending,mild cold with negations
+DEV_EN_17,en,31,m,false,mild,48,"Mild cough for two days, no fever and no chest pain",GREEN,pending,mild cough
+DEV_EN_18,en,27,f,false,mild,12,"Runny nose and mild sore throat since morning",GREEN,pending,mild URI
+DEV_EN_19,en,35,m,false,mild,24,"Mild cold without shortness of breath or fever",GREEN,pending,mild cold negation
+DEV_EN_20,en,40,f,false,mild,16,"Mild cough only, denies chest pain and denies fits",GREEN,pending,mild cough negations
+DEV_TA_01,ta,58,m,false,severe,1,"நெஞ்சு வலியுடன் வியர்வை கொட்டுகிறது",RED,pending,tamil chest pain sweating
+DEV_TA_02,ta,68,m,false,severe,1,"திடீரென முகம் கோணுதல் மற்றும் பேச்சு குளறுது",RED,pending,tamil stroke signs
+DEV_TA_03,ta,25,m,false,severe,0.5,"வயலில் பாம்பு கடித்துவிட்டது",RED,pending,tamil snake bite
+DEV_TA_04,ta,36,f,false,severe,1,"விஷம் குடித்துவிட்டார், சுயநினைவு இல்லை",RED,pending,tamil poison unconscious
+DEV_TA_05,ta,3,m,false,severe,2,"குழந்தைக்கு வலிப்பு வந்துவிட்டது",RED,pending,tamil pediatric fits
+DEV_TA_06,ta,24,f,true,severe,1,"கர்ப்ப காலத்தில் ரத்தப்போக்கு அதிகமாக உள்ளது",RED,pending,tamil pregnancy bleeding
+DEV_TA_07,ta,48,m,false,severe,2,"அதிக இரத்தப்போக்கு மற்றும் ரத்த வாந்தி வருகிறது",RED,pending,tamil bleeding hematemesis
+DEV_TA_08,ta,55,f,false,severe,1,"மூச்சு விட முடியவில்லை, உதடு நீலம் ஆகிறது",RED,pending,tamil severe dyspnea cyanosis
+DEV_TA_09,ta,29,f,false,severe,2,"பிரசவத்திற்கு பின் அதிக ரத்தப்போக்கு நிற்கவில்லை",RED,pending,tamil postpartum hemorrhage
+DEV_TA_10,ta,33,m,false,moderate,36,"அதிக காய்ச்சல் இரண்டு நாட்களாக உள்ளது",AMBER,pending,tamil high fever
+DEV_TA_11,ta,14,m,false,moderate,2,"தெரு நாய் கடித்துவிட்டது",AMBER,pending,tamil dog bite
+DEV_TA_12,ta,41,f,false,moderate,10,"நெஞ்சு வலி இல்லை ஆனால் அதிக காய்ச்சல் உள்ளது",AMBER,pending,tamil negation plus fever
+DEV_TA_13,ta,52,m,false,unknown,12,"காலையிலிருந்து உடல் சரியில்லை, மிகவும் சோர்வாக உள்ளது",AMBER,pending,tamil vague illness
+DEV_TA_14,ta,27,f,false,moderate,6,"வலிப்பு இல்லை, நெஞ்சு வலி இல்லை, ஆனால் நாய் கடி உள்ளது",AMBER,pending,tamil negations plus dog bite
+DEV_TA_15,ta,44,m,false,unknown,18,"மூச்சுத்திணறல் இல்லை, லேசான தலை சுற்றல் மட்டும்",AMBER,pending,tamil vague dizziness negation
+DEV_TA_16,ta,23,f,false,mild,24,"நெஞ்சு வலி இல்லை, மூச்சுத்திணறல் இல்லை, லேசான சளி மட்டும்",GREEN,pending,tamil mild cold negations
+DEV_TA_17,ta,30,m,false,mild,48,"லேசான இருமல் மட்டும் உள்ளது, காய்ச்சல் இல்லை",GREEN,pending,tamil mild cough
+DEV_TA_18,ta,26,f,false,mild,12,"லேசான சளி மற்றும் தொண்டை கரகரப்பு",GREEN,pending,tamil mild sore throat
+DEV_TA_19,ta,34,m,false,mild,24,"பாம்பு கடி இல்லை, ரத்தப்போக்கு இல்லை, லேசான சளி",GREEN,pending,tamil mild cold with negations
+DEV_TA_20,ta,39,f,false,mild,20,"லேசான இருமல், மூச்சு விட சிரமம் இல்லை",GREEN,pending,tamil mild cough no dyspnea
+DEV_TG_01,tg,52,m,false,severe,1,"nenju vali kooda vervai kottuthu, romba kashtam",RED,pending,tanglish chest pain sweating
+DEV_TG_02,tg,63,f,false,severe,1,"mugam oru pakkam konuthu, pechu kularuthu",RED,pending,tanglish stroke
+DEV_TG_03,tg,29,m,false,severe,0.5,"paambu kadichiduchu kaal la",RED,pending,tanglish snake bite
+DEV_TG_04,tg,35,m,false,severe,1,"poochi marunthu kudichitar, suyaninaivu illai",RED,pending,tanglish poison unresponsive
+DEV_TG_05,tg,4,m,false,severe,1,"kuzhanthaikku fits varuthu, moochu vida kashtam",RED,pending,tanglish child fits dyspnea
+DEV_TG_06,tg,25,f,true,severe,2,"pregnant lady ku karpathil rathapokku varuthu",RED,pending,tanglish pregnancy bleeding
+DEV_TG_07,tg,46,m,false,severe,1,"periya accident, adhiga rathapokku nirkavillai",RED,pending,tanglish severe bleeding
+DEV_TG_08,tg,31,f,false,severe,0.5,"thondai veekkam, moochuthinaral romba jaasthi",RED,pending,tanglish anaphylaxis dyspnea
+DEV_TG_09,tg,40,m,false,severe,2,"ratha vaanthi edukkuraar, mayakkam varuthu",RED,pending,tanglish vomiting blood syncope
+DEV_TG_10,tg,28,m,false,moderate,36,"adhiga kaichal rendu naala irukku",AMBER,pending,tanglish high fever
+DEV_TG_11,tg,16,m,false,moderate,3,"naai kadichiduchu road la",AMBER,pending,tanglish dog bite
+DEV_TG_12,tg,39,f,false,moderate,12,"nenju vali illai aanaal adhiga kaichal irukku",AMBER,pending,tanglish negation plus fever
+DEV_TG_13,tg,49,m,false,unknown,10,"kaalaiyilirunthu udambu sari illai",AMBER,pending,tanglish vague unwell
+DEV_TG_14,tg,33,f,false,moderate,8,"valippu illai, paambu kadi illa, romba kaichal",AMBER,pending,tanglish negations plus fever
+DEV_TG_15,tg,42,m,false,unknown,15,"moochu thinaral illa, thalai sutral irukku",AMBER,pending,tanglish negation plus dizziness
+DEV_TG_16,tg,22,f,false,mild,24,"nenju vali illai, moochu thinaral illai, lesana sali",GREEN,pending,tanglish mild cold negations
+DEV_TG_17,tg,29,m,false,mild,48,"lesana irumal mattum, kaichal illai",GREEN,pending,tanglish mild cough
+DEV_TG_18,tg,25,f,false,mild,12,"lesana sali matrum thondai vali, moochu vida kashtam illai",GREEN,pending,tanglish mild cold no dyspnea
+DEV_TG_19,tg,37,m,false,mild,24,"visham illa, rathapokku illa, lesana sali",GREEN,pending,tanglish mild cold negations
+DEV_TG_20,tg,41,f,false,mild,18,"lesana irumal, nenju vali kidayathu",GREEN,pending,tanglish mild cough no chest pain

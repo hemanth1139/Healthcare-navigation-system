@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_swelling\", \"difficulty_swallowing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"Your sudden throat swelling and trouble swallowing liquids could be a serious allergic reaction or airway blockage. Please call emergency services (112 or 108) right away and go to the nearest hospital; do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1734,
+  "tokens_out": 373
+}

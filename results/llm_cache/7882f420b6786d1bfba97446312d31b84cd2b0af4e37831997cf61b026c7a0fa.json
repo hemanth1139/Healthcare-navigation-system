@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"shortness_of_breath\", \"dizziness\", \"jaw_pain\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You have chest pressure at rest that spreads to your jaw, along with shortness of breath and dizziness. These signs can indicate a serious heart problem. Please call emergency services (112 or 108) right away and do not drive yourself. This is not a diagnosis, and you need urgent medical evaluation.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "* **Red-Flag Warning Signs:** Hallmarks of acute coronary syndrome (ACS) include substernal chest discomfort lasting over 10 to 15 minutes, left arm radiation, shortness of breath, and dizziness/lightheadedness [1, 2]. \n* **Recommended Level of Care:** This presentation requires emergency triage (Priority 1 EMERGENCY) with immediate ambulance activation (dialing 108 or 112) for transport to a resuscitation bay, avoiding self-driving [1, 3].\n* **Exclusion Cautions:** Pain improvement following antacids or sublingual nitroglycerin must never be used to rule out myocardial ischemia or acute coronary syndrome [1, 2].\n\n*Disclaimer: This is clinical reference guidance, not a diagnosis.*",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.0,
+  "tokens_in": 1007,
+  "tokens_out": 159
+}

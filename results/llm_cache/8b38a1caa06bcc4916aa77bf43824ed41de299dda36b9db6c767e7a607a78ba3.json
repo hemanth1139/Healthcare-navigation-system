@@ -1,0 +1,6 @@
+{
+  "text": "Should I seek immediate medical care if I am expecting and notice painful urination, back discomfort, or frequent abdominal tightening?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

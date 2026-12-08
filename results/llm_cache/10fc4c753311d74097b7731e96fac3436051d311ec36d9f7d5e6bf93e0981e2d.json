@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency evaluation is mandatory for any patient experiencing shortness of breath at rest, chest pain, bluish lips, or coughing up blood.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Shortness of breath occurring at rest, especially when accompanied by autonomic symptoms like lightheadedness or nausea, is a potential indicator of acute coronary syndrome.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients presenting with these symptoms require immediate activation of emergency medical services rather than outpatient waiting or self-transport.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"While acute bronchitis is a consideration for cough, symptoms such as resting dyspnea, pleuritic chest pain, or high fever necessitate prompt clinical assessment, including chest auscultation and radiography, to rule out conditions like heart failure, asthma, or COPD.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V020",
+  "claims_count": 4
+}

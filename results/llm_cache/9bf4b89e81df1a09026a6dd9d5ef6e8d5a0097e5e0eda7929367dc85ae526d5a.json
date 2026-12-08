@@ -1,0 +1,6 @@
+{
+  "text": "When should I schedule an appointment with my primary care doctor or neurologist if my standard headache medications keep not working?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I have a high temperature and intense pain on one side of my throat that makes it hard to open my mouth, should I try to manage this at home or see a throat doctor immediately?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 247,
+  "tokens_out": 25
+}

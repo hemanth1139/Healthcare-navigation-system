@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"urinary_frequency\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You mentioned mild burning when you pee and needing to go more often, without fever, blood, or back pain. This suggests a likely urinary irritation or infection that is not immediately dangerous, but it should be checked by a doctor within the next few days. If you develop fever, blood in urine, severe pain, or difficulty passing urine, seek urgent care right away. Please note this is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1795,
+  "tokens_out": 544
+}

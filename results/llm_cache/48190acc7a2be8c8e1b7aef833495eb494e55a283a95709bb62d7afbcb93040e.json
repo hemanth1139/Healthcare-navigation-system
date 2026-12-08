@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_tightness\", \"shortness_of_breath\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"Your sudden chest tightness and difficulty breathing could be serious. Please seek emergency medical care right away and call 112 (or 108 in India). Do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1701,
+  "tokens_out": 347
+}

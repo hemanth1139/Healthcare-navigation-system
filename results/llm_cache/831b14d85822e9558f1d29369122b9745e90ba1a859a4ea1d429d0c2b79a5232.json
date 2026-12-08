@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) covers secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment under AB-PMJAY must be at an empanelled or government hospital for cashless benefit.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage under AB-PMJAY is up to \\u20b95 lakh per eligible family per year for listed packages, with state-wise implementation varying.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Cashless treatment is available at empanelled hospitals under AB-PMJAY.\", \"label\": \"ENTAILED\"}, {\"claim\": \"AB-PMJAY is administered by the National Health Authority, Ministry of Health and Family Welfare, Government of India.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official website for AB-PMJAY is https://pmjay.gov.in/.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 890,
+  "tokens_out": 226
+}

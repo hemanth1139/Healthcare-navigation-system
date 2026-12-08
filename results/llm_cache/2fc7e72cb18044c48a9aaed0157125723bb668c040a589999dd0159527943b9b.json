@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\n  \"claims\": [\n    {\n      \"claim\": \"The provided official records do not explicitly mention specific urology procedures or kidney treatments.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"CMCHIS covers secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The scheme provides coverage up to ₹25 lakh per eligible family per year (announced August 2026; implementation ongoing).\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Exclusions include routine outpatient department (OPD) visits outside packages, cosmetic procedures, and non-approved treatments.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The provided records do not contain excerpts or details regarding the PM-JAY scheme.\",\n      \"label\": \"NOT_ENTAILED\"\n    }\n  ]\n}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 599,
+  "tokens_out": 226
+}

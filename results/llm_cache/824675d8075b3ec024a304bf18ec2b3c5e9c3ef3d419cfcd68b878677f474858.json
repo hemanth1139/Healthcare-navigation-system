@@ -1,0 +1,6 @@
+{
+  "text": "If I have been running a high temperature for three days despite treatment, what kind of imaging scan should my doctor order to check for a blockage?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

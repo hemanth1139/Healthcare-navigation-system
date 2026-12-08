@@ -1,0 +1,7 @@
+{
+  "text": "Which regions currently offer the Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana benefits?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 115,
+  "tokens_out": 20
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Should I go to the ER if I have been unable to urinate for half a day and feel a very uncomfortable, swollen sensation in my lower abdomen?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 227,
+  "tokens_out": 34
+}

@@ -1,0 +1,6 @@
+{
+  "text": "When should I go to the emergency room instead of waiting for my scheduled check-up if I notice my leg feels cold or my foot has lost sensation?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

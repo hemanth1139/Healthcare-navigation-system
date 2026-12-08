@@ -1,0 +1,7 @@
+{
+  "text": "My father has a CURB-65 rating of 2, so should we take him to the hospital today for a chest radiograph and oxygen level check?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 253,
+  "tokens_out": 33
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Persistent localized abdominal pain accompanied by fever, nausea, or repeated vomiting requires urgent evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency escalation is mandatory if the abdomen becomes board-hard, pain becomes sudden and unbearable, fainting occurs, or blood is present in vomit or stool.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients with worsening abdominal pain and associated symptoms (fever, vomiting) require urgent general surgical or hospital evaluation within 4 to 6 hours to prevent potential rupture.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Classic appendicitis symptoms include pain migrating to the right lower quadrant, anorexia, nausea, vomiting, and fever.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Diagnostic assessment often utilizes the Alvarado score, where scores of 5–6 warrant prompt imaging and scores of 7–10 signify a high probability of appendicitis requiring urgent surgical consultation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients with undiagnosed, worsening abdominal pain must avoid self-administering laxatives, enemas, or repeated unsupervised NSAIDs prior to professional surgical assessment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V041",
+  "claims_count": 6
+}

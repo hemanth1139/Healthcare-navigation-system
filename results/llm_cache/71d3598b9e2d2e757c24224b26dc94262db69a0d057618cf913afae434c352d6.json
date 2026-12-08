@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"fever\", \"chills\", \"joint_swelling\", \"joint_hot\", \"unable_to_walk\"],\n  \"severity\": null,\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"Your symptoms of a hot, swollen knee with fever, chills, and inability to walk could indicate a serious joint infection. Please seek emergency medical care right away and call 112 (or 108 in India). This is not a diagnosis, and you should be evaluated promptly.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1783,
+  "tokens_out": 489
+}

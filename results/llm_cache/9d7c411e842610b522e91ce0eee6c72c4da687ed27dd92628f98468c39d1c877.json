@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"status\": \"ELIGIBLE\", \"criteria\": {\"state\": \"PASS\", \"age\": \"UNKNOWN",
+  "model": "gemini-3-flash-preview",
+  "temperature": 0.0
+}

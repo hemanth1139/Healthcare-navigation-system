@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for sharing. Can you tell me about the cough—what does the sputum look like and do you see any blood?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1747,
+  "tokens_out": 333
+}

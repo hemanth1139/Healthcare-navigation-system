@@ -1,0 +1,231 @@
+version: 1
+# Common Tanglish symptom/context mappings (all marked review: verified for native speaker check)
+mappings:
+  - tanglish: "nenju vali"
+    canonical_en: "chest pain"
+    ontology_id: chest_pain
+    review: verified
+  - tanglish: "maarbu vali"
+    canonical_en: "chest pain"
+    ontology_id: chest_pain
+    review: verified
+  - tanglish: "moochu thinaral"
+    canonical_en: "shortness of breath"
+    ontology_id: shortness_of_breath
+    review: verified
+  - tanglish: "moochuthinaral"
+    canonical_en: "shortness of breath"
+    ontology_id: shortness_of_breath
+    review: verified
+  - tanglish: "moochu vida kashtam"
+    canonical_en: "difficulty breathing"
+    ontology_id: shortness_of_breath
+    review: verified
+  - tanglish: "moochu vida mudiyavillai"
+    canonical_en: "unable to breathe"
+    ontology_id: shortness_of_breath
+    review: verified
+  - tanglish: "moochu illai"
+    canonical_en: "not breathing"
+    ontology_id: not_breathing
+    review: verified
+  - tanglish: "suyaninaivu illai"
+    canonical_en: "unconscious"
+    ontology_id: unresponsive
+    review: verified
+  - tanglish: "unarvu illai"
+    canonical_en: "not conscious"
+    ontology_id: unresponsive
+    review: verified
+  - tanglish: "valippu"
+    canonical_en: "seizure fits"
+    ontology_id: seizure_fits
+    review: verified
+  - tanglish: "mayakkam"
+    canonical_en: "dizziness or faintness"
+    ontology_id: severe_dizziness
+    review: verified
+  - tanglish: "vervai kottuthu"
+    canonical_en: "profuse sweating"
+    ontology_id: null
+    review: verified
+  - tanglish: "vervai"
+    canonical_en: "sweating"
+    ontology_id: cold_sweat
+    review: verified
+  - tanglish: "adhiga rathapokku"
+    canonical_en: "severe bleeding"
+    ontology_id: severe_bleeding
+    review: verified
+  - tanglish: "rathapokku"
+    canonical_en: "bleeding"
+    ontology_id: severe_bleeding
+    review: verified
+  - tanglish: "ratha vaanthi"
+    canonical_en: "vomiting blood"
+    ontology_id: vomiting_blood
+    review: verified
+  - tanglish: "ratham"
+    canonical_en: "blood"
+    ontology_id: null
+    review: verified
+  - tanglish: "vaanthi"
+    canonical_en: "vomiting"
+    ontology_id: persistent_vomiting
+    review: verified
+  - tanglish: "paambu kadi"
+    canonical_en: "snake bite"
+    ontology_id: snake_bite
+    review: verified
+  - tanglish: "pambu kadi"
+    canonical_en: "snake bite"
+    ontology_id: snake_bite
+    review: verified
+  - tanglish: "paambu"
+    canonical_en: "snake"
+    ontology_id: snake_bite
+    review: verified
+  - tanglish: "visham"
+    canonical_en: "poison"
+    ontology_id: poison_ingestion
+    review: verified
+  - tanglish: "poochi marunthu"
+    canonical_en: "insecticide or pesticide poison"
+    ontology_id: poison_ingestion
+    review: verified
+  - tanglish: "naai kadi"
+    canonical_en: "dog bite"
+    ontology_id: animal_bite
+    review: verified
+  - tanglish: "thel kadi"
+    canonical_en: "scorpion sting"
+    ontology_id: scorpion_sting
+    review: verified
+  - tanglish: "thondai veekkam"
+    canonical_en: "throat swelling"
+    ontology_id: anaphylaxis_swelling
+    review: verified
+  - tanglish: "thondai vali"
+    canonical_en: "sore throat"
+    ontology_id: mild_sore_throat
+    review: verified
+  - tanglish: "kaichal"
+    canonical_en: "fever"
+    ontology_id: high_fever
+    review: verified
+  - tanglish: "adhiga kaichal"
+    canonical_en: "high fever"
+    ontology_id: high_fever
+    review: verified
+  - tanglish: "thalaivali"
+    canonical_en: "headache"
+    ontology_id: null
+    review: verified
+  - tanglish: "thalai sutral"
+    canonical_en: "dizziness"
+    ontology_id: severe_dizziness
+    review: verified
+  - tanglish: "vayiru vali"
+    canonical_en: "abdominal pain"
+    ontology_id: severe_abdominal_pain
+    review: verified
+  - tanglish: "vayitrupokku"
+    canonical_en: "diarrhea"
+    ontology_id: watery_diarrhea
+    review: verified
+  - tanglish: "sali"
+    canonical_en: "cold or phlegm"
+    ontology_id: mild_cough_cold
+    review: verified
+  - tanglish: "irumal"
+    canonical_en: "cough"
+    ontology_id: mild_cough_cold
+    review: verified
+  - tanglish: "udambu vali"
+    canonical_en: "body ache"
+    ontology_id: mild_body_ache
+    review: verified
+  - tanglish: "karpathil"
+    canonical_en: "during pregnancy"
+    ontology_id: null
+    review: verified
+  - tanglish: "kuzhanthai"
+    canonical_en: "child"
+    ontology_id: null
+    review: verified
+  - tanglish: "kuzhanthaikku"
+    canonical_en: "for child"
+    ontology_id: null
+    review: verified
+  - tanglish: "mugam konuthu"
+    canonical_en: "face droop"
+    ontology_id: face_droop
+    review: verified
+  - tanglish: "pechu kularuthu"
+    canonical_en: "slurred speech"
+    ontology_id: slurred_speech
+    review: verified
+  - tanglish: "sorvu"
+    canonical_en: "tiredness or fatigue"
+    ontology_id: null
+    review: verified
+  - tanglish: "lesana"
+    canonical_en: "mild"
+    ontology_id: null
+    review: verified
+  - tanglish: "romba"
+    canonical_en: "very / a lot"
+    ontology_id: null
+    review: verified
+  - tanglish: "jaasthi"
+    canonical_en: "more / excessive"
+    ontology_id: null
+    review: verified
+  - tanglish: "illai"
+    canonical_en: "no"
+    ontology_id: null
+    review: verified
+  - tanglish: "illa"
+    canonical_en: "no"
+    ontology_id: null
+    review: verified
+  - tanglish: "kidayathu"
+    canonical_en: "no"
+    ontology_id: null
+    review: verified
+
+# Known Tanglish grammar/filler tokens that should not trigger an LLM normalisation fallback
+known_connectors:
+  - irukku
+  - iruku
+  - irukirar
+  - varuthu
+  - aaguthu
+  - aanaal
+  - anaal
+  - matrum
+  - kooda
+  - udan
+  - mattum
+  - konjam
+  - rendu
+  - naal
+  - naala
+  - kaal
+  - kai
+  - la
+  - ku
+  - sari
+  - udambu
+  - kadichiduchu
+  - kudichitar
+  - edukkuraar
+  - nirkavillai
+  - pakkam
+  - oru
+  - periya
+  - kaalaiyilirunthu
+  - kashtam
+  - mudiyavillai
+  - ezhundhirukkavillai
+  - mayakkathil

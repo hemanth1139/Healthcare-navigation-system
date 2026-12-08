@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Secondary and tertiary hospitalization as well as major surgeries are covered under CMCHIS at empanelled or government hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS provides coverage up to ₹25 lakh per eligible family per year as announced in August 2026.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Routine OPD outside packages, cosmetic procedures, and non-approved treatments are excluded from coverage.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Eligible residents of Tamil Nadu under current state guidelines can apply for CMCHIS.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The answer mentions specific application requirements involving an annual income of ₹90,000, a VAO/Tahsildar Income Certificate, District CMCHIS Enrollment Kiosks, e-Sevai Centres, family/ration cards, Aadhaar, and residence proof.\", \"label\": \"NOT_ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 688,
+  "tokens_out": 207
+}

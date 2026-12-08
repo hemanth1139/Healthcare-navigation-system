@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"chills\", \"hematuria\", \"flank_pain\", \"dysuria\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You reported a high fever with shaking chills, blood in the urine, severe left flank/back pain, and difficulty urinating. These signs suggest a serious urinary tract infection that may involve the kidneys and requires prompt medical evaluation today. If you develop worsening fever, severe weakness, confusion, rapid heartbeat, or trouble breathing, seek urgent care immediately. This is not a diagnosis, and further assessment by a healthcare professional is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1890,
+  "tokens_out": 529
+}

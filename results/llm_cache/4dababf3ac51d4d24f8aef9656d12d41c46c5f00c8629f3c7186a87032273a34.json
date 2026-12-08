@@ -1,0 +1,7 @@
+{
+  "text": "If I have a joint replacement that might be infected, should I get the fluid drained by a bone specialist before starting medication if my vital signs are currently steady?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 31
+}

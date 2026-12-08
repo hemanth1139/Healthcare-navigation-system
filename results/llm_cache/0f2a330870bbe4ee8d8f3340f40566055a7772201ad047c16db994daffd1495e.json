@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme generally covers secondary and tertiary hospitalization, major surgeries, and treatments performed at empanelled or government hospitals for cashless benefits.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage is up to ₹25 lakh per eligible family per year, announced in August 2026 with implementation ongoing.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions under CMCHIS include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients should verify specific inclusions and exclusions directly with the CMCHIS authority or the CMCHIS Liaison Officer at an empanelled hospital before treatment.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

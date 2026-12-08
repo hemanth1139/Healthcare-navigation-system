@@ -1,0 +1,6 @@
+{
+  "text": "What specific warning signs should prompt me to seek urgent medical help instead of waiting for my cold symptoms to improve on their own?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

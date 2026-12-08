@@ -1,0 +1,7 @@
+{
+  "text": "Got it. Have you noticed any other symptoms like sore throat, runny nose, or feeling unusually unwell?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1812,
+  "tokens_out": 235
+}

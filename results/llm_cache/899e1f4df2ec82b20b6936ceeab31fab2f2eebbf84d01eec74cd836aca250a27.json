@@ -1,0 +1,7 @@
+{
+  "text": "If I am an adult who is not expecting a baby and my initial ultrasound scan was inconclusive, what is the most reliable imaging method to check for a potential burst appendix?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 218,
+  "tokens_out": 34
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am four weeks past delivery and experiencing a fever along with dizziness and lower pelvic pain, should my condition be treated as an urgent emergency?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 242,
+  "tokens_out": 29
+}

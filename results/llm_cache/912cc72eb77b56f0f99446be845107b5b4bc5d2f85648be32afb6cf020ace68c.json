@@ -1,0 +1,7 @@
+{
+  "text": "How is the headache affecting your daily activities or ability to rest?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1823,
+  "tokens_out": 220
+}

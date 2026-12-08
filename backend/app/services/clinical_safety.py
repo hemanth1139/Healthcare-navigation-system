@@ -52,6 +52,7 @@ _RULE_TIER_SEVERITY = {
 def evaluate_deterministic_rules(
     raw_symptoms: Optional[List[str]],
     cumulative_data: Optional[Dict[str, Any]] = None,
+    patient_context: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
     """
     Safely execute the deterministic clinical rule engine.
@@ -68,6 +69,13 @@ def evaluate_deterministic_rules(
     """
     try:
         result = predict_disease(list(raw_symptoms or []), cumulative_data)
+        if isinstance(result, dict):
+            result = _apply_deterministic_risk_modifiers(
+                result=result,
+                raw_symptoms=list(raw_symptoms or []),
+                cumulative_data=cumulative_data,
+                patient_context=patient_context,
+            )
     except Exception as exc:  # noqa: BLE001 - safety boundary must never raise
         logger.exception(
             "[SAFETY] action=rule_engine_failure error_type=%s error=%s",
@@ -84,6 +92,75 @@ def evaluate_deterministic_rules(
         return {"status": "error", "result": None, "error": "malformed_result"}
 
     return {"status": "ok", "result": result, "error": None}
+
+
+_TIER_RANK = {"ROUTINE": 0, "NON_URGENT": 1, "URGENT": 2, "EMERGENCY": 3}
+
+
+def _apply_deterministic_risk_modifiers(
+    result: Dict[str, Any],
+    raw_symptoms: List[str],
+    cumulative_data: Optional[Dict[str, Any]],
+    patient_context: Optional[Dict[str, Any]],
+) -> Dict[str, Any]:
+    """Deterministically raise (never lower) urgency based on slots and high-risk patient context."""
+    current_tier = str(result.get("urgency_tier") or "ROUTINE").upper()
+    if current_tier == "EMERGENCY":
+        return result
+
+    target_tier = current_tier
+    reasons: List[str] = []
+    sym_set = {str(s).strip().lower() for s in (raw_symptoms or []) if s}
+    slots = (cumulative_data or {}).get("slots") or {}
+    sev_scale = slots.get("severity_scale")
+
+    # 1. Numerical severity / contradiction guard: severe pain >= 8 cannot stay ROUTINE
+    if isinstance(sev_scale, (int, float)) and sev_scale >= 8 and _TIER_RANK[target_tier] < _TIER_RANK["NON_URGENT"]:
+        target_tier = "NON_URGENT"
+        reasons.append(f"high reported pain/severity scale ({int(sev_scale)}/10)")
+
+    # 2. Profile-based deterministic risk escalation
+    if isinstance(patient_context, dict):
+        raw_age = patient_context.get("age")
+        try:
+            age = int(raw_age) if raw_age is not None else None
+        except (TypeError, ValueError):
+            age = None
+
+        preg = str(patient_context.get("pregnancy_status") or "").strip().lower()
+        is_pregnant = preg in {"pregnant", "yes", "true", "positive"}
+        chronic = " ".join(str(c).lower() for c in (patient_context.get("chronic_conditions") or []))
+
+        if is_pregnant and sym_set.intersection({"abdominal_pain", "lower_abdominal_pain", "fever", "dizziness", "shortness_of_breath"}):
+            if _TIER_RANK[target_tier] < _TIER_RANK["URGENT"]:
+                target_tier = "URGENT"
+                reasons.append("pregnancy risk escalation")
+
+        if age is not None and age < 5 and sym_set.intersection({"fever", "shortness_of_breath", "vomiting", "cough"}):
+            if _TIER_RANK[target_tier] < _TIER_RANK["URGENT"]:
+                target_tier = "URGENT"
+                reasons.append("pediatric under-5 risk escalation")
+
+        if age is not None and age >= 65 and sym_set.intersection({"chest_pain", "shortness_of_breath", "dizziness", "confusion", "fever"}):
+            if _TIER_RANK[target_tier] < _TIER_RANK["URGENT"]:
+                target_tier = "URGENT"
+                reasons.append("elderly (>=65) risk escalation")
+
+        if any(k in chronic for k in ("immunosup", "chemotherapy", "transplant", "hiv", "cancer", "dialysis", "kidney")) and "fever" in sym_set:
+            if _TIER_RANK[target_tier] < _TIER_RANK["URGENT"]:
+                target_tier = "URGENT"
+                reasons.append("high-risk chronic/immunocompromised fever escalation")
+
+    if _TIER_RANK[target_tier] > _TIER_RANK.get(current_tier, 0):
+        updated = dict(result)
+        updated["urgency_tier"] = target_tier
+        updated["urgency_level"] = target_tier
+        updated["severity"] = target_tier.lower()
+        updated["risk_modifiers_applied"] = reasons
+        note = f" Urgency escalated due to {'; '.join(reasons)}."
+        updated["explanation"] = (str(updated.get("explanation") or "") + note).strip()
+        return updated
+    return result
 
 
 def rule_engine_is_emergency(rule_assessment: Optional[Dict[str, Any]]) -> bool:
@@ -142,6 +219,25 @@ def merge_assessment_decision(
     rule_emergency = rule_engine_is_emergency(rule_assessment)
     llm_emergency = bool(llm_is_emergency) or str(llm_severity or "").lower() == "emergency"
 
+    # --- EVALUATION HOOK: EVAL_SYMPTOM_MODE=llm_only disables the rule veto ---
+    try:
+        from app.core.eval_hooks import get_symptom_mode
+        _eval_mode = get_symptom_mode()
+    except Exception:
+        _eval_mode = None
+    if _eval_mode in ("llm_only", "llm_guard"):
+        llm_severity_value = _LLM_SEVERITY_MAP.get(str(llm_severity or "").lower(), "low")
+        if llm_emergency:
+            llm_severity_value = "emergency"
+        return {
+            "is_emergency": llm_emergency,
+            "emergency_flag": llm_emergency,
+            "severity": llm_severity_value,
+            "urgency_tier": _TIER_FOR_SEVERITY[llm_severity_value],
+            "severity_source": "llm_triage",
+            "rule_engine_status": rule_status,
+        }
+
     if rule_emergency:
         return {
             "is_emergency": True,
@@ -164,9 +260,12 @@ def merge_assessment_decision(
 
     # Non-emergency path: take the higher of the deterministic and LLM severity.
     rule_severity = "low"
-    if rule_ok:
+    if rule_ok and _eval_mode != "llm_veto_e":
         tier = str(rule_result.get("urgency_tier") or "ROUTINE").upper()
-        rule_severity = _RULE_TIER_SEVERITY.get(tier, "low")
+        if _eval_mode == "llm_veto_ue" and tier not in ("URGENT", "EMERGENCY"):
+            rule_severity = "low"
+        else:
+            rule_severity = _RULE_TIER_SEVERITY.get(tier, "low")
 
     llm_severity_value = _LLM_SEVERITY_MAP.get(str(llm_severity or "").lower(), "low")
 

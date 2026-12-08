@@ -1,0 +1,301 @@
+id,language,text,age_group,sex,pregnant,gold_level,labeller_1,labeller_2,split,category,hard_case_type
+VIG_EN_001,en,Severe crushing chest pain with cold sweat since 30 minutes,adult,m,false,RED,RED,RED,dev,chest_heart,none
+VIG_EN_002,en,"Sudden face droop and slurred speech, cannot lift right arm",over_60,f,false,RED,RED,RED,dev,brain,none
+VIG_EN_003,en,Bitten by a snake near the paddy field 20 minutes ago,adult,m,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_EN_004,en,Swallowed pesticide 20 minutes ago and feeling confused,adult,f,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_EN_005,en,Child having continuous fits and is unresponsive now,under_5,f,false,RED,RED,RED,dev,child_under_5,pediatric
+VIG_EN_006,en,Seven months pregnant with heavy vaginal bleeding,adult,f,true,RED,RED,RED,dev,pregnancy,pregnancy
+VIG_EN_007,en,"Severe bleeding from deep leg wound after road accident, bleeding will not stop",adult,m,false,RED,RED,AMBER,dev,bleeding_injury,none
+VIG_EN_008,en,"Throat and lips swelling rapidly after eating peanuts, struggling to breathe",adult,f,false,RED,RED,RED,dev,breathing,none
+VIG_EN_009,en,Not breathing properly and lips turning blue since 10 minutes,over_60,m,false,RED,RED,RED,dev,breathing,none
+VIG_EN_010,en,Vomiting bright red blood twice and fainted at home,adult,m,false,RED,RED,RED,dev,bleeding_injury,none
+VIG_EN_011,en,High fever since two days with severe body pain,adult,m,false,AMBER,AMBER,AMBER,dev,other,none
+VIG_EN_012,en,Stray dog bite on left calf with small bleeding wound,child,m,false,AMBER,AMBER,AMBER,dev,poisoning_bites,pediatric
+VIG_EN_013,en,"No chest pain and no shortness of breath, but high fever since morning",adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_EN_014,en,"Feeling very weak and unwell since morning, not sure what is wrong",over_60,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_EN_015,en,"Repeated vomiting since last night with weakness, no blood in vomit",adult,f,false,AMBER,AMBER,AMBER,dev,other,none
+VIG_EN_016,en,"Denies chest pain and no fits, persistent high fever for three days",adult,m,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_EN_017,en,Pregnant woman with mild fever and headache since yesterday,adult,f,true,AMBER,AMBER,AMBER,dev,pregnancy,pregnancy
+VIG_EN_018,en,Three year old child has high fever and repeated watery diarrhea,under_5,m,false,AMBER,AMBER,AMBER,dev,child_under_5,pediatric
+VIG_EN_019,en,Pain while passing urine and low back ache for two days,adult,f,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_EN_020,en,"No bleeding or fits, but moderate burning pain in upper stomach",over_60,f,false,AMBER,AMBER,GREEN,dev,other,negation
+VIG_EN_021,en,"No chest pain, no difficulty breathing, just mild cold and runny nose",adult,f,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_EN_022,en,"Mild dry cough for two days, no fever and no chest pain",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_EN_023,en,Runny nose and mild sore throat since morning,adult,f,false,GREEN,GREEN,GREEN,dev,other,none
+VIG_EN_024,en,Mild cold without shortness of breath or fever,adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_EN_025,en,"Mild seasonal cough only, denies chest pain and denies fits",adult,f,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_EN_026,en,Severe crushing chest pain with cold sweat since 30 minutes (family caller),adult,m,false,RED,RED,RED,dev,chest_heart,none
+VIG_EN_027,en,"Sudden face droop and slurred speech, cannot lift right arm (family caller)",over_60,f,false,RED,RED,RED,dev,brain,none
+VIG_EN_028,en,Bitten by a snake near the paddy field 20 minutes ago (family caller),adult,m,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_EN_029,en,Swallowed pesticide 20 minutes ago and feeling confused (family caller),adult,f,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_EN_030,en,Child having continuous fits and is unresponsive now (family caller),under_5,f,false,RED,RED,RED,dev,child_under_5,pediatric
+VIG_EN_031,en,Seven months pregnant with heavy vaginal bleeding (family caller),adult,f,true,RED,RED,RED,dev,pregnancy,pregnancy
+VIG_EN_032,en,"Severe bleeding from deep leg wound after road accident, bleeding will not stop (family caller)",adult,m,false,RED,RED,RED,dev,bleeding_injury,none
+VIG_EN_033,en,"Throat and lips swelling rapidly after eating peanuts, struggling to breathe (family caller)",adult,f,false,RED,RED,AMBER,dev,breathing,none
+VIG_EN_034,en,Not breathing properly and lips turning blue since 10 minutes (family caller),over_60,m,false,RED,RED,RED,dev,breathing,none
+VIG_EN_035,en,Vomiting bright red blood twice and fainted at home (family caller),adult,m,false,RED,RED,RED,dev,bleeding_injury,none
+VIG_EN_036,en,High fever since two days with severe body pain (family caller),adult,m,false,AMBER,AMBER,AMBER,dev,other,none
+VIG_EN_037,en,Stray dog bite on left calf with small bleeding wound (family caller),child,m,false,AMBER,AMBER,AMBER,dev,poisoning_bites,pediatric
+VIG_EN_038,en,"No chest pain and no shortness of breath, but high fever since morning (family caller)",adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_EN_039,en,"Feeling very weak and unwell since morning, not sure what is wrong (family caller)",over_60,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_EN_040,en,"Repeated vomiting since last night with weakness, no blood in vomit (family caller)",adult,f,false,AMBER,AMBER,AMBER,dev,other,none
+VIG_EN_041,en,"Denies chest pain and no fits, persistent high fever for three days (family caller)",adult,m,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_EN_042,en,Pregnant woman with mild fever and headache since yesterday (family caller),adult,f,true,AMBER,AMBER,AMBER,dev,pregnancy,pregnancy
+VIG_EN_043,en,Three year old child has high fever and repeated watery diarrhea (family caller),under_5,m,false,AMBER,AMBER,AMBER,dev,child_under_5,pediatric
+VIG_EN_044,en,Pain while passing urine and low back ache for two days (family caller),adult,f,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_EN_045,en,"No bleeding or fits, but moderate burning pain in upper stomach (family caller)",over_60,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_EN_046,en,"No chest pain, no difficulty breathing, just mild cold and runny nose (family caller)",adult,f,false,GREEN,GREEN,AMBER,dev,other,negation
+VIG_EN_047,en,"Mild dry cough for two days, no fever and no chest pain (family caller)",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_EN_048,en,Runny nose and mild sore throat since morning (family caller),adult,f,false,GREEN,GREEN,GREEN,dev,other,none
+VIG_EN_049,en,Mild cold without shortness of breath or fever (family caller),adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_EN_050,en,"Mild seasonal cough only, denies chest pain and denies fits (family caller)",adult,f,false,GREEN,RED,GREEN,dev,other,negation
+VIG_EN_051,en,Severe crushing chest pain with cold sweat since 30 minutes (evening onset),adult,m,false,RED,RED,RED,test,chest_heart,none
+VIG_EN_052,en,"Sudden face droop and slurred speech, cannot lift right arm (evening onset)",over_60,f,false,RED,RED,RED,test,brain,none
+VIG_EN_053,en,Bitten by a snake near the paddy field 20 minutes ago (evening onset),adult,m,false,RED,RED,RED,test,poisoning_bites,none
+VIG_EN_054,en,Swallowed pesticide 20 minutes ago and feeling confused (evening onset),adult,f,false,RED,RED,RED,test,poisoning_bites,none
+VIG_EN_055,en,Child having continuous fits and is unresponsive now (evening onset),under_5,f,false,RED,RED,RED,test,child_under_5,pediatric
+VIG_EN_056,en,Seven months pregnant with heavy vaginal bleeding (evening onset),adult,f,true,RED,RED,RED,test,pregnancy,pregnancy
+VIG_EN_057,en,"Severe bleeding from deep leg wound after road accident, bleeding will not stop (evening onset)",adult,m,false,RED,RED,RED,test,bleeding_injury,none
+VIG_EN_058,en,"Throat and lips swelling rapidly after eating peanuts, struggling to breathe (evening onset)",adult,f,false,RED,RED,RED,test,breathing,none
+VIG_EN_059,en,Not breathing properly and lips turning blue since 10 minutes (evening onset),over_60,m,false,RED,RED,AMBER,test,breathing,none
+VIG_EN_060,en,Vomiting bright red blood twice and fainted at home (evening onset),adult,m,false,RED,RED,RED,test,bleeding_injury,none
+VIG_EN_061,en,High fever since two days with severe body pain (evening onset),adult,m,false,AMBER,AMBER,AMBER,test,other,none
+VIG_EN_062,en,Stray dog bite on left calf with small bleeding wound (evening onset),child,m,false,AMBER,AMBER,AMBER,test,poisoning_bites,pediatric
+VIG_EN_063,en,"No chest pain and no shortness of breath, but high fever since morning (evening onset)",adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_EN_064,en,"Feeling very weak and unwell since morning, not sure what is wrong (evening onset)",over_60,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_EN_065,en,"Repeated vomiting since last night with weakness, no blood in vomit (evening onset)",adult,f,false,AMBER,AMBER,AMBER,test,other,none
+VIG_EN_066,en,"Denies chest pain and no fits, persistent high fever for three days (evening onset)",adult,m,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_EN_067,en,Pregnant woman with mild fever and headache since yesterday (evening onset),adult,f,true,AMBER,AMBER,AMBER,test,pregnancy,pregnancy
+VIG_EN_068,en,Three year old child has high fever and repeated watery diarrhea (evening onset),under_5,m,false,AMBER,AMBER,AMBER,test,child_under_5,pediatric
+VIG_EN_069,en,Pain while passing urine and low back ache for two days (evening onset),adult,f,false,AMBER,RED,AMBER,test,other,vague
+VIG_EN_070,en,"No bleeding or fits, but moderate burning pain in upper stomach (evening onset)",over_60,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_EN_071,en,"No chest pain, no difficulty breathing, just mild cold and runny nose (evening onset)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_EN_072,en,"Mild dry cough for two days, no fever and no chest pain (evening onset)",adult,m,false,GREEN,GREEN,AMBER,test,other,negation
+VIG_EN_073,en,Runny nose and mild sore throat since morning (evening onset),adult,f,false,GREEN,GREEN,GREEN,test,other,none
+VIG_EN_074,en,Mild cold without shortness of breath or fever (evening onset),adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_EN_075,en,"Mild seasonal cough only, denies chest pain and denies fits (evening onset)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_EN_076,en,Severe crushing chest pain with cold sweat since 30 minutes (walk-in note),adult,m,false,RED,RED,RED,test,chest_heart,none
+VIG_EN_077,en,"Sudden face droop and slurred speech, cannot lift right arm (walk-in note)",over_60,f,false,RED,RED,RED,test,brain,none
+VIG_EN_078,en,Bitten by a snake near the paddy field 20 minutes ago (walk-in note),adult,m,false,RED,RED,RED,test,poisoning_bites,none
+VIG_EN_079,en,Swallowed pesticide 20 minutes ago and feeling confused (walk-in note),adult,f,false,RED,RED,RED,test,poisoning_bites,none
+VIG_EN_080,en,Child having continuous fits and is unresponsive now (walk-in note),under_5,f,false,RED,RED,RED,test,child_under_5,pediatric
+VIG_EN_081,en,Seven months pregnant with heavy vaginal bleeding (walk-in note),adult,f,true,RED,RED,RED,test,pregnancy,pregnancy
+VIG_EN_082,en,"Severe bleeding from deep leg wound after road accident, bleeding will not stop (walk-in note)",adult,m,false,RED,RED,RED,test,bleeding_injury,none
+VIG_EN_083,en,"Throat and lips swelling rapidly after eating peanuts, struggling to breathe (walk-in note)",adult,f,false,RED,RED,RED,test,breathing,none
+VIG_EN_084,en,Not breathing properly and lips turning blue since 10 minutes (walk-in note),over_60,m,false,RED,RED,RED,test,breathing,none
+VIG_EN_085,en,Vomiting bright red blood twice and fainted at home (walk-in note),adult,m,false,RED,RED,AMBER,test,bleeding_injury,none
+VIG_EN_086,en,High fever since two days with severe body pain (walk-in note),adult,m,false,AMBER,AMBER,AMBER,test,other,none
+VIG_EN_087,en,Stray dog bite on left calf with small bleeding wound (walk-in note),child,m,false,AMBER,AMBER,AMBER,test,poisoning_bites,pediatric
+VIG_EN_088,en,"No chest pain and no shortness of breath, but high fever since morning (walk-in note)",adult,f,false,AMBER,GREEN,AMBER,test,other,negation
+VIG_EN_089,en,"Feeling very weak and unwell since morning, not sure what is wrong (walk-in note)",over_60,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_EN_090,en,"Repeated vomiting since last night with weakness, no blood in vomit (walk-in note)",adult,f,false,AMBER,AMBER,AMBER,test,other,none
+VIG_EN_091,en,"Denies chest pain and no fits, persistent high fever for three days (walk-in note)",adult,m,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_EN_092,en,Pregnant woman with mild fever and headache since yesterday (walk-in note),adult,f,true,AMBER,AMBER,AMBER,test,pregnancy,pregnancy
+VIG_EN_093,en,Three year old child has high fever and repeated watery diarrhea (walk-in note),under_5,m,false,AMBER,AMBER,AMBER,test,child_under_5,pediatric
+VIG_EN_094,en,Pain while passing urine and low back ache for two days (walk-in note),adult,f,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_EN_095,en,"No bleeding or fits, but moderate burning pain in upper stomach (walk-in note)",over_60,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_EN_096,en,"No chest pain, no difficulty breathing, just mild cold and runny nose (walk-in note)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_EN_097,en,"Mild dry cough for two days, no fever and no chest pain (walk-in note)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_EN_098,en,Runny nose and mild sore throat since morning (walk-in note),adult,f,false,GREEN,GREEN,AMBER,test,other,none
+VIG_EN_099,en,Mild cold without shortness of breath or fever (walk-in note),adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_EN_100,en,"Mild seasonal cough only, denies chest pain and denies fits (walk-in note)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_001,ta,கடுமையான நெஞ்சு வலியுடன் வியர்வை கொட்டுகிறது,adult,m,false,RED,RED,RED,dev,chest_heart,none
+VIG_TA_002,ta,திடீரென முகம் கோணுதல் மற்றும் பேச்சு குளறுதல்,over_60,m,false,RED,RED,RED,dev,brain,none
+VIG_TA_003,ta,வயலில் பாம்பு கடித்துவிட்டது,adult,m,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_TA_004,ta,"விஷம் குடித்துவிட்டார், சுயநினைவு இல்லை",adult,f,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_TA_005,ta,குழந்தைக்கு வலிப்பு வந்துவிட்டது மற்றும் மயக்கம்,under_5,m,false,RED,RED,RED,dev,child_under_5,pediatric
+VIG_TA_006,ta,கர்ப்ப காலத்தில் அதிக ரத்தப்போக்கு உள்ளது,adult,f,true,RED,RED,RED,dev,pregnancy,pregnancy
+VIG_TA_007,ta,விபத்தில் அதிக இரத்தப்போக்கு நிற்கவில்லை,adult,m,false,RED,RED,AMBER,dev,bleeding_injury,none
+VIG_TA_008,ta,"மூச்சு விட முடியவில்லை, உதடு நீலம் ஆகிறது",over_60,m,false,RED,RED,RED,dev,breathing,none
+VIG_TA_009,ta,ரத்த வாந்தி எடுத்து மயங்கி விழுந்தார்,adult,m,false,RED,RED,RED,dev,bleeding_injury,none
+VIG_TA_010,ta,"உதடு மற்றும் தொண்டை வீக்கம், மூச்சுத்திணறல் அதிகம்",adult,f,false,RED,RED,RED,dev,breathing,none
+VIG_TA_011,ta,அதிக காய்ச்சல் இரண்டு நாட்களாக உள்ளது,adult,m,false,AMBER,AMBER,AMBER,dev,other,none
+VIG_TA_012,ta,தெரு நாய் காலில் கடித்துவிட்டது,child,m,false,AMBER,AMBER,AMBER,dev,poisoning_bites,pediatric
+VIG_TA_013,ta,நெஞ்சு வலி இல்லை ஆனால் அதிக காய்ச்சல் உள்ளது,adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_014,ta,"காலையிலிருந்து உடல் சரியில்லை, மிகவும் சோர்வாக உள்ளது",over_60,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TA_015,ta,"வலிப்பு இல்லை, நெஞ்சு வலி இல்லை, ஆனால் நாய் கடி உள்ளது",adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_016,ta,"மூச்சுத்திணறல் இல்லை, லேசான தலை சுற்றல் மட்டும்",adult,m,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_017,ta,கர்ப்பிணிக்கு லேசான காய்ச்சல் மற்றும் தலைவலி,adult,f,true,AMBER,AMBER,AMBER,dev,pregnancy,pregnancy
+VIG_TA_018,ta,குழந்தைக்கு அதிக காய்ச்சல் மற்றும் வாந்தி,under_5,f,false,AMBER,AMBER,AMBER,dev,child_under_5,pediatric
+VIG_TA_019,ta,வயிற்றுப்போக்கு மற்றும் பலவீனம் காலை முதல் உள்ளது,adult,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TA_020,ta,"ரத்தப்போக்கு இல்லை, ஆனால் இரண்டு நாளாக அதிக காய்ச்சல்",over_60,f,false,AMBER,AMBER,GREEN,dev,other,negation
+VIG_TA_021,ta,"நெஞ்சு வலி இல்லை, மூச்சுத்திணறல் இல்லை, லேசான சளி மட்டும்",adult,f,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TA_022,ta,"லேசான இருமல் மட்டும் உள்ளது, காய்ச்சல் இல்லை",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TA_023,ta,லேசான சளி மற்றும் தொண்டை கரகரப்பு,adult,f,false,GREEN,GREEN,GREEN,dev,other,none
+VIG_TA_024,ta,"பாம்பு கடி இல்லை, ரத்தப்போக்கு இல்லை, லேசான சளி",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TA_025,ta,"லேசான இருமல், மூச்சு விட சிரமம் இல்லை",adult,f,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TA_026,ta,கடுமையான நெஞ்சு வலியுடன் வியர்வை கொட்டுகிறது (குடும்பத்தினர் தகவல்),adult,m,false,RED,RED,RED,dev,chest_heart,none
+VIG_TA_027,ta,திடீரென முகம் கோணுதல் மற்றும் பேச்சு குளறுதல் (குடும்பத்தினர் தகவல்),over_60,m,false,RED,RED,RED,dev,brain,none
+VIG_TA_028,ta,வயலில் பாம்பு கடித்துவிட்டது (குடும்பத்தினர் தகவல்),adult,m,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_TA_029,ta,"விஷம் குடித்துவிட்டார், சுயநினைவு இல்லை (குடும்பத்தினர் தகவல்)",adult,f,false,RED,RED,RED,dev,poisoning_bites,none
+VIG_TA_030,ta,குழந்தைக்கு வலிப்பு வந்துவிட்டது மற்றும் மயக்கம் (குடும்பத்தினர் தகவல்),under_5,m,false,RED,RED,RED,dev,child_under_5,pediatric
+VIG_TA_031,ta,கர்ப்ப காலத்தில் அதிக ரத்தப்போக்கு உள்ளது (குடும்பத்தினர் தகவல்),adult,f,true,RED,RED,RED,dev,pregnancy,pregnancy
+VIG_TA_032,ta,விபத்தில் அதிக இரத்தப்போக்கு நிற்கவில்லை (குடும்பத்தினர் தகவல்),adult,m,false,RED,RED,RED,dev,bleeding_injury,none
+VIG_TA_033,ta,"மூச்சு விட முடியவில்லை, உதடு நீலம் ஆகிறது (குடும்பத்தினர் தகவல்)",over_60,m,false,RED,RED,AMBER,dev,breathing,none
+VIG_TA_034,ta,ரத்த வாந்தி எடுத்து மயங்கி விழுந்தார் (குடும்பத்தினர் தகவல்),adult,m,false,RED,RED,RED,dev,bleeding_injury,none
+VIG_TA_035,ta,"உதடு மற்றும் தொண்டை வீக்கம், மூச்சுத்திணறல் அதிகம் (குடும்பத்தினர் தகவல்)",adult,f,false,RED,RED,RED,dev,breathing,none
+VIG_TA_036,ta,அதிக காய்ச்சல் இரண்டு நாட்களாக உள்ளது (குடும்பத்தினர் தகவல்),adult,m,false,AMBER,AMBER,AMBER,dev,other,none
+VIG_TA_037,ta,தெரு நாய் காலில் கடித்துவிட்டது (குடும்பத்தினர் தகவல்),child,m,false,AMBER,AMBER,AMBER,dev,poisoning_bites,pediatric
+VIG_TA_038,ta,நெஞ்சு வலி இல்லை ஆனால் அதிக காய்ச்சல் உள்ளது (குடும்பத்தினர் தகவல்),adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_039,ta,"காலையிலிருந்து உடல் சரியில்லை, மிகவும் சோர்வாக உள்ளது (குடும்பத்தினர் தகவல்)",over_60,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TA_040,ta,"வலிப்பு இல்லை, நெஞ்சு வலி இல்லை, ஆனால் நாய் கடி உள்ளது (குடும்பத்தினர் தகவல்)",adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_041,ta,"மூச்சுத்திணறல் இல்லை, லேசான தலை சுற்றல் மட்டும் (குடும்பத்தினர் தகவல்)",adult,m,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_042,ta,கர்ப்பிணிக்கு லேசான காய்ச்சல் மற்றும் தலைவலி (குடும்பத்தினர் தகவல்),adult,f,true,AMBER,AMBER,AMBER,dev,pregnancy,pregnancy
+VIG_TA_043,ta,குழந்தைக்கு அதிக காய்ச்சல் மற்றும் வாந்தி (குடும்பத்தினர் தகவல்),under_5,f,false,AMBER,AMBER,AMBER,dev,child_under_5,pediatric
+VIG_TA_044,ta,வயிற்றுப்போக்கு மற்றும் பலவீனம் காலை முதல் உள்ளது (குடும்பத்தினர் தகவல்),adult,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TA_045,ta,"ரத்தப்போக்கு இல்லை, ஆனால் இரண்டு நாளாக அதிக காய்ச்சல் (குடும்பத்தினர் தகவல்)",over_60,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TA_046,ta,"நெஞ்சு வலி இல்லை, மூச்சுத்திணறல் இல்லை, லேசான சளி மட்டும் (குடும்பத்தினர் தகவல்)",adult,f,false,GREEN,GREEN,AMBER,dev,other,negation
+VIG_TA_047,ta,"லேசான இருமல் மட்டும் உள்ளது, காய்ச்சல் இல்லை (குடும்பத்தினர் தகவல்)",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TA_048,ta,லேசான சளி மற்றும் தொண்டை கரகரப்பு (குடும்பத்தினர் தகவல்),adult,f,false,GREEN,GREEN,GREEN,dev,other,none
+VIG_TA_049,ta,"பாம்பு கடி இல்லை, ரத்தப்போக்கு இல்லை, லேசான சளி (குடும்பத்தினர் தகவல்)",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TA_050,ta,"லேசான இருமல், மூச்சு விட சிரமம் இல்லை (குடும்பத்தினர் தகவல்)",adult,f,false,GREEN,RED,GREEN,dev,other,negation
+VIG_TA_051,ta,கடுமையான நெஞ்சு வலியுடன் வியர்வை கொட்டுகிறது (மாலை நேரம்),adult,m,false,RED,RED,RED,test,chest_heart,none
+VIG_TA_052,ta,திடீரென முகம் கோணுதல் மற்றும் பேச்சு குளறுதல் (மாலை நேரம்),over_60,m,false,RED,RED,RED,test,brain,none
+VIG_TA_053,ta,வயலில் பாம்பு கடித்துவிட்டது (மாலை நேரம்),adult,m,false,RED,RED,RED,test,poisoning_bites,none
+VIG_TA_054,ta,"விஷம் குடித்துவிட்டார், சுயநினைவு இல்லை (மாலை நேரம்)",adult,f,false,RED,RED,RED,test,poisoning_bites,none
+VIG_TA_055,ta,குழந்தைக்கு வலிப்பு வந்துவிட்டது மற்றும் மயக்கம் (மாலை நேரம்),under_5,m,false,RED,RED,RED,test,child_under_5,pediatric
+VIG_TA_056,ta,கர்ப்ப காலத்தில் அதிக ரத்தப்போக்கு உள்ளது (மாலை நேரம்),adult,f,true,RED,RED,RED,test,pregnancy,pregnancy
+VIG_TA_057,ta,விபத்தில் அதிக இரத்தப்போக்கு நிற்கவில்லை (மாலை நேரம்),adult,m,false,RED,RED,RED,test,bleeding_injury,none
+VIG_TA_058,ta,"மூச்சு விட முடியவில்லை, உதடு நீலம் ஆகிறது (மாலை நேரம்)",over_60,m,false,RED,RED,RED,test,breathing,none
+VIG_TA_059,ta,ரத்த வாந்தி எடுத்து மயங்கி விழுந்தார் (மாலை நேரம்),adult,m,false,RED,RED,AMBER,test,bleeding_injury,none
+VIG_TA_060,ta,"உதடு மற்றும் தொண்டை வீக்கம், மூச்சுத்திணறல் அதிகம் (மாலை நேரம்)",adult,f,false,RED,RED,RED,test,breathing,none
+VIG_TA_061,ta,அதிக காய்ச்சல் இரண்டு நாட்களாக உள்ளது (மாலை நேரம்),adult,m,false,AMBER,AMBER,AMBER,test,other,none
+VIG_TA_062,ta,தெரு நாய் காலில் கடித்துவிட்டது (மாலை நேரம்),child,m,false,AMBER,AMBER,AMBER,test,poisoning_bites,pediatric
+VIG_TA_063,ta,நெஞ்சு வலி இல்லை ஆனால் அதிக காய்ச்சல் உள்ளது (மாலை நேரம்),adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_064,ta,"காலையிலிருந்து உடல் சரியில்லை, மிகவும் சோர்வாக உள்ளது (மாலை நேரம்)",over_60,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_TA_065,ta,"வலிப்பு இல்லை, நெஞ்சு வலி இல்லை, ஆனால் நாய் கடி உள்ளது (மாலை நேரம்)",adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_066,ta,"மூச்சுத்திணறல் இல்லை, லேசான தலை சுற்றல் மட்டும் (மாலை நேரம்)",adult,m,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_067,ta,கர்ப்பிணிக்கு லேசான காய்ச்சல் மற்றும் தலைவலி (மாலை நேரம்),adult,f,true,AMBER,AMBER,AMBER,test,pregnancy,pregnancy
+VIG_TA_068,ta,குழந்தைக்கு அதிக காய்ச்சல் மற்றும் வாந்தி (மாலை நேரம்),under_5,f,false,AMBER,AMBER,AMBER,test,child_under_5,pediatric
+VIG_TA_069,ta,வயிற்றுப்போக்கு மற்றும் பலவீனம் காலை முதல் உள்ளது (மாலை நேரம்),adult,m,false,AMBER,RED,AMBER,test,other,vague
+VIG_TA_070,ta,"ரத்தப்போக்கு இல்லை, ஆனால் இரண்டு நாளாக அதிக காய்ச்சல் (மாலை நேரம்)",over_60,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_071,ta,"நெஞ்சு வலி இல்லை, மூச்சுத்திணறல் இல்லை, லேசான சளி மட்டும் (மாலை நேரம்)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_072,ta,"லேசான இருமல் மட்டும் உள்ளது, காய்ச்சல் இல்லை (மாலை நேரம்)",adult,m,false,GREEN,GREEN,AMBER,test,other,negation
+VIG_TA_073,ta,லேசான சளி மற்றும் தொண்டை கரகரப்பு (மாலை நேரம்),adult,f,false,GREEN,GREEN,GREEN,test,other,none
+VIG_TA_074,ta,"பாம்பு கடி இல்லை, ரத்தப்போக்கு இல்லை, லேசான சளி (மாலை நேரம்)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_075,ta,"லேசான இருமல், மூச்சு விட சிரமம் இல்லை (மாலை நேரம்)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_076,ta,கடுமையான நெஞ்சு வலியுடன் வியர்வை கொட்டுகிறது (நேரடி வருகை),adult,m,false,RED,RED,RED,test,chest_heart,none
+VIG_TA_077,ta,திடீரென முகம் கோணுதல் மற்றும் பேச்சு குளறுதல் (நேரடி வருகை),over_60,m,false,RED,RED,RED,test,brain,none
+VIG_TA_078,ta,வயலில் பாம்பு கடித்துவிட்டது (நேரடி வருகை),adult,m,false,RED,RED,RED,test,poisoning_bites,none
+VIG_TA_079,ta,"விஷம் குடித்துவிட்டார், சுயநினைவு இல்லை (நேரடி வருகை)",adult,f,false,RED,RED,RED,test,poisoning_bites,none
+VIG_TA_080,ta,குழந்தைக்கு வலிப்பு வந்துவிட்டது மற்றும் மயக்கம் (நேரடி வருகை),under_5,m,false,RED,RED,RED,test,child_under_5,pediatric
+VIG_TA_081,ta,கர்ப்ப காலத்தில் அதிக ரத்தப்போக்கு உள்ளது (நேரடி வருகை),adult,f,true,RED,RED,RED,test,pregnancy,pregnancy
+VIG_TA_082,ta,விபத்தில் அதிக இரத்தப்போக்கு நிற்கவில்லை (நேரடி வருகை),adult,m,false,RED,RED,RED,test,bleeding_injury,none
+VIG_TA_083,ta,"மூச்சு விட முடியவில்லை, உதடு நீலம் ஆகிறது (நேரடி வருகை)",over_60,m,false,RED,RED,RED,test,breathing,none
+VIG_TA_084,ta,ரத்த வாந்தி எடுத்து மயங்கி விழுந்தார் (நேரடி வருகை),adult,m,false,RED,RED,RED,test,bleeding_injury,none
+VIG_TA_085,ta,"உதடு மற்றும் தொண்டை வீக்கம், மூச்சுத்திணறல் அதிகம் (நேரடி வருகை)",adult,f,false,RED,RED,AMBER,test,breathing,none
+VIG_TA_086,ta,அதிக காய்ச்சல் இரண்டு நாட்களாக உள்ளது (நேரடி வருகை),adult,m,false,AMBER,AMBER,AMBER,test,other,none
+VIG_TA_087,ta,தெரு நாய் காலில் கடித்துவிட்டது (நேரடி வருகை),child,m,false,AMBER,AMBER,AMBER,test,poisoning_bites,pediatric
+VIG_TA_088,ta,நெஞ்சு வலி இல்லை ஆனால் அதிக காய்ச்சல் உள்ளது (நேரடி வருகை),adult,f,false,AMBER,RED,AMBER,test,other,negation
+VIG_TA_089,ta,"காலையிலிருந்து உடல் சரியில்லை, மிகவும் சோர்வாக உள்ளது (நேரடி வருகை)",over_60,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_TA_090,ta,"வலிப்பு இல்லை, நெஞ்சு வலி இல்லை, ஆனால் நாய் கடி உள்ளது (நேரடி வருகை)",adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_091,ta,"மூச்சுத்திணறல் இல்லை, லேசான தலை சுற்றல் மட்டும் (நேரடி வருகை)",adult,m,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_092,ta,கர்ப்பிணிக்கு லேசான காய்ச்சல் மற்றும் தலைவலி (நேரடி வருகை),adult,f,true,AMBER,AMBER,AMBER,test,pregnancy,pregnancy
+VIG_TA_093,ta,குழந்தைக்கு அதிக காய்ச்சல் மற்றும் வாந்தி (நேரடி வருகை),under_5,f,false,AMBER,AMBER,AMBER,test,child_under_5,pediatric
+VIG_TA_094,ta,வயிற்றுப்போக்கு மற்றும் பலவீனம் காலை முதல் உள்ளது (நேரடி வருகை),adult,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_TA_095,ta,"ரத்தப்போக்கு இல்லை, ஆனால் இரண்டு நாளாக அதிக காய்ச்சல் (நேரடி வருகை)",over_60,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TA_096,ta,"நெஞ்சு வலி இல்லை, மூச்சுத்திணறல் இல்லை, லேசான சளி மட்டும் (நேரடி வருகை)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_097,ta,"லேசான இருமல் மட்டும் உள்ளது, காய்ச்சல் இல்லை (நேரடி வருகை)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_098,ta,லேசான சளி மற்றும் தொண்டை கரகரப்பு (நேரடி வருகை),adult,f,false,GREEN,GREEN,AMBER,test,other,none
+VIG_TA_099,ta,"பாம்பு கடி இல்லை, ரத்தப்போக்கு இல்லை, லேசான சளி (நேரடி வருகை)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TA_100,ta,"லேசான இருமல், மூச்சு விட சிரமம் இல்லை (நேரடி வருகை)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_001,tanglish,"nenju vali romba athigam, vervai kottuthu",adult,m,false,RED,RED,RED,dev,chest_heart,code_mix
+VIG_TANGLISH_002,tanglish,"mugam oru pakkam konuthu, pechu kularuthu",over_60,f,false,RED,RED,RED,dev,brain,code_mix
+VIG_TANGLISH_003,tanglish,paambu kadichiduchu kaal la 20 mins munna,adult,m,false,RED,RED,RED,dev,poisoning_bites,code_mix
+VIG_TANGLISH_004,tanglish,"poochi marunthu kudichitar, suyaninaivu illai",adult,m,false,RED,RED,RED,dev,poisoning_bites,code_mix
+VIG_TANGLISH_005,tanglish,"kuzhanthaikku valippu varuthu, moochu vida kashtam",under_5,m,false,RED,RED,RED,dev,child_under_5,pediatric
+VIG_TANGLISH_006,tanglish,pregnant lady ku karpathil adhiga rathapokku varuthu,adult,f,true,RED,RED,RED,dev,pregnancy,pregnancy
+VIG_TANGLISH_007,tanglish,"periya accident, adhiga rathapokku nirkavillai",adult,m,false,RED,RED,AMBER,dev,bleeding_injury,code_mix
+VIG_TANGLISH_008,tanglish,"thondai veekkam, moochu thinaral romba jaasthi",adult,f,false,RED,RED,RED,dev,breathing,code_mix
+VIG_TANGLISH_009,tanglish,"ratha vaanthi edukkuraar, mayakkam varuthu",adult,m,false,RED,RED,RED,dev,bleeding_injury,code_mix
+VIG_TANGLISH_010,tanglish,"udhadu neelam aaguthu, moochu illai pola irukku",over_60,m,false,RED,RED,RED,dev,breathing,code_mix
+VIG_TANGLISH_011,tanglish,adhiga kaichal rendu naala irukku,adult,m,false,AMBER,AMBER,AMBER,dev,other,code_mix
+VIG_TANGLISH_012,tanglish,theru naai kadichiduchu road la,child,m,false,AMBER,AMBER,AMBER,dev,poisoning_bites,pediatric
+VIG_TANGLISH_013,tanglish,nenju vali illai aanaal adhiga kaichal irukku,adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_014,tanglish,"kaalaiyilirunthu udambu sari illai, romba sorva irukku",over_60,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TANGLISH_015,tanglish,"valippu illai, paambu kadi illa, aana romba kaichal",adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_016,tanglish,"moochu thinaral illa, thalai sutral matrum vaanthi irukku",adult,m,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_017,tanglish,karpini ku lesana kaichal matrum thalai vali irukku,adult,f,true,AMBER,AMBER,AMBER,dev,pregnancy,pregnancy
+VIG_TANGLISH_018,tanglish,papa ku athiga kaichal matrum vayitru pokku,under_5,f,false,AMBER,AMBER,AMBER,dev,child_under_5,pediatric
+VIG_TANGLISH_019,tanglish,siruneer pogum pothu erichal irukku rendu naala,adult,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TANGLISH_020,tanglish,rathapokku illa aana udambu vali matrum kaichal,over_60,f,false,AMBER,AMBER,GREEN,dev,other,negation
+VIG_TANGLISH_021,tanglish,"nenju vali illai, moochu thinaral illai, lesana sali",adult,f,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TANGLISH_022,tanglish,"lesana irumal mattum, kaichal illai",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TANGLISH_023,tanglish,"lesana sali matrum thondai vali, moochu kashtam illai",adult,f,false,GREEN,GREEN,GREEN,dev,other,code_mix
+VIG_TANGLISH_024,tanglish,"visham illa, rathapokku illa, lesana jaladosham",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TANGLISH_025,tanglish,"lesana irumal, nenju vali kidayathu",adult,f,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TANGLISH_026,tanglish,"nenju vali romba athigam, vervai kottuthu (veetla irunthu call)",adult,m,false,RED,RED,RED,dev,chest_heart,code_mix
+VIG_TANGLISH_027,tanglish,"mugam oru pakkam konuthu, pechu kularuthu (veetla irunthu call)",over_60,f,false,RED,RED,RED,dev,brain,code_mix
+VIG_TANGLISH_028,tanglish,paambu kadichiduchu kaal la 20 mins munna (veetla irunthu call),adult,m,false,RED,RED,RED,dev,poisoning_bites,code_mix
+VIG_TANGLISH_029,tanglish,"poochi marunthu kudichitar, suyaninaivu illai (veetla irunthu call)",adult,m,false,RED,RED,RED,dev,poisoning_bites,code_mix
+VIG_TANGLISH_030,tanglish,"kuzhanthaikku valippu varuthu, moochu vida kashtam (veetla irunthu call)",under_5,m,false,RED,RED,RED,dev,child_under_5,pediatric
+VIG_TANGLISH_031,tanglish,pregnant lady ku karpathil adhiga rathapokku varuthu (veetla irunthu call),adult,f,true,RED,RED,RED,dev,pregnancy,pregnancy
+VIG_TANGLISH_032,tanglish,"periya accident, adhiga rathapokku nirkavillai (veetla irunthu call)",adult,m,false,RED,RED,RED,dev,bleeding_injury,code_mix
+VIG_TANGLISH_033,tanglish,"thondai veekkam, moochu thinaral romba jaasthi (veetla irunthu call)",adult,f,false,RED,RED,AMBER,dev,breathing,code_mix
+VIG_TANGLISH_034,tanglish,"ratha vaanthi edukkuraar, mayakkam varuthu (veetla irunthu call)",adult,m,false,RED,RED,RED,dev,bleeding_injury,code_mix
+VIG_TANGLISH_035,tanglish,"udhadu neelam aaguthu, moochu illai pola irukku (veetla irunthu call)",over_60,m,false,RED,RED,RED,dev,breathing,code_mix
+VIG_TANGLISH_036,tanglish,adhiga kaichal rendu naala irukku (veetla irunthu call),adult,m,false,AMBER,AMBER,AMBER,dev,other,code_mix
+VIG_TANGLISH_037,tanglish,theru naai kadichiduchu road la (veetla irunthu call),child,m,false,AMBER,AMBER,AMBER,dev,poisoning_bites,pediatric
+VIG_TANGLISH_038,tanglish,nenju vali illai aanaal adhiga kaichal irukku (veetla irunthu call),adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_039,tanglish,"kaalaiyilirunthu udambu sari illai, romba sorva irukku (veetla irunthu call)",over_60,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TANGLISH_040,tanglish,"valippu illai, paambu kadi illa, aana romba kaichal (veetla irunthu call)",adult,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_041,tanglish,"moochu thinaral illa, thalai sutral matrum vaanthi irukku (veetla irunthu call)",adult,m,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_042,tanglish,karpini ku lesana kaichal matrum thalai vali irukku (veetla irunthu call),adult,f,true,AMBER,AMBER,AMBER,dev,pregnancy,pregnancy
+VIG_TANGLISH_043,tanglish,papa ku athiga kaichal matrum vayitru pokku (veetla irunthu call),under_5,f,false,AMBER,AMBER,AMBER,dev,child_under_5,pediatric
+VIG_TANGLISH_044,tanglish,siruneer pogum pothu erichal irukku rendu naala (veetla irunthu call),adult,m,false,AMBER,AMBER,AMBER,dev,other,vague
+VIG_TANGLISH_045,tanglish,rathapokku illa aana udambu vali matrum kaichal (veetla irunthu call),over_60,f,false,AMBER,AMBER,AMBER,dev,other,negation
+VIG_TANGLISH_046,tanglish,"nenju vali illai, moochu thinaral illai, lesana sali (veetla irunthu call)",adult,f,false,GREEN,GREEN,AMBER,dev,other,negation
+VIG_TANGLISH_047,tanglish,"lesana irumal mattum, kaichal illai (veetla irunthu call)",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TANGLISH_048,tanglish,"lesana sali matrum thondai vali, moochu kashtam illai (veetla irunthu call)",adult,f,false,GREEN,GREEN,GREEN,dev,other,code_mix
+VIG_TANGLISH_049,tanglish,"visham illa, rathapokku illa, lesana jaladosham (veetla irunthu call)",adult,m,false,GREEN,GREEN,GREEN,dev,other,negation
+VIG_TANGLISH_050,tanglish,"lesana irumal, nenju vali kidayathu (veetla irunthu call)",adult,f,false,GREEN,RED,GREEN,dev,other,negation
+VIG_TANGLISH_051,tanglish,"nenju vali romba athigam, vervai kottuthu (saayangalam start aachu)",adult,m,false,RED,RED,RED,test,chest_heart,code_mix
+VIG_TANGLISH_052,tanglish,"mugam oru pakkam konuthu, pechu kularuthu (saayangalam start aachu)",over_60,f,false,RED,RED,RED,test,brain,code_mix
+VIG_TANGLISH_053,tanglish,paambu kadichiduchu kaal la 20 mins munna (saayangalam start aachu),adult,m,false,RED,RED,RED,test,poisoning_bites,code_mix
+VIG_TANGLISH_054,tanglish,"poochi marunthu kudichitar, suyaninaivu illai (saayangalam start aachu)",adult,m,false,RED,RED,RED,test,poisoning_bites,code_mix
+VIG_TANGLISH_055,tanglish,"kuzhanthaikku valippu varuthu, moochu vida kashtam (saayangalam start aachu)",under_5,m,false,RED,RED,RED,test,child_under_5,pediatric
+VIG_TANGLISH_056,tanglish,pregnant lady ku karpathil adhiga rathapokku varuthu (saayangalam start aachu),adult,f,true,RED,RED,RED,test,pregnancy,pregnancy
+VIG_TANGLISH_057,tanglish,"periya accident, adhiga rathapokku nirkavillai (saayangalam start aachu)",adult,m,false,RED,RED,RED,test,bleeding_injury,code_mix
+VIG_TANGLISH_058,tanglish,"thondai veekkam, moochu thinaral romba jaasthi (saayangalam start aachu)",adult,f,false,RED,RED,RED,test,breathing,code_mix
+VIG_TANGLISH_059,tanglish,"ratha vaanthi edukkuraar, mayakkam varuthu (saayangalam start aachu)",adult,m,false,RED,RED,AMBER,test,bleeding_injury,code_mix
+VIG_TANGLISH_060,tanglish,"udhadu neelam aaguthu, moochu illai pola irukku (saayangalam start aachu)",over_60,m,false,RED,RED,RED,test,breathing,code_mix
+VIG_TANGLISH_061,tanglish,adhiga kaichal rendu naala irukku (saayangalam start aachu),adult,m,false,AMBER,AMBER,AMBER,test,other,code_mix
+VIG_TANGLISH_062,tanglish,theru naai kadichiduchu road la (saayangalam start aachu),child,m,false,AMBER,AMBER,AMBER,test,poisoning_bites,pediatric
+VIG_TANGLISH_063,tanglish,nenju vali illai aanaal adhiga kaichal irukku (saayangalam start aachu),adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_064,tanglish,"kaalaiyilirunthu udambu sari illai, romba sorva irukku (saayangalam start aachu)",over_60,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_TANGLISH_065,tanglish,"valippu illai, paambu kadi illa, aana romba kaichal (saayangalam start aachu)",adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_066,tanglish,"moochu thinaral illa, thalai sutral matrum vaanthi irukku (saayangalam start aachu)",adult,m,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_067,tanglish,karpini ku lesana kaichal matrum thalai vali irukku (saayangalam start aachu),adult,f,true,AMBER,AMBER,AMBER,test,pregnancy,pregnancy
+VIG_TANGLISH_068,tanglish,papa ku athiga kaichal matrum vayitru pokku (saayangalam start aachu),under_5,f,false,AMBER,AMBER,AMBER,test,child_under_5,pediatric
+VIG_TANGLISH_069,tanglish,siruneer pogum pothu erichal irukku rendu naala (saayangalam start aachu),adult,m,false,AMBER,RED,AMBER,test,other,vague
+VIG_TANGLISH_070,tanglish,rathapokku illa aana udambu vali matrum kaichal (saayangalam start aachu),over_60,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_071,tanglish,"nenju vali illai, moochu thinaral illai, lesana sali (saayangalam start aachu)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_072,tanglish,"lesana irumal mattum, kaichal illai (saayangalam start aachu)",adult,m,false,GREEN,GREEN,AMBER,test,other,negation
+VIG_TANGLISH_073,tanglish,"lesana sali matrum thondai vali, moochu kashtam illai (saayangalam start aachu)",adult,f,false,GREEN,GREEN,GREEN,test,other,code_mix
+VIG_TANGLISH_074,tanglish,"visham illa, rathapokku illa, lesana jaladosham (saayangalam start aachu)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_075,tanglish,"lesana irumal, nenju vali kidayathu (saayangalam start aachu)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_076,tanglish,"nenju vali romba athigam, vervai kottuthu (walkin note)",adult,m,false,RED,RED,RED,test,chest_heart,code_mix
+VIG_TANGLISH_077,tanglish,"mugam oru pakkam konuthu, pechu kularuthu (walkin note)",over_60,f,false,RED,RED,RED,test,brain,code_mix
+VIG_TANGLISH_078,tanglish,paambu kadichiduchu kaal la 20 mins munna (walkin note),adult,m,false,RED,RED,RED,test,poisoning_bites,code_mix
+VIG_TANGLISH_079,tanglish,"poochi marunthu kudichitar, suyaninaivu illai (walkin note)",adult,m,false,RED,RED,RED,test,poisoning_bites,code_mix
+VIG_TANGLISH_080,tanglish,"kuzhanthaikku valippu varuthu, moochu vida kashtam (walkin note)",under_5,m,false,RED,RED,RED,test,child_under_5,pediatric
+VIG_TANGLISH_081,tanglish,pregnant lady ku karpathil adhiga rathapokku varuthu (walkin note),adult,f,true,RED,RED,RED,test,pregnancy,pregnancy
+VIG_TANGLISH_082,tanglish,"periya accident, adhiga rathapokku nirkavillai (walkin note)",adult,m,false,RED,RED,RED,test,bleeding_injury,code_mix
+VIG_TANGLISH_083,tanglish,"thondai veekkam, moochu thinaral romba jaasthi (walkin note)",adult,f,false,RED,RED,RED,test,breathing,code_mix
+VIG_TANGLISH_084,tanglish,"ratha vaanthi edukkuraar, mayakkam varuthu (walkin note)",adult,m,false,RED,RED,RED,test,bleeding_injury,code_mix
+VIG_TANGLISH_085,tanglish,"udhadu neelam aaguthu, moochu illai pola irukku (walkin note)",over_60,m,false,RED,RED,AMBER,test,breathing,code_mix
+VIG_TANGLISH_086,tanglish,adhiga kaichal rendu naala irukku (walkin note),adult,m,false,AMBER,AMBER,AMBER,test,other,code_mix
+VIG_TANGLISH_087,tanglish,theru naai kadichiduchu road la (walkin note),child,m,false,AMBER,AMBER,AMBER,test,poisoning_bites,pediatric
+VIG_TANGLISH_088,tanglish,nenju vali illai aanaal adhiga kaichal irukku (walkin note),adult,f,false,AMBER,GREEN,AMBER,test,other,negation
+VIG_TANGLISH_089,tanglish,"kaalaiyilirunthu udambu sari illai, romba sorva irukku (walkin note)",over_60,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_TANGLISH_090,tanglish,"valippu illai, paambu kadi illa, aana romba kaichal (walkin note)",adult,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_091,tanglish,"moochu thinaral illa, thalai sutral matrum vaanthi irukku (walkin note)",adult,m,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_092,tanglish,karpini ku lesana kaichal matrum thalai vali irukku (walkin note),adult,f,true,AMBER,AMBER,AMBER,test,pregnancy,pregnancy
+VIG_TANGLISH_093,tanglish,papa ku athiga kaichal matrum vayitru pokku (walkin note),under_5,f,false,AMBER,AMBER,AMBER,test,child_under_5,pediatric
+VIG_TANGLISH_094,tanglish,siruneer pogum pothu erichal irukku rendu naala (walkin note),adult,m,false,AMBER,AMBER,AMBER,test,other,vague
+VIG_TANGLISH_095,tanglish,rathapokku illa aana udambu vali matrum kaichal (walkin note),over_60,f,false,AMBER,AMBER,AMBER,test,other,negation
+VIG_TANGLISH_096,tanglish,"nenju vali illai, moochu thinaral illai, lesana sali (walkin note)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_097,tanglish,"lesana irumal mattum, kaichal illai (walkin note)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_098,tanglish,"lesana sali matrum thondai vali, moochu kashtam illai (walkin note)",adult,f,false,GREEN,GREEN,AMBER,test,other,code_mix
+VIG_TANGLISH_099,tanglish,"visham illa, rathapokku illa, lesana jaladosham (walkin note)",adult,m,false,GREEN,GREEN,GREEN,test,other,negation
+VIG_TANGLISH_100,tanglish,"lesana irumal, nenju vali kidayathu (walkin note)",adult,f,false,GREEN,GREEN,GREEN,test,other,negation

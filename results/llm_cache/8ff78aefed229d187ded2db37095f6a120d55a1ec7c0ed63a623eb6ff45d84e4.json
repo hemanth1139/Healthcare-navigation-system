@@ -1,0 +1,7 @@
+{
+  "text": "How would you describe the pain in your knee right now?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1845,
+  "tokens_out": 446
+}

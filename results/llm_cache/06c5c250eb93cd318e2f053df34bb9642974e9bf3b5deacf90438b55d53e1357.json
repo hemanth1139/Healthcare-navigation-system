@@ -1,0 +1,7 @@
+{
+  "text": "If my clinical evaluation results in a total of six points, should I undergo immediate medical scanning or proceed directly to an operation?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 25
+}

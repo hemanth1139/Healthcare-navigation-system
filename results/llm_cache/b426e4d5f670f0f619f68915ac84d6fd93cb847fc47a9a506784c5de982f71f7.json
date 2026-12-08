@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I’m sorry you’re uncomfortable. Can you tell me if you’ve noticed any other symptoms like fever or pain elsewhere?\",\n  \"options\": null,\n  \"symptoms\": [\"dysuria\", \"urinary_urgency\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

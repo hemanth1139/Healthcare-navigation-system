@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I’m sorry you’re in pain. Can you tell me if you’ve had any fever, nausea, or changes in urination?\",\n  \"options\": null,\n  \"symptoms\": [\"flank_pain\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 470
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I have a history of high blood pressure or heart issues, what alternative medication can I take for my severe migraines instead of triptans?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 252,
+  "tokens_out": 29
+}

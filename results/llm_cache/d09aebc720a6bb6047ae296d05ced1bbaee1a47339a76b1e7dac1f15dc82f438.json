@@ -1,0 +1,7 @@
+{
+  "text": "If I have a sore lower back from sitting at my computer all day but no loss of bladder control or leg strength, is it safe to manage this at home?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 221,
+  "tokens_out": 34
+}

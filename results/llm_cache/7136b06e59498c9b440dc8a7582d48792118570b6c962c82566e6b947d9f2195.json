@@ -1,0 +1,7 @@
+{
+  "text": "Under the AB-PMJAY program, is there a specific minimum age requirement for vulnerable household members to qualify?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 185,
+  "tokens_out": 23
+}

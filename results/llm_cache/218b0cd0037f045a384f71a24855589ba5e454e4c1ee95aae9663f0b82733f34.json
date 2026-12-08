@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"headache\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You described a sudden, severe headache that started within seconds of lifting a box. This could be a medical emergency. Please seek emergency care immediately by calling 112 or 108 and do not drive yourself. This is not a diagnosis, and you should get urgent evaluation.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

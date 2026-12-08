@@ -1,0 +1,7 @@
+{
+  "text": "Do you have any recent sexual activity or a chance you might be pregnant?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1780,
+  "tokens_out": 678
+}

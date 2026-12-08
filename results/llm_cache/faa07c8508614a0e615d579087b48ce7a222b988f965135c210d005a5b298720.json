@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You have a mild, gradual forehead headache that began after long screen time, with no nausea, fever, vision changes, or neck stiffness, and the pain is low (2/10) and not affecting sleep. This points to a mild tension-type headache; you can monitor it, take regular screen breaks, stay hydrated, and consider seeing a general physician if it persists beyond a few days or worsens. Seek urgent care if you develop a sudden severe headache, vomiting, visual changes, or any neurological symptoms. This is not a diagnosis and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1819,
+  "tokens_out": 547
+}

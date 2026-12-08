@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"drooling\", \"difficulty_swallowing\", \"shortness_of_breath\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You described intense throat pain with drooling, inability to swallow, and gasping for breath. These signs can indicate a rapidly worsening airway problem and require immediate medical attention. Please call emergency services (e.g., 112) right away and go to the nearest emergency department. This is not a diagnosis, and urgent evaluation is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1738,
+  "tokens_out": 388
+}

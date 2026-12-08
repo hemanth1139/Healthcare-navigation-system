@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The provided official records do not explicitly list specific treatments for respiratory hospitalization or pneumonia.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme broadly covers secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme provides coverage of up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided official records do not contain specific exclusion details regarding respiratory conditions or pneumonia.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be taken at an empanelled public or private hospital for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"You can check your eligibility and complete verification on the official beneficiary portal (beneficiary.nha.gov.in) or via a Common Service Centre (CSC) or Ayushman Mitra desk at an empanelled hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V022",
+  "claims_count": 6
+}

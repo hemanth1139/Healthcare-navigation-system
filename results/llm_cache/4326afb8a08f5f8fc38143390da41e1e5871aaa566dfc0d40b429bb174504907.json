@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"urinary_retention\",\"painful_full_bladder\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have not passed urine for 18 hours and your bladder feels painful and full. This is an urgent situation that can lead to serious complications. Please seek emergency care right now—call 112 or 108 and do not wait. This is not a diagnosis, and further evaluation is needed immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1746,
+  "tokens_out": 361
+}

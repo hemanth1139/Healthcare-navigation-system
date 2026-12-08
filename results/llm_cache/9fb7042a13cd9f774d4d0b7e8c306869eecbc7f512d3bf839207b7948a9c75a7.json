@@ -1,0 +1,7 @@
+{
+  "text": "What initial laboratory tests and cultures should be ordered when I arrive at the hospital with a suspected kidney infection to help doctors eventually choose the most effective antibiotic?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 250,
+  "tokens_out": 31
+}

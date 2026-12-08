@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_tightness\", \"trouble_breathing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\", \"Pulmonologist\"],\n  \"message\": \"You mentioned sudden chest tightness and difficulty breathing. These symptoms can be life‑threatening and require immediate medical attention. Please call emergency services (112 or 108) right away and do not drive yourself. This is not a diagnosis, and further evaluation by a doctor is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1735,
+  "tokens_out": 404
+}

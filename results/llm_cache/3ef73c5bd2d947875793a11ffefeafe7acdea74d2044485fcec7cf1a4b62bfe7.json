@@ -1,0 +1,7 @@
+{
+  "text": "Should I go to the emergency room if my chest feels tight and heavy while exercising, or is this just typical acid reflux from eating a large dinner?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 236,
+  "tokens_out": 30
+}

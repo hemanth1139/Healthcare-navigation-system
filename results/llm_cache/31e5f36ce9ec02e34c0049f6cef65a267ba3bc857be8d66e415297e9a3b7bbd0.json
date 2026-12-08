@@ -1,0 +1,7 @@
+{
+  "text": "If my blood inflammation marker is between twenty and one hundred, should I start taking medication right away or wait to see if my chest infection improves?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 29
+}

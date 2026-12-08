@@ -1,0 +1,6 @@
+{
+  "text": "What intravenous antibiotic regimen should be given immediately after joint aspiration to a young, sexually active adult who has migratory joint pain, tenosynovitis, and pustular skin lesions suspected of being disseminated gonococcal arthritis?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

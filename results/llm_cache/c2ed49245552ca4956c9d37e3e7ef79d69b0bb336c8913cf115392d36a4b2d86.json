@@ -1,0 +1,7 @@
+{
+  "text": "What specific warning symptoms should I watch for that would require me to seek urgent medical help after my routine check-up?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 41
+}

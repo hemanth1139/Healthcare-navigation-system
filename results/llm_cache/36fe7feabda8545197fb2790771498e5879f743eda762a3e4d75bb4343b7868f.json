@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Sudden onset of facial drooping and slurred speech are recognized as acute neurological deficits under the BE-FAST mnemonic.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"These symptoms, along with unilateral weakness or gait ataxia, are classified as immediate emergencies.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients exhibiting these symptoms must not wait for improvement; immediate action is required by calling emergency services (108 or 112) for transport to a stroke-ready center.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Establishing the exact \\\"last known well\\\" (LKW) timestamp is critical for determining eligibility for time-sensitive reperfusion treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Prehospital notification is recommended to minimize delays in diagnostic imaging and care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Facial droop and slurred speech are explicitly listed as universal organ-specific escalation triggers that mandate immediate emergency medical evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V009",
+  "claims_count": 6
+}

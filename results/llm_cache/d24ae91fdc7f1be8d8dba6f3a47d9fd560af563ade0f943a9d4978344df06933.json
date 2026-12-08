@@ -1,0 +1,7 @@
+{
+  "text": "What paperwork must I bring along when using my Central Government Health Scheme benefits?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 134,
+  "tokens_out": 15
+}

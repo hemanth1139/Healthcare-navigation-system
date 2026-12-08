@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"headache\",\"stiff_neck\",\"vomiting\",\"confusion\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms—fever, headache, stiff neck, vomiting, and confusion—could indicate a serious condition that needs immediate medical attention. Please go to the nearest emergency department or call emergency services (112 or 108) right away and do not drive yourself if you feel unwell. This is not a diagnosis, but urgent care is recommended.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1739,
+  "tokens_out": 415
+}

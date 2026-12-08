@@ -1,0 +1,7 @@
+{
+  "text": "If I am having a severe stroke, how long after my symptoms start can doctors use a specialized scan to see if I qualify for a procedure to physically remove a blockage in my brain?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 232,
+  "tokens_out": 28
+}

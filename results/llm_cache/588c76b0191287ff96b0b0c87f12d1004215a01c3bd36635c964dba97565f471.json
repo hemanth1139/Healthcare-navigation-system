@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme discussed is the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided records list covered categories including secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries, but do not explicitly mention urology or kidney treatments.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The coverage limit is up to ₹25 lakh per eligible family per year for cashless treatment at empanelled or government hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients should verify specific exclusions with the scheme authority before treatment.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The answer suggests verifying missing details directly with the scheme authority or via the helpline (1800-425-3993) or CMCHIS Liaison Officer.\", \"label\": \"NOT_ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 647,
+  "tokens_out": 220
+}

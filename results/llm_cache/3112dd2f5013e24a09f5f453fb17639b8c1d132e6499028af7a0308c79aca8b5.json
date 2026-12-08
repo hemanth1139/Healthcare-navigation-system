@@ -1,0 +1,7 @@
+{
+  "text": "If I have a painful, hot, and swollen knee but no high temperature, should I still go to the hospital right away?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 211,
+  "tokens_out": 26
+}

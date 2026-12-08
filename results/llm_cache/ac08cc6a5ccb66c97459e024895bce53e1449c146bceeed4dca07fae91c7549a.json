@@ -1,0 +1,7 @@
+{
+  "text": "How high has your fever been, and has it been getting better, worse, or staying the same?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

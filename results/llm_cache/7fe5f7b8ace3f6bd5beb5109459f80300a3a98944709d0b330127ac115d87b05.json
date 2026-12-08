@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"anuria\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Nephrologist\"],\n  \"message\": \"You have not produced any urine for 14 hours, which can be a sign of a serious problem. Please seek emergency medical care right away and call 112 (or your local emergency number). Do not drive yourself; have someone take you or call an ambulance. This advice is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

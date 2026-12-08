@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"A thunderclap headache, defined as a high-intensity headache peaking within one minute, requires immediate emergency evaluation to exclude life-threatening conditions such as aneurysmal subarachnoid hemorrhage (SAH).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Associated symptoms including nausea, neck stiffness (meningismus), projectile vomiting, photophobia, syncope, seizure, or focal cranial nerve palsy are considered red flags for SAH.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"A normal neurological examination or the absence of neck stiffness does not exclude the possibility of a subarachnoid hemorrhage in the presence of a thunderclap onset.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Primary headache disorders (such as migraine or tension-type) can only be considered after the exclusion of thunderclap onset, meningeal signs, and other secondary red flags.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V015",
+  "claims_count": 4
+}

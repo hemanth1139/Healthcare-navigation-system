@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"headache\",\"stiff_neck\",\"vomiting\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Priya, your symptoms of high fever, severe headache, stiff neck, and vomiting could indicate a serious condition. Please seek emergency care right now by calling 112 (or your local emergency number) and do not drive yourself. This is not a diagnosis, but urgent medical evaluation is needed. If you experience worsening symptoms, call emergency services immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

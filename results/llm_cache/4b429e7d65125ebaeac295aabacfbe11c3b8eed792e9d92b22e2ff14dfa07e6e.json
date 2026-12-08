@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Acute burning during urination (dysuria) in the absence of systemic symptoms (fever, chills, flank pain, nausea, or vomiting) is consistent with uncomplicated lower urinary tract symptoms [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The presence of vaginal discharge or pelvic pain may suggest alternative conditions such as cervicitis or vulvovaginitis [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency evaluation is required if dysuria is accompanied by high fever (>38°C), shaking chills (rigors), flank or back pain, persistent vomiting, or signs of systemic instability such as hypotension, tachycardia, or altered mental status [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Afebrile, hemodynamically stable patients presenting with isolated lower urinary tract symptoms are triaged as non-urgent and are suitable for outpatient evaluation within 24 hours [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Short-term relief may be supported by increased oral hydration and urinary analgesics; however, patients should be advised that analgesics mask pain without treating the underlying infection [3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Prompt medical reassessment is necessary if symptoms fail to improve within 48 hours of initiating treatment or if red-flag symptoms emerge [3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V079",
+  "claims_count": 6
+}

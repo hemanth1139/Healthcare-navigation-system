@@ -1,0 +1,7 @@
+{
+  "text": "If someone in my home is diagnosed with meningococcal disease, what medications should I take to prevent getting sick myself?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 224,
+  "tokens_out": 23
+}

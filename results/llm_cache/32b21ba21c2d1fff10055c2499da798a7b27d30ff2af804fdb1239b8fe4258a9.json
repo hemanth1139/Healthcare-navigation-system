@@ -1,0 +1,6 @@
+{
+  "text": "As a smoker over the age of fifty who was recently treated for a chest infection, do I need to schedule another imaging scan a month and a half from now?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

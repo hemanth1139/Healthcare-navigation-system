@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"What changes did you see or feel around your knee after it hurt?\",\"options\":null,\"symptoms\":[\"knee_injury\",\"knee_pain\",\"unable_to_bear_weight\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1705,
+  "tokens_out": 549
+}

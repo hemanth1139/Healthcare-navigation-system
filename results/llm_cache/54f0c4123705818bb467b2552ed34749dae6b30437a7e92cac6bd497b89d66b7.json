@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)**, here are the details regarding your inquiry:\n\n* **Scheme Discussed:** Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\n* **Coverage for General Surgery and Hospitalization:** The scheme covers secondary and tertiary hospitalization, as well as major surgeries. Because your symptoms (nausea, loose stools, mild belly ache) involve hospitalization or surgical intervention under these categories, they are covered provided treatment is received at an empanelled or government hospital for cashless benefits.\n* **Coverage Limits:** The coverage is up to ₹25 lakh per eligible family per year (announced in August 2026; implementation ongoing).\n* **Exclusions:** Routine outpatient department (OPD) visits outside of packages, cosmetic procedures, and non-approved treatments are excluded.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 871,
+  "tokens_out": 179
+}

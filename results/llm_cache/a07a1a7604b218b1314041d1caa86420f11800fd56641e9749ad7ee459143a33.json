@@ -1,0 +1,7 @@
+{
+  "text": "If I have a lingering fever and cough along with sharp pain when breathing or trouble catching my breath during activity, should I seek medical help right away to rule out a lung infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 36
+}

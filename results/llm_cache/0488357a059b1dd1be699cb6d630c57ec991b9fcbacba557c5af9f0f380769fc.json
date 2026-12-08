@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"painful_urination\", \"fever\", \"flank_pain\", \"dizziness\", \"nausea\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You reported painful urination, high fever, severe flank pain on the left side, dizziness, and nausea. These signs suggest a serious kidney infection that should be evaluated by a doctor today. If you develop worsening fever, chills, confusion, rapid heartbeat, or difficulty breathing, seek emergency care immediately. This is not a diagnosis, and further medical assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1958,
+  "tokens_out": 496
+}

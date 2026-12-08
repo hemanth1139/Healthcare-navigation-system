@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Emergency Red Flags: Symptoms including chest pain (squeezing, crushing, or pressure), sweating (diaphoresis), nausea, and dyspnea are identified as immediate cardiac red flags [2, 3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"These symptoms, particularly when occurring at rest or lasting longer than 10–15 minutes, are hallmarks of potential acute coronary syndrome (ACS) [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Required Level of Care: Patients presenting with these red flags require immediate activation of emergency medical services (108 or 112) for transport to a facility equipped for cardiac monitoring and resuscitation [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients must not drive themselves [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Triage Classification: Chest pain accompanied by sweating, dyspnea, or radiation to the arm or jaw is classified as Priority 1 EMERGENCY, necessitating immediate care in a resuscitation bay [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Diagnostic Limitations: Symptom relief following the use of antacids or acid suppressants does not reliably exclude ACS and should not be used to rule out myocardial ischemia [2, 3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V003",
+  "claims_count": 6
+}

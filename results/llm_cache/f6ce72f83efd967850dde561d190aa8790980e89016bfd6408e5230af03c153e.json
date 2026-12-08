@@ -1,0 +1,6 @@
+{
+  "text": "At what point after starting home care should I schedule a follow-up visit if my hacking cough fails to clear up, or if I start running a fever again?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

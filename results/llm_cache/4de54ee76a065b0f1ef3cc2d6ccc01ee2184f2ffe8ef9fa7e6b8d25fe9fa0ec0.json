@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you ever feel food stuck or have trouble swallowing?\",\"options\":null,\"symptoms\":[\"heartburn\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 354
+}

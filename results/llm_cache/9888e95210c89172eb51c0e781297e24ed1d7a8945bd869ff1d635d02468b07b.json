@@ -1,0 +1,7 @@
+{
+  "text": "If I have a sudden onset of body aches, high temperature, and a hacking cough, how long should I expect these symptoms to last before they clear up on their own?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 245,
+  "tokens_out": 35
+}

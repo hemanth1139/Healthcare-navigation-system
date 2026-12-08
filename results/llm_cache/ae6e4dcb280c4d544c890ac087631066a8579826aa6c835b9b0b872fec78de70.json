@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice any numbness, tingling, or color changes in your foot or toes?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

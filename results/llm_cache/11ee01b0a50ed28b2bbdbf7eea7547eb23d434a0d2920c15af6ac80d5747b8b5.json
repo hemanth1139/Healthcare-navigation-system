@@ -1,0 +1,7 @@
+{
+  "text": "If someone has diabetes and a urine test shows bacteria without any physical symptoms, do they need to take antibiotics for it?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 214,
+  "tokens_out": 24
+}

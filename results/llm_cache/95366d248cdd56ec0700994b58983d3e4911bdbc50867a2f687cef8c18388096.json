@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"fatigue\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You reported a mild feverish feeling and tiredness after travel, without cough, throat pain, urinary problems, headache, or neck pain. This pattern suggests a low‑risk, self‑limited illness, but you should monitor your temperature and overall condition. If the fever rises above 38.5 °C, lasts more than three days, or new symptoms develop (e.g., cough, rash, severe fatigue), please see a doctor promptly. This is not a diagnosis, and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1888,
+  "tokens_out": 651
+}

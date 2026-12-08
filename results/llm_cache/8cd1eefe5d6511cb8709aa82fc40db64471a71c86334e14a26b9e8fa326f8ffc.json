@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"low_grade_fever\", \"dry_cough\", \"body_aches\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"ENT Specialist\", \"General Physician\"],\n  \"message\": \"You are a 72-year-old experiencing a scratchy sore throat, low-grade fever, mild dry cough, and body aches, but you have no trouble swallowing, breathing, or chest discomfort. This pattern suggests a mild to moderate upper respiratory issue that should be evaluated by a doctor within the next 1 to 3 days. Seek urgent care if you develop high fever, worsening throat pain, difficulty swallowing, breathing problems, or new chest pain. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

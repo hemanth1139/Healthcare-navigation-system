@@ -1,0 +1,7 @@
+{
+  "text": "What temperature have you recorded, if you’ve measured it?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

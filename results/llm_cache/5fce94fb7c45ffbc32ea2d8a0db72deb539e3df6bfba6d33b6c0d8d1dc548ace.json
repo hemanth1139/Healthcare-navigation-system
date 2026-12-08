@@ -1,0 +1,7 @@
+{
+  "text": "If my chest discomfort gets better after taking heart medication or stomach relief, can I safely assume I am not having a heart attack and avoid calling for an ambulance?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 213,
+  "tokens_out": 32
+}

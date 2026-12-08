@@ -1,0 +1,7 @@
+{
+  "text": "When did the tightness around your head start, and has it changed since then?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 228
+}

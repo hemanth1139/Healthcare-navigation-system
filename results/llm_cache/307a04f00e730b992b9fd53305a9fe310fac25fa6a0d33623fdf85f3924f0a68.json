@@ -1,0 +1,5 @@
+{
+  "text": "(wait, let's check standard standard: if scheme text doesn't restrict, it PASSes unless missing key",
+  "model": "gemini-3.6-flash",
+  "temperature": 0.0
+}

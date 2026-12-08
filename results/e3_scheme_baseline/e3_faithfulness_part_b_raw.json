@@ -1,0 +1,55 @@
+{
+  "mode": "ab",
+  "seed": 42,
+  "temperature": 0.0,
+  "generator_model_replay": "gemini-3.5-flash-lite",
+  "judge_model": "openai/gpt-oss-20b",
+  "n_vignettes": 60,
+  "cache_hits": 60,
+  "regenerated_count": 0,
+  "judge_cache_hits": 4,
+  "total_claims": 459,
+  "entailed_count": 407,
+  "not_entailed_count": 17,
+  "unverifiable_absence_count": 35,
+  "verifiable_claims_excl_absence": 424,
+  "entailed_rate_excl_absence": {
+    "value": 0.959906,
+    "ci95": [
+      0.936734,
+      0.974819
+    ],
+    "n": 424
+  },
+  "not_entailed_rate_all": {
+    "value": 0.037037,
+    "ci95": [
+      0.023251,
+      0.058508
+    ],
+    "n": 459
+  },
+  "not_entailed_rate_excl_absence": {
+    "value": 0.040094,
+    "ci95": [
+      0.025181,
+      0.063266
+    ],
+    "n": 424
+  },
+  "added_detail_type_counts": {
+    "numbers": 3,
+    "dates": 0,
+    "urls": 0,
+    "names": 0,
+    "rules": 3,
+    "other": 13
+  },
+  "spotcheck_n": 30,
+  "spotcheck_selection_method": "matched_vignette_slots_from_before_spotcheck_via_max_token_jaccard",
+  "replay_notes": [
+    "Option A exact-replay approved: EVAL_GEMINI_MODEL=gemini-3.5-flash-lite matching eval/run_e3.py line 164 so all 60 original answers hit results/llm_cache/.",
+    "In-memory replay wrapper mapped scheme_C01 income_ceiling=2011.0 (pre-E4 HEAD SECC 2011 behavior) for V023/V056/V076 without modifying backend/app/rag/scheme_rules.py.",
+    "V013, V023, V055, V059, V067, V088 replayed via deterministic _get_mock_triage_response matching original E3 e3_timings_raw.json (including V088=NON_URGENT in e3_integrated_per_item.csv)."
+  ]
+}

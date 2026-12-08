@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"CMCHIS covers secondary and tertiary hospitalization.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"CMCHIS covers major surgeries.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage limit is up to ₹25 lakh per eligible family per year.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cashless treatment requires an empanelled or government hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided official records do not contain specific information regarding PM-JAY.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V041",
+  "claims_count": 6
+}

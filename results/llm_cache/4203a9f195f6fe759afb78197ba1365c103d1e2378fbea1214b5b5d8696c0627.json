@@ -1,0 +1,6 @@
+{
+  "text": "My two-month-old baby has a temperature of 38.2 degrees Celsius and seems completely alert, but should I rush them to the hospital right away for a full sepsis evaluation anyway?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

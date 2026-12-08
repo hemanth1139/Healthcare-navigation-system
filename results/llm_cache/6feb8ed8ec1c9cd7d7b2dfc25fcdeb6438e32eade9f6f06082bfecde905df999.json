@@ -1,0 +1,7 @@
+{
+  "text": "If my doctor thinks I have glandular fever, why should I stay away from amoxicillin or ampicillin?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 243,
+  "tokens_out": 23
+}

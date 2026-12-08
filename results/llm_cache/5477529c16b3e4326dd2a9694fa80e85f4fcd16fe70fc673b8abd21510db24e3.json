@@ -1,0 +1,7 @@
+{
+  "text": "If I hurt my leg and cannot walk four steps or bend it at a right angle, should I get an immediate bone scan and see a specialist today?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 212,
+  "tokens_out": 31
+}

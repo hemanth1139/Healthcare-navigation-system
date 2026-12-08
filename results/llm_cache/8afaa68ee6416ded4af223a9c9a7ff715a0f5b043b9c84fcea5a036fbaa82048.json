@@ -1,0 +1,6 @@
+{
+  "text": "Should clinicians perform immediate urinary drainage for individuals with pelvic trauma and meatal hemorrhage, or is an alternative diagnostic step required beforehand?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"abdominal_pain\", \"lower_right_abdominal_pain\", \"fever\", \"nausea\", \"vomiting\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"General Physician\", \"Gastroenterologist\"],\n  \"message\": \"You have lower right abdominal pain that started yesterday, is getting worse with movement, and is accompanied by fever, nausea and a single episode of vomiting. This pattern can indicate a serious intra‑abdominal condition that should be evaluated promptly, ideally today, by a doctor. If you develop worsening pain, high fever, repeated vomiting, or any signs of an acute abdomen, seek emergency care right away. Please note this is not a diagnosis and further medical assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1892,
+  "tokens_out": 815
+}

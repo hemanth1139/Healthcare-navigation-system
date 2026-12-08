@@ -1,0 +1,7 @@
+{
+  "text": "If my child cannot keep any liquids down for over a full day, or if I notice red streaks in their bowel movements, should I seek immediate medical help?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 237,
+  "tokens_out": 32
+}

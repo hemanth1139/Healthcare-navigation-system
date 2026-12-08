@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"speech_garbled\", \"mouth_drooping_right\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"Your speech has become garbled and your mouth is drooping on the right side. This could be a sign of a serious neurological event, so you should seek emergency care immediately. Call 112 or 108 right now and avoid driving yourself. This is not a diagnosis, and we recommend urgent medical evaluation.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

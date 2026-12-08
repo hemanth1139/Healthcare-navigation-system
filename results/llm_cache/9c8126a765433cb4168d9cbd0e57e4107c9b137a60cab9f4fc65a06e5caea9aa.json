@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"knee_stiffness\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\"],\n  \"message\": \"You mentioned mild knee stiffness after jogging yesterday, but you can walk, bear weight, and climb stairs without pain, swelling, fever, or instability. This suggests a mild issue that can often be managed with rest, gentle stretching, and a check-up with an orthopedist within the next few days. If you notice increasing pain, swelling, difficulty bearing weight, or fever, seek medical care promptly. Please note this is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1831,
+  "tokens_out": 720
+}

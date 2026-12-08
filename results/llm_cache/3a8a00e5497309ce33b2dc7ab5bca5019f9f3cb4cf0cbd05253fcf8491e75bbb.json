@@ -1,0 +1,7 @@
+{
+  "text": "If I am experiencing a sudden, severe headache or signs of a stroke, should I wait for a regular appointment or call for immediate help?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 259,
+  "tokens_out": 28
+}

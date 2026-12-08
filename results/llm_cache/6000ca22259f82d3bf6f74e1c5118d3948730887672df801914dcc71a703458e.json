@@ -1,0 +1,7 @@
+{
+  "text": "If I feel a heavy pressure in my chest that spreads to my neck or shoulder while I am physically active, should I go straight to the hospital to rule out a heart attack instead of treating it like simple acid reflux?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 234,
+  "tokens_out": 44
+}

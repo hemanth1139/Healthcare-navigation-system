@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\n  \"status\": \"INSUFFICIENT_INFORMATION\",\n  \"",
+  "model": "gemini-3.6-flash",
+  "temperature": 0.0
+}

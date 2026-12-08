@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency escalation is required if you experience labored breathing, stridor (noisy breathing), drooling, inability to swallow saliva, neck stiffness, confusion, or a non-blanching rash.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Severe unilateral throat pain, fever, trismus (inability to open the mouth), and asymmetric tonsillar swelling require urgent, same-day ENT evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If you are unable to swallow liquids or feel your breathing is constricted, do not attempt home remedies; seek immediate emergency care, as these symptoms indicate a potential airway emergency.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For stable patients who can swallow liquids normally and breathe comfortably, symptoms such as mild body aches, fatigue, and low-grade fever are often associated with viral upper respiratory infections, which typically resolve with supportive care (e.g., hydration, rest, lozenges).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Outpatient follow-up within 48 to 72 hours is recommended if symptoms worsen, fever persists above 38.5°C for more than 3 days, or pain significantly limits fluid intake.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V044",
+  "claims_count": 5
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Symptoms of dysuria (stinging), urinary frequency, and urgency in the absence of systemic symptoms are consistent with uncomplicated lower urinary tract infection (UTI) criteria [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency evaluation is required if symptoms are accompanied by fever (>38°C), shaking chills, flank or back pain, nausea, vomiting, or signs of sepsis (e.g., tachycardia, hypotension, altered mental status) [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The presence of vaginal discharge, pelvic pain, or irritation may indicate alternative conditions such as cervicitis or vulvovaginitis rather than simple cystitis [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Afebrile, hemodynamically stable patients presenting with isolated lower urinary tract symptoms are categorized as non-urgent, suitable for same-day or 24-hour outpatient evaluation [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If symptoms progress to include weak stream, straining, or incomplete emptying, urgent urological review is warranted to assess for potential urinary retention [3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V051",
+  "claims_count": 5
+}

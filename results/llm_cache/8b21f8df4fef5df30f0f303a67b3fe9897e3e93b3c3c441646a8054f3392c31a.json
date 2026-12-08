@@ -1,0 +1,7 @@
+{
+  "text": "If I have intense stomach discomfort radiating to my spine along with constant throwing up and high enzyme levels in my blood, does this mean I require immediate hospital treatment for an inflamed pancreas?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 218,
+  "tokens_out": 36
+}

@@ -1,0 +1,6 @@
+{
+  "text": "How quickly should the hospital staff perform a brain scan and check my sugar levels after I arrive with sudden stroke symptoms to decide on the best emergency treatment?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

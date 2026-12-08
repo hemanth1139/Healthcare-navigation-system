@@ -1,0 +1,7 @@
+{
+  "text": "If I have a knee injury that makes it impossible to stand or causes the joint to look misshapen, how quickly should I be seen by a bone specialist for imaging?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 229,
+  "tokens_out": 38
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I have a sudden, intense forehead ache along with a painful, reddened eye and blurry vision, should I be treated for a migraine or is this an urgent eye condition?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 224,
+  "tokens_out": 36
+}

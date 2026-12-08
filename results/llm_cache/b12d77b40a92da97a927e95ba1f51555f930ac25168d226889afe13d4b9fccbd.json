@@ -1,0 +1,7 @@
+{
+  "text": "Can I use the Employees' State Insurance Scheme for medical care if I live in one of the covered districts?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 100,
+  "tokens_out": 22
+}

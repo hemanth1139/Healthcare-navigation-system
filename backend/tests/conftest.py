@@ -37,11 +37,16 @@ def isolate_vector_store(tmp_path_factory):
     orig_file = os.path.join(os.path.abspath(orig_dir), "vector_store.json")
     if os.path.exists(orig_file):
         shutil.copy2(orig_file, test_vs_dir / "vector_store.json")
+    orig_guide_file = os.path.join(os.path.abspath(orig_dir), "guidelines_store.json")
+    if os.path.exists(orig_guide_file):
+        shutil.copy2(orig_guide_file, test_vs_dir / "guidelines_store.json")
     settings.VECTOR_STORE_DIRECTORY = str(test_vs_dir)
     import app.rag.pipeline as rag_pipeline
     rag_pipeline._vector_store = None
+    rag_pipeline._guidelines_store = None
     yield
     rag_pipeline._vector_store = None
+    rag_pipeline._guidelines_store = None
     settings.VECTOR_STORE_DIRECTORY = orig_dir
 
 

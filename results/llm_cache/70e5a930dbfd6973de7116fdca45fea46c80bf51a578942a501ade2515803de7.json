@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"right_knee_pain\",\"right_knee_swelling\",\"fever\",\"right_knee_hot\",\"right_knee_red\",\"cannot_bear_weight\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have a high fever, a hot and red knee, and you cannot bear weight. This could be a serious infection that needs urgent medical attention. Please seek emergency care right now—call 112 or 108 and do not drive yourself. This is not a diagnosis, and further evaluation is needed immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

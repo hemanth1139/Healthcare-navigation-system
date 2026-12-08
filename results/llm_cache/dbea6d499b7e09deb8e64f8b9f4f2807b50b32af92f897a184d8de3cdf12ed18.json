@@ -1,0 +1,7 @@
+{
+  "text": "What is the expected recovery timeline for mild subacromial impingement when using anti-inflammatory medication, activity modification, and pendulum exercises?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 245,
+  "tokens_out": 28
+}

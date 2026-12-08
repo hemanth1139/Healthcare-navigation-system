@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Has the sore throat gotten worse, better, or stayed the same over the past two days?\",\"options\":null,\"symptoms\":[\"sore_throat\",\"fatigue\",\"headache\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1737,
+  "tokens_out": 343
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"dysuria\", \"urinary_urgency\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"General Physician\", \"Urologist\"],\n  \"message\": \"You reported a stinging sensation when urinating and a frequent urge to go, which began two days ago without fever, back pain, blood, or difficulty passing urine. This pattern suggests a urinary tract issue that should be evaluated by a doctor within the next few days. If you develop fever, flank pain, blood in the urine, or are unable to urinate, seek medical care promptly. Please note this is not a diagnosis, and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

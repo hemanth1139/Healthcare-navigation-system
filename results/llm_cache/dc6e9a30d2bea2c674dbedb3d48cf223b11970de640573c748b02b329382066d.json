@@ -1,0 +1,7 @@
+{
+  "text": "I’m sorry you’re dealing with that. How high has your fever been, and has it changed over the past few days?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1831,
+  "tokens_out": 285
+}

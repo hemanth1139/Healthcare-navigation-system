@@ -1,0 +1,7 @@
+{
+  "text": "If I have intense stomach discomfort that spreads to my spine along with constant throwing up, does this mean I have a pancreas issue that needs immediate hospital treatment?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 263,
+  "tokens_out": 21
+}

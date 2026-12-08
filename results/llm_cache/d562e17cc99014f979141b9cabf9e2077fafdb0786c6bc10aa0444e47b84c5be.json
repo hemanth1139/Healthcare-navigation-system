@@ -1,0 +1,7 @@
+{
+  "text": "How would you describe the pain you feel in your lower abdomen?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1821,
+  "tokens_out": 584
+}

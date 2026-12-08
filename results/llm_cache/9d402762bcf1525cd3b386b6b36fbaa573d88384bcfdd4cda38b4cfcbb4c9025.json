@@ -1,0 +1,7 @@
+{
+  "text": "Should I be worried about a heart emergency if I feel a heavy, crushing sensation in the middle of my chest that spreads to my neck or jaw and persists for over a quarter of an hour?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 32
+}

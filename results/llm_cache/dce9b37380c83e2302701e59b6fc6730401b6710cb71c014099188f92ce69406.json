@@ -1,0 +1,7 @@
+{
+  "text": "Did you notice any swelling or bruising near the pain area?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

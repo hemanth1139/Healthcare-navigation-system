@@ -1,0 +1,7 @@
+{
+  "text": "Are you feeling confused or having trouble breathing?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1786,
+  "tokens_out": 334
+}

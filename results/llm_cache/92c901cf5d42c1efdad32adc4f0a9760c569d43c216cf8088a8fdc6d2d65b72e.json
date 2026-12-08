@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"This summary is provided for clinical reference guidance and does not constitute a diagnosis.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Based on the provided context of a 45-year-old patient with gradual onset, absence of red flags (fever, stiff neck, nausea), and hemodynamic stability, the patient is categorized as NON_URGENT care [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate clinical attention is required if the patient develops thunderclap onset, fever, neck stiffness, papilledema, focal weakness, or symptoms suggestive of giant cell arteritis (e.g., scalp tenderness, jaw claudication, or vision loss in patients ≥50) [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Headaches that steadily worsen over weeks, are exacerbated by coughing/recumbency, or involve morning vomiting require neuroimaging to rule out mass lesions or intracranial pressure [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Under ICHD-3 criteria, a migraine diagnosis typically requires at least two of the following: unilateral site, pulsating quality, moderate-to-severe intensity, or worsening with exertion, alongside at least one of: nausea/vomiting or combined photophobia and phonophobia [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Tension-type headaches are characterized by bilateral, non-pulsating, pressing pain that is not worsened by routine physical activity and lacks nausea [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V058",
+  "claims_count": 6
+}

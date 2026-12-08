@@ -1,0 +1,6 @@
+{
+  "text": "If I have a sudden, severe headache or signs of a stroke, can I decide to wait for a later appointment if I feel like I am starting to get better?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am taking blood pressure pills like lisinopril and have a persistent hacking cough, should I switch to a different type of medication to stop it?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 32
+}

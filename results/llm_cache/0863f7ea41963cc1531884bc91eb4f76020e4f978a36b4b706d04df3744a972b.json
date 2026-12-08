@@ -1,0 +1,6 @@
+{
+  "text": "When should I go to the ER instead of waiting for a regular doctor's appointment if I have a sudden, severe head pain accompanied by a fever or physical paralysis?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

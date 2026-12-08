@@ -1,0 +1,7 @@
+{
+  "text": "If I have a painful knee but no history of a fall, should my doctor check my hip or look for blood clots in my lower leg?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 41
+}

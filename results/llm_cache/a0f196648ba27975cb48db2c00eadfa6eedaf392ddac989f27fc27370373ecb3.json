@@ -1,0 +1,7 @@
+{
+  "text": "Can a family above the poverty line apply for financial assistance through Rashtriya Arogya Nidhi?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 141,
+  "tokens_out": 21
+}

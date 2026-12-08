@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"numbness\", \"weakness\", \"facial_weakness\", \"arm_weakness\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You have sudden numbness and weakness on one side of your face and arm, which can be a sign of a serious condition like a stroke. Please seek emergency medical care right now and call 112 (or 108 in India) without delay. Do not drive yourself or wait for someone else to take you. This is not a diagnosis, and you need immediate professional evaluation.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

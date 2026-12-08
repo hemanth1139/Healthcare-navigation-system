@@ -1,0 +1,6 @@
+{
+  "text": "What is the proper length and treatment regimen for a confirmed bacterial stomach infection if our regional resistance rates are high, and when should we schedule the follow-up test to confirm it is gone?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

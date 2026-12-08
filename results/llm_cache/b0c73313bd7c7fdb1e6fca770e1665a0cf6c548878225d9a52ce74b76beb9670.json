@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you shared that. How have you been feeling temperature‑wise, and have you experienced any vomiting?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

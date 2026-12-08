@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"knee_swelling\", \"fever\", \"cannot_bear_weight\", \"knee_hot\", \"knee_red\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You reported a painful, swollen, hot and red right knee with a high fever and inability to bear weight. This combination suggests a serious joint problem that should be evaluated promptly, ideally today, by a medical professional. If you develop worsening fever, spreading redness, severe pain, or feel faint, seek urgent care or go to the nearest emergency department. Please note this is not a diagnosis and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

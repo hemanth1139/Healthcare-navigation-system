@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"shortness_of_breath\",\"feeling_faint\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Priya, you’re describing severe breathing difficulty and feeling faint, which could be a medical emergency. Please seek emergency care immediately—call 112 or 108 right away and do not drive yourself. If you feel your breathing gets worse or you lose consciousness, get help right now. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

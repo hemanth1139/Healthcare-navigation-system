@@ -1,0 +1,7 @@
+{
+  "text": "If I have a kidney infection, what specific warning signs indicate that I need urgent life-saving care?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 225,
+  "tokens_out": 42
+}

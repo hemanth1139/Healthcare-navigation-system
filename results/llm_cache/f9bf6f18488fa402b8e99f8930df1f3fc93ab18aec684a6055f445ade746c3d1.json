@@ -1,0 +1,7 @@
+{
+  "text": "How would you describe the pain in your throat?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

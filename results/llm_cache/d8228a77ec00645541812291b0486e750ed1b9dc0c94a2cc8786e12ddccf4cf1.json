@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"headache\",\"nausea\",\"photophobia\"],\"severity\":\"moderate\",\"specialists\":[\"Neurologist\",\"General Physician\"],\"message\":\"You’re describing a typical migraine with throbbing pain, nausea, and light sensitivity. It’s not an emergency, but you should see a doctor within a few days to discuss treatment options and rule out other causes. Watch for sudden vision loss, severe vomiting, or worsening pain, and seek urgent care if those appear. This is not a diagnosis, and uncertainty remains.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

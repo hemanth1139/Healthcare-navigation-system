@@ -1,0 +1,6 @@
+{
+  "text": "If I am having ongoing chest discomfort that does not go away, should I be sent for an emergency heart procedure?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

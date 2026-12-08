@@ -1,0 +1,7 @@
+{
+  "text": "If I am currently expecting a baby and my routine lab work shows bacteria in my urine but I feel perfectly fine, should I take medication for it?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 40
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How would you describe the pain level and does it make it hard to work or rest?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

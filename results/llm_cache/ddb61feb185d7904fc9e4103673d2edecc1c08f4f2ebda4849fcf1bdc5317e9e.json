@@ -1,0 +1,7 @@
+{
+  "text": "Got it. When did the feverish feeling start, and have you noticed any other symptoms like headache, rash, or stomach upset?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1743,
+  "tokens_out": 302
+}

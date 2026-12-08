@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Board-like abdominal wall rigidity, involuntary guarding, absent bowel sounds, and diffuse rebound tenderness are indicators of generalized peritonitis requiring emergency care, and signs of severe dehydration such as lethargy, confusion, sunken eyes, tachycardia, or minimal urine output also necessitate urgent or emergency intervention.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Classic acute appendicitis typically involves periumbilical pain migrating to the right lower quadrant, accompanied by anorexia, nausea, vomiting, low‑grade fever, and pain exacerbated by movement.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Persistent localized abdominal pain combined with fever, nausea, or repeated vomiting warrants urgent surgical and imaging evaluation (ultrasound/CT) within 4 to 6 hours; Alvarado scores of 7–10 indicate a high probability of appendicitis requiring urgent surgical assessment, while scores of 5–6 warrant prompt diagnostic imaging.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Acute gastroenteritis may present with nausea and vomiting, typically characterized by watery stools and resolves spontaneously; however, high fever (>38.5 °C), severe tenderness, or bloody stools require prompt investigation, and other life‑threatening conditions present with distinct clinical features requiring specific diagnostic imaging.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V040",
+  "claims_count": 4
+}

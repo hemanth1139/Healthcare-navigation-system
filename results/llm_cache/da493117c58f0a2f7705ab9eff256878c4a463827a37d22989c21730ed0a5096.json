@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Supportive Care: Acute uncomplicated gastroenteritis typically presents with nausea, crampy abdominal discomfort, and watery stools, often resolving within 2 to 5 days\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Stable patients who can tolerate oral fluids and lack red-flag symptoms are generally triaged for non-urgent supportive home care\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Seek immediate emergency care if you experience sudden, unbearable abdominal pain, a \\\"board-hard\\\" abdomen, fainting, or the presence of blood in vomit or stool\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Other emergency indicators include lethargy, confusion, sunken eyes, tachycardia, postural dizziness, or minimal dark urine over 12 to 24 hours\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Warning signs of invasive bacterial dysentery—such as high fever (>38.5°C), severe abdominal tenderness, tenesmus, or visible blood/mucus in stool—require prompt medical evaluation\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients with worsening abdominal pain should avoid self-administering strong laxatives, enemas, or repeated unsupervised NSAIDs prior to a professional surgical assessment\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Right lower quadrant pain accompanied by fever and vomiting warrants urgent care or hospital evaluation within 4 to 6 hours\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V061",
+  "claims_count": 7
+}

@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\n  \"claims\": [\n    {\n      \"claim\": \"General surgery and major surgeries are covered under CMCHIS at empanelled or government hospitals for cashless benefits.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The scheme provides coverage up to ₹25 lakh per eligible family per year.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Exclusions under CMCHIS include routine outpatient department (OPD) visits outside of packages, cosmetic procedures, and non-approved treatments.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"A resident of Tamil Nadu with an annual income of ₹90,000 is eligible to apply for the scheme.\",\n      \"label\": \"NOT_ENTAILED\"\n    },\n    {\n      \"claim\": \"Applicants can obtain an income certificate from the VAO/Tahsildar and complete biometric enrollment at specific centers.\",\n      \"label\": \"NOT_ENTAILED\"\n    }\n  ]\n}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 635,
+  "tokens_out": 240
+}

@@ -1,0 +1,7 @@
+{
+  "text": "I understand. Are you experiencing any vomiting or feeling unable to keep fluids down?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 205
+}

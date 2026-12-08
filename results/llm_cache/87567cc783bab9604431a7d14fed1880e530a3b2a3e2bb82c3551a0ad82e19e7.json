@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"headache\",\"neck_stiffness\",\"vomiting\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Priya, your high fever, stiff neck, and vomiting are warning signs of a serious infection like meningitis. Please seek emergency care right now—call 112 or 108 and go to the nearest hospital. Do not drive yourself. This is not a diagnosis, but urgent medical evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

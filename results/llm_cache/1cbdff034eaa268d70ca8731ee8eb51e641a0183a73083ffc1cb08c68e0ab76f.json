@@ -1,0 +1,7 @@
+{
+  "text": "Am I eligible for the Central Government Health Scheme if I am currently retired from my federal job?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 98,
+  "tokens_out": 19
+}

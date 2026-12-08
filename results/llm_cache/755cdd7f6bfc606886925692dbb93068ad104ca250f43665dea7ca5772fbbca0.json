@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **National Health Mission (NHM)**, here are the details regarding your public health services inquiry for symptoms of fever, body aches, and fatigue:\n\n*   **Scheme Covered:** Yes, public health services and primary care are covered under the **National Health Mission (NHM)**.\n*   **Coverage Details & Services Included:** \n    *   Public primary healthcare\n    *   Communicable and non-communicable diseases (programme-specific)\n    *   Maternal and child health\n    *   Immunization\n    *   Free or subsidized public primary care, essential medicines, diagnostics, and referrals under applicable NHM programmes.\n*   **Limits & Amounts:** There is no single insurance amount; coverage is programme-specific.\n*   **Exclusions / Restrictions:** Treatment must be at an empanelled or government hospital for cashless benefit. \n*   **How to Access:** You can walk into a public health facility (such as your nearest Government Health & Wellness Centre, Primary Health Centre [PHC], Urban Primary Health Centre, or District Hospital) with basic identity proof and any existing health records.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 808,
+  "tokens_out": 238
+}

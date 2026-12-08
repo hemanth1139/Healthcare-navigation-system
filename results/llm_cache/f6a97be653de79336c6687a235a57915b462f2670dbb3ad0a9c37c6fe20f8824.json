@@ -1,0 +1,7 @@
+{
+  "text": "When a patient has a severely swollen and hot joint, is it safe for doctors to give a steroid injection inside the joint before getting the lab results back from the fluid sample to check for bacteria?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 212,
+  "tokens_out": 39
+}

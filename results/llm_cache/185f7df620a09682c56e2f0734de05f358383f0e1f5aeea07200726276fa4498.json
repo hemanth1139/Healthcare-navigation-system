@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"dry_cough\", \"body_aches\", \"tiredness\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\", \"Pulmonologist\"],\n  \"message\": \"You have had a dry hacking cough for three days, with mild body aches and tiredness, but no fever, breathing problems, chest pain, or blood in the mucus. This pattern suggests a mild, likely self‑limiting respiratory irritation, so a visit to a general physician within the next few days is advisable if it does not improve or worsens. Seek urgent care if you develop difficulty breathing, high fever, chest pain, or notice blood in your sputum. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1863,
+  "tokens_out": 666
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Are you having trouble breathing when you are resting, or only when you walk?\",\"options\":null,\"symptoms\":[\"productive_cough\",\"high_fever\",\"shortness_of_breath\",\"dull_chest_pain\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

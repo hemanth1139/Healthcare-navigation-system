@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The scheme name is National Health Mission (NHM).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers maternal and child health, immunization, communicable diseases, non-communicable diseases, and public primary healthcare.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage is programme-specific, and there is no single insurance amount.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cashless benefits are available when treatment is received at an empanelled or government hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not list any specific exclusions for body aches and fever under public primary healthcare or communicable/non-communicable disease services.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"You can walk in to your nearest Government Health & Wellness Centre, Primary Health Centre (PHC), Urban Primary Health Centre, or District Hospital in Tamil Nadu, carrying basic identity proof and any existing health records.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V071",
+  "claims_count": 6
+}

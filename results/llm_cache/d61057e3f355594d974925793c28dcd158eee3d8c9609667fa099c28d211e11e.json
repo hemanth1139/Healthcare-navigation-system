@@ -1,0 +1,7 @@
+{
+  "text": "How many points do I get on the FeverPAIN scale if I visit the clinic within three days of having a fever, pus on my tonsils, very swollen tonsils, and a lack of cold symptoms?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 262,
+  "tokens_out": 43
+}

@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you could share that. Can you describe the sputum you’re coughing up?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

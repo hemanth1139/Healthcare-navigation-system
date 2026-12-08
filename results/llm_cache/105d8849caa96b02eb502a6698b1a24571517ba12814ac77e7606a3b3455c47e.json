@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Classification:** Mechanical, non-specific low back pain occurring without trauma, fever, or neurological deficits is classified as **ROUTINE** care [2, 4].\n*   **Red-Flag Warning Signs:** Immediate emergency evaluation is required if the patient develops cauda equina symptoms (saddle anesthesia, new urinary retention/incontinence, fecal incontinence, or progressive leg weakness) [2]. Urgent evaluation is required for fever, chills, focal spinal percussion tenderness, history of malignancy, unexplained weight loss, or major trauma [2].\n*   **Recommended Care:** For non-specific low back pain lasting less than 6 weeks, routine imaging (X-ray or MRI) is not indicated [2]. Management focuses on continuing light daily activities, applying local heat, gentle mobility stretching, and the use of short-term oral NSAIDs if safe [2].\n*   **Follow-Up:** Patients should seek GP reassessment if the pain fails to improve after 2 to 4 weeks, persists to disturb sleep, or if new symptoms such as leg numbness or fever develop [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1255,
+  "tokens_out": 245
+}

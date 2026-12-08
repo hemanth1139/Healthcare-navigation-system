@@ -1,0 +1,7 @@
+{
+  "text": "If I have a kidney stone that is less than five millimeters, what are the chances it will exit my body on its own within a month?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 244,
+  "tokens_out": 34
+}

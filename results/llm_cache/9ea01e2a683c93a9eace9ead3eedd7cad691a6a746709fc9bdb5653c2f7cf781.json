@@ -1,0 +1,7 @@
+{
+  "text": "Does the Janani Suraksha Yojana provide coverage for hospital admission costs, or is it strictly a cash transfer for expecting mothers?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 101,
+  "tokens_out": 25
+}

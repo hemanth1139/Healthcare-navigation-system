@@ -1,0 +1,6 @@
+{
+  "text": "If I am at least forty years old and suddenly develop a severe headache while exercising, do I require medical testing to rule out bleeding in my brain?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

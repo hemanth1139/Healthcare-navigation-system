@@ -1,0 +1,7 @@
+{
+  "text": "If I am unable to lift my leg straight up while lying down following an injury, does this mean I have a serious tear in my kneecap or thigh muscles?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 221,
+  "tokens_out": 34
+}

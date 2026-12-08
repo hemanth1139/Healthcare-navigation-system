@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"difficulty_breathing\", \"bee_sting\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [],\n  \"message\": \"You are describing severe breathing difficulty after a bee sting, which could be anaphylaxis. Please seek emergency care immediately, call 112 or 108, and do not drive yourself. If your breathing worsens or you notice swelling of the face or throat, get help right away. This is not a diagnosis, but urgent medical attention is needed.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

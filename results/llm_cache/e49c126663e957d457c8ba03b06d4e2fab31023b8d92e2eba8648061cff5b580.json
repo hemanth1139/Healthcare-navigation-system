@@ -1,0 +1,7 @@
+{
+  "text": "I’m sorry you’re in pain. Can you describe if the knee looks misshapen or has any obvious deformity?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,151 @@
+id,state,ration_card_type,income_band,annual_income_inr,age_years,age_group,pregnant,sex,member_conditions_flag,gold_eligible_schemes
+HH_EVAL_001,Tamil Nadu,PHH,bpl,41260,3.0,under_5,false,f,cardiac,cmchis;pmjay
+HH_EVAL_002,Tamil Nadu,AAY,bpl,41244,3.0,under_5,false,m,,cmchis;pmjay
+HH_EVAL_003,Tamil Nadu,NPHH,below_72k,64767,3.0,under_5,false,f,,none
+HH_EVAL_004,Tamil Nadu,none,below_72k,65791,11.0,child,false,m,,none
+HH_EVAL_005,Kerala,PHH,above_72k,107905,11.0,child,false,f,,none
+HH_EVAL_006,Tamil Nadu,AAY,above_72k,110139,11.0,child,false,m,cardiac,cmchis
+HH_EVAL_007,Tamil Nadu,NPHH,above_300k,360931,26.0,adult,false,f,,none
+HH_EVAL_008,Tamil Nadu,none,above_300k,356217,26.0,adult,false,m,renal,none
+HH_EVAL_009,Tamil Nadu,PHH,bpl,45597,26.0,adult,true,f,,cmchis;mrmbs;pmjay
+HH_EVAL_010,Kerala,AAY,bpl,42628,65.0,over_60,false,m,,pmjay
+HH_EVAL_011,Tamil Nadu,NPHH,below_72k,69865,65.0,over_60,false,f,cardiac,none
+HH_EVAL_012,Tamil Nadu,none,below_72k,69323,65.0,over_60,false,m,,none
+HH_EVAL_013,Tamil Nadu,PHH,above_72k,111745,3.0,under_5,false,f,,cmchis
+HH_EVAL_014,Tamil Nadu,AAY,above_72k,110464,3.0,under_5,false,m,,cmchis
+HH_EVAL_015,Kerala,NPHH,above_300k,359436,3.0,under_5,false,f,renal,none
+HH_EVAL_016,Tamil Nadu,none,above_300k,357805,11.0,child,false,m,cardiac,none
+HH_EVAL_017,Tamil Nadu,PHH,bpl,44679,11.0,child,false,f,,cmchis;pmjay
+HH_EVAL_018,Tamil Nadu,AAY,bpl,45827,11.0,child,false,m,,cmchis;pmjay
+HH_EVAL_019,Tamil Nadu,NPHH,below_72k,66278,26.0,adult,false,f,,none
+HH_EVAL_020,Kerala,none,below_72k,70630,26.0,adult,false,m,,none
+HH_EVAL_021,Tamil Nadu,PHH,above_72k,113121,26.0,adult,true,f,cardiac,cmchis;mrmbs
+HH_EVAL_022,Tamil Nadu,AAY,above_72k,106053,65.0,over_60,false,m,renal,cmchis
+HH_EVAL_023,Tamil Nadu,NPHH,above_300k,362216,65.0,over_60,false,f,,none
+HH_EVAL_024,Tamil Nadu,none,above_300k,362601,65.0,over_60,false,m,,none
+HH_EVAL_025,Kerala,PHH,bpl,42307,3.0,under_5,false,f,,pmjay
+HH_EVAL_026,Tamil Nadu,AAY,bpl,46719,3.0,under_5,false,m,cardiac,cmchis;pmjay
+HH_EVAL_027,Tamil Nadu,NPHH,below_72k,67462,3.0,under_5,false,f,,none
+HH_EVAL_028,Tamil Nadu,none,below_72k,66787,11.0,child,false,m,,none
+HH_EVAL_029,Tamil Nadu,PHH,above_72k,108276,11.0,child,false,f,renal,cmchis
+HH_EVAL_030,Kerala,AAY,above_72k,107273,11.0,child,false,m,,none
+HH_EVAL_031,Tamil Nadu,NPHH,above_300k,357763,26.0,adult,false,f,cardiac,none
+HH_EVAL_032,Tamil Nadu,none,above_300k,363841,26.0,adult,false,m,,none
+HH_EVAL_033,Tamil Nadu,PHH,bpl,47254,26.0,adult,true,f,,cmchis;mrmbs;pmjay
+HH_EVAL_034,Tamil Nadu,AAY,bpl,43757,65.0,over_60,false,m,,cmchis;pmjay
+HH_EVAL_035,Kerala,NPHH,below_72k,64837,65.0,over_60,false,f,,none
+HH_EVAL_036,Tamil Nadu,none,below_72k,64759,65.0,over_60,false,m,cardiac,none
+HH_EVAL_037,Tamil Nadu,PHH,above_72k,109112,3.0,under_5,false,f,,cmchis
+HH_EVAL_038,Tamil Nadu,AAY,above_72k,106792,3.0,under_5,false,m,,cmchis
+HH_EVAL_039,Tamil Nadu,NPHH,above_300k,358940,3.0,under_5,false,f,,none
+HH_EVAL_040,Kerala,none,above_300k,362942,11.0,child,false,m,,none
+HH_EVAL_041,Tamil Nadu,PHH,bpl,43817,11.0,child,false,f,cardiac,cmchis;pmjay
+HH_EVAL_042,Tamil Nadu,AAY,bpl,45945,11.0,child,false,m,,cmchis;pmjay
+HH_EVAL_043,Tamil Nadu,NPHH,below_72k,66166,26.0,adult,false,f,renal,none
+HH_EVAL_044,Tamil Nadu,none,below_72k,70611,26.0,adult,false,m,,none
+HH_EVAL_045,Kerala,PHH,above_72k,106355,26.0,adult,true,f,,none
+HH_EVAL_046,Tamil Nadu,AAY,above_72k,111977,65.0,over_60,false,m,cardiac,cmchis
+HH_EVAL_047,Tamil Nadu,NPHH,above_300k,359763,65.0,over_60,false,f,,none
+HH_EVAL_048,Tamil Nadu,none,above_300k,360392,65.0,over_60,false,m,,none
+HH_EVAL_049,Tamil Nadu,PHH,bpl,42022,3.0,under_5,false,f,,cmchis;pmjay
+HH_EVAL_050,Kerala,AAY,bpl,48971,3.0,under_5,false,m,renal,pmjay
+HH_EVAL_051,Tamil Nadu,NPHH,below_72k,71555,3.0,under_5,false,f,cardiac,none
+HH_EVAL_052,Tamil Nadu,none,below_72k,67100,11.0,child,false,m,,none
+HH_EVAL_053,Tamil Nadu,PHH,above_72k,106645,11.0,child,false,f,,cmchis
+HH_EVAL_054,Tamil Nadu,AAY,above_72k,110522,11.0,child,false,m,,cmchis
+HH_EVAL_055,Kerala,NPHH,above_300k,358401,26.0,adult,false,f,,none
+HH_EVAL_056,Tamil Nadu,none,above_300k,362794,26.0,adult,false,m,cardiac,none
+HH_EVAL_057,Tamil Nadu,PHH,bpl,46149,26.0,adult,true,f,renal,cmchis;mrmbs;pmjay
+HH_EVAL_058,Tamil Nadu,AAY,bpl,46066,65.0,over_60,false,m,,cmchis;pmjay
+HH_EVAL_059,Tamil Nadu,NPHH,below_72k,71253,65.0,over_60,false,f,,none
+HH_EVAL_060,Kerala,none,below_72k,71059,65.0,over_60,false,m,,none
+HH_EVAL_061,Tamil Nadu,PHH,above_72k,108962,3.0,under_5,false,f,cardiac,cmchis
+HH_EVAL_062,Tamil Nadu,AAY,above_72k,110729,3.0,under_5,false,m,,cmchis
+HH_EVAL_063,Tamil Nadu,NPHH,above_300k,357575,3.0,under_5,false,f,,none
+HH_EVAL_064,Tamil Nadu,none,above_300k,361771,11.0,child,false,m,renal,none
+HH_EVAL_065,Kerala,PHH,bpl,41569,11.0,child,false,f,,pmjay
+HH_EVAL_066,Tamil Nadu,AAY,bpl,41375,11.0,child,false,m,cardiac,cmchis;pmjay
+HH_EVAL_067,Tamil Nadu,NPHH,below_72k,69417,26.0,adult,false,f,,none
+HH_EVAL_068,Tamil Nadu,none,below_72k,65866,26.0,adult,false,m,,none
+HH_EVAL_069,Tamil Nadu,PHH,above_72k,112332,26.0,adult,true,f,,cmchis;mrmbs
+HH_EVAL_070,Kerala,AAY,above_72k,108370,65.0,over_60,false,m,,none
+HH_EVAL_071,Tamil Nadu,NPHH,above_300k,356653,65.0,over_60,false,f,cardiac,none
+HH_EVAL_072,Tamil Nadu,none,above_300k,363006,65.0,over_60,false,m,,none
+HH_EVAL_073,Tamil Nadu,PHH,bpl,42907,3.0,under_5,false,f,,cmchis;pmjay
+HH_EVAL_074,Tamil Nadu,AAY,bpl,48098,3.0,under_5,false,m,,cmchis;pmjay
+HH_EVAL_075,Kerala,NPHH,below_72k,64827,3.0,under_5,false,f,,none
+HH_EVAL_076,Tamil Nadu,none,below_72k,67113,11.0,child,false,m,cardiac,none
+HH_EVAL_077,Tamil Nadu,PHH,above_72k,108277,11.0,child,false,f,,cmchis
+HH_EVAL_078,Tamil Nadu,AAY,above_72k,109714,11.0,child,false,m,renal,cmchis
+HH_EVAL_079,Tamil Nadu,NPHH,above_300k,361207,26.0,adult,false,f,,none
+HH_EVAL_080,Kerala,none,above_300k,362833,26.0,adult,false,m,,none
+HH_EVAL_081,Tamil Nadu,PHH,bpl,43988,26.0,adult,true,f,cardiac,cmchis;mrmbs;pmjay
+HH_EVAL_082,Tamil Nadu,AAY,bpl,42332,65.0,over_60,false,m,,cmchis;pmjay
+HH_EVAL_083,Tamil Nadu,NPHH,below_72k,67032,65.0,over_60,false,f,,none
+HH_EVAL_084,Tamil Nadu,none,below_72k,66910,65.0,over_60,false,m,,none
+HH_EVAL_085,Kerala,PHH,above_72k,107716,3.0,under_5,false,f,renal,none
+HH_EVAL_086,Tamil Nadu,AAY,above_72k,111490,3.0,under_5,false,m,cardiac,cmchis
+HH_EVAL_087,Tamil Nadu,NPHH,above_300k,358187,3.0,under_5,false,f,,none
+HH_EVAL_088,Tamil Nadu,none,above_300k,361749,11.0,child,false,m,,none
+HH_EVAL_089,Tamil Nadu,PHH,bpl,48673,11.0,child,false,f,,cmchis;pmjay
+HH_EVAL_090,Kerala,AAY,bpl,46599,11.0,child,false,m,,pmjay
+HH_EVAL_091,Tamil Nadu,NPHH,below_72k,69308,26.0,adult,false,f,cardiac,none
+HH_EVAL_092,Tamil Nadu,none,below_72k,64584,26.0,adult,false,m,renal,none
+HH_EVAL_093,Tamil Nadu,PHH,above_72k,110990,26.0,adult,true,f,,cmchis;mrmbs
+HH_EVAL_094,Tamil Nadu,AAY,above_72k,111201,65.0,over_60,false,m,,cmchis
+HH_EVAL_095,Kerala,NPHH,above_300k,357401,65.0,over_60,false,f,,none
+HH_EVAL_096,Tamil Nadu,none,above_300k,360375,65.0,over_60,false,m,cardiac,none
+HH_EVAL_097,Tamil Nadu,PHH,bpl,46973,3.0,under_5,false,f,,cmchis;pmjay
+HH_EVAL_098,Tamil Nadu,AAY,bpl,43005,3.0,under_5,false,m,,cmchis;pmjay
+HH_EVAL_099,Tamil Nadu,NPHH,below_72k,65338,3.0,under_5,false,f,renal,none
+HH_EVAL_100,Kerala,none,below_72k,67786,11.0,child,false,m,,none
+HH_EVAL_101,Tamil Nadu,PHH,above_72k,109108,11.0,child,false,f,cardiac,cmchis
+HH_EVAL_102,Tamil Nadu,AAY,above_72k,108211,11.0,child,false,m,,cmchis
+HH_EVAL_103,Tamil Nadu,NPHH,above_300k,363580,26.0,adult,false,f,,none
+HH_EVAL_104,Tamil Nadu,none,above_300k,361242,26.0,adult,false,m,,none
+HH_EVAL_105,Kerala,PHH,bpl,46637,26.0,adult,true,f,,pmjay
+HH_EVAL_106,Tamil Nadu,AAY,bpl,45562,65.0,over_60,false,m,cardiac,cmchis;pmjay
+HH_EVAL_107,Tamil Nadu,NPHH,below_72k,65799,65.0,over_60,false,f,,none
+HH_EVAL_108,Tamil Nadu,none,below_72k,69608,65.0,over_60,false,m,,none
+HH_EVAL_109,Tamil Nadu,PHH,above_72k,108656,3.0,under_5,false,f,,cmchis
+HH_EVAL_110,Kerala,AAY,above_72k,112904,3.0,under_5,false,m,,none
+HH_EVAL_111,Tamil Nadu,NPHH,above_300k,362294,3.0,under_5,false,f,cardiac,none
+HH_EVAL_112,Tamil Nadu,none,above_300k,362356,11.0,child,false,m,,none
+HH_EVAL_113,Tamil Nadu,PHH,bpl,41458,11.0,child,false,f,renal,cmchis;pmjay
+HH_EVAL_114,Tamil Nadu,AAY,bpl,42876,11.0,child,false,m,,cmchis;pmjay
+HH_EVAL_115,Kerala,NPHH,below_72k,70732,26.0,adult,false,f,,none
+HH_EVAL_116,Tamil Nadu,none,below_72k,64262,26.0,adult,false,m,cardiac,none
+HH_EVAL_117,Tamil Nadu,PHH,above_72k,112594,26.0,adult,true,f,,cmchis;mrmbs
+HH_EVAL_118,Tamil Nadu,AAY,above_72k,108584,65.0,over_60,false,m,,cmchis
+HH_EVAL_119,Tamil Nadu,NPHH,above_300k,359286,65.0,over_60,false,f,,none
+HH_EVAL_120,Kerala,none,above_300k,358193,65.0,over_60,false,m,renal,none
+HH_EVAL_121,Tamil Nadu,PHH,bpl,41542,3.0,under_5,false,f,cardiac,cmchis;pmjay
+HH_EVAL_122,Tamil Nadu,AAY,bpl,42728,3.0,under_5,false,m,,cmchis;pmjay
+HH_EVAL_123,Tamil Nadu,NPHH,below_72k,71480,3.0,under_5,false,f,,none
+HH_EVAL_124,Tamil Nadu,none,below_72k,71724,11.0,child,false,m,,none
+HH_EVAL_125,Kerala,PHH,above_72k,110646,11.0,child,false,f,,none
+HH_EVAL_126,Tamil Nadu,AAY,above_72k,113179,11.0,child,false,m,cardiac,cmchis
+HH_EVAL_127,Tamil Nadu,NPHH,above_300k,361881,26.0,adult,false,f,renal,none
+HH_EVAL_128,Tamil Nadu,none,above_300k,358577,26.0,adult,false,m,,none
+HH_EVAL_129,Tamil Nadu,PHH,bpl,42741,26.0,adult,true,f,,cmchis;mrmbs;pmjay
+HH_EVAL_130,Kerala,AAY,bpl,46369,65.0,over_60,false,m,,pmjay
+HH_EVAL_131,Tamil Nadu,NPHH,below_72k,68089,65.0,over_60,false,f,cardiac,none
+HH_EVAL_132,Tamil Nadu,none,below_72k,67241,65.0,over_60,false,m,,none
+HH_EVAL_133,Tamil Nadu,PHH,above_72k,113247,3.0,under_5,false,f,,cmchis
+HH_EVAL_134,Tamil Nadu,AAY,above_72k,113491,3.0,under_5,false,m,renal,cmchis
+HH_EVAL_135,Kerala,NPHH,above_300k,361266,3.0,under_5,false,f,,none
+HH_EVAL_136,Tamil Nadu,none,above_300k,359758,11.0,child,false,m,cardiac,none
+HH_EVAL_137,Tamil Nadu,PHH,bpl,42170,11.0,child,false,f,,cmchis;pmjay
+HH_EVAL_138,Tamil Nadu,AAY,bpl,43169,11.0,child,false,m,,cmchis;pmjay
+HH_EVAL_139,Tamil Nadu,NPHH,below_72k,65143,26.0,adult,false,f,,none
+HH_EVAL_140,Kerala,none,below_72k,66020,26.0,adult,false,m,,none
+HH_EVAL_141,Tamil Nadu,PHH,above_72k,112102,26.0,adult,true,f,cardiac,cmchis;mrmbs
+HH_EVAL_142,Tamil Nadu,AAY,above_72k,110598,65.0,over_60,false,m,,cmchis
+HH_EVAL_143,Tamil Nadu,NPHH,above_300k,360415,65.0,over_60,false,f,,none
+HH_EVAL_144,Tamil Nadu,none,above_300k,358152,65.0,over_60,false,m,,none
+HH_EVAL_145,Kerala,PHH,bpl,47119,3.0,under_5,false,f,,pmjay
+HH_EVAL_146,Tamil Nadu,AAY,bpl,45788,3.0,under_5,false,m,cardiac,cmchis;pmjay
+HH_EVAL_147,Tamil Nadu,NPHH,below_72k,67509,3.0,under_5,false,f,,none
+HH_EVAL_148,Tamil Nadu,none,below_72k,71354,11.0,child,false,m,renal,none
+HH_EVAL_149,Tamil Nadu,PHH,above_72k,110780,11.0,child,false,f,,cmchis
+HH_EVAL_150,Kerala,AAY,above_72k,109271,11.0,child,false,m,,none

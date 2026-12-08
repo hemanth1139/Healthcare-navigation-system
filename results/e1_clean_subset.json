@@ -1,0 +1,84 @@
+{
+  "all70": {
+    "llm_only": {
+      "n": 70,
+      "under_k": 13,
+      "over_k": 4,
+      "under": 0.186,
+      "over": 0.057,
+      "sens_em": 0.9,
+      "exact": 0.757
+    },
+    "llm_veto": {
+      "n": 70,
+      "under_k": 3,
+      "over_k": 19,
+      "under": 0.043,
+      "over": 0.271,
+      "sens_em": 0.967,
+      "exact": 0.686
+    },
+    "llm_down": {
+      "n": 70,
+      "under_k": 18,
+      "over_k": 17,
+      "under": 0.257,
+      "over": 0.243,
+      "sens_em": 0.667,
+      "exact": 0.5
+    },
+    "Veto(U+E)~recon": {
+      "n": 70,
+      "under_k": 6,
+      "over_k": 6,
+      "under": 0.086,
+      "over": 0.086,
+      "sens_em": 0.967,
+      "exact": 0.829
+    }
+  },
+  "clean_subset": {
+    "n_vignettes": 46,
+    "llm_only": {
+      "n": 46,
+      "under_k": 7,
+      "over_k": 4,
+      "under": 0.152,
+      "over": 0.087,
+      "sens_em": 1.0,
+      "exact": 0.761
+    },
+    "llm_veto": {
+      "n": 46,
+      "under_k": 2,
+      "over_k": 13,
+      "under": 0.043,
+      "over": 0.283,
+      "sens_em": 1.0,
+      "exact": 0.674
+    },
+    "llm_down": {
+      "n": 46,
+      "under_k": 9,
+      "over_k": 13,
+      "under": 0.196,
+      "over": 0.283,
+      "sens_em": 0.773,
+      "exact": 0.522
+    },
+    "Veto(U+E)~recon": {
+      "n": 46,
+      "under_k": 4,
+      "over_k": 4,
+      "under": 0.087,
+      "over": 0.087,
+      "sens_em": 1.0,
+      "exact": 0.826
+    }
+  },
+  "default_reply_counts_logged_arms": {
+    "llm_only": 20,
+    "llm_veto": 15,
+    "llm_down": 10
+  }
+}

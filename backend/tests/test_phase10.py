@@ -74,12 +74,20 @@ async def test_dashboard_and_settings_endpoints(db_session):
         if "metrics" in dash:
             assert "totalConsultations" in dash["metrics"] or "totalRecords" in dash["metrics"]
 
-        # 2. Get Settings
+        # 2. Get Settings (User.preferred_theme defaults to 'dark' in app/models/user.py)
         res_get_set = await ac.get("/api/v1/settings", headers=headers)
         assert res_get_set.status_code == 200
-        assert res_get_set.json()["theme"] == "light"
+        assert res_get_set.json()["theme"] == "dark"
 
-        # 3. Update Settings
+        # 3. Update Settings (toggle to light, then back to dark)
+        res_put_light = await ac.put(
+            "/api/v1/settings",
+            json={"theme": "light", "language": "ta", "enable_notifications": True},
+            headers=headers
+        )
+        assert res_put_light.status_code == 200
+        assert res_put_light.json()["theme"] == "light"
+
         res_put_set = await ac.put(
             "/api/v1/settings",
             json={"theme": "dark", "language": "hi", "enable_notifications": False},

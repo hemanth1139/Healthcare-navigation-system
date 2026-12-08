@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel any urge to urinate or have you tried to pass urine?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1739,
+  "tokens_out": 349
+}

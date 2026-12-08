@@ -1,0 +1,1039 @@
+{
+  "experiment": "E4_rag_policy_baseline",
+  "status": "COMPLETE",
+  "model": "gemini-3.1-flash-lite",
+  "seed": 123,
+  "n": 800,
+  "valid_json": 800,
+  "exact_match": {
+    "value": 0.80375,
+    "ci95": [
+      0.774805,
+      0.829792
+    ],
+    "n": 800
+  },
+  "criterion_agreement": {
+    "value": 0.943103,
+    "ci95": [
+      0.928252,
+      0.955029
+    ],
+    "n": 1160
+  },
+  "gap_fill_rate": {
+    "value": 0.01476,
+    "ci95": [
+      0.005755,
+      0.03733
+    ],
+    "n": 271
+  },
+  "mcnemar_vs_rules": {
+    "b_rules_only": 157,
+    "c_rag_only": 0,
+    "p": 1.0947644252537633e-47
+  },
+  "mcnemar_vs_old_pool_all800": {
+    "b_rag_only": 93,
+    "c_old_only": 36,
+    "p": 5.432420732076601e-07
+  },
+  "mcnemar_vs_old_pool_valid780": {
+    "b_rag_only": 78,
+    "c_old_only": 36,
+    "p": 0.00010423670561637987
+  },
+  "disagreement_transitions": {
+    "INSUFFICIENT_INFORMATION->POSSIBLY_ELIGIBLE": 56,
+    "INSUFFICIENT_INFORMATION->NOT_ELIGIBLE": 25,
+    "ELIGIBLE->POSSIBLY_ELIGIBLE": 28,
+    "NOT_ELIGIBLE->INSUFFICIENT_INFORMATION": 20,
+    "ELIGIBLE->NOT_ELIGIBLE": 4,
+    "NOT_ELIGIBLE->ELIGIBLE": 4,
+    "INSUFFICIENT_INFORMATION->ELIGIBLE": 4,
+    "POSSIBLY_ELIGIBLE->ELIGIBLE": 12,
+    "NOT_ELIGIBLE->POSSIBLY_ELIGIBLE": 4
+  },
+  "disagreements_by_scheme": {
+    "scheme_C01": 33,
+    "scheme_C03": 3,
+    "scheme_C04": 7,
+    "scheme_C05": 11,
+    "scheme_C06": 17,
+    "scheme_C07": 6,
+    "scheme_C09": 8,
+    "scheme_C10": 9,
+    "scheme_C11": 12,
+    "scheme_TN01": 3,
+    "scheme_TN02": 8,
+    "scheme_TN03": 11,
+    "scheme_TN04": 3,
+    "scheme_TN05": 7,
+    "scheme_TN06": 3,
+    "scheme_TN08": 5,
+    "scheme_TN09": 11
+  },
+  "retrieved_chunks_per_scheme": {
+    "scheme_C01": {
+      "scheme_id": "scheme_C01",
+      "scheme_name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+      "query": "Am I eligible for Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 17,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C01__c2",
+        "scheme_C01__c11",
+        "scheme_C01__c15",
+        "scheme_C01__c8",
+        "scheme_C01__c16"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C01__c2",
+          "rerank_score": 0.863043,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.608696
+        },
+        {
+          "chunk_id": "scheme_C01__c11",
+          "rerank_score": 0.861355,
+          "hybrid_score": 0.997402,
+          "lex_overlap": 0.608696
+        },
+        {
+          "chunk_id": "scheme_C01__c15",
+          "rerank_score": 0.78055,
+          "hybrid_score": 0.943322,
+          "lex_overlap": 0.478261
+        },
+        {
+          "chunk_id": "scheme_C01__c8",
+          "rerank_score": 0.773461,
+          "hybrid_score": 0.885592,
+          "lex_overlap": 0.565217
+        },
+        {
+          "chunk_id": "scheme_C01__c16",
+          "rerank_score": 0.772495,
+          "hybrid_score": 0.884105,
+          "lex_overlap": 0.565217
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 2021
+    },
+    "scheme_C02": {
+      "scheme_id": "scheme_C02",
+      "scheme_name": "Ayushman Vay Vandana Card (PM-JAY for 70+)",
+      "query": "Am I eligible for Ayushman Vay Vandana Card (PM-JAY for 70+)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 10,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C02__c2",
+        "scheme_C02__c8",
+        "scheme_C02__c1",
+        "scheme_C02__c3",
+        "scheme_C02__c7"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C02__c2",
+          "rerank_score": 0.833333,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.52381
+        },
+        {
+          "chunk_id": "scheme_C02__c8",
+          "rerank_score": 0.756285,
+          "hybrid_score": 0.881464,
+          "lex_overlap": 0.52381
+        },
+        {
+          "chunk_id": "scheme_C02__c1",
+          "rerank_score": 0.675215,
+          "hybrid_score": 0.808023,
+          "lex_overlap": 0.428571
+        },
+        {
+          "chunk_id": "scheme_C02__c3",
+          "rerank_score": 0.672671,
+          "hybrid_score": 0.82975,
+          "lex_overlap": 0.380952
+        },
+        {
+          "chunk_id": "scheme_C02__c7",
+          "rerank_score": 0.658674,
+          "hybrid_score": 0.808217,
+          "lex_overlap": 0.380952
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1420
+    },
+    "scheme_C03": {
+      "scheme_id": "scheme_C03",
+      "scheme_name": "Central Government Health Scheme (CGHS)",
+      "query": "Am I eligible for Central Government Health Scheme (CGHS)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 10,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C03__c2",
+        "scheme_C03__c8",
+        "scheme_C03__c10",
+        "scheme_C03__c1",
+        "scheme_C03__c7"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C03__c2",
+          "rerank_score": 0.772756,
+          "hybrid_score": 0.892701,
+          "lex_overlap": 0.55
+        },
+        {
+          "chunk_id": "scheme_C03__c8",
+          "rerank_score": 0.696434,
+          "hybrid_score": 0.802206,
+          "lex_overlap": 0.5
+        },
+        {
+          "chunk_id": "scheme_C03__c10",
+          "rerank_score": 0.634004,
+          "hybrid_score": 0.78693,
+          "lex_overlap": 0.35
+        },
+        {
+          "chunk_id": "scheme_C03__c1",
+          "rerank_score": 0.58285,
+          "hybrid_score": 0.708231,
+          "lex_overlap": 0.35
+        },
+        {
+          "chunk_id": "scheme_C03__c7",
+          "rerank_score": 0.571596,
+          "hybrid_score": 0.690917,
+          "lex_overlap": 0.35
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1243
+    },
+    "scheme_C04": {
+      "scheme_id": "scheme_C04",
+      "scheme_name": "Employees' State Insurance Scheme (ESIC)",
+      "query": "Am I eligible for Employees' State Insurance Scheme (ESIC)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C04__c8",
+        "scheme_C04__c2",
+        "scheme_C04__c0",
+        "scheme_C04__c4",
+        "scheme_C04__c1"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C04__c8",
+          "rerank_score": 0.791081,
+          "hybrid_score": 0.920893,
+          "lex_overlap": 0.55
+        },
+        {
+          "chunk_id": "scheme_C04__c2",
+          "rerank_score": 0.773485,
+          "hybrid_score": 0.893823,
+          "lex_overlap": 0.55
+        },
+        {
+          "chunk_id": "scheme_C04__c0",
+          "rerank_score": 0.723413,
+          "hybrid_score": 0.870636,
+          "lex_overlap": 0.45
+        },
+        {
+          "chunk_id": "scheme_C04__c4",
+          "rerank_score": 0.715301,
+          "hybrid_score": 0.858156,
+          "lex_overlap": 0.45
+        },
+        {
+          "chunk_id": "scheme_C04__c1",
+          "rerank_score": 0.673102,
+          "hybrid_score": 0.820156,
+          "lex_overlap": 0.4
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1842
+    },
+    "scheme_C05": {
+      "scheme_id": "scheme_C05",
+      "scheme_name": "Niramaya Health Insurance Scheme",
+      "query": "Am I eligible for Niramaya Health Insurance Scheme? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C05__c2",
+        "scheme_C05__c5",
+        "scheme_C05__c8",
+        "scheme_C05__c3",
+        "scheme_C05__c7"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C05__c2",
+          "rerank_score": 0.788295,
+          "hybrid_score": 0.92936,
+          "lex_overlap": 0.526316
+        },
+        {
+          "chunk_id": "scheme_C05__c5",
+          "rerank_score": 0.60664,
+          "hybrid_score": 0.734912,
+          "lex_overlap": 0.368421
+        },
+        {
+          "chunk_id": "scheme_C05__c8",
+          "rerank_score": 0.599774,
+          "hybrid_score": 0.696009,
+          "lex_overlap": 0.421053
+        },
+        {
+          "chunk_id": "scheme_C05__c3",
+          "rerank_score": 0.571427,
+          "hybrid_score": 0.709078,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C05__c7",
+          "rerank_score": 0.566786,
+          "hybrid_score": 0.701937,
+          "lex_overlap": 0.315789
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1481
+    },
+    "scheme_C06": {
+      "scheme_id": "scheme_C06",
+      "scheme_name": "Rashtriya Arogya Nidhi (RAN)",
+      "query": "Am I eligible for Rashtriya Arogya Nidhi (RAN)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C06__c2",
+        "scheme_C06__c8",
+        "scheme_C06__c3",
+        "scheme_C06__c7",
+        "scheme_C06__c4"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C06__c2",
+          "rerank_score": 0.808587,
+          "hybrid_score": 0.98892,
+          "lex_overlap": 0.473684
+        },
+        {
+          "chunk_id": "scheme_C06__c8",
+          "rerank_score": 0.704554,
+          "hybrid_score": 0.885548,
+          "lex_overlap": 0.368421
+        },
+        {
+          "chunk_id": "scheme_C06__c3",
+          "rerank_score": 0.667798,
+          "hybrid_score": 0.857341,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C06__c7",
+          "rerank_score": 0.654664,
+          "hybrid_score": 0.837135,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C06__c4",
+          "rerank_score": 0.602741,
+          "hybrid_score": 0.813933,
+          "lex_overlap": 0.210526
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1335
+    },
+    "scheme_C07": {
+      "scheme_id": "scheme_C07",
+      "scheme_name": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+      "query": "Am I eligible for Pradhan Mantri Matru Vandana Yojana (PMMVY)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C07__c2",
+        "scheme_C07__c8",
+        "scheme_C07__c4",
+        "scheme_C07__c3",
+        "scheme_C07__c7"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C07__c2",
+          "rerank_score": 0.85,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.571429
+        },
+        {
+          "chunk_id": "scheme_C07__c8",
+          "rerank_score": 0.715528,
+          "hybrid_score": 0.818762,
+          "lex_overlap": 0.52381
+        },
+        {
+          "chunk_id": "scheme_C07__c4",
+          "rerank_score": 0.700422,
+          "hybrid_score": 0.898085,
+          "lex_overlap": 0.333333
+        },
+        {
+          "chunk_id": "scheme_C07__c3",
+          "rerank_score": 0.67895,
+          "hybrid_score": 0.83941,
+          "lex_overlap": 0.380952
+        },
+        {
+          "chunk_id": "scheme_C07__c7",
+          "rerank_score": 0.669138,
+          "hybrid_score": 0.824315,
+          "lex_overlap": 0.380952
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1577
+    },
+    "scheme_C08": {
+      "scheme_id": "scheme_C08",
+      "scheme_name": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)",
+      "query": "Am I eligible for Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C08__c2",
+        "scheme_C08__c8",
+        "scheme_C08__c3",
+        "scheme_C08__c7",
+        "scheme_C08__c4"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C08__c2",
+          "rerank_score": 0.833333,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.52381
+        },
+        {
+          "chunk_id": "scheme_C08__c8",
+          "rerank_score": 0.714433,
+          "hybrid_score": 0.868358,
+          "lex_overlap": 0.428571
+        },
+        {
+          "chunk_id": "scheme_C08__c3",
+          "rerank_score": 0.695079,
+          "hybrid_score": 0.864224,
+          "lex_overlap": 0.380952
+        },
+        {
+          "chunk_id": "scheme_C08__c7",
+          "rerank_score": 0.669483,
+          "hybrid_score": 0.824846,
+          "lex_overlap": 0.380952
+        },
+        {
+          "chunk_id": "scheme_C08__c4",
+          "rerank_score": 0.667723,
+          "hybrid_score": 0.822138,
+          "lex_overlap": 0.380952
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1366
+    },
+    "scheme_C09": {
+      "scheme_id": "scheme_C09",
+      "scheme_name": "Janani Shishu Suraksha Karyakram (JSSK)",
+      "query": "Am I eligible for Janani Shishu Suraksha Karyakram (JSSK)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C09__c2",
+        "scheme_C09__c3",
+        "scheme_C09__c8",
+        "scheme_C09__c7",
+        "scheme_C09__c5"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C09__c2",
+          "rerank_score": 0.8425,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.55
+        },
+        {
+          "chunk_id": "scheme_C09__c3",
+          "rerank_score": 0.700184,
+          "hybrid_score": 0.888744,
+          "lex_overlap": 0.35
+        },
+        {
+          "chunk_id": "scheme_C09__c8",
+          "rerank_score": 0.690901,
+          "hybrid_score": 0.820616,
+          "lex_overlap": 0.45
+        },
+        {
+          "chunk_id": "scheme_C09__c7",
+          "rerank_score": 0.676883,
+          "hybrid_score": 0.852897,
+          "lex_overlap": 0.35
+        },
+        {
+          "chunk_id": "scheme_C09__c5",
+          "rerank_score": 0.640511,
+          "hybrid_score": 0.79694,
+          "lex_overlap": 0.35
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1673
+    },
+    "scheme_C10": {
+      "scheme_id": "scheme_C10",
+      "scheme_name": "Janani Suraksha Yojana (JSY)",
+      "query": "Am I eligible for Janani Suraksha Yojana (JSY)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "query_embedding_dim": 384,
+      "k20_scheme_filtered_count": 9,
+      "rerank_method": "lexical_blend_0.65_hybrid_0.35_lex",
+      "top5_chunk_ids": [
+        "scheme_C10__c2",
+        "scheme_C10__c8",
+        "scheme_C10__c3",
+        "scheme_C10__c7",
+        "scheme_C10__c1"
+      ],
+      "top5_details": [
+        {
+          "chunk_id": "scheme_C10__c2",
+          "rerank_score": 0.852632,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.578947
+        },
+        {
+          "chunk_id": "scheme_C10__c8",
+          "rerank_score": 0.702382,
+          "hybrid_score": 0.853867,
+          "lex_overlap": 0.421053
+        },
+        {
+          "chunk_id": "scheme_C10__c3",
+          "rerank_score": 0.605338,
+          "hybrid_score": 0.761248,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C10__c7",
+          "rerank_score": 0.605021,
+          "hybrid_score": 0.760761,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C10__c1",
+          "rerank_score": 0.59772,
+          "hybrid_score": 0.749529,
+          "lex_overlap": 0.315789
+        }
+      ],
+      "has_eligibility_chunk_c2_or_c11": true,
+      "has_key_facts_chunk_c8_or_c16": true,
+      "retrieved_text_chars": 1548
+    },
+    "scheme_C11": {
+      "scheme_name": "National Health Mission (NHM)",
+      "query": "Am I eligible for National Health Mission (NHM)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 10,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_C11__c2",
+        "scheme_C11__c8",
+        "scheme_C11__c7",
+        "scheme_C11__c5",
+        "scheme_C11__c3"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_C11__c2",
+          "rerank_score": 0.748448,
+          "hybrid_score": 0.896397,
+          "lex_overlap": 0.473684
+        },
+        {
+          "chunk_id": "scheme_C11__c8",
+          "rerank_score": 0.631664,
+          "hybrid_score": 0.77341,
+          "lex_overlap": 0.368421
+        },
+        {
+          "chunk_id": "scheme_C11__c7",
+          "rerank_score": 0.57669,
+          "hybrid_score": 0.717174,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C11__c5",
+          "rerank_score": 0.563561,
+          "hybrid_score": 0.696977,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_C11__c3",
+          "rerank_score": 0.55702,
+          "hybrid_score": 0.715254,
+          "lex_overlap": 0.263158
+        }
+      ]
+    },
+    "scheme_TN01": {
+      "scheme_name": "Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)",
+      "query": "Am I eligible for Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 9,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN01__c2",
+        "scheme_TN01__c7",
+        "scheme_TN01__c8",
+        "scheme_TN01__c4",
+        "scheme_TN01__c0"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN01__c2",
+          "rerank_score": 0.833199,
+          "hybrid_score": 0.963662,
+          "lex_overlap": 0.590909
+        },
+        {
+          "chunk_id": "scheme_TN01__c7",
+          "rerank_score": 0.77981,
+          "hybrid_score": 0.954953,
+          "lex_overlap": 0.454545
+        },
+        {
+          "chunk_id": "scheme_TN01__c8",
+          "rerank_score": 0.744954,
+          "hybrid_score": 0.852377,
+          "lex_overlap": 0.545455
+        },
+        {
+          "chunk_id": "scheme_TN01__c4",
+          "rerank_score": 0.679355,
+          "hybrid_score": 0.849357,
+          "lex_overlap": 0.363636
+        },
+        {
+          "chunk_id": "scheme_TN01__c0",
+          "rerank_score": 0.660466,
+          "hybrid_score": 0.771346,
+          "lex_overlap": 0.454545
+        }
+      ]
+    },
+    "scheme_TN02": {
+      "scheme_name": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)",
+      "query": "Am I eligible for Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 10,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN02__c2",
+        "scheme_TN02__c7",
+        "scheme_TN02__c8",
+        "scheme_TN02__c4",
+        "scheme_TN02__c1"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN02__c2",
+          "rerank_score": 0.85,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.571429
+        },
+        {
+          "chunk_id": "scheme_TN02__c7",
+          "rerank_score": 0.754652,
+          "hybrid_score": 0.930234,
+          "lex_overlap": 0.428571
+        },
+        {
+          "chunk_id": "scheme_TN02__c8",
+          "rerank_score": 0.73823,
+          "hybrid_score": 0.879329,
+          "lex_overlap": 0.47619
+        },
+        {
+          "chunk_id": "scheme_TN02__c4",
+          "rerank_score": 0.73151,
+          "hybrid_score": 0.945912,
+          "lex_overlap": 0.333333
+        },
+        {
+          "chunk_id": "scheme_TN02__c1",
+          "rerank_score": 0.708703,
+          "hybrid_score": 0.885184,
+          "lex_overlap": 0.380952
+        }
+      ]
+    },
+    "scheme_TN03": {
+      "scheme_name": "Amma Baby Care Kit",
+      "query": "Am I eligible for Amma Baby Care Kit? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 10,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN03__c2",
+        "scheme_TN03__c7",
+        "scheme_TN03__c8",
+        "scheme_TN03__c5",
+        "scheme_TN03__c9"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN03__c2",
+          "rerank_score": 0.836257,
+          "hybrid_score": 0.974809,
+          "lex_overlap": 0.578947
+        },
+        {
+          "chunk_id": "scheme_TN03__c7",
+          "rerank_score": 0.69129,
+          "hybrid_score": 0.865142,
+          "lex_overlap": 0.368421
+        },
+        {
+          "chunk_id": "scheme_TN03__c8",
+          "rerank_score": 0.684681,
+          "hybrid_score": 0.826634,
+          "lex_overlap": 0.421053
+        },
+        {
+          "chunk_id": "scheme_TN03__c5",
+          "rerank_score": 0.637542,
+          "hybrid_score": 0.810794,
+          "lex_overlap": 0.315789
+        },
+        {
+          "chunk_id": "scheme_TN03__c9",
+          "rerank_score": 0.593166,
+          "hybrid_score": 0.799203,
+          "lex_overlap": 0.210526
+        }
+      ]
+    },
+    "scheme_TN04": {
+      "scheme_name": "Amma Arokiya Scheme",
+      "query": "Am I eligible for Amma Arokiya Scheme? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 9,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN04__c2",
+        "scheme_TN04__c7",
+        "scheme_TN04__c8",
+        "scheme_TN04__c3",
+        "scheme_TN04__c4"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN04__c2",
+          "rerank_score": 0.764717,
+          "hybrid_score": 0.907257,
+          "lex_overlap": 0.5
+        },
+        {
+          "chunk_id": "scheme_TN04__c7",
+          "rerank_score": 0.633691,
+          "hybrid_score": 0.795422,
+          "lex_overlap": 0.333333
+        },
+        {
+          "chunk_id": "scheme_TN04__c8",
+          "rerank_score": 0.613161,
+          "hybrid_score": 0.763838,
+          "lex_overlap": 0.333333
+        },
+        {
+          "chunk_id": "scheme_TN04__c3",
+          "rerank_score": 0.514861,
+          "hybrid_score": 0.672436,
+          "lex_overlap": 0.222222
+        },
+        {
+          "chunk_id": "scheme_TN04__c4",
+          "rerank_score": 0.506984,
+          "hybrid_score": 0.660317,
+          "lex_overlap": 0.222222
+        }
+      ]
+    },
+    "scheme_TN05": {
+      "scheme_name": "Nammai Kaakkum 48",
+      "query": "Am I eligible for Nammai Kaakkum 48? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 9,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN05__c2",
+        "scheme_TN05__c8",
+        "scheme_TN05__c7",
+        "scheme_TN05__c1",
+        "scheme_TN05__c5"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN05__c2",
+          "rerank_score": 0.788112,
+          "hybrid_score": 0.959087,
+          "lex_overlap": 0.470588
+        },
+        {
+          "chunk_id": "scheme_TN05__c8",
+          "rerank_score": 0.660221,
+          "hybrid_score": 0.794005,
+          "lex_overlap": 0.411765
+        },
+        {
+          "chunk_id": "scheme_TN05__c7",
+          "rerank_score": 0.641423,
+          "hybrid_score": 0.828434,
+          "lex_overlap": 0.294118
+        },
+        {
+          "chunk_id": "scheme_TN05__c1",
+          "rerank_score": 0.545773,
+          "hybrid_score": 0.681279,
+          "lex_overlap": 0.294118
+        },
+        {
+          "chunk_id": "scheme_TN05__c5",
+          "rerank_score": 0.535961,
+          "hybrid_score": 0.697858,
+          "lex_overlap": 0.235294
+        }
+      ]
+    },
+    "scheme_TN06": {
+      "scheme_name": "Nalam 360 - Annual Free Health Check-up for All",
+      "query": "Am I eligible for Nalam 360 - Annual Free Health Check-up for All? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 19,
+      "num_scheme_chunks_in_top20_hybrid": 16,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN06__c11",
+        "scheme_TN06__c2",
+        "scheme_TN06__c15",
+        "scheme_TN06__c8",
+        "scheme_TN06__c7"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN06__c11",
+          "rerank_score": 0.871708,
+          "hybrid_score": 0.989919,
+          "lex_overlap": 0.652174
+        },
+        {
+          "chunk_id": "scheme_TN06__c2",
+          "rerank_score": 0.869954,
+          "hybrid_score": 0.987221,
+          "lex_overlap": 0.652174
+        },
+        {
+          "chunk_id": "scheme_TN06__c15",
+          "rerank_score": 0.822223,
+          "hybrid_score": 0.937199,
+          "lex_overlap": 0.608696
+        },
+        {
+          "chunk_id": "scheme_TN06__c8",
+          "rerank_score": 0.818632,
+          "hybrid_score": 0.931675,
+          "lex_overlap": 0.608696
+        },
+        {
+          "chunk_id": "scheme_TN06__c7",
+          "rerank_score": 0.809779,
+          "hybrid_score": 0.941466,
+          "lex_overlap": 0.565217
+        }
+      ]
+    },
+    "scheme_TN07": {
+      "scheme_name": "Chief Minister's Elderly Health Insurance Scheme",
+      "query": "Am I eligible for Chief Minister's Elderly Health Insurance Scheme? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 12,
+      "num_scheme_chunks_in_top20_hybrid": 8,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN07__c2",
+        "scheme_TN07__c7",
+        "scheme_TN07__c3",
+        "scheme_TN07__c8",
+        "scheme_TN07__c5"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN07__c2",
+          "rerank_score": 0.82331,
+          "hybrid_score": 0.98458,
+          "lex_overlap": 0.52381
+        },
+        {
+          "chunk_id": "scheme_TN07__c7",
+          "rerank_score": 0.744183,
+          "hybrid_score": 0.914127,
+          "lex_overlap": 0.428571
+        },
+        {
+          "chunk_id": "scheme_TN07__c3",
+          "rerank_score": 0.683513,
+          "hybrid_score": 0.84643,
+          "lex_overlap": 0.380952
+        },
+        {
+          "chunk_id": "scheme_TN07__c8",
+          "rerank_score": 0.681034,
+          "hybrid_score": 0.816975,
+          "lex_overlap": 0.428571
+        },
+        {
+          "chunk_id": "scheme_TN07__c5",
+          "rerank_score": 0.625585,
+          "hybrid_score": 0.75731,
+          "lex_overlap": 0.380952
+        }
+      ]
+    },
+    "scheme_TN08": {
+      "scheme_name": "Tamil Nadu New Health Insurance Scheme (Employees)",
+      "query": "Am I eligible for Tamil Nadu New Health Insurance Scheme (Employees)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 19,
+      "num_scheme_chunks_in_top20_hybrid": 10,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN08__c2",
+        "scheme_TN08__c11",
+        "scheme_TN08__c8",
+        "scheme_TN08__c15",
+        "scheme_TN08__c7"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN08__c2",
+          "rerank_score": 0.920455,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.772727
+        },
+        {
+          "chunk_id": "scheme_TN08__c11",
+          "rerank_score": 0.915295,
+          "hybrid_score": 0.992063,
+          "lex_overlap": 0.772727
+        },
+        {
+          "chunk_id": "scheme_TN08__c8",
+          "rerank_score": 0.8318,
+          "hybrid_score": 0.888084,
+          "lex_overlap": 0.727273
+        },
+        {
+          "chunk_id": "scheme_TN08__c15",
+          "rerank_score": 0.829199,
+          "hybrid_score": 0.884083,
+          "lex_overlap": 0.727273
+        },
+        {
+          "chunk_id": "scheme_TN08__c7",
+          "rerank_score": 0.668999,
+          "hybrid_score": 0.784475,
+          "lex_overlap": 0.454545
+        }
+      ]
+    },
+    "scheme_TN09": {
+      "scheme_name": "Tamil Nadu New Health Insurance Scheme (Pensioners)",
+      "query": "Am I eligible for Tamil Nadu New Health Insurance Scheme (Pensioners)? Check eligibility criteria: state, age, annual income, employment status, disability status, pregnancy status.",
+      "num_scheme_chunks_in_store": 19,
+      "num_scheme_chunks_in_top20_hybrid": 12,
+      "rerank_method": "0.65 * hybrid_score + 0.35 * lexical_score",
+      "chunk_ids": [
+        "scheme_TN09__c2",
+        "scheme_TN09__c11",
+        "scheme_TN09__c8",
+        "scheme_TN09__c15",
+        "scheme_TN09__c7"
+      ],
+      "chunks": [
+        {
+          "chunk_id": "scheme_TN09__c2",
+          "rerank_score": 0.920455,
+          "hybrid_score": 1.0,
+          "lex_overlap": 0.772727
+        },
+        {
+          "chunk_id": "scheme_TN09__c11",
+          "rerank_score": 0.910989,
+          "hybrid_score": 0.985437,
+          "lex_overlap": 0.772727
+        },
+        {
+          "chunk_id": "scheme_TN09__c8",
+          "rerank_score": 0.832871,
+          "hybrid_score": 0.914207,
+          "lex_overlap": 0.681818
+        },
+        {
+          "chunk_id": "scheme_TN09__c15",
+          "rerank_score": 0.820718,
+          "hybrid_score": 0.89551,
+          "lex_overlap": 0.681818
+        },
+        {
+          "chunk_id": "scheme_TN09__c7",
+          "rerank_score": 0.667261,
+          "hybrid_score": 0.781801,
+          "lex_overlap": 0.454545
+        }
+      ]
+    }
+  }
+}

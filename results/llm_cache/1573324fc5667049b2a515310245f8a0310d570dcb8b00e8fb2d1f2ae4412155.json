@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel any numbness, tingling, or weakness in your leg or foot?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

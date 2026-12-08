@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** The presence of fever, flank pain, nausea, and vomiting in the context of urinary symptoms are identified as systemic red flags [1]. Specifically, the combination of dysuria or visible hematuria with high fever, rigors, flank pain, or persistent vomiting requires immediate emergency evaluation [1].\n*   **Urosepsis Recognition:** Signs such as tachycardia, hypotension, tachypnea, altered mental status, or rigors in a patient with suspected kidney infection indicate urosepsis, which necessitates immediate emergency resuscitation [1].\n*   **Obstructive Emergencies:** Concurrent fever (≥38°C) or hemodynamic instability in the presence of suspected ureteral obstruction (renal colic) is classified as an emergency (obstructive urosepsis) requiring urgent renal decompression [3]. Additionally, complete urinary cessation (anuria) mandates immediate emergency department management [3].\n*   **Triage Level:** Based on the reported symptoms (fever, flank pain, nausea), the clinical presentation does not meet the criteria for uncomplicated cystitis, which strictly requires the absence of systemic or upper-tract red flags [2]. The reported symptoms align with conditions requiring immediate emergency triage [1, 3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 994,
+  "tokens_out": 268
+}

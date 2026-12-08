@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"facial_drooping\", \"slurred_speech\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"Your symptoms suggest a possible serious neurological event. Please call emergency services (e.g., 112) right away and do not drive yourself. Seek immediate medical attention.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1782,
+  "tokens_out": 353
+}

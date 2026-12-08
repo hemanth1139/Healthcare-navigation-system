@@ -1,0 +1,7 @@
+{
+  "text": "If I had a sudden, severe head pain while lifting weights a few weeks ago that went away on its own, should I still go to the emergency room for a brain scan?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 216,
+  "tokens_out": 36
+}

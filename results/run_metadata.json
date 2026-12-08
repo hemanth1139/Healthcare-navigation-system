@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-06T13:28:25.151573+00:00",
+  "git": {
+    "commit": "8ff08d227b3d49e72f60a4773f5b26d2eb140c51",
+    "dirty_working_tree": true
+  },
+  "seed": 42,
+  "split_ratios": {
+    "dev": 0.3,
+    "test": 0.7
+  },
+  "temperatures": {
+    "eval_override": 0.0,
+    "production_triage_default": 0.15,
+    "production_rag_default": 0.3
+  },
+  "models": {
+    "symptom_triage_groq": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "gemini_candidates": [
+      "gemini-3.8-flash",
+      "gemini-flash-lite-latest",
+      "gemini-flash-latest"
+    ],
+    "gemini_configured": "gemini-3.8-flash",
+    "embedding_primary": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_secondary": "gemini-embedding-001",
+    "cross_encoder_eval": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  "library_versions": {
+    "python": "3.13.14",
+    "fastapi": "0.165.1",
+    "langgraph": "1.2.25",
+    "langchain-core": "1.9.1",
+    "google-genai": "3.7.0",
+    "groq": "1.7.0",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pydantic": "2.14.4",
+    "sqlalchemy": "2.1.10",
+    "httpx": "0.29.0",
+    "pytest": "9.2.0",
+    "geopy": "2.5.0",
+    "PyYAML": "6.0.4"
+  },
+  "config": {
+    "seed": 42,
+    "dev_ratio": 0.3,
+    "test_ratio": 0.7,
+    "max_total_usd": 5.0,
+    "price_per_1k_input": 0.00033,
+    "price_per_1k_output": 0.00071,
+    "groq_price_per_1k_input": 0.00033,
+    "groq_price_per_1k_output": 0.00071,
+    "gemini_price_per_1k_input": 0.0003,
+    "gemini_price_per_1k_output": 0.0025,
+    "temperature": 0.0,
+    "cache_enabled": true,
+    "cache_dir": "results/llm_cache"
+  }
+}

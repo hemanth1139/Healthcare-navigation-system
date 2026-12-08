@@ -1,0 +1,6 @@
+{
+  "text": "Should I receive an extra medication for listeria if I am over fifty, and is a brain scan required before my spinal tap if I have no signs of confusion or neurological issues?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

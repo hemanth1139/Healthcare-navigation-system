@@ -1,0 +1,6 @@
+{
+  "text": "If I suddenly experience the most severe head pain of my life that reaches its peak intensity in under sixty seconds, should I go straight to the hospital to check for a brain bleed?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

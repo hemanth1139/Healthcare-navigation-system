@@ -1,0 +1,7 @@
+{
+  "text": "Got it. What does the mucus look like when you cough—its color, thickness, or amount?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1813,
+  "tokens_out": 248
+}

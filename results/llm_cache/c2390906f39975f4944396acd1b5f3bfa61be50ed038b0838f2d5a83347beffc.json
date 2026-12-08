@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice any swelling, uvula displacement, or difficulty opening your mouth?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1849,
+  "tokens_out": 460
+}

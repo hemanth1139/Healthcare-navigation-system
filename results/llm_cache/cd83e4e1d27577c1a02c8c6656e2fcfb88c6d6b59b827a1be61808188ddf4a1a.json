@@ -1,0 +1,7 @@
+{
+  "text": "Have you had any recent sexual activity, started a new birth‑control method, or think you might be pregnant?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1834,
+  "tokens_out": 471
+}

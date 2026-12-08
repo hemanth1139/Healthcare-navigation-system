@@ -1,0 +1,7 @@
+{
+  "text": "If my joint fluid test shows crystals, do I still need to have the liquid checked for germs and provide blood samples before beginning treatment?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 221,
+  "tokens_out": 27
+}

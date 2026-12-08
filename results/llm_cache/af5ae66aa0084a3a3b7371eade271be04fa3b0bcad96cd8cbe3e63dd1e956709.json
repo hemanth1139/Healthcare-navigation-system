@@ -1,0 +1,6 @@
+{
+  "text": "What details should be included in a referral handoff summary so that doctors can quickly review my case when I arrive at the specialist department?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

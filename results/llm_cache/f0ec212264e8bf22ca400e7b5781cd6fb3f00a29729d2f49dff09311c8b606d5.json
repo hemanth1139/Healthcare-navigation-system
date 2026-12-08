@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"feverish_feeling\", \"fatigue\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You mentioned a mild feverish feeling and tiredness after recent travel, without cough, throat pain, urinary problems, headache, or neck pain. This pattern suggests a mild, likely self‑limited illness, but you should see a doctor if the fever persists for more than a few days, worsens, or new symptoms such as high fever, chills, severe fatigue, or any pain develop. If you notice any sudden severe symptoms (e.g., high fever, difficulty breathing, severe pain), seek urgent care. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1865,
+  "tokens_out": 576
+}

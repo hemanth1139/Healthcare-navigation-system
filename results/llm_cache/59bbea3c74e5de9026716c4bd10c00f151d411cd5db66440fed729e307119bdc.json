@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"body_ache\", \"fatigue\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You’ve mentioned feeling slightly warm, mild body aches, and general fatigue for about a day without any worsening, rash, breathing problems, or other concerning signs. This pattern suggests a mild, likely self‑limiting illness, so rest, hydration, and over‑the‑counter comfort measures are reasonable, and you should consider seeing a general physician if symptoms persist beyond a few days or worsen. Seek urgent care if you develop a high fever, severe pain, difficulty breathing, rash, or any new concerning symptoms. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1850,
+  "tokens_out": 563
+}

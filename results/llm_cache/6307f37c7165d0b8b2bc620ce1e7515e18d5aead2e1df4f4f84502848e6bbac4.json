@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"flank_pain\", \"radiating_groin_pain\", \"hematuria\", \"nausea\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You described a sudden sharp pain in your right flank that radiates toward the groin, comes in severe waves, and is accompanied by pink (bloody) urine and nausea, without fever, chills, vomiting, or trouble urinating. This pattern suggests a possible kidney stone, which should be evaluated promptly today. Please see a urologist or a general physician as soon as possible, and seek urgent care if you develop fever, worsening pain, vomiting, or are unable to pass urine. This is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

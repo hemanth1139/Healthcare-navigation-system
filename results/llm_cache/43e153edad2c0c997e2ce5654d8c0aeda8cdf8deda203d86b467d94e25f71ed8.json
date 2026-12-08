@@ -1,0 +1,7 @@
+{
+  "text": "If I have a sharp, one-sided eye ache accompanied by a drooping eyelid, stuffy nose, and watery eyes that makes me restless for about an hour, is this a cluster headache instead of a migraine?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 218,
+  "tokens_out": 43
+}

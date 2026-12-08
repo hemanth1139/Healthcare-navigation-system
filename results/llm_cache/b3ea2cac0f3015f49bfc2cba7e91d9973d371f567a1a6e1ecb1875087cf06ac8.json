@@ -1,0 +1,7 @@
+{
+  "text": "How are the records for deliveries and mother-child health used when distributing the Amma Baby Care Kit?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 95,
+  "tokens_out": 21
+}

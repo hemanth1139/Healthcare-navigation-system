@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"body_aches\", \"fatigue\", \"stuffy_nose\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You reported a mild fever (99.8°F) with generalized body aches, fatigue, and a mild stuffy nose that started yesterday and has remained stable. This pattern suggests a mild, likely viral upper‑respiratory infection, which is usually manageable with rest, hydration, and over‑the‑counter symptom relief. If the fever rises above 101°F, you develop new symptoms such as cough, sore throat, shortness of breath, or if you feel significantly worse in the next few days, please seek medical attention promptly. This is not a diagnosis, and if you have any concerns, consider seeing a General Physician.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1859,
+  "tokens_out": 453
+}

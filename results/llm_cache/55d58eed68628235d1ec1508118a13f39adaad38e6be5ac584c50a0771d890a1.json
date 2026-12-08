@@ -1,0 +1,7 @@
+{
+  "text": "Are duplicate claims permitted under the Janani Suraksha Yojana benefits?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 132,
+  "tokens_out": 13
+}

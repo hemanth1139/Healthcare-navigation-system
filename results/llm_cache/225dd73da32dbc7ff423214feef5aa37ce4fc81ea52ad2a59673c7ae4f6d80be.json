@@ -1,0 +1,7 @@
+{
+  "text": "Is it safe to use over-the-counter medication for bladder pain relief for more than forty-eight hours while I am also taking my prescribed pills for a bladder infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 213,
+  "tokens_out": 29
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How many times a day do you find yourself needing to urinate?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1749,
+  "tokens_out": 297
+}

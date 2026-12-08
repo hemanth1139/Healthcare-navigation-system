@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The presence of inspiratory stridor, drooling, inability to swallow saliva, noisy/labored breathing, or gasping dyspnea are signs of acute airway compromise and constitute a life‑threatening emergency.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients exhibiting these red‑flag symptoms must call emergency services (108 or 112) immediately.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Attempting home remedies or delaying care when breathing is constricted is considered unsafe.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If acute epiglottitis is suspected, the patient should be kept upright and calm; clinicians must not force the mouth open or lay the patient flat, as this may trigger complete airway spasm.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients with severe unilateral throat pain, trismus (inability to open the mouth), or fever who are currently able to swallow saliva and breathe comfortably require urgent, same‑day ENT specialist evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V035",
+  "claims_count": 5
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you notice any blood in your urine or difficulty passing urine?\",\"options\":null,\"symptoms\":[\"painful_urination\",\"high_fever\",\"flank_pain\",\"dizziness\",\"nausea\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Secondary and tertiary hospitalization, as well as major surgeries, are covered under CMCHIS at empanelled or government hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage under CMCHIS is up to \\u20b925 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The \\u20b925 lakh coverage limit was announced in August 2026 with implementation ongoing.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Official exclusions under CMCHIS include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "text": "This is clinical reference guidance, not a diagnosis. Based on the provided guidelines, please note the following:\n\n*   **Red-Flag Warning Signs:** Immediate emergency escalation (108/112) is required if you develop high fever (>38.5°C), stiff neck, confusion, extreme drowsiness, fainting, intractable vomiting, chest pressure, resting breathlessness, or neurological changes such as facial droop or slurred speech [1, 4].\n*   **Escalation Criteria:** Although your current report is non-urgent, any escalation of pain to ≥8/10 or the development of systemic red flags necessitates immediate emergency care [4].\n*   **Clinical Navigation:** Stable patients presenting with fatigue and body aches without airway compromise (e.g., stridor, inability to swallow) or systemic red flags are generally managed as NON_URGENT or ROUTINE [2, 3].\n*   **Follow-Up:** If symptoms do not improve within 48 to 72 hours, or if they worsen despite supportive measures, formal medical re-evaluation is required [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1608,
+  "tokens_out": 231
+}

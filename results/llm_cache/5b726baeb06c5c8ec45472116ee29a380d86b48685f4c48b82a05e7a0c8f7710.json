@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"chills\",\"neck_pain\",\"headache\",\"nausea\"],\"severity\":\"emergency\",\"specialists\":[\"Neurologist\"],\"message\":\"You have a high fever, chills, neck pain, severe headache, and nausea, which could indicate a serious infection such as meningitis. Seek emergency care immediately by calling 112 or 108 and do not drive yourself. If symptoms worsen or you develop breathing difficulty, confusion, or loss of consciousness, go to the nearest emergency department right away. This is not a diagnosis, and further evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

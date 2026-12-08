@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you can swallow okay. When did the sore throat and cough start, and how have they changed since then?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for **Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)**, here are the details regarding your query:\n\n* **Coverage Status for ENT Emergency Airway Treatment and Hospitalization:** The provided official records do not specifically mention ENT emergency airway treatments. However, the scheme generally covers secondary and tertiary hospitalization for listed packages at empanelled public or private hospitals. \n* **Urgency and Outpatient (OPD) Exclusions:** Your symptoms are marked as **NON_URGENT** (Throat Pain, Scratchiness) and appear to be routine in nature. The scheme explicitly excludes routine OPD (Outpatient Department) treatments outside of approved packages, cosmetic procedures, and non-approved treatments. \n* **Overall Financial Limits:** The scheme provides coverage of up to ₹5 lakh per eligible family per year for listed packages.\n* **Next Steps:** Because specific package lists and exclusions can vary, you should verify whether your specific condition qualifies for hospitalization coverage by contacting the scheme helpline (14555 / 1800-11-4477) or checking with the Ayushman Mitra desk at an empanelled hospital.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 878,
+  "tokens_out": 250
+}

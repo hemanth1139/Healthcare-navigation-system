@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Emergency Red Flags: Immediate emergency evaluation is required for patients presenting with dysuria or hematuria accompanied by high fever (>38°C), rigors, flank pain, or persistent vomiting that prevents oral hydration [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Urosepsis Indicators: The presence of tachycardia, hypotension, tachypnea, altered mental status, or elevated serum lactate in the context of a suspected kidney infection signals urosepsis, which requires immediate emergency resuscitation [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Mandatory Escalation: The development of fever, rigors, flank tenderness, vomiting, or a sudden inability to pass urine (acute retention) reclassifies a urinary tract infection into an urgent or emergency upper-tract or obstructive condition [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Triage Criteria: While afebrile, hemodynamically stable patients with isolated lower urinary symptoms may be triaged as non-urgent [3], the presence of systemic symptoms or upper-tract involvement necessitates immediate escalation to emergency care [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V029",
+  "claims_count": 4
+}

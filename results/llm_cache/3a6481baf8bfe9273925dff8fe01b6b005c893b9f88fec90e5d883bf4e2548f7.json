@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"urinary_retention\"],\"severity\":\"emergency\",\"specialists\":[\"Urologist\"],\"message\":\"You’re describing a sudden, complete inability to urinate with a very full bladder, which can be a medical emergency. Please seek emergency care right now—call 112 or 108 and do not drive yourself. If you develop severe pain, fever, or blood in the urine, get help immediately. This is not a diagnosis, but urgent evaluation is needed to prevent serious complications.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"shortness_of_breath\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You are experiencing severe breathing difficulty. Please seek emergency care immediately by calling 112 or 108 and do not drive yourself. If symptoms worsen, go to the nearest emergency department.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1706,
+  "tokens_out": 478
+}

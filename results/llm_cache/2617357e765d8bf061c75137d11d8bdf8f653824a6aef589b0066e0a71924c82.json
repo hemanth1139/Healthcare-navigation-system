@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": \"Your sudden severe thunderclap headache could indicate a serious condition. Please call emergency services (112 or 108) right away and get to the hospital; do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1710,
+  "tokens_out": 526
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for sharing. Have you had any fever or noticed changes in the mucus you’re coughing up?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

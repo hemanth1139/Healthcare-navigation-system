@@ -1,0 +1,7 @@
+{
+  "text": "What are the risks of waiting too long to drain my bladder when I cannot urinate, and what urgent procedures are used to relieve this blockage?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 220,
+  "tokens_out": 29
+}

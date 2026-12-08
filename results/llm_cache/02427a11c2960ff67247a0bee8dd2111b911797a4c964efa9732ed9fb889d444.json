@@ -1,0 +1,7 @@
+{
+  "text": "How is the sore throat affecting your eating, drinking, or sleep?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1788,
+  "tokens_out": 368
+}

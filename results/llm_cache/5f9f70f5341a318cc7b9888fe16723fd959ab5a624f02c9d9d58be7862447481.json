@@ -1,0 +1,7 @@
+{
+  "text": "If I hit my bent leg against a car dashboard during a crash, what specific bone or ligament damage should the doctor look for on my X-rays?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 215,
+  "tokens_out": 31
+}

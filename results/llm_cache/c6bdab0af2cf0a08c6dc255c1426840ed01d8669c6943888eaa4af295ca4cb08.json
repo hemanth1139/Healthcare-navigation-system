@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Did you hear a pop or feel a sudden sharp pain when you fell?\",\"options\":null,\"symptoms\":[\"knee_pain\",\"knee_swelling\",\"knee_locking\",\"inability_to_walk\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1752,
+  "tokens_out": 623
+}

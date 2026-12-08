@@ -1,0 +1,7 @@
+{
+  "text": "What has your temperature been like, and have you experienced any chills or sweats?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1776,
+  "tokens_out": 453
+}

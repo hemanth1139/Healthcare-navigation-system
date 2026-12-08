@@ -1,0 +1,6 @@
+{
+  "text": "If my child hasn't received their vaccines and presents with a mild fever, throat pain, severe neck swelling, and a firmly stuck grayish membrane in the back of the throat, should I isolate them immediately because of suspected diphtheria?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

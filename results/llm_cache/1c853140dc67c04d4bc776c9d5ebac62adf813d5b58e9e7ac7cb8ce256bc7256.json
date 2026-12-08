@@ -1,0 +1,7 @@
+{
+  "text": "Have you noticed any changes in your vision or any visual disturbances with the headache?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1789,
+  "tokens_out": 224
+}

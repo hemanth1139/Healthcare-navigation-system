@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pain\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"Your crushing chest pain started recently and could be serious. Please call emergency services (e.g., 112) right away and have someone take you to the nearest emergency department. Do not drive yourself. This is not a diagnosis, but urgent medical evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "I’m sorry you’re feeling unwell. Are you vomiting or seeing any blood in your stool?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

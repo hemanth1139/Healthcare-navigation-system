@@ -1,0 +1,7 @@
+{
+  "text": "How does the knee look—any swelling, bruising, or change in shape?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1812,
+  "tokens_out": 282
+}

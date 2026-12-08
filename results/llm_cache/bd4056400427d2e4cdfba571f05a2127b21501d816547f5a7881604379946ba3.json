@@ -1,0 +1,7 @@
+{
+  "text": "I’m sorry you’re feeling unwell. Have you been vomiting or noticed anything unusual about it?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1774,
+  "tokens_out": 267
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How long should I expect my hacking to persist if I am generally well, breathing easily, and have no temperature?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 218,
+  "tokens_out": 23
+}

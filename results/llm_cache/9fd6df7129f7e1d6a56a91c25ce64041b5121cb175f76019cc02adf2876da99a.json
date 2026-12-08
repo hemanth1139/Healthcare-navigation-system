@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"throat_swelling\",\"difficulty_swallowing_liquids\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have sudden throat swelling and trouble swallowing liquids, which could be a serious allergic reaction or airway obstruction. This is potentially life‑threatening, so please seek emergency care right now and call 112 or 108. If you feel breathing harder, faint, or your condition worsens, go to the nearest emergency department immediately. This is not a diagnosis, and further evaluation is needed urgently.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

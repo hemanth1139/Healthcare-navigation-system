@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"shortness_of_breath\",\"feeling_faint\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You are describing severe breathing difficulty and feeling faint, which could be life‑threatening. Please seek emergency care immediately—call 112 or 108 right away and do not drive yourself. This is not a diagnosis, and you should get urgent medical evaluation.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1704,
+  "tokens_out": 264
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I have a kidney infection and a fever that has lasted for three days, do I need an emergency scan to check for a blockage?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 28
+}

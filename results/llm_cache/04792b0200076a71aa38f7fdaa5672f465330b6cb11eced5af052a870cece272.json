@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"chest_pain\",\"left_arm_pain\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your description of crushing chest pain radiating to your left arm is a serious warning sign. Please seek emergency care immediately—call 112 or 108 right away and do not drive yourself. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1748,
+  "tokens_out": 345
+}

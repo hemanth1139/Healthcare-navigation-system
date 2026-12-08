@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Uncomplicated viral upper respiratory infections (URI) and influenza-like illnesses (ILI) typically present with fever, nasal congestion, fatigue, and mild body aches.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The presence of coryzal symptoms (e.g., runny nose) generally supports a viral etiology rather than a bacterial infection.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Stable patients who are able to swallow liquids normally and breathe comfortably are generally triaged as ROUTINE or NON-URGENT for supportive care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Seek immediate care if you experience signs of severe respiratory distress, such as gasping for air, inability to speak in full sentences, cyanosis, confusion, or a respiratory rate ≥30/min.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Upper-airway or systemic red flags that exclude routine viral URI include drooling, inability to swallow saliva, stridor, trismus, severe one-sided tonsil swelling, neck stiffness, or dyspnea.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Viral URI is often self-limiting over 5–7 days.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The development of persistent cough, pleuritic chest pain, or exertional dyspnea may indicate lower-tract involvement (e.g., pneumonia), which requires an URGENT clinical assessment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V068",
+  "claims_count": 7
+}

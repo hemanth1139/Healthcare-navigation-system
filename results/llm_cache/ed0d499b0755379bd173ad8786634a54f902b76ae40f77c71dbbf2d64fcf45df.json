@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The scheme name is Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization, which includes cashless treatment at empanelled public and private hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The coverage limit is up to ₹5 lakh per eligible family per year for listed packages (state-wise implementation may vary).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Routine OPD outside packages, cosmetic procedures, and non-approved treatments are excluded from the scheme.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided official records do not specifically mention ENT emergency airway treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients should verify specific exclusions and package lists with the scheme authority or at the empanelled hospital desk before treatment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V033",
+  "claims_count": 6
+}

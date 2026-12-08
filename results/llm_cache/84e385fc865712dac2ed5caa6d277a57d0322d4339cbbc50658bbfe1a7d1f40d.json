@@ -1,0 +1,6 @@
+{
+  "text": "How quickly should medical staff perform a heart tracing and blood tests to determine if my sudden chest discomfort is caused by a heart attack?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

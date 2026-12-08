@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Clinical indicators requiring immediate attention include fever combined with any two of the following: severe headache, stiff neck, or altered sensorium [1]. Additional critical warning signs include repeated vomiting, photophobia, confusion, extreme lethargy, new seizures, or a rapidly spreading non-blanching purpuric rash [1, 2].\n*   **Required Level of Care:** The presence of these symptoms mandates immediate emergency triage and hospital navigation [1, 2]. Triage discharge is considered unsafe without diagnostic exclusion when fever co-occurs with neck stiffness, severe headache, repeated vomiting, or altered mental status [2].\n*   **Emergency Stabilization:** Suspected cases require immediate respiratory droplet isolation precautions [2]. Emergency management may involve isotonic fluid resuscitation, airway protection (if GCS ≤ 8), and seizure management [2].\n*   **Clinical Considerations:** While classic signs like nuchal rigidity (stiff neck) and positive Kernig or Brudzinski signs suggest meningeal irritation, their absence does not exclude the possibility of meningitis [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 906,
+  "tokens_out": 240
+}

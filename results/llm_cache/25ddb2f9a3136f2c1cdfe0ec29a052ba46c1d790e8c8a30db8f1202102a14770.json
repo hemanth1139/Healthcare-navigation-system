@@ -1,0 +1,7 @@
+{
+  "text": "Glad you’re able to swallow. Are you noticing any trouble breathing or feeling short of breath?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If an elderly person with a lung infection suddenly becomes confused or starts tripping over things, should I seek urgent medical help even if they do not have a high temperature?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 237,
+  "tokens_out": 33
+}

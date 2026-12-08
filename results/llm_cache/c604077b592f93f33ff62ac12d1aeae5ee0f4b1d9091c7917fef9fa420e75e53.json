@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"difficulty_swallowing\", \"drooling\", \"tight_breathing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You have severe throat pain, cannot swallow and feel tight breathing, which can be life‑threatening. Call emergency services (112 or 108) immediately and go to the nearest hospital; do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1777,
+  "tokens_out": 414
+}

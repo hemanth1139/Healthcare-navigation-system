@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"abdominal_pain\", \"fever\", \"nausea\", \"vomiting\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"General Physician\", \"Gastroenterologist\"],\n  \"message\": \"You have described persistent pain in the right lower abdomen, mild fever, nausea and vomiting, with localized tenderness. This pattern can indicate a condition that needs prompt medical evaluation today, such as an inflamed appendix or another acute abdominal issue. Please see a doctor as soon as possible; if the pain worsens rapidly, you develop a high fever, cannot keep fluids down, or notice swelling or severe tenderness, seek urgent care. This is not a diagnosis, and further assessment is required.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1891,
+  "tokens_out": 853
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Why should my doctor avoid giving me nitrofurantoin if they think my bladder infection has spread to my kidneys?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 255,
+  "tokens_out": 40
+}

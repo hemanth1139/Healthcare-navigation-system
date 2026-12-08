@@ -1,0 +1,7 @@
+{
+  "text": "Do you have any changes in urination or bowel movements, like difficulty or urgency?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1780,
+  "tokens_out": 347
+}

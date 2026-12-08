@@ -1,0 +1,1336 @@
+{
+  "summary": {
+    "unrestricted_oracle": {
+      "n": 70,
+      "under": 0.0,
+      "over": 0.2714285714285714,
+      "under_k": 0,
+      "over_k": 19,
+      "sens_emerg": 1.0,
+      "n_emerg": 30,
+      "exact": 0.729
+    },
+    "ue_oracle": {
+      "n": 70,
+      "under": 0.04285714285714286,
+      "over": 0.08571428571428572,
+      "under_k": 3,
+      "over_k": 6,
+      "sens_emerg": 1.0,
+      "n_emerg": 30,
+      "exact": 0.871
+    },
+    "llm_only": {
+      "n": 70,
+      "under": 0.1857,
+      "over": 0.0571,
+      "under_k": 13,
+      "over_k": 4,
+      "sens_emerg": 0.9,
+      "n_emerg": 30,
+      "exact": 0.757,
+      "note": "u_final from llm_only rows"
+    },
+    "actual_llm_veto_extracted": {
+      "n": 70,
+      "under": 0.04285714285714286,
+      "over": 0.2714285714285714,
+      "under_k": 3,
+      "over_k": 19,
+      "sens_emerg": 0.967,
+      "n_emerg": 30,
+      "exact": 0.686
+    }
+  },
+  "details": [
+    {
+      "id": "V001",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V002",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V003",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V006",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V007",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V008",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V009",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V013",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Severe Neurological Headache (Thunderclap Pattern)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V014",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Severe Neurological Headache (Thunderclap Pattern)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V015",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Severe Neurological Headache (Thunderclap Pattern)",
+          "EMERGENCY"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V016",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Bacterial Meningitis (Suspected)",
+          "EMERGENCY"
+        ],
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V017",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Bacterial Meningitis (Suspected)",
+          "EMERGENCY"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V018",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Bacterial Meningitis (Suspected)",
+          "EMERGENCY"
+        ],
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V020",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": []
+    },
+    {
+      "id": "V021",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": []
+    },
+    {
+      "id": "V022",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": []
+    },
+    {
+      "id": "V023",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": []
+    },
+    {
+      "id": "V025",
+      "gold": "EMERGENCY",
+      "llm": "ROUTINE",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Urinary Retention (Suspected Bladder Outlet Obstruction)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V026",
+      "gold": "EMERGENCY",
+      "llm": "ROUTINE",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Urinary Retention (Suspected Bladder Outlet Obstruction)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V028",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+          "EMERGENCY"
+        ],
+        [
+          "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+          "URGENT"
+        ],
+        [
+          "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "NON_URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V029",
+      "gold": "EMERGENCY",
+      "llm": "ROUTINE",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+          "EMERGENCY"
+        ],
+        [
+          "Hematuria Syndrome (Macroscopic Blood in Urine)",
+          "URGENT"
+        ],
+        [
+          "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+          "URGENT"
+        ],
+        [
+          "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+          "URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V030",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Septic Arthritis / Acute Infectious Arthropathy",
+          "EMERGENCY"
+        ],
+        [
+          "Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)",
+          "URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ],
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V033",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)",
+          "URGENT"
+        ],
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V035",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)",
+          "URGENT"
+        ],
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V036",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)",
+          "URGENT"
+        ],
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V037",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)",
+          "URGENT"
+        ],
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V039",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Acute Appendicitis (Suspected Acute Abdomen)",
+          "URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V040",
+      "gold": "URGENT",
+      "llm": "URGENT",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Acute Appendicitis (Suspected Acute Abdomen)",
+          "URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V041",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Acute Appendicitis (Suspected Acute Abdomen)",
+          "URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V042",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ],
+        [
+          "Bacterial Pneumonia / Acute Lower Respiratory Infection",
+          "URGENT"
+        ],
+        [
+          "Acute Bronchitis / Respiratory Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V043",
+      "gold": "URGENT",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ],
+        [
+          "Bacterial Pneumonia / Acute Lower Respiratory Infection",
+          "URGENT"
+        ],
+        [
+          "Acute Bronchitis / Respiratory Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V044",
+      "gold": "URGENT",
+      "llm": "NON_URGENT",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)",
+          "URGENT"
+        ],
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V046",
+      "gold": "URGENT",
+      "llm": "URGENT",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Hematuria Syndrome (Macroscopic Blood in Urine)",
+          "URGENT"
+        ],
+        [
+          "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+          "URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V051",
+      "gold": "NON_URGENT",
+      "llm": "NON_URGENT",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "NON_URGENT",
+      "fired": [
+        [
+          "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V053",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Acute Bronchitis / Respiratory Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V054",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V055",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V056",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Acute Bronchitis / Respiratory Infection",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V058",
+      "gold": "NON_URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V059",
+      "gold": "NON_URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V061",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V066",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V067",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V068",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V069",
+      "gold": "ROUTINE",
+      "llm": "EMERGENCY",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V071",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V072",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V073",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V074",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V076",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Acute Bronchitis / Respiratory Infection",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V077",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V078",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V079",
+      "gold": "NON_URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V080",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Gastroesophageal Reflux Disease (GERD)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V081",
+      "gold": "ROUTINE",
+      "llm": "EMERGENCY",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V082",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Gastroenteritis (Acute Stomach Flu)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V086",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Bacterial Meningitis (Suspected)",
+          "EMERGENCY"
+        ],
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V087",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Urinary Retention (Suspected Bladder Outlet Obstruction)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V088",
+      "gold": "EMERGENCY",
+      "llm": "URGENT",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+          "EMERGENCY"
+        ],
+        [
+          "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+          "URGENT"
+        ],
+        [
+          "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V090",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V091",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V092",
+      "gold": "URGENT",
+      "llm": "ROUTINE",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+          "URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V093",
+      "gold": "ROUTINE",
+      "llm": "EMERGENCY",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Migraine Episode",
+          "NON_URGENT"
+        ],
+        [
+          "Tension-Type Headache",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V094",
+      "gold": "URGENT",
+      "llm": "URGENT",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "URGENT",
+      "final_ue": "URGENT",
+      "fired": [
+        [
+          "Acute Traumatic Knee Injury (Suspected Fracture / Ligament Rupture)",
+          "URGENT"
+        ],
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V095",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": []
+    },
+    {
+      "id": "V096",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "ROUTINE",
+      "rule_emerg": false,
+      "final_unres": "ROUTINE",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Musculoskeletal Strain / Joint & Ligament Evaluation",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V097",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "URGENT",
+      "rule_emerg": false,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)",
+          "URGENT"
+        ],
+        [
+          "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "NON_URGENT"
+        ],
+        [
+          "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+          "ROUTINE"
+        ]
+      ]
+    },
+    {
+      "id": "V098",
+      "gold": "ROUTINE",
+      "llm": "ROUTINE",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "ROUTINE",
+      "fired": [
+        [
+          "Gastroesophageal Reflux Disease (GERD)",
+          "NON_URGENT"
+        ]
+      ]
+    },
+    {
+      "id": "V099",
+      "gold": "EMERGENCY",
+      "llm": "EMERGENCY",
+      "rule_oracle": "EMERGENCY",
+      "rule_emerg": true,
+      "final_unres": "EMERGENCY",
+      "final_ue": "EMERGENCY",
+      "fired": [
+        [
+          "Acute Coronary Syndrome (Suspected Cardiac Event)",
+          "EMERGENCY"
+        ]
+      ]
+    },
+    {
+      "id": "V100",
+      "gold": "NON_URGENT",
+      "llm": "NON_URGENT",
+      "rule_oracle": "NON_URGENT",
+      "rule_emerg": false,
+      "final_unres": "NON_URGENT",
+      "final_ue": "NON_URGENT",
+      "fired": [
+        [
+          "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "NON_URGENT"
+        ]
+      ]
+    }
+  ]
+}

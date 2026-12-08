@@ -1,0 +1,7 @@
+{
+  "text": "If I suddenly experience one-sided weakness or trouble speaking, why is it so important for me to pinpoint the exact minute my symptoms began?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 220,
+  "tokens_out": 28
+}

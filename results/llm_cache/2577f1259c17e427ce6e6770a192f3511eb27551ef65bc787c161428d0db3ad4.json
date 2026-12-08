@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The scheme discussed is the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The official excerpts do not specifically name \\\"emergency stroke and neurology hospitalization\\\" or symptoms like \\\"thunderclap headache.\\\"\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"The scheme broadly covers secondary and tertiary hospitalization, as well as major surgeries.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage limits are up to ₹25 lakh per eligible family per year (announced August 2026; implementation ongoing).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cashless benefit requires treatment to be taken at an empanelled or government hospital.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Because the excerpts do not explicitly list neurology or stroke packages, you should verify specific clinical inclusions and package approvals directly with the CMCHIS Liaison Officer at an empanelled hospital or via the helpline at 1800-425-3993 before or during admission.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V015",
+  "claims_count": 7
+}

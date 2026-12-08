@@ -19,7 +19,9 @@ from app.schemas.conversation import (
     ConversationOut, MessageOut, FollowUpQuestion,
 )
 from app.agents.graph import execute_triage
+from app.agents.guardrail_agent import GuardrailAgent
 from app.core.exceptions import NotFoundError, ValidationError
+from app.core.pii import scrub_patient_context_summary
 from app.services.profile_service import ProfileService
 from app.services.prediction_service import PredictionService
 from app.ml.rule_based_predictor import extract_cumulative_symptoms, format_symptom_title
@@ -120,6 +122,17 @@ class ConversationService:
         if conv.status != "active":
             raise ValidationError("This conversation has already been completed. Please start a new assessment.")
 
+        # 0. Guardrail validation — block unsafe or clearly off-domain requests before storage/triage
+        guard_res = await GuardrailAgent.validate_query(
+            message_text,
+            in_active_session=bool(conv.messages),
+        )
+        if guard_res.get("validation_status") == "failed":
+            raise ValidationError(
+                guard_res.get("corrected_response")
+                or "This assistant handles healthcare triage, hospital discovery, and health schemes only."
+            )
+
         # 1. Save user message to database
         user_msg = ConversationMessage(
             conversation_id=conversation_id,
@@ -136,9 +149,9 @@ class ConversationService:
         if not history or history[-1].get("content") != message_text:
             history.append({"sender": "user", "content": message_text})
 
-        # 3. Retrieve patient baseline context
+        # 3. Retrieve patient baseline context (PII scrubbed before external LLM prompt)
         patient_ctx = await ProfileService.get_patient_context(db, user.user_id)
-        context_summary = patient_ctx.get("context_summary", "")
+        context_summary = scrub_patient_context_summary(patient_ctx.get("context_summary", ""))
 
         # 4. Invoke LangGraph Orchestrator
         triage_state = await execute_triage(history, context_summary)
@@ -166,7 +179,7 @@ class ConversationService:
         # 5b. Deterministic clinical safety check — runs on EVERY user turn so an
         # emergency combination is never deferred until interview completion.
         # The LLM/FSM output can never downgrade a deterministic emergency.
-        rule_assessment = evaluate_deterministic_rules(symptoms, cumulative_data)
+        rule_assessment = evaluate_deterministic_rules(symptoms, cumulative_data, patient_context=patient_ctx)
         triage_flagged_emergency = is_emergency
         decision = merge_assessment_decision(
             rule_assessment,

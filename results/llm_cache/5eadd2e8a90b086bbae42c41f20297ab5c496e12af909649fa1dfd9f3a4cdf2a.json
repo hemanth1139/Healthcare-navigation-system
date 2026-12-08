@@ -1,0 +1,7 @@
+{
+  "text": "When is it necessary to perform an urgent CT scan or ultrasound for a kidney infection, such as in someone experiencing ongoing fever past three days or a history of renal calculi?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 34
+}

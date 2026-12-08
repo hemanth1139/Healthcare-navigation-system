@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme provides cashless hospitalization insurance for eligible Tamil Nadu resident families at empanelled hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Covered services include secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage is up to \\u20b925 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official website and portal for CMCHIS is https://www.cmchistn.com/.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The income ceiling for the scheme is less than \\u20b9120000 per family per year.\", \"label\": \"NOT_ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 910,
+  "tokens_out": 169
+}

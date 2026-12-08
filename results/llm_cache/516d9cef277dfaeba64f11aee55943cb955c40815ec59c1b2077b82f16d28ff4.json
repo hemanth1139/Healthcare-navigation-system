@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"dysphagia\", \"fever\", \"swollen_neck_glands\", \"ear_ache\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"ENT Specialist\", \"General Physician\"],\n  \"message\": \"You have reported a severe left‑sided throat pain that started yesterday, difficulty swallowing food and drinks, fever, swollen neck glands, and aching in the left ear. This pattern suggests an infection or inflammation that should be evaluated by a doctor within the next few days. Please see an ENT specialist or a general physician promptly. Seek urgent care if you develop trouble breathing, cannot swallow saliva, notice rapid swelling, or your fever becomes very high or you feel very unwell. This is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1857,
+  "tokens_out": 576
+}

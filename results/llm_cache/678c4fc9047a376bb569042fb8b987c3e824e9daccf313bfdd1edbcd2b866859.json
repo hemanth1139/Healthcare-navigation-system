@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"chills\", \"neck_pain\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You have a high fever with chills and neck pain, which can be a sign of a serious infection. Please seek emergency medical care right away and call 112 (or 108 in India). Do not drive yourself or wait for symptoms to improve. This is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 575
+}

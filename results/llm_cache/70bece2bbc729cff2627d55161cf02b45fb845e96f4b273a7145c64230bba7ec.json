@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"cough\", \"throat_tickle\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\", \"ENT Specialist\"],\n  \"message\": \"You have had a mild cough for two days with a slight throat tickle, but no fever, chest pain, shortness of breath, or sleep disturbance. This pattern suggests a low‑severity upper‑respiratory irritation that can often be managed with rest, hydration, and over‑the‑counter soothing measures. If the cough worsens, you develop fever, difficulty breathing, or any new concerning symptoms, seek medical care promptly. Please see a general physician (or an ENT specialist) within the next few days for a proper evaluation; this is not a diagnosis and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1901,
+  "tokens_out": 553
+}

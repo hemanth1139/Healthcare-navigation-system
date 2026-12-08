@@ -1,0 +1,7 @@
+{
+  "text": "If I have a kidney infection caused by a blockage from a stone, is it enough to just take medication, or do I need a procedure to drain it right away?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 34
+}

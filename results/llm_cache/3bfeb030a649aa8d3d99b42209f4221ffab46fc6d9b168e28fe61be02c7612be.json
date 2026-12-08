@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"headache\", \"neck_stiffness\", \"vomiting\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"Please seek emergency medical care right away and call 112 (or 108 in India). Do not drive yourself; have someone take you to the nearest emergency department.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

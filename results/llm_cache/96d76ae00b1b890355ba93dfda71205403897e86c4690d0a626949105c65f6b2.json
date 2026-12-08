@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"sore_throat\",\"fatigue\",\"headache\"],\"severity\":\"mild\",\"specialists\":[\"General Physician\"],\"message\":\"You report a raw, sore throat lasting two days, mild fatigue, and a slight headache, but no fever, trouble swallowing, or breathing problems. This sounds like a mild upper‑respiratory infection that can often improve with rest and hydration. If symptoms worsen, persist beyond a few days, or new symptoms such as high fever, severe pain, or difficulty breathing appear, seek medical attention. This is not a diagnosis, and uncertainty remains.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

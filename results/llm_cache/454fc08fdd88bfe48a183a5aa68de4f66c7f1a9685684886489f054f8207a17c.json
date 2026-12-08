@@ -1,0 +1,7 @@
+{
+  "text": "I’m sorry you’re uncomfortable. How would you describe the pain intensity and does it affect your daily activities or sleep?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

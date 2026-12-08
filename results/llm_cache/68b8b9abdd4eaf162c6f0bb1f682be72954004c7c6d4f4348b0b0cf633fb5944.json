@@ -1,0 +1,7 @@
+{
+  "text": "I see. How does the ache affect your ability to lift or move your left arm?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1779,
+  "tokens_out": 255
+}

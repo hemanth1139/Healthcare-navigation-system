@@ -1,0 +1,7 @@
+{
+  "text": "What is the maximum yearly financial protection my household can receive for medical care under the Chief Minister's Comprehensive Health Insurance Scheme?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 184,
+  "tokens_out": 25
+}

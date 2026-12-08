@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"headache\", \"stiff_neck\", \"vomiting\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": \"You have a high fever, severe headache, stiff neck, and vomiting, which can be signs of a serious infection like meningitis. Please seek emergency medical care right away by calling 112 (or your local emergency number) and do not drive yourself. This is not a diagnosis, and prompt evaluation is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

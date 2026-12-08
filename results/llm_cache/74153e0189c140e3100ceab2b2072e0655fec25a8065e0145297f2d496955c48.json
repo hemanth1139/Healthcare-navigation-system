@@ -1,0 +1,7 @@
+{
+  "text": "Hi, are you feeling confused or having trouble thinking clearly?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

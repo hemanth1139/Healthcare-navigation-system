@@ -1,0 +1,7 @@
+{
+  "text": "During a basketball game, I heard a loud pop when stopping and pivoting, and my knee swelled up massively within three hours; could this mean I tore my ACL?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 219,
+  "tokens_out": 33
+}

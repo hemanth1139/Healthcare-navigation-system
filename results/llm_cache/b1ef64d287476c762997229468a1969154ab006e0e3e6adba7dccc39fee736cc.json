@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel like your bladder isn’t emptying fully or have any pain in your lower belly when you try to urinate?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1862,
+  "tokens_out": 485
+}

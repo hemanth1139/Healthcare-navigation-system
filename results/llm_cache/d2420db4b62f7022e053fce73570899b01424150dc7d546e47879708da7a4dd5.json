@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"This summary provides clinical reference guidance only and does not constitute a confirmed diagnosis or prescription.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Stable low-grade viral upper respiratory infections or influenza-like illnesses commonly present with symptoms such as low-grade fever, nasal congestion, mild body aches, and fatigue, typically resolving over 5 to 7 days in healthy individuals [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Stable patients with uncomplicated symptoms who swallow liquids normally and breathe comfortably are appropriate for ROUTINE supportive care and timely outpatient guidance [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate escalation and emergency navigation are required if upper-airway or systemic red flags develop, including drooling, inability to swallow saliva, stridor, trismus, severe one-sided tonsil swelling, neck stiffness, or dyspnea [1].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V071",
+  "claims_count": 4
+}

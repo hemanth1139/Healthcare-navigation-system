@@ -11,6 +11,20 @@ from app.rag.pipeline import RAGPipeline
 from app.rag.vectorstore import VectorStore
 
 
+@pytest.fixture(autouse=True)
+def _mock_scheme_llm_phrasing(monkeypatch):
+    """Avoid sequential live Gemini API calls (preventing >60s timeout on rate limits)."""
+    import app.rag.pipeline as rag_pipeline
+
+    async def _fast_gen(**kwargs):
+        scheme_name = kwargs.get("scheme_name", "the scheme")
+        chunks = kwargs.get("retrieved_chunks") or []
+        snippet = chunks[0][:220] if chunks else ""
+        return f"Grounded eligibility/coverage summary for {scheme_name}: {snippet}"
+
+    monkeypatch.setattr(rag_pipeline, "_generate_llm_response", _fast_gen)
+
+
 @pytest.mark.asyncio
 async def test_multi_scheme_returns_apply_details_and_urls():
     """Multi-scheme eligibility matches must include portal URL, guidelines URL, steps, and required docs."""

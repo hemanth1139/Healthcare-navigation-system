@@ -1,0 +1,7 @@
+{
+  "text": "Do you notice any nausea, vision changes, or light sensitivity with the ache?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1745,
+  "tokens_out": 217
+}

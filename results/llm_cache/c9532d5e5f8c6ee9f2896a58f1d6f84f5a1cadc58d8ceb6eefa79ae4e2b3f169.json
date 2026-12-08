@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"flank_pain\",\"hematuria\",\"nausea\"],\"severity\":\"moderate\",\"specialists\":[\"Urologist\",\"General Physician\"],\"message\":\"You described sudden, severe flank pain that radiates to your groin, pink urine with blood, and nausea. This pattern is often seen with kidney stones or other urinary tract issues, so it would be wise to see a doctor within a few days for evaluation and possible imaging. Watch for worsening pain, fever, chills, or trouble urinating, and seek urgent care if any of those develop. This is not a diagnosis, and further assessment is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If my head pain lasts for two days and feels like a pounding sensation on one side, what other symptoms must I experience to be diagnosed with this specific type of headache?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 230,
+  "tokens_out": 34
+}

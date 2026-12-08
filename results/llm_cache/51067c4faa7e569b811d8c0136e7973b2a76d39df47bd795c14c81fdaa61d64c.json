@@ -1,0 +1,7 @@
+{
+  "text": "Glad you’re able to move. How does your knee feel when you bend or walk—any clicking, locking, or giving way?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1807,
+  "tokens_out": 265
+}

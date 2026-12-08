@@ -1,0 +1,7 @@
+{
+  "text": "If a patient has suffered a pelvic fracture and shows blood at the urethral opening, is it safe to insert a standard urinary catheter right away, or what procedure must be done first?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 236,
+  "tokens_out": 37
+}

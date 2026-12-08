@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"headache\",\"vomiting\",\"lightheadedness\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have a sudden severe headache that started in seconds while lifting a box, with vomiting and lightheadedness. This could be a medical emergency; please seek emergency care immediately by calling 112 or 108 and do not drive yourself.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1716,
+  "tokens_out": 527
+}

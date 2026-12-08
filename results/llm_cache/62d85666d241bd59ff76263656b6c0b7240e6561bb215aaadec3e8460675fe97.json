@@ -1,0 +1,7 @@
+{
+  "text": "I understand. Where does the abdominal pain feel and does it spread to any other area?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

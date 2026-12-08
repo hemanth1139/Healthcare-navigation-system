@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"CMCHIS covers secondary and tertiary hospitalization.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"CMCHIS covers major surgeries.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"CMCHIS coverage can include inpatient hospital treatment for severe abdominal pain, stomach pain, and nausea requiring hospitalization.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"CMCHIS coverage limit is up to ₹25 lakh per eligible family per year (as announced in August 2026).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be received at an empanelled or government hospital to qualify for cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Routine OPD visits outside approved packages are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cosmetic procedures are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Non-approved treatments are excluded.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The official records do not contain details regarding PM-JAY coverage for this procedure.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V040",
+  "claims_count": 9
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I understand. How does your breathing feel right now, and do you notice any chest pulling or retractions?\",\n  \"options\": null,\n  \"symptoms\": [\"productive_cough\", \"fever\", \"shortness_of_breath\", \"chest_pain\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

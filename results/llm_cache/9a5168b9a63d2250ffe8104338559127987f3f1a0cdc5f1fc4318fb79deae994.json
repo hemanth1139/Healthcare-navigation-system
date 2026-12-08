@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Thanks. Did it start suddenly or gradually?\",\"options\":null,\"symptoms\":[\"sore_throat\",\"scratchiness\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1743,
+  "tokens_out": 319
+}

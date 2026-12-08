@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"urinary_retention\"],\"severity\":\"emergency\",\"specialists\":[\"Urologist\"],\"message\":\"You are experiencing an acute urinary retention, which is a medical emergency. Please seek immediate care by calling emergency services or going to the nearest emergency department right away. Do not wait or drive yourself. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1718,
+  "tokens_out": 429
+}

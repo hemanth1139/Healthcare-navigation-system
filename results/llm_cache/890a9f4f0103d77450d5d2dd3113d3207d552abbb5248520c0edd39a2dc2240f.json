@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"chills\",\"neck_pain\",\"headache\",\"nausea\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have symptoms that could indicate a serious infection such as meningitis. Please seek emergency care right away—call 112 or 108 and go to the nearest emergency department. Do not wait or drive yourself if you feel worse. This is not a diagnosis, and further evaluation is needed urgently.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

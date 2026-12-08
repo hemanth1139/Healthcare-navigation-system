@@ -1,0 +1,8 @@
+{
+  "text": "{\n  \"claims\": [\n    {\n      \"claim\": \"AB-PMJAY provides cashless secondary and tertiary hospitalization cover up to ₹5 lakh per eligible family per year for listed packages at empanelled public and private hospitals.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The official scheme records do not explicitly list packages for respiratory hospitalization.\",\n      \"label\": \"UNVERIFIABLE_ABSENCE\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The official scheme records do not explicitly list packages for pneumonia.\",\n      \"label\": \"UNVERIFIABLE_ABSENCE\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The records only mention general coverage for secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The official records do not contain specific inclusion or exclusion rules for pneumonia.\",\n      \"label\": \"UNVERIFIABLE_ABSENCE\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The official records do not contain specific inclusion or exclusion rules for respiratory conditions.\",\n      \"label\": \"UNVERIFIABLE_ABSENCE\",\n      \"added_detail_types\": []\n    },\n    {\n      \"claim\": \"The scheme helpline numbers are 14555 and 1800-11-4477.\",\n      \"label\": \"ENTAILED\",\n      \"added_detail_types\": []\n    }\n  ]\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V021",
+  "claims_count": 7
+}

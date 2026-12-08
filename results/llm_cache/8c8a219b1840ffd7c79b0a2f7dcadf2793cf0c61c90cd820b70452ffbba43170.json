@@ -1,0 +1,7 @@
+{
+  "text": "If I am within six weeks of giving birth and start feeling lightheaded or having trouble breathing, should I be seen by a doctor right away?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 242,
+  "tokens_out": 29
+}

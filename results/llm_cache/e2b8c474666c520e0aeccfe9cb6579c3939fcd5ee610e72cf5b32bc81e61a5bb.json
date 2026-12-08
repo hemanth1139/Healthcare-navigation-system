@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"difficulty_swallowing\", \"drooling\", \"tight_breathing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You have severe throat pain with drooling and difficulty breathing, which can be a medical emergency. Please call emergency services (e.g., 112) and go to the nearest emergency department right away; do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1747,
+  "tokens_out": 457
+}

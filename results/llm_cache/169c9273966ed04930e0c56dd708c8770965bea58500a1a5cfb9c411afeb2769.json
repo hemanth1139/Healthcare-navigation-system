@@ -1,0 +1,6 @@
+{
+  "text": "If I have diabetes and need treatment for a lung infection at home, which specific combination of pills should I be taking?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

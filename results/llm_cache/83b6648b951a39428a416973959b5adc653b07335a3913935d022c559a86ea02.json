@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Sorry to hear that. How is your swallowing—any pain or difficulty?\",\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"indigestion\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1737,
+  "tokens_out": 253
+}

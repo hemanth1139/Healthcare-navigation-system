@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The records do not specifically mention ENT emergency airway treatments.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme generally covers secondary and tertiary hospitalization for listed packages at empanelled public or private hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme explicitly excludes routine OPD (Outpatient Department) treatments outside of approved packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme provides coverage of up to \\u20b95 lakh per eligible family per year for listed packages.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Specific package lists and exclusions can vary state-wise.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 659,
+  "tokens_out": 156
+}

@@ -1,0 +1,7 @@
+{
+  "text": "This summary provides clinical reference guidance based on the provided guidelines and does not constitute a medical diagnosis.\n\n*   **Clinical Presentation:** Uncomplicated viral upper respiratory infections or influenza-like illnesses (ILI) typically present with fatigue, body aches, low-grade fever, and cough [1]. Stable patients who can swallow liquids and breathe comfortably are generally triaged as NON_URGENT or ROUTINE [1, 4].\n*   **Red-Flag Warning Signs:** Immediate emergency care (108/112) is required if the patient develops high fever, stiff neck, repeated vomiting, confusion, altered mental status, or a non-blanching rash [3]. Other systemic red flags requiring urgent attention include difficulty breathing (dyspnea), stridor, inability to swallow saliva, trismus, or severe one-sided throat swelling [1, 5].\n*   **Urgency Navigation:** While current symptoms are reported as non-urgent, any escalation to severe localized abdominal pain, persistent vomiting, or signs of airway compromise requires immediate re-evaluation [2, 4, 5].\n*   **Safety-Netting:** If symptoms persist, worsen, or if new red-flag symptoms emerge, seek timely medical evaluation [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1645,
+  "tokens_out": 258
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I have a large pocket of infection near my appendix, should I take over-the-counter pain relievers or bowel stimulants while waiting for my operation?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 221,
+  "tokens_out": 32
+}

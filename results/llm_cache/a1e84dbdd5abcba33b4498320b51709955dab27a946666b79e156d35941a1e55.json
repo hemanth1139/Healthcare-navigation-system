@@ -1,0 +1,7 @@
+{
+  "text": "This information is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Status:** Stable patients with uncomplicated pharyngitis who can swallow liquids normally and breathe comfortably are generally triaged as non-urgent or routine supportive care [1].\n*   **Red-Flag Warning Signs:** Immediate emergency care is required for signs of airway compromise, including drooling, inability to swallow saliva, inspiratory stridor, noisy/labored breathing, facial swelling, or gasping dyspnea [2, 4].\n*   **Additional Warning Signs:** Seek urgent evaluation for severe unilateral throat pain, trismus (inability to open the mouth), high spiking fevers, or neck swelling [3, 4].\n*   **Clinical Context:** Coryzal symptoms (runny nose, sneezing, cough) strongly favor a viral etiology, whereas systemic red flags (e.g., neck stiffness, dyspnea, or inability to swallow) exclude routine viral URI [1].\n*   **Safety Precautions:** If swallowing liquids fails or breathing becomes constricted, home management is unsafe and delays necessary airway care [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1323,
+  "tokens_out": 231
+}

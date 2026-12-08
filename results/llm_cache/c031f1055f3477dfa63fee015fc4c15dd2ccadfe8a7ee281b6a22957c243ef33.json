@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\"],\n  \"severity\": null,\n  \"specialists\": [\"Pulmonologist\"],\n  \"message\": \"Your sudden severe shortness of breath is a medical emergency. Please call emergency services (112 or 108 in India) right away and get to the nearest emergency department. Do not drive yourself. This advice is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

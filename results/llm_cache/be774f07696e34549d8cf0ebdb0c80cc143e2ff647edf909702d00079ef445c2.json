@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"urinary_urgency\", \"urinary_burning\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"General Physician\", \"Urologist\"],\n  \"message\": \"You mentioned a burning sensation when urinating and a strong urge to pee for the past two days, without fever, blood, or flank pain. This suggests a possible issue with the urinary system, which is usually manageable with a doctor’s visit within a few days. If you develop fever, severe pain, blood in urine, or difficulty urinating, seek urgent care. This is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

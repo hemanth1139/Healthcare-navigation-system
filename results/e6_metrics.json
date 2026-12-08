@@ -1,0 +1,103 @@
+{
+  "experiment": "E6",
+  "status": "OK",
+  "label_status": "GOLD",
+  "n": 260,
+  "split": "all",
+  "metrics": {
+    "end_to_end_mean_ms": {
+      "value": 10085.024,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 260
+    },
+    "end_to_end_p50_s": {
+      "value": 5.2125,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 260
+    },
+    "end_to_end_p95_s": {
+      "value": 34.9675,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 260
+    },
+    "tokens_in_mean_per_session": {
+      "value": 4739.6,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 260
+    },
+    "tokens_out_mean_per_session": {
+      "value": 1175.55,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 260
+    },
+    "cost_per_session_usd": {
+      "value": 0.002586,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 260
+    }
+  },
+  "notes": "Provider-aware hypothetical paid-tier cost (Groq openai/gpt-oss-120b $0.33/1M in, $0.71/1M out; Gemini 3.5 Flash-Lite $0.30/1M in, $2.50/1M out). Actual evaluation spend used free-tier/studio keys ($0.00 billed). Disk-cached LLM hits can compress repeat-call latencies.",
+  "errors": [],
+  "per_stage": {
+    "guardrail": {
+      "n": 60,
+      "mean_ms": 4102.942,
+      "p50_ms": 4060.246,
+      "p95_ms": 6095.673
+    },
+    "intake": {
+      "n": 898,
+      "mean_ms": 1641.794,
+      "p50_ms": 387.167,
+      "p95_ms": 11692.662
+    },
+    "extraction": {
+      "n": 898,
+      "mean_ms": 935.925,
+      "p50_ms": 757.521,
+      "p95_ms": 2202.543
+    },
+    "rule_engine": {
+      "n": 898,
+      "mean_ms": 0.543,
+      "p50_ms": 0.209,
+      "p95_ms": 1.957
+    },
+    "retrieval": {
+      "n": 60,
+      "mean_ms": 61.65,
+      "p50_ms": 53.645,
+      "p95_ms": 113.461
+    },
+    "rerank": {
+      "n": 60,
+      "mean_ms": 0.461,
+      "p50_ms": 0.417,
+      "p95_ms": 0.937
+    },
+    "generation": {
+      "n": 60,
+      "mean_ms": 4279.403,
+      "p50_ms": 4586.599,
+      "p95_ms": 6047.499
+    }
+  }
+}

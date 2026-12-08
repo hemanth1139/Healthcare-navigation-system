@@ -1,0 +1,7 @@
+{
+  "text": "What total financial aid and nutrition packages does the Dr. Muthulakshmi Reddy Maternity Benefit Scheme provide for expecting mothers?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 115,
+  "tokens_out": 24
+}

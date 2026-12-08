@@ -1,0 +1,7 @@
+{
+  "text": "I’m concerned—are you feeling dizzy, confused, or having trouble staying awake?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1836,
+  "tokens_out": 412
+}

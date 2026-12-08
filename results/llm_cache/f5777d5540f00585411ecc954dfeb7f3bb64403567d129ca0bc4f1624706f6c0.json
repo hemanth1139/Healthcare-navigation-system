@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"How much does the sore throat pain bother you, and does it affect your eating or sleep?\",\"options\":null,\"symptoms\":[\"sore_throat\",\"body_aches\",\"fever\",\"dry_cough\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

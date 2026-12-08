@@ -1,0 +1,7 @@
+{
+  "text": "Do you have any throat swelling, trouble breathing, or drooling that makes it hard to swallow?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 238
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Can I get reimbursed for unauthorized private treatment under the National Health Mission?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 131,
+  "tokens_out": 14
+}

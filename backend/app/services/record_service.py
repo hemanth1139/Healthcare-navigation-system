@@ -13,17 +13,7 @@ from app.utils.cloudinary import FileUploadManager
 from app.fhir.formatter import FHIRFormatter
 from app.core.exceptions import NotFoundError, ValidationError
 from app.config import settings
-
-
-def _scrub_pii(text: str) -> str:
-    """Lightweight regex-based PII scrubber. Redacts emails, phones, Aadhaar numbers."""
-    # Emails
-    text = re.sub(r'[\w.+-]+@[\w-]+\.[\w.]+', '[EMAIL REDACTED]', text)
-    # Phone numbers (Indian & international formats)
-    text = re.sub(r'(\+?\d[\d\s\-().]{7,}\d)', '[PHONE REDACTED]', text)
-    # Aadhaar numbers (12-digit)
-    text = re.sub(r'\b\d{4}\s?\d{4}\s?\d{4}\b', '[AADHAAR REDACTED]', text)
-    return text
+from app.core.pii import scrub_pii as _scrub_pii
 
 
 def _extract_text(file_name: str, content: bytes) -> str:

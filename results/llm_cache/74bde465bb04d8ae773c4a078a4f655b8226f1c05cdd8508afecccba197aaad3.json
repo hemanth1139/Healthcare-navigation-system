@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Coverage Status: Yes, trauma care and surgery are covered under the scheme. The official records specifically list \\\"Accident injuries,\\\" \\\"Surgery and trauma care,\\\" and \\\"Emergency stabilization\\\" as covered conditions and services.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Limits: The coverage limit is up to ₹2,00,000 for eligible treatment under the revised Tamil Nadu Government provision.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: The official records state that non-eligible cases, treatments outside the notified emergency period, and non-approved services are excluded. Patients should verify specific exclusions with the scheme authority before treatment.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"How to Access Treatment (Urgent): You can call 108 or go immediately to the Emergency / Casualty Desk of any notified Government or Empanelled Private Hospital in Tamil Nadu.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The hospital emergency desk registers the trauma or accident case immediately without demanding upfront payment or pre-approval.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The hospital will coordinate with the portal for cashless stabilization and treatment during the first 48 hours.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V037",
+  "claims_count": 6
+}

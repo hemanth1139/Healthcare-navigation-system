@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Patients presenting with acute knee trauma accompanied by rapid swelling, mechanical locking, or an inability to bear weight require urgent, same-day orthopedic evaluation and radiographic imaging.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency care is required if there is evidence of gross tibiofemoral joint deformity, knee dislocation, absent pedal pulses, foot paresthesia, or open fractures with skin lacerations.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Plain radiographs are indicated if the patient is unable to bear weight for four steps, cannot flex the knee to 90 degrees, or exhibits isolated patellar or fibular head tenderness.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"True mechanical locking (inability to fully extend the joint) suggests a displaced meniscal tear or loose body.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"An inability to perform an active straight-leg raise indicates a potential extensor mechanism rupture.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"While the absence of fever may help differentiate simple strain from septic arthritis, any acutely painful, warm, and swollen joint remains a potential orthopedic emergency requiring immediate triage if sepsis is suspected.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V037",
+  "claims_count": 6
+}

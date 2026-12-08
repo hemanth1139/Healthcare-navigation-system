@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"urinary_retention\",\"lower_abdominal_pain\"],\"severity\":\"emergency\",\"specialists\":[\"Urologist\"],\"message\":\"You are experiencing acute urinary retention with severe lower abdominal pain, which can be dangerous. You should seek emergency care right away—call 112 or 108 and do not drive yourself. This is not a diagnosis, and you should get medical evaluation promptly. If you notice worsening pain, fever, or any other concerning symptoms, seek urgent care immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 1123
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Does the Niramaya Health Insurance Scheme provide coverage for individuals who have officially recognized disabilities?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 95,
+  "tokens_out": 18
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If my kidney stone is between five and ten millimeters in the lower urinary tract, will taking a daily dose of tamsulosin help me pass it naturally?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 235,
+  "tokens_out": 32
+}

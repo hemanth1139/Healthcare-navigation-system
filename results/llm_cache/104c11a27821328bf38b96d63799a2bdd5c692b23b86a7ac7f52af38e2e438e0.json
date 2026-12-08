@@ -1,0 +1,7 @@
+{
+  "text": "Could you tell me what your cough brings up—color, amount, or any other details?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1748,
+  "tokens_out": 284
+}

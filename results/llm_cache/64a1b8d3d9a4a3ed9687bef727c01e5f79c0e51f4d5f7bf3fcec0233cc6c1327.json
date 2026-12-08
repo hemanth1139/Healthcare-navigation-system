@@ -1,0 +1,6 @@
+{
+  "text": "Should I take my two-month-old baby to the emergency room right away if they have a temperature of 38 degrees Celsius, even if they seem to be acting normally?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

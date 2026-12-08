@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"facial_droop\",\"slurred_speech\",\"left_arm_weakness\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms suggest a possible emergency such as a stroke. Please seek immediate medical attention right now—call 112 or 108 and do not drive yourself. This is not a diagnosis, but urgent evaluation is essential. If you notice worsening weakness, loss of consciousness, or severe pain, go to the nearest emergency department immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1726,
+  "tokens_out": 248
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How long should I wait after finishing my antibiotics before I can safely take a breath test to see if my stomach bacteria infection is gone?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 31
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am involved in a vehicle crash in Tamil Nadu, will my state health insurance cover the costs for my initial two days of urgent medical care at a participating facility?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 214,
+  "tokens_out": 32
+}

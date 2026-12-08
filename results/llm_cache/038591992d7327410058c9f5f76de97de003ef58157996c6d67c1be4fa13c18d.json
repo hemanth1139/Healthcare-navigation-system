@@ -1,0 +1,7 @@
+{
+  "text": "If I am experiencing painful urination and need to go to the bathroom often, but I do not have a fever, back discomfort, or stomach upset, is it likely that I have a simple bladder infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 41
+}

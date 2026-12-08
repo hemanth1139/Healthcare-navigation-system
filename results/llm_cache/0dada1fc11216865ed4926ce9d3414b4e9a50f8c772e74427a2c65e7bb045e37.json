@@ -1,0 +1,7 @@
+{
+  "text": "How would you describe the pain’s intensity and does it worsen when you move or cough?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

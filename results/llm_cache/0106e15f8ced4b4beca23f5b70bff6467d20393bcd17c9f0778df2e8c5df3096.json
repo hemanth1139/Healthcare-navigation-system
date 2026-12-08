@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"throat_pain\",\"fever\",\"body_aches\",\"tiredness\"],\"severity\":\"mild\",\"specialists\":[\"General Physician\",\"ENT Specialist\"],\"message\":\"You mentioned a scratchy throat, mild fever, body aches, and tiredness for two days, with no trouble swallowing, breathing, neck stiffness, or rash. This sounds like a mild upper respiratory issue that can usually be managed with rest, fluids, and over‑the‑counter relief. If symptoms worsen, persist beyond a few days, or new symptoms such as severe pain, difficulty breathing, or swelling appear, seek medical attention. This is not a diagnosis, and uncertainty remains.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

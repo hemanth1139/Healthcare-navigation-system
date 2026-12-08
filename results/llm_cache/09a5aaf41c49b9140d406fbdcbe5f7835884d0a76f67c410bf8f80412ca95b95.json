@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_tightness\", \"sweating\", \"dizziness\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You described a tight, heavy feeling in your chest along with sweating and dizziness. These symptoms can indicate a serious heart problem. Please seek emergency medical care right now by calling 112 (or your local emergency number) and do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1776,
+  "tokens_out": 513
+}

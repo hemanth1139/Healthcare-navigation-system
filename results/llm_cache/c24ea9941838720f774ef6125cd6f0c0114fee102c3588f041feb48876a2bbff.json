@@ -1,0 +1,7 @@
+{
+  "text": "I’m sorry you’re feeling unwell. Where exactly is the pain and how would you describe its feeling?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

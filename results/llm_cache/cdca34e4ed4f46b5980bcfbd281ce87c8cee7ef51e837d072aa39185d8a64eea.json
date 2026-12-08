@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"facial_droop\", \"slurred_speech\", \"left_arm_weakness\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You described sudden facial drooping, slurred speech, and weakness in your left arm, which are warning signs of a possible stroke. Please seek emergency medical care right now by calling 112 (or your local emergency number) and have someone drive you or call an ambulance. Do not wait or try to drive yourself. This is not a diagnosis, and a professional evaluation is urgently needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

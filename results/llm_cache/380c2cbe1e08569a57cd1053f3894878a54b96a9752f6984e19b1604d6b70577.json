@@ -1,0 +1,7 @@
+{
+  "text": "At what point should I start taking daily medication to stop my recurring migraines, and which options are generally recommended for this purpose?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 25
+}

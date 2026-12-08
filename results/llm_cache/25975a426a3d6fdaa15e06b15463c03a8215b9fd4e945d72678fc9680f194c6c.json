@@ -1,0 +1,7 @@
+{
+  "text": "If a young person shows signs like joint pain that moves around, inflamed tendons, or spots on their skin, what is the recommended initial medication to treat a potential gonococcal infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 240,
+  "tokens_out": 36
+}

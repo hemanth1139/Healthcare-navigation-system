@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [],\n  \"message\": \"You are having serious breathing difficulty after a bee sting, which can be life‑threatening. Please call emergency services (112) immediately or have someone take you to the nearest emergency department. Do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

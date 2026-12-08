@@ -1,0 +1,7 @@
+{
+  "text": "Can you describe how often you’re able to urinate and whether the flow feels weak or painful?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1842,
+  "tokens_out": 319
+}

@@ -1,0 +1,7 @@
+{
+  "text": "What blood pressure threshold must be achieved using continuous intravenous medications prior to starting clot-busting therapy, and what imaging test is used to check for major blood vessel blockages suitable for mechanical removal up to a day later?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 229,
+  "tokens_out": 44
+}

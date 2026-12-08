@@ -1,0 +1,6 @@
+{
+  "text": "If my heart-related risk assessment is low and my initial blood tests and heart tracings are clear, can I safely go home and see a specialist in three days?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

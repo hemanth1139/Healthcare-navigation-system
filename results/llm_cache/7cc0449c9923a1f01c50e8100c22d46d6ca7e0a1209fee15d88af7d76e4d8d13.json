@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Name: National Health Mission (NHM)\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage of Public Health Services: the scheme covers public primary healthcare, maternal and child health, immunization, communicable diseases, and non-communicable diseases\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Details and Limits: coverage is programme-specific and there is no single insurance amount\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cashless treatment is available at empanelled or government hospitals\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Eligibility: the age group for the scheme is all ages (you are 45, which qualifies)\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Eligibility: the income limit varies by programme, but many public health services are not income-restricted (your annual income is ₹90,000)\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme is implemented in all states, including Tamil Nadu\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not list specific exclusions other than noting that coverage is programme-specific\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V069",
+  "claims_count": 8
+}

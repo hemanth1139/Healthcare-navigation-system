@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis or medical advice.\n\n*   **Red-Flag Warning Signs:** Immediate emergency care is required if a headache presents with thunderclap onset (explosive within seconds), fever, stiff neck, confusion, limb weakness, numbness, vision loss, or signs of raised intracranial pressure (e.g., worsening with coughing/recumbency or morning vomiting) [1, 3, 4].\n*   **Triage Criteria:** Patients who are hemodynamically stable and present with a gradual-onset headache without the aforementioned red flags may be triaged as NON_URGENT [1].\n*   **Clinical Considerations:** Primary headache classification (such as migraine) is only assigned after excluding secondary causes, including systemic illness, neurologic deficits, and specific ocular emergencies like acute angle-closure glaucoma [1, 2].\n*   **Follow-up:** Outpatient review is advised if headache frequency escalates, if visual aura persists longer than 60 minutes, or if acute treatment regimens fail repeatedly [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1165,
+  "tokens_out": 220
+}

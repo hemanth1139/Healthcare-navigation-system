@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The provided official records do not contain specific mentions of respiratory hospitalization or pneumonia.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Therefore, based strictly on the provided records, specific package details for pneumonia are not available.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"AB-PMJAY provides cashless secondary and tertiary hospitalization cover up to ₹5 lakh per eligible family per year for listed packages at empanelled public and private hospitals across India.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be taken at an empanelled or government hospital to avail of cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"You can verify your eligibility and check specific listed medical packages by visiting the official beneficiary portal at beneficiary.nha.gov.in or by contacting the helpline at 14555 / 1800-11-4477.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V020",
+  "claims_count": 5
+}

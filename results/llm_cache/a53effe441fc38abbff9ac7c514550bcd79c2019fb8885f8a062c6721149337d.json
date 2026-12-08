@@ -1,0 +1,7 @@
+{
+  "text": "At what point does a child's rapid breathing require urgent medical attention based on their specific age group?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 263,
+  "tokens_out": 21
+}

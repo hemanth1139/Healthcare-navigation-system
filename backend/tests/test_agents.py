@@ -68,26 +68,28 @@ async def test_conversational_triage_flow():
         assert res_detail.status_code == 200
         assert res_detail.json()["status"] == "active"
 
-        # 5. Send more message turns to simulate completion (history >= 5 messages)
-        # Turn 2
-        await ac.post(
-            f"/api/v1/conversations/{conversation_id}/messages",
-            json={"message": "No, I don't think I have chest pain.", "inputType": "text"},
-            headers=headers,
-        )
-        
-        # Turn 3 (This completes the 5 history turn trigger in mock triage)
-        res_conclude = await ac.post(
-            f"/api/v1/conversations/{conversation_id}/messages",
-            json={"message": "Yes, I also have a mild headache.", "inputType": "text"},
-            headers=headers,
-        )
-        assert res_conclude.status_code == 200
-        conclude_data = res_conclude.json()
-        # Mock triage ends after 5 messages in history, returning needs_more_info = False
-        # The reply text should summarize extracted symptoms and specify predictionId
+        # 5. Send follow-up turns until conversational triage completes
+        # Current production triage_agent enforces assistant_questions >= 4 for non-emergency completion.
+        follow_ups = [
+            "No, I don't think I have chest pain.",
+            "Yes, I also have a mild headache.",
+            "It started two days ago and feels about the same.",
+            "I am drinking fluids and have no rash or neck stiffness.",
+        ]
+        conclude_data = msg1_data
+        for reply in follow_ups:
+            res_turn = await ac.post(
+                f"/api/v1/conversations/{conversation_id}/messages",
+                json={"message": reply, "inputType": "text"},
+                headers=headers,
+            )
+            assert res_turn.status_code == 200
+            conclude_data = res_turn.json()
+            if conclude_data.get("predictionId") is not None:
+                break
+
         assert conclude_data["predictionId"] is not None
-        assert "assessment has been completed" in conclude_data["message"]
+        assert "not a diagnosis" in conclude_data["message"].lower()
 
         # 6. Verify that sending message to concluded conversation returns validation error
         res_blocked = await ac.post(

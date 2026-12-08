@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Thanks for sharing. When did the heartburn start?\",\"options\":null,\"symptoms\":[\"heartburn\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1716,
+  "tokens_out": 378
+}

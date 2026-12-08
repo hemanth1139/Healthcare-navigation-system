@@ -1,0 +1,7 @@
+{
+  "text": "Have you been exposed to anyone sick recently or noticed any triggers like dust, smoke, or pets?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1812,
+  "tokens_out": 253
+}

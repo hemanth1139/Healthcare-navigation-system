@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"bladder_pressure\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\", \"Urologist\"],\n  \"message\": \"You reported mild burning when you urinate that started this morning, with slight bladder pressure, but no fever, back pain, blood in the urine, or changes in urgency. This pattern often suggests a mild urinary tract irritation that can usually be managed with a visit to a primary‑care doctor within the next few days. If you develop fever, flank pain, blood in the urine, or worsening symptoms, seek urgent medical care. Please note this is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1890,
+  "tokens_out": 764
+}

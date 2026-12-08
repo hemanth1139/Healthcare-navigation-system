@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for **Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)**, here are the details regarding your query:\n\n* **General Coverage Details:** AB-PMJAY provides cashless secondary and tertiary hospitalization cover up to ₹5 lakh per eligible family per year for listed packages at empanelled public and private hospitals. \n* **Regarding Respiratory Hospitalization and Pneumonia:** The provided official scheme records do not explicitly list packages for \"respiratory hospitalization\" or \"pneumonia.\" The records only mention general coverage for secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures. \n* **Exclusions and Limits:** The official records do not contain specific inclusion or exclusion rules for pneumonia or respiratory conditions beyond stating that coverage applies to \"listed packages\" (and that state-wise implementation may vary). \n\nBecause the provided records do not contain specific details for respiratory hospitalization and pneumonia, please check the official guidelines or contact the scheme helpline (14555 / 1800-11-4477) or an empanelled hospital desk to confirm if your specific diagnosis is included in the state's package list.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 876,
+  "tokens_out": 247
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am expecting a baby and have bacteria in my urine but no fever or pain, do I need to take medication to clear it up?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 248,
+  "tokens_out": 39
+}

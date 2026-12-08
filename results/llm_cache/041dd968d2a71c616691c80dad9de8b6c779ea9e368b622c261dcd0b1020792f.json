@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you can walk. Are you noticing any swelling, bruising, or pain that gets worse when you move your knee?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1780,
+  "tokens_out": 174
+}

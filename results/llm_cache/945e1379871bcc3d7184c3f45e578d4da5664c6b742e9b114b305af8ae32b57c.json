@@ -1,0 +1,7 @@
+{
+  "text": "If I experience a sudden, intense head pain accompanied by a stiff neck and sensitivity to light, should I go to the ER to check for a brain bleed?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 233,
+  "tokens_out": 32
+}

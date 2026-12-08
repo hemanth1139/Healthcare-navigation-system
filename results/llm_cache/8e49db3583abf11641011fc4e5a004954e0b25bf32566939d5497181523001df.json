@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_injury\", \"swelling\", \"deformity\", \"inability_to_bear_weight\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Orthopedist\"],\n  \"message\": \"You reported a knee injury from a bike fall an hour ago, with visible deformity, swelling, and inability to put weight on the leg. This suggests a potentially serious injury such as a fracture or major ligament damage that should be evaluated promptly today, preferably by an orthopedist. Seek urgent care if you notice increasing pain, worsening swelling, numbness, tingling, or loss of movement. This is not a diagnosis and some uncertainty remains.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1856,
+  "tokens_out": 460
+}

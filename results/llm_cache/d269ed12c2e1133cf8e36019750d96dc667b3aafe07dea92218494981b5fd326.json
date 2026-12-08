@@ -1,0 +1,7 @@
+{
+  "text": "I understand. How would you describe the pain level and does it limit any of your daily activities?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1787,
+  "tokens_out": 385
+}

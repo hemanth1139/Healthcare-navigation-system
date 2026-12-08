@@ -1,0 +1,7 @@
+{
+  "text": "If I have a simple sore throat or a common stomach bug, should I seek immediate help or just wait for a regular doctor's appointment?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 237,
+  "tokens_out": 29
+}

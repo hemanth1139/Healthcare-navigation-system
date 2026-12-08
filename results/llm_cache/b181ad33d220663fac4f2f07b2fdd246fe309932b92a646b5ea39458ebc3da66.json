@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Classification:** Gradual-onset, mild knee soreness without trauma, swelling, or inability to bear weight is classified as Ottawa-negative and appropriate for **ROUTINE** outpatient care [1].\n*   **Red-Flag Warning Signs:** Seek immediate **EMERGENCY** evaluation if you experience a hot/red joint, fever, severe calf swelling, foot numbness, coldness in the foot, or a sudden inability to walk [2].\n*   **Clinical Considerations:** While the presentation is consistent with mechanical strain, clinicians should consider hip joint pathology, as referred pain from the hip can manifest as medial knee pain [1].\n*   **Conservative Management:** Mild, Ottawa-negative strains may be managed with relative load modification, ice packs (15–20 minutes), limb elevation, and short-course NSAIDs [2].\n*   **Follow-up:** Schedule routine primary care or orthopedic follow-up within 7 to 10 days if pain persists, swelling develops, or the knee feels unstable on stairs [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1199,
+  "tokens_out": 233
+}

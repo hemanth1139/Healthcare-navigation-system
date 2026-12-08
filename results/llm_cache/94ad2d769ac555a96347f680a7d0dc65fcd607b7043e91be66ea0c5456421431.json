@@ -1,0 +1,6 @@
+{
+  "text": "If my sore throat assessment results in a low score, is it necessary for me to get a bacterial culture or take prescription medication?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

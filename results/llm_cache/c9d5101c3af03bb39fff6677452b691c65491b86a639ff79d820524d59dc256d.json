@@ -1,0 +1,7 @@
+{
+  "text": "What urgent actions should I take if someone has a high fever, painful one-sided throat swelling, and jaw tightness, but is still able to breathe normally?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 232,
+  "tokens_out": 32
+}

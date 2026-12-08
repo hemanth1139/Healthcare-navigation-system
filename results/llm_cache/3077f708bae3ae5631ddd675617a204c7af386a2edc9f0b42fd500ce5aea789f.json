@@ -1,0 +1,7 @@
+{
+  "text": "If I have a sudden, intense pain in the front of my head along with a blurry, reddened eye and seeing rings around lights, should I seek immediate help to reduce the pressure in my eye?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 241,
+  "tokens_out": 29
+}

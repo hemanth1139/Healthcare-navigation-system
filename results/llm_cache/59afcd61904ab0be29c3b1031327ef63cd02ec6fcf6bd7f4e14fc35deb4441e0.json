@@ -1,0 +1,6 @@
+{
+  "text": "If I have a sudden temperature spike along with a rigid neck and keep throwing up, should I call for an ambulance right away?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

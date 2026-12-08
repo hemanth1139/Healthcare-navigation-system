@@ -1,0 +1,7 @@
+{
+  "text": "If I am sent home with a tube to drain my bladder due to an enlarged prostate, how long should I wait before my scheduled appointment to attempt removing it, and should I begin taking medication to help me urinate on my own?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 233,
+  "tokens_out": 30
+}

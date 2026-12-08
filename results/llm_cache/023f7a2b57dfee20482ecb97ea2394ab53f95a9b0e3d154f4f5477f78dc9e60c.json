@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You have a mild, steady ache at the back of your head that started this morning without fever, nausea, or neurological changes, and it isn’t affecting your work. This type of headache is usually not urgent, but you should see a general physician if it persists for several days, worsens, or if new symptoms such as vomiting, visual changes, or weakness appear. If you notice any sudden severe headache, fever with stiff neck, or other concerning signs, seek emergency care right away. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1891,
+  "tokens_out": 411
+}

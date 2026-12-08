@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"sore_throat\",\"body_aches\",\"low_grade_fever\",\"dry_cough\"],\"severity\":\"mild\",\"specialists\":[\"ENT Specialist\",\"General Physician\"],\"message\":\"You have a sore throat, mild body aches, a low‑grade fever, and a dry cough. This sounds like a mild upper‑respiratory infection that can usually be managed with rest, fluids, and over‑the‑counter relief. If you develop a high fever, trouble breathing, severe pain, or the symptoms worsen, please seek medical care promptly. This is not a diagnosis, and you should see a doctor if you are unsure or if symptoms persist beyond a few days.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

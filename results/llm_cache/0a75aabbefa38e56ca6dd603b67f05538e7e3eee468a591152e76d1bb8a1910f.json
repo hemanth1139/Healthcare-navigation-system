@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"abdominal_pain\", \"fever\", \"nausea\", \"vomiting\", \"abdominal_tenderness\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"General Physician\", \"Gastroenterologist\"],\n  \"message\": \"You have described persistent lower right abdominal pain that began near your belly button, now localized to the right lower quadrant, accompanied by mild fever, nausea, and vomiting, with no diarrhea or urinary symptoms. This pattern can indicate a condition that requires prompt medical evaluation today, such as possible appendicitis. If you notice worsening pain, high fever, vomiting blood, inability to pass gas or stool, or feel faint, seek urgent care immediately. Please note this is not a diagnosis; a healthcare professional should assess you in person.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1859,
+  "tokens_out": 550
+}

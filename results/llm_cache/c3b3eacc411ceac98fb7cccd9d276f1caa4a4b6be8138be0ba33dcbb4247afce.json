@@ -1,0 +1,7 @@
+{
+  "text": "If my appendix has burst and formed a pocket of infection larger than three centimeters, should I have an immediate operation or start with intravenous medication and a procedure to drain the fluid?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 244,
+  "tokens_out": 34
+}

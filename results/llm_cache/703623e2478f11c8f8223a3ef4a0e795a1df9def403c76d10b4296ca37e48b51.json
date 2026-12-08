@@ -1,0 +1,7 @@
+{
+  "text": "How much is the headache interfering with your rest, work, or daily activities?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1821,
+  "tokens_out": 366
+}

@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a diagnosis or medical advice.\n\n*   **Clinical Presentation:** Symptoms of dysuria (stinging), urinary frequency, and urgency in the absence of systemic symptoms are consistent with uncomplicated lower urinary tract infection (UTI) criteria [1].\n*   **Red-Flag Warning Signs:** Immediate emergency evaluation is required if symptoms are accompanied by fever (>38°C), shaking chills, flank or back pain, nausea, vomiting, or signs of sepsis (e.g., tachycardia, hypotension, altered mental status) [2].\n*   **Differential Considerations:** The presence of vaginal discharge, pelvic pain, or irritation may indicate alternative conditions such as cervicitis or vulvovaginitis rather than simple cystitis [1].\n*   **Triage Recommendation:** Afebrile, hemodynamically stable patients presenting with isolated lower urinary tract symptoms are categorized as non-urgent, suitable for same-day or 24-hour outpatient evaluation [1].\n*   **Obstructive Symptoms:** If symptoms progress to include weak stream, straining, or incomplete emptying, urgent urological review is warranted to assess for potential urinary retention [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 962,
+  "tokens_out": 244
+}

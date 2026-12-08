@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Classification:** Gradual-onset mild knee soreness without trauma, swelling, warmth, locking, or inability to bear weight is classified as **ROUTINE** care [1].\n*   **Red-Flag Warning Signs:** Seek immediate emergency evaluation if you experience foot numbness or coldness, severe calf swelling, new fever, a hot/red joint, or a sudden inability to walk [2]. Emergency care is also required for gross joint deformity, absent pedal pulses, or foot paresthesia [4].\n*   **Clinical Considerations:** While mild soreness may be associated with mechanical strain, clinicians should consider referred pain from the hip or, if unilateral calf swelling and deep tenderness are present, the possibility of deep vein thrombosis (DVT) [1].\n*   **Recommended Care:** For Ottawa-negative mechanical strains, management includes relative load modification, ice packs, elevation, and short-course NSAIDs [2]. If pain persists, swelling develops, or the knee feels unstable, follow-up with a primary care provider or orthopedist within 7 to 10 days is recommended [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1194,
+  "tokens_out": 244
+}

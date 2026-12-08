@@ -1,0 +1,7 @@
+{
+  "text": "How should I describe my health concerns and history to the medical staff so they can quickly understand which doctor I need to see?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 233,
+  "tokens_out": 25
+}

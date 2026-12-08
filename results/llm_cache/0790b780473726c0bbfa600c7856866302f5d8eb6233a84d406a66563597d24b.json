@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"urinary_burning\",\"urinary_urgency\"],\"severity\":\"moderate\",\"specialists\":[\"Urologist\",\"General Physician\"],\"message\":\"You’re experiencing burning and a strong urge to urinate that started two days ago, without fever, flank pain, or blood in the urine. This suggests a likely urinary tract infection, which usually needs medical evaluation within a few days. Watch for new fever, back pain, or blood in the urine, and seek urgent care if those appear. This is not a diagnosis, and further assessment is needed to confirm and treat the condition.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_injury\", \"swelling\", \"inability_to_bear_weight\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Orthopedist\"],\n  \"message\": \"You described a twisted right knee with a popping sound, swelling, and inability to bear weight. This suggests a potentially serious injury that should be evaluated by an orthopedist today, preferably at an urgent care or emergency department. If you notice worsening pain, obvious deformity, numbness, or fever, seek emergency care immediately. Please note this is not a diagnosis and further medical assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Any headache with \\\"thunderclap\\\" onset (peaking instantaneously or within 1 minute) requires immediate emergency evaluation to exclude subarachnoid hemorrhage, regardless of the absence of neck stiffness or a normal initial neurological exam.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Other red flags requiring urgent or emergency attention include fever, stiff neck, confusion, vomiting, focal neurological deficits, papilledema, or headache worsening with coughing or recumbency.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Primary migraine is only assigned after excluding secondary causes, including thunderclap onset and other red flags.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"While the patient is currently triaged as non-urgent, the reported \\\"sudden onset\\\" necessitates clinical vigilance to ensure it does not meet the criteria for a thunderclap headache.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]},{\"claim\":\"Patients presenting with high fever, stiff neck, vomiting, confusion, or non-blanching rash must be navigated immediately to an emergency department.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If discharged, patients should be provided with strict return warnings for the development of fever, stiff neck, visual loss, limb weakness, confusion, or any recurrence of sudden, severe headache.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V077",
+  "claims_count": 6
+}

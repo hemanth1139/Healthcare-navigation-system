@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Persistent localized abdominal pain accompanied by fever, nausea, or repeated vomiting requires urgent evaluation [1, 3]. Immediate emergency escalation is mandatory if the abdomen becomes board-hard, pain becomes sudden and unbearable, fainting occurs, or blood is present in vomit or stool [3].\n*   **Recommended Level of Care:** Patients with worsening abdominal pain and associated symptoms (fever, vomiting) require urgent general surgical or hospital evaluation within 4 to 6 hours to prevent potential rupture [1, 3].\n*   **Clinical Considerations:** Classic appendicitis symptoms include pain migrating to the right lower quadrant, anorexia, nausea, vomiting, and fever [1]. Diagnostic assessment often utilizes the Alvarado score, where scores of 5–6 warrant prompt imaging and scores of 7–10 signify a high probability of appendicitis requiring urgent surgical consultation [1].\n*   **Safety Precautions:** Patients with undiagnosed, worsening abdominal pain must avoid self-administering laxatives, enemas, or repeated unsupervised NSAIDs prior to professional surgical assessment [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1013,
+  "tokens_out": 240
+}

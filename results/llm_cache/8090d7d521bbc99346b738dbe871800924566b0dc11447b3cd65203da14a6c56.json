@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"urinary_urgency\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You have been experiencing burning during urination and a frequent urge to pee for the past two days, without fever, blood, or flank pain. This pattern suggests a urinary tract issue that should be evaluated by a healthcare professional within the next few days. If you develop fever, back or side pain, blood in the urine, or the symptoms worsen rapidly, seek urgent medical care. Please note this is not a diagnosis, and a clinician will need to assess you further.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1857,
+  "tokens_out": 528
+}

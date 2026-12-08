@@ -1,0 +1,6 @@
+{
+  "text": "When should I schedule a follow-up appointment if my knee still hurts, looks puffy, or gives out while I am climbing steps?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

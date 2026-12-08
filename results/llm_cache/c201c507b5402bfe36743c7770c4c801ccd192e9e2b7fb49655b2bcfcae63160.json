@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\", \"gasping\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Pulmonologist\"],\n  \"message\": \"You are having trouble breathing at rest, which can be life‑threatening. Please call emergency services (112 or 108) right away and go to the nearest hospital; do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1740,
+  "tokens_out": 385
+}

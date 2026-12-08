@@ -1,0 +1,7 @@
+{
+  "text": "If my sudden neurological symptoms go away on their own, why is it still necessary to get emergency brain scans and blood vessel tests today?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 246,
+  "tokens_out": 22
+}

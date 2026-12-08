@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** The presence of drooling, inspiratory stridor, inability to swallow saliva, noisy labored breathing, or gasping dyspnea are life-threatening emergency signs [1, 2]. These symptoms require immediate emergency medical services (call 108 or 112) [1].\n*   **Required Level of Care:** Patients exhibiting airway compromise (stridor, drooling, inability to swallow) must be treated as an emergency [1, 2]. Patients with severe unilateral throat pain, trismus, and fever who are hemodynamically stable and able to swallow liquids require urgent, same-day ENT specialist evaluation [1, 4].\n*   **Safety Precautions:** It is strictly unsafe to wait for oral antibiotics or attempt home remedies when swallowing is impaired or breathing is constricted [1]. If acute epiglottitis is suspected, clinicians must not force the mouth open or lay the patient flat, as this may trigger airway spasm [2].\n*   **Clinical Indicators:** Symptoms such as \"hot-potato\" voice, trismus, and asymmetric tonsillar swelling displacing the uvula are clinical indicators of peritonsillar abscess [4]. Neck stiffness or floor-of-mouth elevation may indicate deep neck space infections, which carry a risk of mediastinitis [4].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1354,
+  "tokens_out": 286
+}

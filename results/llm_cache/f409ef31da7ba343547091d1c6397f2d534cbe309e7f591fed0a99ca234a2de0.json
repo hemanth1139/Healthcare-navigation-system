@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you have any vision changes or trouble seeing?\",\"options\":null,\"symptoms\":[\"headache\",\"tension_headache\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1750,
+  "tokens_out": 386
+}

@@ -20,6 +20,11 @@ class AgentState(TypedDict):
     needs_more_info: bool
     is_emergency: bool
     symptoms: List[str]
+    # Structured clinical slots & contradiction tracking
+    slots: Optional[Dict[str, Any]]
+    slot_completeness: float
+    contradictions: List[str]
+    contradiction_question: Optional[str]
     # Follow-up question properties
     question: Optional[str]
     options: Optional[List[Dict[str, str]]]
@@ -45,6 +50,10 @@ async def triage_node(state: AgentState) -> Dict[str, Any]:
         "severity": result.get("severity"),
         "specialists": result.get("specialists", []),
         "message": result.get("message"),
+        "slots": result.get("slots"),
+        "slot_completeness": float(result.get("slot_completeness", 0.0)),
+        "contradictions": list(result.get("contradictions") or []),
+        "contradiction_question": result.get("contradiction_question"),
     }
 
 
@@ -76,6 +85,10 @@ async def execute_triage(
         "severity": None,
         "specialists": [],
         "message": None,
+        "slots": None,
+        "slot_completeness": 0.0,
+        "contradictions": [],
+        "contradiction_question": None,
     }
     final_state = await triage_graph.ainvoke(initial_state)
     return final_state

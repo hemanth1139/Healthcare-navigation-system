@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency evaluation is mandatory if breathing difficulties at rest, cyanosis, hemoptysis, or severe respiratory distress (inability to speak full sentences, SpO2 <90–92%, respiratory rate ≥30/min).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Community-acquired pneumonia is characterized by acute cough, fever, shortness of breath, fatigue, and pleuritic chest pain.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exertional dyspnea or pleuritic chest discomfort differentiates lower-tract pneumonia from uncomplicated viral URI or bronchitis.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Cough triggered by exercise or cold air may point toward asthma.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Progressive exertional dyspnea in smokers aged 40+ may indicate COPD exacerbation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Pink frothy sputum, orthopnea, and ankle edema are signs of potential heart failure requiring urgent care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Uncomplicated bronchitis may be managed with symptomatic relief (hydration, honey, avoiding irritants).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Any acute cough accompanied by new high fever, pleuritic chest pain, or resting shortness of breath requires prompt clinical evaluation, including chest auscultation and radiography.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V043",
+  "claims_count": 8
+}

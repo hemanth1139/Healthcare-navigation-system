@@ -1,0 +1,7 @@
+{
+  "text": "Should I see a specialist right away if I notice blood in my urine but lack the typical burning sensation, or if I have had three bladder infections within the past year?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 226,
+  "tokens_out": 34
+}

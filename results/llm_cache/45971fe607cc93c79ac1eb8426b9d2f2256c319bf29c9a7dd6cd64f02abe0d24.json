@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency care is required for patients exhibiting severe respiratory distress, such as gasping for air, inability to speak in full sentences, cyanosis, confusion, a respiratory rate ≥30/min, or oxygen saturation <90–92%.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Unexplained dyspnea can be an anginal equivalent for acute coronary syndrome (ACS), particularly in patients with diabetes.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Autonomic symptoms accompanying dyspnea—such as cold diaphoresis, lightheadedness, nausea, or vomiting—are considered immediate cardiac red flags.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Any patient with suspected ACS requires immediate activation of emergency medical services rather than outpatient waiting or self-transport.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Community-acquired pneumonia may present with acute shortness of breath, tachypnea, pleuritic chest pain, and fever.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Persistent dyspnea or pleuritic chest discomfort differentiates lower-tract pneumonia from uncomplicated viral upper respiratory infections.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V021",
+  "claims_count": 6
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How high is your fever, or what temperature have you measured?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

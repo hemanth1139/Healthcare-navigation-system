@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"headache\",\"nausea\",\"dizziness\",\"phonophobia\"],\"severity\":\"moderate\",\"specialists\":[\"Neurologist\",\"General Physician\"],\"message\":\"You described a moderate pulsing headache with mild nausea, dizziness, and sensitivity to noise, but no red‑flag signs like fever, neck stiffness, vision changes, or weakness. A moderate level of care is advised; see a neurologist or general physician within a few days. If you develop severe pain, vision loss, weakness, or confusion, seek urgent care immediately. This is not a diagnosis, and uncertainty remains.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

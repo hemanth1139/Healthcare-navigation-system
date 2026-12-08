@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pain\", \"radiating_arm_pain\", \"sweating\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"You have severe chest pain radiating to your left arm with heavy sweating, which can be a sign of a heart emergency. Please call emergency services now (112 or 108) and do not drive yourself. This is not a diagnosis, but you should seek immediate medical care.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1756,
+  "tokens_out": 428
+}

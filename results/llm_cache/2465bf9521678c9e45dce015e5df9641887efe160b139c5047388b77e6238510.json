@@ -1,0 +1,7 @@
+{
+  "text": "What other symptoms have you noticed besides the sore throat, fatigue, and headache?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1735,
+  "tokens_out": 235
+}

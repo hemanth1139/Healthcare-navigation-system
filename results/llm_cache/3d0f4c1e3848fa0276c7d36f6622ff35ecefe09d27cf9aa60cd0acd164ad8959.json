@@ -1,0 +1,7 @@
+{
+  "text": "If I have a painful leg that feels hot and swollen but I haven't hurt my knee, what tests should my doctor perform to rule out a blood clot?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 230,
+  "tokens_out": 39
+}

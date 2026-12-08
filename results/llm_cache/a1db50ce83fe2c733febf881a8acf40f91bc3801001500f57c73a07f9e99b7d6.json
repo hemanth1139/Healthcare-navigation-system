@@ -1,0 +1,7 @@
+{
+  "text": "Do you hear any wheezing or noisy sounds when you breathe, especially while coughing?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

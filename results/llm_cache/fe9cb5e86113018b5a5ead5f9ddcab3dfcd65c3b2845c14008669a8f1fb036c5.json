@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"inability_to_urinate\", \"bladder_fullness\"],\n  \"severity\": null,\n  \"specialists\": [\"Urologist\"],\n  \"message\": \"You described a sudden, complete inability to urinate with a very full bladder. This can be an acute urinary retention, which requires immediate medical attention. Please go to the nearest emergency department or call emergency services (e.g., 112) right away. This is not a diagnosis, and further evaluation by a urologist is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

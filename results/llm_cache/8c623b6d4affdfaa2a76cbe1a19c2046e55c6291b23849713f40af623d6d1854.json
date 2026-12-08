@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Coverage for Urology and Kidney Treatment: The provided official excerpts do not specifically name \\\"urology procedures\\\" or \\\"kidney treatment.\\\" However, the scheme covers secondary and tertiary hospitalization, major surgeries, and treatments provided at empanelled or government hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"You should verify specific urology or kidney treatment packages directly with the scheme authority or at an empanelled hospital desk.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Coverage Limit: Up to ₹25 lakh per eligible family per year (as announced in August 2026; implementation ongoing).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions: Routine OPD outside packages, Cosmetic procedures, Non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be taken at an empanelled or government hospital to avail cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Helpline for Verification: You can call the official helpline at 1800-425-3993 to confirm if your specific urology or kidney treatment is covered under the current scheme packages.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"(Note: The provided records do not contain information regarding PM-JAY, so details for that scheme have been omitted.)\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V088",
+  "claims_count": 7
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"acid_reflux\", \"burning_chest\", \"burning_upper_abdomen\", \"postprandial_burning\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Gastroenterologist\", \"General Physician\"],\n  \"message\": \"You have had a burning sensation in your upper stomach and chest after heavy meals for three days, which improves when you sit upright and is not accompanied by nausea, vomiting, blood, or breathing problems. This pattern suggests reflux that should be evaluated by a doctor, preferably a gastroenterologist, within the next few days. If the pain becomes severe, you develop vomiting, blood, difficulty swallowing, fever, or any new concerning signs, seek urgent medical care. This is not a diagnosis and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1863,
+  "tokens_out": 609
+}

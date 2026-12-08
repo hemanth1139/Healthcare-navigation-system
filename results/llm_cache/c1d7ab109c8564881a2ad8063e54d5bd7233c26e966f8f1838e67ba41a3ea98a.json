@@ -1,0 +1,7 @@
+{
+  "text": "Why do I feel the need to constantly move around and struggle to stay still when I have sudden, severe side pain that spreads toward my groin?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 235,
+  "tokens_out": 40
+}

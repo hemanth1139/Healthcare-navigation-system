@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\", \"bee_sting\"],\n  \"severity\": null,\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You mentioned difficulty breathing and gasping after a bee sting, which can be a sign of a severe allergic reaction. Please seek emergency medical care right away and call 112 (or your local emergency number). Do not drive yourself. This is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Should I go to the emergency room if I have been taking daily pain relievers and suddenly experience severe stomach pain, fainting, or dark, sticky stools?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 238,
+  "tokens_out": 31
+}

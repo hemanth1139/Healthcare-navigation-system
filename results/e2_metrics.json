@@ -1,0 +1,35 @@
+{
+  "experiment": "E2",
+  "status": "OK",
+  "label_status": "GOLD",
+  "n": 994320,
+  "split": "all",
+  "metrics": {
+    "dominance_pass_rate": {
+      "value": 1.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 800000
+    },
+    "monotonicity_pass_rate": {
+      "value": 1.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 194320
+    },
+    "overall_pass_rate": {
+      "value": 1.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 994320
+    }
+  },
+  "notes": "random_sampled (4 * 200000 = 800000 dominance checks, seed=42); vocab_size=35; counterexamples=0",
+  "errors": []
+}

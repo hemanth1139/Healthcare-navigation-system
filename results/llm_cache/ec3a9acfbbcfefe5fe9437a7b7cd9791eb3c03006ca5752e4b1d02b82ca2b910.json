@@ -1,0 +1,7 @@
+{
+  "text": "Should a sixty-year-old patient receive an additional medication alongside the typical two-drug antibiotic combination to protect against specific bacteria?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 238,
+  "tokens_out": 26
+}

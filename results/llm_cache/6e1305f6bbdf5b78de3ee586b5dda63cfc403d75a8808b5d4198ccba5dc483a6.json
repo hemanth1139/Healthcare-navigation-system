@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance only and does not constitute a diagnosis.\n\n*   **Urgent Evaluation:** Persistent localized abdominal pain accompanied by fever, nausea, or repeated vomiting warrants urgent surgical and imaging evaluation (ultrasound/CT) within 4 to 6 hours to prevent potential rupture [1].\n*   **Red Flags for Emergency Care:** Immediate emergency care is required if the patient exhibits signs of generalized peritonitis (board-like rigidity, involuntary guarding, absent bowel sounds) [3], or signs of urosepsis (tachycardia, hypotension, altered mental status, or elevated serum lactate) [4].\n*   **Atypical Presentations:** Older adults may present with atypical symptoms, such as sudden confusion or generalized weakness, rather than classic localized pain [4].\n*   **Assessment Criteria:** Clinical evaluation for suspected appendicitis may utilize the Alvarado score, which considers factors such as pain migration, nausea/vomiting, localized tenderness, and leukocytosis [1]. \n*   **Dehydration Warning:** If persistent vomiting prevents oral hydration, or if signs of severe dehydration (e.g., lethargy, postural dizziness, minimal urine output) are present, urgent or emergency medical evaluation is required [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1266,
+  "tokens_out": 251
+}

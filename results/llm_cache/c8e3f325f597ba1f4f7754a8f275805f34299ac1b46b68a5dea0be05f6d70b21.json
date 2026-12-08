@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sudden_numbness\", \"weakness\", \"facial_droop\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You described sudden numbness and weakness on one side of your face and arm that began about 20 minutes ago. This could be a sign of a serious condition that needs immediate medical attention. Please seek emergency care right away by calling 112 or 108 and do not drive yourself. This is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

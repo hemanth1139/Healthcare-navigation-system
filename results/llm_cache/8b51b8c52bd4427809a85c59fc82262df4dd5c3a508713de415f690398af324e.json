@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel any pain or pressure in your lower abdomen or back?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1735,
+  "tokens_out": 385
+}

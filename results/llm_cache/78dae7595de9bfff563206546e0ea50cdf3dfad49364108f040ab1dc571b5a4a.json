@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"AB-PMJAY provides cashless secondary and tertiary hospitalization cover up to \\u20b95 lakh per eligible family per year for listed packages.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage is available at empanelled public and private hospitals.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided official scheme records do not explicitly list packages for respiratory hospitalization or pneumonia.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The records mention general coverage for secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official records do not contain specific inclusion or exclusion rules for pneumonia or respiratory conditions beyond stating coverage applies to listed packages.\", \"label\": \"ENTAILED\"}, {\"claim\": \"State-wise implementation may vary.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 658,
+  "tokens_out": 186
+}

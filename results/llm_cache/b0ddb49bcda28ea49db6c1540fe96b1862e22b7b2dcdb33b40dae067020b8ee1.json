@@ -1,0 +1,7 @@
+{
+  "text": "Is the knee pain getting better, staying the same, or getting worse since it started?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1854,
+  "tokens_out": 267
+}

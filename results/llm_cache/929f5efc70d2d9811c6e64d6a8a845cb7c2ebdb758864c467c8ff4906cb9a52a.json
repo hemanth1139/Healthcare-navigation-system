@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** The presence of fever combined with any two of the following—severe headache, stiff neck, or altered sensorium (confusion)—mandates immediate emergency care [1]. Additional critical warning signs include repeated vomiting, photophobia, extreme lethargy, new seizures, or a rapidly spreading non-blanching purpuric rash [1, 2].\n*   **Required Level of Care:** Patients presenting with these symptoms require immediate emergency triage and stabilization [1, 2]. Triage discharge is considered unsafe without diagnostic exclusion when fever co-occurs with neck stiffness, severe headache, repeated vomiting, or altered mental status [2].\n*   **Emergency Navigation:** Suspected cases require immediate navigation to an emergency hospital [2]. Clinical management for suspected cases includes respiratory droplet isolation precautions and aggressive stabilization, such as fluid resuscitation and airway protection if the Glasgow Coma Scale drops to 8 or below [2].\n*   **Differential Considerations:** While classic symptoms suggest bacterial meningitis, fever accompanied by confusion, personality changes, or focal neurological deficits may also suggest viral encephalitis or other intracranial processes, requiring urgent clinical evaluation [1, 3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 915,
+  "tokens_out": 255
+}

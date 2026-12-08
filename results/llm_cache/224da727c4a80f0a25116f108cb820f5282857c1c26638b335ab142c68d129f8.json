@@ -1,0 +1,7 @@
+{
+  "text": "If I am over fifty or a tobacco user, why should I schedule a follow-up lung scan six weeks after recovering from my lung infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 43
+}

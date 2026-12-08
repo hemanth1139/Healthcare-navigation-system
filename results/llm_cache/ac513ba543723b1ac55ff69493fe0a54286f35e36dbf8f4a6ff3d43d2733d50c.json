@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Can you describe the pain level and whether you can bend or straighten the knee?\",\n  \"options\": null,\n  \"symptoms\": [\"knee_injury\", \"knee_swelling\", \"unable_to_walk\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

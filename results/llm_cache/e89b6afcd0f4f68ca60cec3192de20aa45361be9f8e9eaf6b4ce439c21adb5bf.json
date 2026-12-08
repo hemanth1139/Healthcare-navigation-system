@@ -1,0 +1,7 @@
+{
+  "text": "This information is for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Immediate emergency escalation is required if you experience labored breathing, stridor (noisy breathing), drooling, inability to swallow saliva, neck stiffness, confusion, or a non-blanching rash [2, 3, 4].\n*   **Urgent Care Criteria:** Severe unilateral throat pain, fever, trismus (inability to open the mouth), and asymmetric tonsillar swelling require urgent, same-day ENT evaluation [1, 2].\n*   **Safety Precautions:** If you are unable to swallow liquids or feel your breathing is constricted, do not attempt home remedies; seek immediate emergency care, as these symptoms indicate a potential airway emergency [2].\n*   **Routine Care:** For stable patients who can swallow liquids normally and breathe comfortably, symptoms such as mild body aches, fatigue, and low-grade fever are often associated with viral upper respiratory infections, which typically resolve with supportive care (e.g., hydration, rest, lozenges) [3, 4].\n*   **Follow-up:** Outpatient follow-up within 48 to 72 hours is recommended if symptoms worsen, fever persists above 38.5°C for more than 3 days, or pain significantly limits fluid intake [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1300,
+  "tokens_out": 281
+}

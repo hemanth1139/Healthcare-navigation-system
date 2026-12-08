@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The records state that CMCHIS covers secondary and tertiary hospitalization, as well as major surgeries, at empanelled or government hospitals on a cashless basis.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not explicitly name \\\"emergency stroke and neurology hospitalization\\\" or specific neurological packages.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Coverage is up to ₹25 lakh per eligible family per year (as announced in August 2026, with implementation ongoing).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions listed include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Since you reside in Tamil Nadu and your annual income is ₹90,000 (which is below the income ceiling requirement processed via a VAO certificate), you are eligible to apply using your Tamil Nadu ration card, income certificate, and Aadhaar/identity proof at a District Collectorate CMCHIS Kiosk, e-Sevai Centre, or an empanelled hospital desk.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"numbers\",\"rules\"]},{\"claim\":\"Because the official excerpts do not specifically mention stroke or neurology procedures by name, you should verify specific procedure approvals with the scheme authority or the CMCHIS Liaison Officer at an empanelled hospital before treatment.\",\"label\":\"NOT_ENTAILED\",\"added_detail_types\":[\"other\"]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V090",
+  "claims_count": 6
+}

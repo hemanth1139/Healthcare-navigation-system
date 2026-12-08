@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel any numbness, tingling, or loss of feeling in your leg or foot?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1814,
+  "tokens_out": 350
+}

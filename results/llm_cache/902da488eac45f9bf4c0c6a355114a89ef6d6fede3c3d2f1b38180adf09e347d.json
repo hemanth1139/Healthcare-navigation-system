@@ -1,0 +1,7 @@
+{
+  "text": "Should I avoid taking anti-diarrhea medication if I have a fever along with my stomach bug, and is it better to start eating simple items like yogurt or toast right away instead of skipping meals?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 230,
+  "tokens_out": 41
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If my pneumonia severity index is three or higher, what urgent medical interventions and hospital care settings should I expect to receive?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 232,
+  "tokens_out": 28
+}

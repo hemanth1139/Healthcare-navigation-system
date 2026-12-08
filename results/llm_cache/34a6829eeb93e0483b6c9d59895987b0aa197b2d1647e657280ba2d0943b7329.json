@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)**, here are the coverage details regarding your situation:\n\n*   **Coverage Status:** General surgery and major surgeries (which include urgent abdominal hospitalization and related treatment) are covered under CMCHIS, provided the treatment is received at an empanelled or government hospital for cashless benefits.\n*   **Coverage Limits:** The scheme provides coverage up to ₹25 lakh per eligible family per year (as announced in August 2026).\n*   **Exclusions:** Exclusions under CMCHIS include routine outpatient department (OPD) visits outside of packages, cosmetic procedures, and non-approved treatments. \n*   **Eligibility & Application:** As a resident of Tamil Nadu with an annual income of ₹90,000, you are eligible to apply for the scheme. You can obtain an income certificate from the VAO/Tahsildar and complete biometric enrollment at a District CMCHIS Enrollment Kiosk, e-Sevai Centre, or through the CMCHIS Liaison Officer at an empanelled hospital.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 867,
+  "tokens_out": 232
+}

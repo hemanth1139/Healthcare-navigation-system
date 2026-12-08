@@ -1,0 +1,7 @@
+{
+  "text": "What papers do I need to bring when I go to my district hospital to apply for the Nalam 360 annual check-up?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 172,
+  "tokens_out": 29
+}

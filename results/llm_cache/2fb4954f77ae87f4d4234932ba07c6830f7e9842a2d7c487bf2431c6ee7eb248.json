@@ -1,0 +1,7 @@
+{
+  "text": "If I am a woman past menopause dealing with frequent bladder infections, can using a topical hormone treatment help stop them from coming back?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 205,
+  "tokens_out": 26
+}

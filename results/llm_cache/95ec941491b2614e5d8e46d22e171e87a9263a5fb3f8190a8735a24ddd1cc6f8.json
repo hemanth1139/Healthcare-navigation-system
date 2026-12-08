@@ -1,0 +1,7 @@
+{
+  "text": "Should I take pills to kill bacteria if I have the flu, or are there specific groups who need prescription medicine to fight the virus early on?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 220,
+  "tokens_out": 27
+}

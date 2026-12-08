@@ -1,0 +1,7 @@
+{
+  "text": "Are newborns delivered at approved Tamil Nadu government health centers automatically qualified to receive the Amma Baby Care Kit?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 146,
+  "tokens_out": 21
+}

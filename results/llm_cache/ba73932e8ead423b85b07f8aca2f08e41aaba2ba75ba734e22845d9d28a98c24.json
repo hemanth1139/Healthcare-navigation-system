@@ -1,0 +1,7 @@
+{
+  "text": "If my toddler is struggling to nurse or seems unusually drowsy, should I take them to the emergency room right away?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 37
+}

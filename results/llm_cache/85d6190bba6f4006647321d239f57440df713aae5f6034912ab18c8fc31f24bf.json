@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"Your sudden, severe headache that started instantly while lifting a box is a warning sign that needs immediate medical attention. Please call emergency services (112 or 108) right away and go to the nearest emergency department. Do not drive yourself. This is not a diagnosis, and further evaluation is required.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

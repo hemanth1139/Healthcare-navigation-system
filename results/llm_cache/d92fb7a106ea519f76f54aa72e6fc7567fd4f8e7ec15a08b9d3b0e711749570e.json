@@ -1,0 +1,7 @@
+{
+  "text": "If I had my tonsils removed a week ago and notice a small amount of blood when I spit, should I go to the emergency room to have a specialist check for a serious bleed?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 224,
+  "tokens_out": 24
+}

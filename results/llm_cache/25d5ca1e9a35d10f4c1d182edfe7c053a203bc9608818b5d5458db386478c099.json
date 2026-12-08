@@ -1,0 +1,7 @@
+{
+  "text": "If I am experiencing a fever along with sharp discomfort in my lower left side, is it likely that I have a diverticulitis infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 215,
+  "tokens_out": 28
+}

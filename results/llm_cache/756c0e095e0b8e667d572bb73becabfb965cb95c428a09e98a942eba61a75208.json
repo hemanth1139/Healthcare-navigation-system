@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"cold_sweat\", \"nausea\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"Your chest feels squeezed and heavy, you have cold sweats and feel nauseous. These signs can indicate a serious condition that needs immediate attention. Please call emergency services (e.g., 112) right away or have someone take you to the nearest emergency department. Do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

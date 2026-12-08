@@ -1,0 +1,7 @@
+{
+  "text": "What documents does the Nammai Kaakkum 48 program require to process and approve my medical bills?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 100,
+  "tokens_out": 23
+}

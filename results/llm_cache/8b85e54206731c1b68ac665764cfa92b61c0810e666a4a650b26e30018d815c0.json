@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Mild, non-traumatic shoulder discomfort without red flags is classified as ROUTINE care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Seek urgent evaluation if you experience sudden inability to abduct the arm, acute dislocation, fever, joint redness, warmth, or persistent sleep disturbance.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Emergency care is required for an acutely painful, swollen, warm joint accompanied by fever or an inability to bear weight.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Clinicians must ensure that left shoulder pain is movement-reproducible musculoskeletal strain rather than referred cardiac or diaphragmatic issues.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The absence of fever, joint warmth, and erythema helps differentiate simple overuse strain from infectious processes like septic arthritis.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For mild musculoskeletal strain, management may include relative load pacing, gentle range-of-motion exercises, and NSAIDs.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"GP reassessment is recommended if symptoms fail to improve after 2 to 4 weeks or if new symptoms such as arm numbness or fever develop.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V067",
+  "claims_count": 7
+}

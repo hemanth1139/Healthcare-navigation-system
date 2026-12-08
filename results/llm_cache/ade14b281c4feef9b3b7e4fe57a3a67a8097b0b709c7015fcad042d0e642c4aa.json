@@ -1,0 +1,7 @@
+{
+  "text": "Should I rely solely on this digital assessment tool, or is it still necessary for me to be evaluated face-to-face by a medical professional?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 233,
+  "tokens_out": 30
+}

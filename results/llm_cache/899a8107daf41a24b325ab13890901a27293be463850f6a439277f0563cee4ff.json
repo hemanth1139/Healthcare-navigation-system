@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\", \"gasping\"],\n  \"severity\": null,\n  \"specialists\": [\"Pulmonologist\"],\n  \"message\": \"You are experiencing severe shortness of breath and gasping for air at rest, which can be life‑threatening. Please call emergency services (112 or 108) right away and do not drive yourself. This is not a diagnosis, and urgent medical evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

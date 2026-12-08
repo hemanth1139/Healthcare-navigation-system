@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"facial_droop\",\"slurred_speech\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms could indicate a serious medical emergency. Please seek immediate medical attention by calling emergency services (112 or 108) and do not drive yourself. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1735,
+  "tokens_out": 165
+}

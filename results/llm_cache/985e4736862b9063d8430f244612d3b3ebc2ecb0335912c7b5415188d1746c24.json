@@ -1,0 +1,7 @@
+{
+  "text": "Do you feel pain when eating or swallowing solid foods?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1800,
+  "tokens_out": 379
+}

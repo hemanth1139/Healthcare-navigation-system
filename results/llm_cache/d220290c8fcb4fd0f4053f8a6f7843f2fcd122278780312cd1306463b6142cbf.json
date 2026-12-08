@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"body_aches\", \"fatigue\", \"stuffy_nose\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You have a mild fever, body aches, fatigue, and a stuffy nose that started yesterday and are able to drink fluids and breathe normally. This pattern suggests a mild viral illness that can usually be managed at home with rest, hydration, and over‑the‑counter relief if needed. If your fever rises above 101°F, you develop a cough, shortness of breath, worsening pain, or any new concerning symptoms, seek medical care promptly. This is not a diagnosis, and if symptoms persist beyond a few days, consider seeing a general physician.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1817,
+  "tokens_out": 574
+}

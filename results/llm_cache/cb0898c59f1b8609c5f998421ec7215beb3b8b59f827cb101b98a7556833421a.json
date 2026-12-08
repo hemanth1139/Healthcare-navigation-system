@@ -1,0 +1,7 @@
+{
+  "text": "What is the total annual medical coverage amount provided for an elderly family unit under the Ayushman Vay Vandana Card program?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 148,
+  "tokens_out": 25
+}

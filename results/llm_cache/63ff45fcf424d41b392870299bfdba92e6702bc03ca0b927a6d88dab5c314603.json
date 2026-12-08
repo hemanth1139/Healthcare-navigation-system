@@ -1,0 +1,6 @@
+{
+  "text": "At what point should I seek urgent medical help if I am experiencing severe discomfort, persistent throwing up that prevents me from drinking fluids, or a very high temperature accompanied by shivering?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

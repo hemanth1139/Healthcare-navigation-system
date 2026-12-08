@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"right_temple_headache\",\"headache\",\"nausea\",\"photophobia\"],\"severity\":\"moderate\",\"specialists\":[\"Neurologist\"],\"message\":\"You’re experiencing a throbbing headache on the right temple with nausea and sensitivity to light, typical of a migraine. This level of pain and its impact on daily life suggests you should see a doctor within a few days. If the headache suddenly worsens, you develop vision changes, vomiting, or feel faint, seek urgent care. This is not a diagnosis, and further evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

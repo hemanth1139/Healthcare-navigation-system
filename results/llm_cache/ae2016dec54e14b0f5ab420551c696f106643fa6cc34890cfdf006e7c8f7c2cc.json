@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"shortness_of_breath\", \"throat_tightness\", \"facial_swelling\", \"bee_sting\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [],\n  \"message\": \"You may be experiencing a severe allergic reaction. Please seek emergency medical care right now and call 112 (or 108 in India). Do not drive yourself and try to stay calm while waiting for help.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1721,
+  "tokens_out": 253
+}

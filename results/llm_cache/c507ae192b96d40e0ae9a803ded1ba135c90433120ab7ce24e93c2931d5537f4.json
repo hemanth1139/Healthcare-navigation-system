@@ -1,0 +1,7 @@
+{
+  "text": "* **Level of Care & Red-Flag Warnings:** Acute urinary retention (AUR) is a urological emergency requiring immediate emergency department care [1]. Red flags include a sudden, painful, complete inability to pass urine with a distended, palpable suprapubic bladder, zero urine output for 8 to 12 hours or longer, burstingly full bladder sensation, painful suprapubic swelling, and futile straining [1]. Painless AUR accompanied by bilateral leg weakness, saddle sensory loss, or fecal incontinence indicates acute cauda equina syndrome requiring emergency spine MRI [1].\n* **Management & Interventions:** Immediate aseptic urethral Foley catheterization (or ultrasound-guided suprapubic cystostomy if urethral passage fails) achieves rapid bladder decompression and symptom relief [1]. Initial drained urine volume must be accurately documented, and patients require monitoring for post-obstructive diuresis (>200 mL/hour for 2 consecutive hours) to prevent hypovolemia [1]. \n* **Contraindications & Evaluations:** Suspected urethral trauma—indicated by blood at the urethral meatus, perineal hematoma, or pelvic fracture—is an absolute contraindication to blind urethral catheterization prior to retrograde urethrography [3]. Baseline emergency labs should include serum creatinine, electrolytes, urinalysis, and urine culture to screen for obstructive renal dysfunction and infection [3].\n\n*Disclaimer: This is clinical reference guidance, not a diagnosis.*",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.0,
+  "tokens_in": 1276,
+  "tokens_out": 297
+}

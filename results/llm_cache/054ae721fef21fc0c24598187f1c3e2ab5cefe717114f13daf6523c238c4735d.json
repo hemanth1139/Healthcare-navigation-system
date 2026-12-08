@@ -1,0 +1,6 @@
+{
+  "text": "If I am being considered for a clot-busting medication, what is the maximum safe level my blood pressure needs to be kept at, and which specific medications are used to control it?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

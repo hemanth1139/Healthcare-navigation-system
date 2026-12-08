@@ -1,0 +1,7 @@
+{
+  "text": "If I am sent home with a tube to drain my bladder, how soon should I see a specialist to try removing it, and what health issues would require me to stay in the hospital instead?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 234,
+  "tokens_out": 37
+}

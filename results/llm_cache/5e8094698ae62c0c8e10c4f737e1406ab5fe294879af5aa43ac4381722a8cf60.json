@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"burning_urination\",\"urinary_urgency\"],\"severity\":\"moderate\",\"specialists\":[\"General Physician\",\"Urologist\"],\"message\":\"You mentioned a stinging sensation when urinating and a frequent urge to pee that started two days ago, with no fever, blood, or flank pain. This pattern is often seen in a urinary tract infection, so it would be wise to see a doctor within a few days for evaluation and possible treatment. If you develop fever, flank pain, blood in the urine, or worsening symptoms, seek urgent care. This is not a diagnosis, and uncertainty remains.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

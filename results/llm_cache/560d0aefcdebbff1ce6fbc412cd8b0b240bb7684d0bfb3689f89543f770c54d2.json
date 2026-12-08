@@ -1,0 +1,7 @@
+{
+  "text": "If my throat hurts more, my temperature remains high for over three days, or I cannot drink enough liquids, when should I see my doctor?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 226,
+  "tokens_out": 22
+}

@@ -1,0 +1,5 @@
+{
+  "text": "). Let's use INSUFFICIENT_INFORMATION since key target beneficiary attributes (pregnancy_status, age)",
+  "model": "gemini-3.6-flash",
+  "temperature": 0.0
+}

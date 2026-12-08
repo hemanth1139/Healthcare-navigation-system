@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"breathlessness\", \"nausea\"],\n  \"severity\": null,\n  \"specialists\": [\"Cardiologist\"],\n  \"message\": \"Your chest pressure, shortness of breath, and feeling nauseated are concerning signs that could indicate a serious condition. Please seek emergency medical care right away and call 112 (or your local emergency number). Do not drive yourself or wait for someone else to take you. This advice is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

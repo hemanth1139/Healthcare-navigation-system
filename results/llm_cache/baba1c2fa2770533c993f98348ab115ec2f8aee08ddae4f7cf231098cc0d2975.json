@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"difficulty_swallowing\", \"fever\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"ENT Specialist\", \"General Physician\"],\n  \"message\": \"You have severe left‑sided throat pain, fever, and trouble swallowing food and drinks. Because these symptoms can indicate a serious throat infection that may worsen quickly, it’s important to be evaluated by a healthcare professional today. If you develop worsening difficulty breathing, inability to swallow saliva, or notice swelling that makes breathing hard, seek emergency care right away. This advice is not a diagnosis, and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

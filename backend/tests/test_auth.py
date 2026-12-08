@@ -6,7 +6,7 @@ password reset, email verification, and route security.
 
 import pytest
 import uuid
-from unittest.mock import patch, MagicMock
+from unittest.mock import AsyncMock, patch, MagicMock
 from httpx import AsyncClient, ASGITransport
 from app.main import app
 
@@ -75,20 +75,24 @@ async def test_complete_auth_lifecycle_and_security():
         refreshed_access = res_refresh.json()["tokens"]["accessToken"]
         refreshed_refresh = res_refresh.json()["tokens"]["refreshToken"]
 
-        # 8. Forgot password endpoint
-        res_forgot = await ac.post("/api/v1/auth/forgot-password", json={"email": email})
+        # 8. Forgot password endpoint (mock outbound SMTP for offline test isolation)
+        with patch("app.utils.email.aiosmtplib.send", new_callable=AsyncMock):
+            res_forgot = await ac.post("/api/v1/auth/forgot-password", json={"email": email})
         assert res_forgot.status_code == 200
         assert "password reset link" in res_forgot.json()["message"]
 
-        # 9. Google OAuth Login for new user (mocking external Google Tokeninfo API)
+        # 9. Google OAuth Login for new user (mocking external Google Tokeninfo API with expected audience)
+        from app.config import settings as app_settings
+        test_client_id = app_settings.GOOGLE_CLIENT_ID or "test-google-client-id.apps.googleusercontent.com"
         mock_google_info = {
             "sub": f"google_sub_{rand_id}",
             "email": f"google_{rand_id}@gmail.com",
             "name": "Google Authenticated Patient",
             "email_verified": True,
+            "aud": test_client_id,
         }
 
-        with patch("httpx.AsyncClient.get") as mock_get:
+        with patch.object(app_settings, "GOOGLE_CLIENT_ID", test_client_id), patch("httpx.AsyncClient.get") as mock_get:
             mock_res = MagicMock()
             mock_res.status_code = 200
             mock_res.json.return_value = mock_google_info
@@ -109,8 +113,9 @@ async def test_complete_auth_lifecycle_and_security():
             "email": email,  # same email as registered user above
             "name": "Linked Patient",
             "email_verified": True,
+            "aud": test_client_id,
         }
-        with patch("httpx.AsyncClient.get") as mock_get:
+        with patch.object(app_settings, "GOOGLE_CLIENT_ID", test_client_id), patch("httpx.AsyncClient.get") as mock_get:
             mock_res = MagicMock()
             mock_res.status_code = 200
             mock_res.json.return_value = mock_existing_google

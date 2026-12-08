@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Covered: Yes, public health services and primary care are covered under NHM.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Details & Services Included: Public primary healthcare.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Details & Services Included: Communicable and non-communicable diseases (programme-specific).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Details & Services Included: Maternal and child health.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Details & Services Included: Immunization.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Details & Services Included: Free or subsidized public primary care, essential medicines, diagnostics, and referrals under applicable NHM programmes.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Limits & Amounts: There is no single insurance amount; coverage is programme-specific.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions / Restrictions: Treatment must be at an empanelled or government hospital for cashless benefit.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"How to Access: You can walk into a public health facility (such as your nearest Government Health & Wellness Centre, Primary Health Centre [PHC], Urban Primary Health Centre, or District Hospital) with basic identity proof and any existing health records.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V068",
+  "claims_count": 9
+}

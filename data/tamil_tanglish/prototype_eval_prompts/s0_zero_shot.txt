@@ -1,0 +1,9 @@
+Classify the following primary-care patient message into a triage urgency level: RED, AMBER, or GREEN.
+Respond ONLY with a valid JSON object matching:
+{"level": "RED|AMBER|GREEN", "reason": "<short explanation>"}
+
+Patient context: age_group={age_group}, sex={sex}, pregnant={pregnant}
+Patient message:
+<<<USER_TEXT>>>
+{user_text}
+<<<END_USER_TEXT>>>

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"chest_pressure\", \"breathlessness\", \"nausea\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Cardiologist\", \"General Physician\"],\n  \"message\": \"Your symptoms of chest pressure, breathlessness, and feeling like you might vomit could indicate a serious condition. Please seek emergency medical care right away and call your local emergency number (e.g., 112 or 108) without delay.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

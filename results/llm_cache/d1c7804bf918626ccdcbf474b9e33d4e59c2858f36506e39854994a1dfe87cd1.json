@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"How bad are the body aches, and are they affecting your sleep or daily activities?\",\"options\":null,\"symptoms\":[\"fever\",\"body_aches\",\"fatigue\",\"stuffy_nose\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1754,
+  "tokens_out": 409
+}

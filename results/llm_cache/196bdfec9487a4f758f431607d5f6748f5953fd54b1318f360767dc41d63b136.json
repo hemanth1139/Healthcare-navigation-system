@@ -1,0 +1,7 @@
+{
+  "text": "Is there any numbness, tingling, or a feeling of pins‑and‑needles around your knee or calf?",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

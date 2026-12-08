@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"breathing_problems\",\"bee_sting\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You are experiencing severe breathing difficulty after a bee sting, which can be life‑threatening. Please seek emergency care immediately—call 112 or 108 right away and do not drive yourself. This is not a diagnosis, and urgent medical evaluation is needed to rule out anaphylaxis. If you feel your breathing gets worse or you develop swelling of the face or throat, go to the nearest emergency department right now.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

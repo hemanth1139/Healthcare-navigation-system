@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Has the sore throat changed or gotten worse since it started?\",\"options\":null,\"symptoms\":[\"sore_throat\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1704,
+  "tokens_out": 329
+}

@@ -1,0 +1,6 @@
+{
+  "text": "If I am being evaluated for a lung infection outside of a medical facility and cannot get a lab test for nitrogen levels, which four health factors should be used to determine if I need to be admitted?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

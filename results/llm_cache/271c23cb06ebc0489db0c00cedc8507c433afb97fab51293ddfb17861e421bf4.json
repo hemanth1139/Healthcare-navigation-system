@@ -1,0 +1,6 @@
+{
+  "text": "If I have a chest cold that started with a runny nose and now I have a lingering cough with some chest soreness and phlegm, how long should I expect this illness to last?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

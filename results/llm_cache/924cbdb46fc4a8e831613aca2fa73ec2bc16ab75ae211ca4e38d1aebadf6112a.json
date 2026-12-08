@@ -1,0 +1,7 @@
+{
+  "text": "How high has your fever been, and is it affecting your sleep or daily activities?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1847,
+  "tokens_out": 186
+}

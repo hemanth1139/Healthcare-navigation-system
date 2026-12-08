@@ -1,0 +1,7 @@
+{
+  "text": "If a person over sixty-five experiences a sudden collapse or feels lightheaded, what underlying health issues should be checked for immediately?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 247,
+  "tokens_out": 26
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you feel any chest pain spreading to your arm or jaw?\",\"options\":null,\"symptoms\":[\"persistent_wet_cough\",\"fever\",\"shortness_of_breath\",\"chest_discomfort\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

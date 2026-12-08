@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you’re sharing this. Are you experiencing any severe breathlessness at rest or a tight, painful chest?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

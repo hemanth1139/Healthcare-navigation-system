@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a diagnosis.\n\n*   **Diagnostic Considerations:** Under ICHD-3 criteria, migraine is characterized by recurrent 4–72 hour attacks involving at least two of the following: unilateral location, pulsating quality, moderate-to-severe intensity, or worsening with exertion [1]. Associated features include nausea/vomiting or combined photophobia and phonophobia [1]. Tension-type headaches are typically bilateral, non-pulsating, and lack nausea/vomiting [1].\n*   **Red-Flag Warnings:** Primary headache diagnosis requires the absence of \"thunderclap\" onset, fever, neck stiffness, papilledema, and focal neurological weakness [2]. Additional red flags requiring further investigation include headaches that worsen steadily over weeks, are exacerbated by coughing or recumbency, or are accompanied by morning vomiting [2].\n*   **Urgency Stratification:** Hemodynamically stable patients presenting with symptoms consistent with migraine and lacking the aforementioned red flags are categorized as NON_URGENT [2].\n*   **Age-Specific Guidance:** For patients aged ≥50, new-onset headaches require urgent evaluation for giant cell arteritis, particularly if accompanied by scalp tenderness, jaw claudication, or vision loss [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 782,
+  "tokens_out": 262
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Is it necessary to get an MRI scan for my sudden lower back pain that has been bothering me for less than a month and a half without any other health warning signs?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 214,
+  "tokens_out": 33
+}

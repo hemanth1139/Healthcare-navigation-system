@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"knee_pain\", \"knee_swelling\", \"knee_redness\", \"knee_hot\", \"unable_to_bear_weight\"],\n  \"severity\": null,\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You reported a high fever together with a hot, red, swollen right knee that you cannot bear weight on. This combination can indicate a serious joint infection and needs immediate medical attention. Please go to the nearest emergency department right away or call 112 (or 108 in India) for urgent care. This is not a diagnosis, and further evaluation by a doctor is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1837,
+  "tokens_out": 727
+}

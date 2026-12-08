@@ -1,0 +1,7 @@
+{
+  "text": "Could you tell me if a burning sensation behind the breastbone and sour liquid coming up after eating spicy or late meals, which gets worse when lying down, sounds like typical acid reflux?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 236,
+  "tokens_out": 37
+}

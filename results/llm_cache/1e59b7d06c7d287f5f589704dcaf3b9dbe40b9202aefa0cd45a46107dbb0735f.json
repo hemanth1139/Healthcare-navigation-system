@@ -1,0 +1,7 @@
+{
+  "text": "Are you experiencing vomiting, feeling faint, or any confusion right now?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 172
+}

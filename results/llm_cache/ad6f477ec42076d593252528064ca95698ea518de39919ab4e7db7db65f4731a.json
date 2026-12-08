@@ -1,0 +1,7 @@
+{
+  "text": "Got it. How often does the heartburn occur and how would you describe its intensity?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1771,
+  "tokens_out": 221
+}

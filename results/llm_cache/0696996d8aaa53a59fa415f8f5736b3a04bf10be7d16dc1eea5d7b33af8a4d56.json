@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"throat_pain\",\"difficulty_swallowing\",\"drooling\",\"shortness_of_breath\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms suggest a possible airway blockage. Please seek emergency care immediately—call 112 or 108 right now and do not drive yourself. This is not a diagnosis, but urgent medical attention is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

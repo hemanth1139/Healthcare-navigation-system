@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Cardiac Red Flags:** Immediate emergency care is required if symptoms escalate to include crushing chest pressure, radiation to the arm or jaw, sweating, or breathlessness [1, 2].\n*   **Triage Status:** Uncomplicated postprandial heartburn in a low-risk adult (45 years old) who explicitly denies cardiac red flags (dizziness, sweating, dyspnea, or radiation) is triaged as non-urgent outpatient care [1].\n*   **Clinical Differentiation:** Because myocardial ischemia can mimic indigestion, clinicians must confirm the absence of exertional triggers and cardiac red flags before attributing symptoms to GERD [1].\n*   **Management and Escalation:** Lifestyle modifications include elevating the head of the bed, avoiding recumbency for 2–3 hours after meals, and limiting dietary triggers [2]. Urgent medical evaluation is required for \"alarm\" symptoms, including progressive dysphagia, persistent vomiting, unexplained anemia, unintentional weight loss, or dark tarry stools [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 771,
+  "tokens_out": 222
+}

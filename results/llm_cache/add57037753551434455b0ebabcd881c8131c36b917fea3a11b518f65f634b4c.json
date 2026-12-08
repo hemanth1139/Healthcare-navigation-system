@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a diagnosis or medical advice.\n\n*   **Cardiac Red Flags:** Immediate emergency care is required if symptoms escalate to include crushing chest pressure, radiation to the arm or jaw, sweating, breathlessness, or dizziness [1, 2].\n*   **Triage Status:** Uncomplicated postprandial heartburn in a low-risk adult that explicitly lacks cardiac red flags (exertional triggers, radiation, dyspnea, or diaphoresis) is triaged as non-urgent outpatient care [1].\n*   **Clinical Evaluation:** While symptom relief from antacids does not rule out cardiac issues, adults aged 50 or older, or those with risk factors such as diabetes, smoking, or hypertension, require a 12-lead ECG before a GERD diagnosis is considered [1].\n*   **Management & Escalation:** Lifestyle modifications include elevating the head of the bed, smaller meals, and avoiding dietary triggers [2]. Urgent medical evaluation is necessary for \"alarm\" symptoms, including progressive difficulty swallowing, persistent vomiting, unexplained weight loss, anemia, or dark tarry stools [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 771,
+  "tokens_out": 238
+}

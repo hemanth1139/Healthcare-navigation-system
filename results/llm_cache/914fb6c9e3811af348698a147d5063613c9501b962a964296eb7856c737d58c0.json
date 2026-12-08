@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"headache\",\"stiff_neck\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You should seek emergency care right away. Call 112 or 108 and go to the nearest emergency department. Do not drive yourself. This is not a diagnosis, but the combination of fever, headache, and a stiff neck can be serious. If you develop breathing trouble, severe pain, or confusion, seek help immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1742,
+  "tokens_out": 327
+}

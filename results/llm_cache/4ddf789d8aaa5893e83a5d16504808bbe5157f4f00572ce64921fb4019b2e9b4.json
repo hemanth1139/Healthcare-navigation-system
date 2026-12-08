@@ -1,0 +1,7 @@
+{
+  "text": "Should I take ibuprofen for my high temperature and vomiting while I am being treated for a kidney infection?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 214,
+  "tokens_out": 20
+}

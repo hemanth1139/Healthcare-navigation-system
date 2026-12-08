@@ -1,0 +1,7 @@
+{
+  "text": "I’m glad you shared that—can you describe the color and amount of the mucus you’re coughing up?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

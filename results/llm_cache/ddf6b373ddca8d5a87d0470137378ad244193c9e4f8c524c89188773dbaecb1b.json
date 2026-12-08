@@ -1,0 +1,7 @@
+{
+  "text": "This information is for clinical reference guidance and does not constitute a diagnosis. Based on the provided guidelines, please note the following:\n\n*   **Emergency Red Flags:** Any patient experiencing noisy, labored breathing, inspiratory stridor, or an inability to swallow saliva requires immediate emergency care (call 108 or 112) [1]. Similarly, severe respiratory distress—defined as gasping for air, inability to speak full sentences, cyanosis, or confusion—mandates immediate emergency intervention [3].\n*   **Airway Safety:** Attempting home remedies or waiting for care when breathing feels constricted is strictly unsafe and may delay life-saving airway management [1].\n*   **Urgent Evaluation:** Patients with severe throat pain, trismus (inability to open the mouth), or fever who are currently able to breathe and swallow saliva require urgent, same-day specialist evaluation [1, 2].\n*   **Additional Considerations:** If symptoms include syncope (fainting) or severe abdominal pain, immediate evaluation is required to rule out life-threatening conditions such as ruptured ectopic pregnancy or other acute abdominal emergencies [4].\n\n**If you are struggling to breathe, seek emergency medical care immediately.**",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1297,
+  "tokens_out": 248
+}

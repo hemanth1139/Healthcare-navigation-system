@@ -1,0 +1,7 @@
+{
+  "text": "If I am sent home with a diagnosis of a common migraine, what specific warning signs should prompt me to seek immediate medical attention?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 36
+}

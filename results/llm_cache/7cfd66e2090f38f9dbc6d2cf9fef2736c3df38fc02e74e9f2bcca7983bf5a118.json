@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"fever\", \"muffled_voice\", \"dysphagia\", \"dyspnea\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You have trouble breathing and cannot swallow saliva, which can be life‑threatening. Please seek emergency medical care right now and call 112 (or your local emergency number). Do not drive yourself. This is not a diagnosis, and further evaluation is urgently needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1776,
+  "tokens_out": 314
+}

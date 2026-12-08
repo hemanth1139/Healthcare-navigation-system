@@ -1,0 +1,6 @@
+{
+  "text": "If I am currently receiving cancer treatment and develop a temperature of 100.4 degrees or higher, should I seek urgent care for intravenous medication even if I do not have typical symptoms like a cough or visible infection?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

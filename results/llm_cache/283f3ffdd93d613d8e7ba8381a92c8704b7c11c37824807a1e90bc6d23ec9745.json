@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"throat_pain\",\"difficulty_swallowing\",\"fever\",\"swollen_neck_glands\",\"ear_ache\"],\"severity\":\"moderate\",\"specialists\":[\"ENT Specialist\",\"General Physician\"],\"message\":\"You report severe throat pain on the left side, difficulty swallowing food and drinks, fever, swollen neck glands, and ear ache. This suggests a possible throat infection or abscess that should be evaluated by an ENT specialist within a few days. If you develop trouble breathing, severe pain spreading to the face or jaw, high fever, or worsening swallowing, seek urgent care. This is not a diagnosis, and further evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

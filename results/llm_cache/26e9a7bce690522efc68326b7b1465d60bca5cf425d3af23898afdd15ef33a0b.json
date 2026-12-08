@@ -1,0 +1,7 @@
+{
+  "text": "To qualify for financial assistance under the Rashtriya Arogya Nidhi program, must my household be officially classified as below the poverty line?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 153,
+  "tokens_out": 31
+}

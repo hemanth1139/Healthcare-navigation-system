@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Thanks for sharing. When did you first notice the ache?\",\"options\":null,\"symptoms\":[\"shoulder_ache\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1704,
+  "tokens_out": 710
+}

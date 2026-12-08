@@ -1,0 +1,7 @@
+{
+  "text": "What tests should be ordered right away for a fifty-year-old experiencing a newly developed head pain accompanied by jaw fatigue, scalp soreness, and blurry eyesight?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 32
+}

@@ -1,0 +1,7 @@
+{
+  "text": "How often do you need to urinate and do you feel you empty your bladder completely each time?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1804,
+  "tokens_out": 571
+}

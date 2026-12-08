@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **National Health Mission (NHM)**, here are the details regarding your public health services coverage:\n\n* **Scheme Name:** National Health Mission (NHM)\n* **Coverage of Public Health Services:** The scheme covers maternal and child health, immunization, communicable diseases, non-communicable diseases, and public primary healthcare. \n* **Coverage Details and Limits:** \n  * Coverage is programme-specific, and there is no single insurance amount.\n  * Cashless benefits are available when treatment is received at an empanelled or government hospital.\n* **Exclusions:** The provided records do not list any specific exclusions for body aches and fever under public primary healthcare or communicable/non-communicable disease services.\n* **How to Access Services:** You can walk in to your nearest Government Health & Wellness Centre, Primary Health Centre (PHC), Urban Primary Health Centre, or District Hospital in Tamil Nadu, carrying basic identity proof and any existing health records.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 806,
+  "tokens_out": 207
+}

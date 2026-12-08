@@ -1,0 +1,7 @@
+{
+  "text": "If a senior citizen suddenly starts losing their balance or tumbling, what underlying health issues should a doctor investigate, particularly if they are on blood thinners?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 243,
+  "tokens_out": 29
+}

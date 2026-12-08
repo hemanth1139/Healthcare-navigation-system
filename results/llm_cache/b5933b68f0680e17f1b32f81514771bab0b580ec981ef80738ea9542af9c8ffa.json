@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You reported a mild ache at the back of your head that started this morning, without fever, nausea, sound sensitivity, or neurological signs, and it hasn’t interfered with your work. This pattern suggests a low‑risk headache that can be evaluated by a general physician, and you can monitor it at home. If the pain suddenly worsens, spreads, or you develop new symptoms like visual changes, vomiting, or weakness, seek urgent care. Please note this is not a diagnosis and further evaluation may be needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1849,
+  "tokens_out": 609
+}

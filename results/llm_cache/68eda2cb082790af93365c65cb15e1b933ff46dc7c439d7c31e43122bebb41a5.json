@@ -1,0 +1,7 @@
+{
+  "text": "Should a pregnant woman go to the hospital right away if she has painful urination along with shaking chills and persistent throwing up?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 213,
+  "tokens_out": 24
+}

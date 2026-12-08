@@ -11,6 +11,37 @@ from app.main import app
 pytestmark = pytest.mark.asyncio
 
 
+@pytest.fixture(autouse=True)
+def _mock_external_maps(monkeypatch):
+    """Prevent external Nominatim / Overpass / OSRM network timeouts during offline DB hospital tests."""
+    from app.utils.maps import NominatimService, OpenStreetMapService, OSRMService
+
+    district_coords = {
+        "coimbatore": {"latitude": 11.0016, "longitude": 76.9629},
+        "madurai": {"latitude": 9.9252, "longitude": 78.1198},
+        "salem": {"latitude": 11.6643, "longitude": 78.1460},
+        "tiruchirappalli": {"latitude": 10.7905, "longitude": 78.7047},
+        "vellore": {"latitude": 12.9165, "longitude": 79.1325},
+    }
+
+    async def _fast_geocode(address: str):
+        low = (address or "").lower()
+        for k, v in district_coords.items():
+            if k in low:
+                return v
+        return None
+
+    async def _no_overpass(*args, **kwargs):
+        return []
+
+    async def _fast_osrm(hospitals, *args, **kwargs):
+        return hospitals
+
+    monkeypatch.setattr(NominatimService, "geocode", _fast_geocode)
+    monkeypatch.setattr(OpenStreetMapService, "search_hospitals", _no_overpass)
+    monkeypatch.setattr(OSRMService, "attach_travel_times", _fast_osrm)
+
+
 async def _get_auth_headers(ac: AsyncClient) -> dict:
     """Helper to register/login a user and get auth header."""
     import uuid
@@ -170,22 +201,17 @@ async def test_tamil_nadu_districts_discovery(db_session: AsyncSession):
 
 
 async def test_gps_outside_tamil_nadu_safety(db_session: AsyncSession):
-    """Verify that coordinates outside Tamil Nadu (e.g. Delhi) are safely handled and return only Tamil Nadu hospitals."""
+    """Verify that coordinates outside Tamil Nadu (e.g. Delhi) are rejected cleanly with 404 (app/services/hospital_service.py boundary check)."""
     await _ensure_sample_hospitals(db_session)
     async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as ac:
         headers = await _get_auth_headers(ac)
 
-        # Delhi coordinates (28.6139, 77.2090)
+        # Delhi coordinates (28.6139, 77.2090) lie outside Tamil Nadu bounding box (8.0..13.75, 76.0..80.4)
         payload = {
             "latitude": 28.6139,
             "longitude": 77.2090,
             "maxDistanceKm": 50.0
         }
         res = await ac.post("/api/v1/hospitals/nearby", json=payload, headers=headers)
-        assert res.status_code == 200
-        data_out = res.json()
-        hospitals = data_out.get("hospitals", data_out) if isinstance(data_out, dict) else data_out
-        # Should return Chennai/TN hospitals with zero out-of-state records
-        assert len(hospitals) >= 1
-        for h in hospitals:
-            assert h.get("state") == "Tamil Nadu"
+        assert res.status_code == 404
+        assert "outside tamil nadu" in res.text.lower()

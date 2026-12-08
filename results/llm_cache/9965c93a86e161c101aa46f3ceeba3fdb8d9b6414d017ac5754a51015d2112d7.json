@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The symptoms described—substernal chest pressure lasting longer than 10–15 minutes, radiation to the left arm, cold diaphoresis (sweating), and shortness of breath—are identified as hallmark warning signs of acute coronary syndrome (ACS) and myocardial ischemia [1, 3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"These symptoms are classified as Priority 1 EMERGENCY, requiring immediate cardiac monitoring and resuscitation bay care [2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients presenting with these red flags must not drive themselves; immediate activation of emergency medical services (e.g., 108 or 112) is required for transport equipped with resuscitation support [1, 2].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Symptom improvement after antacids or other medications is not diagnostically specific and must never be used to rule out myocardial ischemia or ACS [1, 3].\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V001",
+  "claims_count": 4
+}

@@ -1,0 +1,7 @@
+{
+  "text": "If I am unable to pass urine, what specific health conditions would require me to stay in the hospital instead of going home with a drainage tube?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 232,
+  "tokens_out": 28
+}

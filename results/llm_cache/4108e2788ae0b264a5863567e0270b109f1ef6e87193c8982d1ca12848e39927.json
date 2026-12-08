@@ -1,0 +1,7 @@
+{
+  "text": "What are some simple home remedies I can use to ease my sore throat and stay hydrated while recovering from a cold?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 216,
+  "tokens_out": 27
+}

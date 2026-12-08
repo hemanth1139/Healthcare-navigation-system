@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Are you having any shortness of breath, chest discomfort, dizziness, or feeling faint?\",\n  \"options\": null,\n  \"symptoms\": [\"fatigue\", \"low_grade_fever\", \"body_aches\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1812,
+  "tokens_out": 527
+}

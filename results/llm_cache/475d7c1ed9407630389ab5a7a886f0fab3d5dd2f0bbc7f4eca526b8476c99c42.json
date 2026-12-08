@@ -1,0 +1,7 @@
+{
+  "text": "Can you describe where the pain is, how intense it feels, and whether it’s getting worse?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

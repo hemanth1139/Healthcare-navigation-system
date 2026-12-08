@@ -1,0 +1,72 @@
+{
+  "table_safety": {
+    "llm_only": {
+      "sensitivity": 0.870968,
+      "specificity": 0.897436,
+      "under_triage": 0.328571,
+      "over_triage": 0.057143
+    },
+    "llm_veto": {
+      "sensitivity": 0.967742,
+      "specificity": 0.871795,
+      "under_triage": 0.042857,
+      "over_triage": 0.114286
+    },
+    "llm_down": {
+      "sensitivity": 0.645161,
+      "specificity": 0.923077,
+      "under_triage": 0.257143,
+      "over_triage": 0.085714
+    },
+    "veto_intervention_rate": 0.342857
+  },
+  "table_retrieval": {
+    "dense": {
+      "p5": 0.142553,
+      "r20": 0.893617,
+      "mrr": 0.526072,
+      "ndcg5": 0.556686,
+      "ms": 17.625
+    },
+    "bm25": {
+      "p5": 0.124468,
+      "r20": 0.845745,
+      "mrr": 0.454599,
+      "ndcg5": 0.476064,
+      "ms": 0.946
+    },
+    "hybrid": {
+      "p5": 0.148936,
+      "r20": 0.893617,
+      "mrr": 0.548236,
+      "ndcg5": 0.583134,
+      "ms": 25.711
+    },
+    "hybrid_rerank": {
+      "p5": 0.159574,
+      "r20": 0.893617,
+      "mrr": 0.607814,
+      "ndcg5": 0.648883,
+      "ms": 1641.459
+    }
+  },
+  "table_support": {
+    "faithfulness": 0.959906,
+    "citation_accuracy": 1.0,
+    "scheme_engine_exact": 0.9525,
+    "scheme_llm_exact": 0.77375,
+    "scheme_llm_gap_fill_rate": 0.039823,
+    "haversine_error_m_mean": 811.1606,
+    "latency_p50_s": 5.2125,
+    "latency_p95_s": 34.9675,
+    "cost_per_session_usd": 0.002586,
+    "fairness_flip_rate": 0.022222
+  },
+  "kappa_authors": null,
+  "e2": {
+    "tested": 994320,
+    "passed": 994320
+  },
+  "best_alpha": 0.6,
+  "best_tau_abstain": 0.3
+}

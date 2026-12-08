@@ -1,0 +1,7 @@
+{
+  "text": "What are the recommended home treatments and physical activities for someone recovering from a minor knee injury that does not require imaging?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 213,
+  "tokens_out": 39
+}

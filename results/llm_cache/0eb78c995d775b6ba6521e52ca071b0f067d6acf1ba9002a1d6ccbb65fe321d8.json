@@ -1,0 +1,7 @@
+{
+  "text": "If my chest hurts when I press on it, what warning signs should prompt me to seek urgent medical help?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 26
+}

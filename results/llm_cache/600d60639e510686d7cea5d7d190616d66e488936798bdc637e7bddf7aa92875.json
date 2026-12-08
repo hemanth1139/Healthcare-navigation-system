@@ -1,0 +1,6 @@
+{
+  "text": "If my bladder scan shows more than 300 milliliters of leftover fluid after I try to urinate, does this mean I am at a high danger of suddenly losing the ability to pass water?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

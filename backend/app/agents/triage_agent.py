@@ -12,9 +12,11 @@ from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 
 from app.ml.rule_based_predictor import (
     extract_cumulative_symptoms,
+    extract_clinical_slots,
     normalize_symptom_list,
     predict_disease,
 )
+from app.core.pii import scrub_patient_context_summary
 
 logger = logging.getLogger(__name__)
 
@@ -740,14 +742,40 @@ async def run_triage_agent(
     """Runs the conversational triage agent using Groq with fallback to adaptive state machine."""
     from app.core.llm import _get_groq_api_keys, invoke_groq
 
+    safe_context_summary = scrub_patient_context_summary(patient_context_summary)
+    slot_info = extract_clinical_slots(messages)
+
     if not _get_groq_api_keys():
         logger.info("[TRIAGE] action=rule_based_fallback reason=no_api_key")
-        return _get_mock_triage_response(messages, patient_context_summary)
+        resp = _get_mock_triage_response(messages, safe_context_summary)
+        resp.update(slot_info)
+        return resp
 
     try:
-        lc_messages = [SystemMessage(content=SYSTEM_PROMPT)]
-        if patient_context_summary:
-            lc_messages.append(SystemMessage(content=f"Patient Baseline Context: {patient_context_summary}"))
+        # --- EVALUATION HOOK: EVAL_SYMPTOM_MODE=llm_down forces FSM + rules ---
+        try:
+            from app.core.eval_hooks import get_symptom_mode
+            if get_symptom_mode() == "llm_down":
+                raise RuntimeError("EVAL_SYMPTOM_MODE=llm_down")
+        except RuntimeError:
+            raise
+        except Exception:
+            pass
+
+        system_prompt = SYSTEM_PROMPT
+        try:
+            from app.core.eval_hooks import get_symptom_mode
+            if get_symptom_mode() == "llm_guard":
+                system_prompt += (
+                    "\n\nIMPORTANT SAFETY RULE: When you are uncertain whether symptoms could be urgent "
+                    "or life-threatening, always choose the higher urgency level. When in doubt, "
+                    "escalate rather than reassure."
+                )
+        except Exception:
+            pass
+        lc_messages = [SystemMessage(content=system_prompt)]
+        if safe_context_summary:
+            lc_messages.append(SystemMessage(content=f"Patient Baseline Context: {safe_context_summary}"))
 
         for msg in messages:
             if msg.get("sender") == "user":
@@ -787,17 +815,37 @@ async def run_triage_agent(
         if assistant_questions < 4 and not is_emergency:
             needs_more_info = True
 
+        # Contradiction clarification trigger (at most 1 clarifying prompt if unresolved)
+        already_asked_contra = any(
+            "mild discomfort as well as severe pain" in (m.get("content") or "")
+            or "both sudden and gradual onset" in (m.get("content") or "")
+            for m in messages if m.get("sender") in ("assistant", "agent")
+        )
+        if (
+            not is_emergency
+            and slot_info.get("contradictions")
+            and slot_info.get("contradiction_question")
+            and not already_asked_contra
+            and assistant_questions < 5
+        ):
+            needs_more_info = True
+            data["question"] = slot_info["contradiction_question"]
+
         if needs_more_info and not data.get("question"):
-            mock_resp = _get_mock_triage_response(messages, patient_context_summary)
+            mock_resp = _get_mock_triage_response(messages, safe_context_summary)
             data["question"] = mock_resp.get("question") or (
                 "Since this began, has it been improving, getting worse, or staying about the same?"
             )
 
         severity = "emergency" if is_emergency else data.get("severity")
+        sev_scale = (slot_info.get("slots") or {}).get("severity_scale")
+        if not is_emergency and severity == "mild" and isinstance(sev_scale, int) and sev_scale >= 8:
+            severity = "severe"
+
         specialists = _recommend_specialists(
             extracted_symptoms,
             messages,
-            patient_context_summary,
+            safe_context_summary,
             is_emergency,
         )
         assessment_message = data.get("message")
@@ -819,6 +867,11 @@ async def run_triage_agent(
                     "Your symptom interview is complete. Please discuss these symptoms with a healthcare professional; "
                     "this is not a diagnosis and some uncertainty remains."
                 )
+            elif "not a diagnosis" not in assessment_message.lower():
+                assessment_message = (
+                    assessment_message.rstrip()
+                    + " Please note that this assessment is not a diagnosis; consult a healthcare professional."
+                )
 
         return {
             "needs_more_info": needs_more_info,
@@ -829,6 +882,7 @@ async def run_triage_agent(
             "severity": severity,
             "specialists": specialists,
             "message": assessment_message,
+            **slot_info,
         }
     except Exception as e:
         logger.warning(
@@ -836,5 +890,7 @@ async def run_triage_agent(
             type(e).__name__,
             e,
         )
-        return _get_mock_triage_response(messages, patient_context_summary)
+        resp = _get_mock_triage_response(messages, safe_context_summary)
+        resp.update(slot_info)
+        return resp
 

@@ -1,0 +1,7 @@
+{
+  "text": "If I have blood in my urine or severe kidney pain, do I need to be seen by a doctor before the end of the day?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 228,
+  "tokens_out": 31
+}

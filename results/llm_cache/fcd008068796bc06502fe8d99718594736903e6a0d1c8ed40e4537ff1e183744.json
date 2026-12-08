@@ -1,0 +1,7 @@
+{
+  "text": "At what point should I seek urgent medical help if my throat infection causes difficulty breathing, inability to manage my own spit, or a new skin spotting that does not fade when pressed?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 229,
+  "tokens_out": 38
+}

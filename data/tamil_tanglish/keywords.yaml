@@ -1,0 +1,466 @@
+version: 1
+negation_cues_en:
+  - "no"
+  - "not"
+  - "without"
+  - "denies"
+  - "denied"
+  - "never"
+  - "neither"
+  - "nor"
+  - "absent"
+  - "negative"
+  - "ruled out"
+  - "free of"
+  - "dont have"
+  - "doesnt have"
+  - "didnt have"
+  - "no sign of"
+  - "no history of"
+negation_cues_ta:
+  - term: "இல்லை"
+    review: verified
+  - term: "இல்ல"
+    review: verified
+  - term: "கிடையாது"
+    review: verified
+  - term: "வரவில்லை"
+    review: verified
+negation_cues_tanglish:
+  - term: "illai"
+    review: verified
+  - term: "illa"
+    review: verified
+  - term: "ille"
+    review: verified
+  - term: "kidayathu"
+    review: verified
+  - term: "kidaiyathu"
+    review: verified
+  - term: "varavillai"
+    review: verified
+  - term: "varala"
+    review: verified
+  - term: "illama"
+    review: verified
+entries:
+  - id: kw_not_breathing
+    ontology_id: not_breathing
+    level: RED
+    phrases_en:
+      - "not breathing"
+      - "stopped breathing"
+      - "no breathing"
+      - "gasping for breath"
+      - "apnea"
+    phrases_ta:
+      - term: "மூச்சு விடவில்லை"
+        review: verified
+      - term: "மூச்சு நின்றுவிட்டது"
+        review: verified
+      - term: "மூச்சு இல்லை"
+        review: verified
+    phrases_tanglish:
+      - term: "moochu vidavillai"
+        review: verified
+      - term: "moochu nindruvittathu"
+        review: verified
+      - term: "moochu illai"
+        review: verified
+
+  - id: kw_unconscious
+    ontology_id: unresponsive
+    level: RED
+    phrases_en:
+      - "unconscious"
+      - "unresponsive"
+      - "not waking up"
+      - "cannot wake up"
+      - "passed out and not waking"
+    phrases_ta:
+      - term: "சுயநினைவு இல்லை"
+        review: verified
+      - term: "சுயநினைவின்மை"
+        review: verified
+      - term: "உணர்வு இல்லை"
+        review: verified
+      - term: "மயங்கி கிடக்கிறார்"
+        review: verified
+    phrases_tanglish:
+      - term: "suyaninaivu illai"
+        review: verified
+      - term: "unarvu illai"
+        review: verified
+      - term: "mayangi kidakkirar"
+        review: verified
+      - term: "mayangi vizhundhutar"
+        review: verified
+
+  - id: kw_choking
+    ontology_id: choking_airway_obstruction
+    level: RED
+    phrases_en:
+      - "choking"
+      - "airway blocked"
+      - "cannot breathe choking"
+      - "something stuck in throat"
+    phrases_ta:
+      - term: "தொண்டை அடைப்பு"
+        review: verified
+      - term: "புரையேறி மூச்சு திணறுது"
+        review: verified
+    phrases_tanglish:
+      - term: "thondai adaippu"
+        review: verified
+      - term: "choking aaguthu"
+        review: verified
+
+  - id: kw_shortness_of_breath
+    ontology_id: shortness_of_breath
+    level: RED
+    phrases_en:
+      - "severe difficulty breathing"
+      - "struggling to breathe"
+      - "cannot catch breath"
+      - "shortness of breath"
+      - "difficulty breathing"
+      - "unable to breathe"
+    phrases_ta:
+      - term: "மூச்சுத்திணறல்"
+        review: verified
+      - term: "மூச்சு திணறல்"
+        review: verified
+      - term: "மூச்சு விட சிரமம்"
+        review: verified
+      - term: "மூச்சு விடவே முடியவில்லை"
+        review: verified
+    phrases_tanglish:
+      - term: "moochu thinaral"
+        review: verified
+      - term: "moochu vida kashtam"
+        review: verified
+      - term: "moochu vida mudiyavillai"
+        review: verified
+
+  - id: kw_blue_lips
+    ontology_id: cyanosis_blue_lips
+    level: RED
+    phrases_en:
+      - "blue lips"
+      - "blue tongue"
+      - "turning blue"
+      - "cyanosis"
+    phrases_ta:
+      - term: "உதடு நீலம்"
+        review: verified
+      - term: "உதடு நீல நிறம்"
+        review: verified
+    phrases_tanglish:
+      - term: "udhadu neelam"
+        review: verified
+      - term: "lips blue aaguthu"
+        review: verified
+
+  - id: kw_chest_pain_sweating
+    ontology_id: cold_sweat
+    level: RED
+    phrases_en:
+      - "chest pain with sweating"
+      - "chest pain and cold sweat"
+      - "sweating with chest pain"
+    phrases_ta:
+      - term: "நெஞ்சு வலியுடன் வியர்வை"
+        review: verified
+    phrases_tanglish:
+      - term: "nenju vali kooda vervai"
+        review: verified
+      - term: "nenju vali with sweating"
+        review: verified
+
+  - id: kw_chest_pain
+    ontology_id: chest_pain
+    level: RED
+    phrases_en:
+      - "chest pain"
+      - "crushing chest pain"
+      - "severe chest tightness"
+      - "chest pressure"
+    phrases_ta:
+      - term: "நெஞ்சு வலி"
+        review: verified
+      - term: "நெஞ்சு வலிக்கிறது"
+        review: verified
+      - term: "மார்பு வலி"
+        review: verified
+      - term: "மார்பு வலிக்கிறது"
+        review: verified
+    phrases_tanglish:
+      - term: "nenju vali"
+        review: verified
+      - term: "maarbu vali"
+        review: verified
+
+  - id: kw_seizure_fits
+    ontology_id: seizure_fits
+    level: RED
+    phrases_en:
+      - "fits"
+      - "seizure"
+      - "seizures"
+      - "convulsion"
+      - "convulsions"
+      - "fitting"
+    phrases_ta:
+      - term: "வலிப்பு"
+        review: verified
+      - term: "காக்கை வலிப்பு"
+        review: verified
+    phrases_tanglish:
+      - term: "valippu"
+        review: verified
+      - term: "fits varuthu"
+        review: verified
+
+  - id: kw_stroke_face_droop
+    ontology_id: face_droop
+    level: RED
+    phrases_en:
+      - "face droop"
+      - "face drooping"
+      - "crooked face"
+    phrases_ta:
+      - term: "முகம் கோணுதல்"
+        review: verified
+      - term: "முகம் ஒரு பக்கமாக கோணுது"
+        review: verified
+    phrases_tanglish:
+      - term: "mugam konuthal"
+        review: verified
+      - term: "mugam oru pakkam konuthu"
+        review: verified
+
+  - id: kw_stroke_slurred_speech
+    ontology_id: slurred_speech
+    level: RED
+    phrases_en:
+      - "slurred speech"
+      - "suddenly cannot speak"
+    phrases_ta:
+      - term: "பேச்சு குளறுது"
+        review: verified
+      - term: "பேச்சு குழறுகிறது"
+        review: verified
+    phrases_tanglish:
+      - term: "pechu kularuthu"
+        review: verified
+
+  - id: kw_stroke_weakness
+    ontology_id: one_sided_weakness
+    level: RED
+    phrases_en:
+      - "one side weakness"
+      - "cannot lift arm"
+      - "sudden paralysis"
+    phrases_ta:
+      - term: "கை கால் பலவீனம்"
+        review: verified
+      - term: "ஒரு பக்க கை கால் வேலை செய்யவில்லை"
+        review: verified
+    phrases_tanglish:
+      - term: "kai kaal velai seiyavillai"
+        review: verified
+      - term: "oru pakkam kai kaal weakness"
+        review: verified
+
+  - id: kw_severe_bleeding
+    ontology_id: severe_bleeding
+    level: RED
+    phrases_en:
+      - "severe bleeding"
+      - "heavy bleeding"
+      - "uncontrolled bleeding"
+      - "bleeding will not stop"
+      - "spurting blood"
+    phrases_ta:
+      - term: "அதிக இரத்தப்போக்கு"
+        review: verified
+      - term: "அதிக ரத்தப்போக்கு"
+        review: verified
+      - term: "ரத்தம் நிற்கவில்லை"
+        review: verified
+    phrases_tanglish:
+      - term: "adhiga rathapokku"
+        review: verified
+      - term: "ratham nirkavillai"
+        review: verified
+      - term: "heavy bleeding"
+        review: verified
+
+  - id: kw_vomiting_blood
+    ontology_id: vomiting_blood
+    level: RED
+    phrases_en:
+      - "vomiting blood"
+      - "throwing up blood"
+      - "blood in vomit"
+    phrases_ta:
+      - term: "ரத்த வாந்தி"
+        review: verified
+      - term: "இரத்த வாந்தி"
+        review: verified
+    phrases_tanglish:
+      - term: "ratha vaanthi"
+        review: verified
+      - term: "ratham vaanthi"
+        review: verified
+
+  - id: kw_snake_bite
+    ontology_id: snake_bite
+    level: RED
+    phrases_en:
+      - "snake bite"
+      - "snakebite"
+      - "bitten by a snake"
+    phrases_ta:
+      - term: "பாம்பு கடி"
+        review: verified
+      - term: "பாம்பு கடித்துவிட்டது"
+        review: verified
+    phrases_tanglish:
+      - term: "paambu kadi"
+        review: verified
+      - term: "pambu kadi"
+        review: verified
+      - term: "paambu kadichiduchu"
+        review: verified
+
+  - id: kw_poison
+    ontology_id: poison_ingestion
+    level: RED
+    phrases_en:
+      - "poison"
+      - "drank pesticide"
+      - "swallowed poison"
+      - "rat poison"
+      - "insecticide ingestion"
+      - "consumed poison"
+    phrases_ta:
+      - term: "விஷம்"
+        review: verified
+      - term: "விஷம் குடித்துவிட்டார்"
+        review: verified
+      - term: "பூச்சி மருந்து குடித்தார்"
+        review: verified
+    phrases_tanglish:
+      - term: "visham"
+        review: verified
+      - term: "visham kudichitar"
+        review: verified
+      - term: "poochi marunthu kudichitar"
+        review: verified
+
+  - id: kw_anaphylaxis
+    ontology_id: anaphylaxis_swelling
+    level: RED
+    phrases_en:
+      - "throat swelling"
+      - "tongue swelling"
+      - "anaphylaxis"
+      - "lips swelling cannot breathe"
+    phrases_ta:
+      - term: "தொண்டை வீக்கம்"
+        review: verified
+      - term: "உதடு மற்றும் தொண்டை வீக்கம்"
+        review: verified
+    phrases_tanglish:
+      - term: "thondai veekkam"
+        review: verified
+      - term: "naakku thondai veekkam"
+        review: verified
+
+  - id: kw_pregnancy_bleeding
+    ontology_id: vaginal_bleeding_pregnancy
+    level: RED
+    phrases_en:
+      - "bleeding during pregnancy"
+      - "pregnant and bleeding"
+      - "vaginal bleeding in pregnancy"
+      - "heavy vaginal bleeding"
+      - "vaginal bleeding"
+    phrases_ta:
+      - term: "கர்ப்ப காலத்தில் ரத்தப்போக்கு"
+        review: verified
+      - term: "கர்ப்பத்தில் இரத்தப்போக்கு"
+        review: verified
+    phrases_tanglish:
+      - term: "karpathil rathapokku"
+        review: verified
+      - term: "pregnant bleeding"
+        review: verified
+
+  - id: kw_postpartum_bleeding
+    ontology_id: postpartum_heavy_bleeding
+    level: RED
+    phrases_en:
+      - "heavy bleeding after delivery"
+      - "postpartum hemorrhage"
+      - "bleeding heavily after childbirth"
+    phrases_ta:
+      - term: "பிரசவத்திற்கு பின் அதிக ரத்தப்போக்கு"
+        review: verified
+    phrases_tanglish:
+      - term: "prasavam pin adhiga rathapokku"
+        review: verified
+
+  - id: kw_high_fever
+    ontology_id: high_fever
+    level: AMBER
+    phrases_en:
+      - "high fever"
+      - "severe fever"
+    phrases_ta:
+      - term: "அதிக காய்ச்சல்"
+        review: verified
+      - term: "கடுமையான காய்ச்சல்"
+        review: verified
+    phrases_tanglish:
+      - term: "adhiga kaichal"
+        review: verified
+      - term: "romba kaichal"
+        review: verified
+
+  - id: kw_dog_bite
+    ontology_id: animal_bite
+    level: AMBER
+    phrases_en:
+      - "dog bite"
+      - "bitten by dog"
+      - "monkey bite"
+    phrases_ta:
+      - term: "நாய் கடி"
+        review: verified
+      - term: "நாய் கடித்துவிட்டது"
+        review: verified
+    phrases_tanglish:
+      - term: "naai kadi"
+        review: verified
+      - term: "naai kadichiduchu"
+        review: verified
+
+  - id: kw_mild_cold
+    ontology_id: mild_cough_cold
+    level: GREEN
+    phrases_en:
+      - "mild cold"
+      - "runny nose"
+      - "mild cough"
+    phrases_ta:
+      - term: "லேசான சளி"
+        review: verified
+      - term: "லேசான இருமல்"
+        review: verified
+    phrases_tanglish:
+      - term: "lesana sali"
+        review: verified
+      - term: "lesana irumal"
+        review: verified

@@ -1,0 +1,6 @@
+{
+  "text": "If I have a high temperature along with a painful neck and confusion, should I seek urgent medical attention even if I do not have a pounding head?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

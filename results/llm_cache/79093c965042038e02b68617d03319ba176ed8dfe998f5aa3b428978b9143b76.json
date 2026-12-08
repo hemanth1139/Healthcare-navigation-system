@@ -1,0 +1,7 @@
+{
+  "text": "Should I take ibuprofen for my high temperature and vomiting if I have a kidney infection and signs of low blood pressure?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 247,
+  "tokens_out": 24
+}

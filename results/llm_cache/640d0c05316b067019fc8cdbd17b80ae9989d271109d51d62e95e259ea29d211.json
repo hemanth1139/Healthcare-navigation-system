@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)**, here are the details regarding your coverage:\n\n*   **Coverage Status:** The records confirm that CMCHIS covers secondary and tertiary hospitalization, as well as major surgeries, which can include inpatient hospital treatment for severe abdominal pain, stomach pain, and nausea requiring hospitalization. \n*   **Coverage Limits:** The scheme provides coverage up to ₹25 lakh per eligible family per year (as announced in August 2026).\n*   **Conditions for Cashless Benefit:** Treatment must be received at an empanelled or government hospital to qualify for cashless benefits.\n*   **Exclusions:** The official records state that routine out-patient department (OPD) visits outside of approved packages, cosmetic procedures, and non-approved treatments are excluded from coverage. Specific exclusions should be verified with the scheme authority before treatment.\n*   **Note on PM-JAY:** The provided official records do not contain details regarding PM-JAY coverage for this procedure, as the excerpts focus exclusively on CMCHIS.",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 868,
+  "tokens_out": 228
+}

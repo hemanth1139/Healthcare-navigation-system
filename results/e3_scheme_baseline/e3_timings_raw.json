@@ -1,0 +1,4244 @@
+[
+  {
+    "experiment": "E3_integrated",
+    "id": "V001",
+    "total_ms": 14781.07,
+    "rag_ms": 3701.02,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4089.566399999967
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2797.3456999998234,
+        "vignette_id": "V001",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 596.0614000000533,
+        "vignette_id": "V001"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6944000001567474,
+        "vignette_id": "V001"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 70.15960000035193
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3592000002754503
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3619.0700000001925,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 148,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1727,
+        "tokens_out": 403,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1583,
+        "tokens_out": 432,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 873,
+        "tokens_out": 238,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V002",
+    "total_ms": 28641.25,
+    "rag_ms": 4754.53,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3926.6623000003165
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 14700.0994,
+        "vignette_id": "V002",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 451.56330000008893,
+        "vignette_id": "V002"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.15940000002956367,
+        "vignette_id": "V002"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 70.45639999978448
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4345000002103916
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4671.040900000207,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1724,
+        "tokens_out": 576,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1628,
+        "tokens_out": 461,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 948,
+        "tokens_out": 210,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V003",
+    "total_ms": 13946.07,
+    "rag_ms": 4170.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4083.2753999998204
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2939.620499999819,
+        "vignette_id": "V003",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 342.6251000000775,
+        "vignette_id": "V003"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.10689999999158317,
+        "vignette_id": "V003"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 59.464500000103726
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.33670000038910075
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4099.052099999881,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 143,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1718,
+        "tokens_out": 403,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1626,
+        "tokens_out": 423,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 910,
+        "tokens_out": 169,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V006",
+    "total_ms": 18724.45,
+    "rag_ms": 5603.69,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4195.3763999999865
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4401.435899999797,
+        "vignette_id": "V006",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 557.722399999875,
+        "vignette_id": "V006"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.15069999972183723,
+        "vignette_id": "V006"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 92.03859999979613
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.619500000084372
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5495.213299999705,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 147,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 511,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1628,
+        "tokens_out": 400,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 887,
+        "tokens_out": 260,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V007",
+    "total_ms": 26134.33,
+    "rag_ms": 3297.53,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3656.880699999874
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 14793.157200000223,
+        "vignette_id": "V007",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 241.36349999980666,
+        "vignette_id": "V007"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.06690000009257346,
+        "vignette_id": "V007"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 37.953700000343815
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.32250000003841706
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3254.1493000003356,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 150,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1726,
+        "tokens_out": 248,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 870,
+        "tokens_out": 242,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 645,
+        "tokens_out": 227,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V008",
+    "total_ms": 15165.86,
+    "rag_ms": 3746.29,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3120.203599999968
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4398.4746000001,
+        "vignette_id": "V008",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 245.15259999998307,
+        "vignette_id": "V008"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6509999998343119,
+        "vignette_id": "V008"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 32.34000000020387
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.29879999965487514
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3707.8708999997616,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 153,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1726,
+        "tokens_out": 722,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 865,
+        "tokens_out": 263,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 666,
+        "tokens_out": 238,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V009",
+    "total_ms": 17035.36,
+    "rag_ms": 4830.83,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3312.3045000002094
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5112.753100000191,
+        "vignette_id": "V009",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 245.7262999996601,
+        "vignette_id": "V009"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.5745000003116729,
+        "vignette_id": "V009"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 46.975100000054226
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.2936000000772765
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4775.100500000008,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 148,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1722,
+        "tokens_out": 499,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 872,
+        "tokens_out": 256,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 659,
+        "tokens_out": 205,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V013",
+    "total_ms": 37049.79,
+    "rag_ms": 3618.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3871.9757999997455
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 25446.73479999983,
+        "vignette_id": "V013",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 218.55860000005123,
+        "vignette_id": "V013"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.08100000013655517,
+        "vignette_id": "V013"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 38.62389999994775
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.41820000024017645
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3572.987699999885,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 151,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 236,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 639,
+        "tokens_out": 174,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V014",
+    "total_ms": 25448.95,
+    "rag_ms": 3700.69,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2682.3801999998977
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15398.227999999563,
+        "vignette_id": "V014",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 234.870399999636,
+        "vignette_id": "V014"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09009999985210015,
+        "vignette_id": "V014"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 36.02020000016637
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.22750000016458216
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3658.884399999806,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1716,
+        "tokens_out": 527,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 215,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 618,
+        "tokens_out": 156,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V015",
+    "total_ms": 26007.9,
+    "rag_ms": 3512.95,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4362.180999999964
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 14444.070999999894,
+        "vignette_id": "V015",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 227.21709999996165,
+        "vignette_id": "V015"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09580000005371403,
+        "vignette_id": "V015"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 33.2127000001492
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.2230000000054133
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3474.1156999998566,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1717,
+        "tokens_out": 368,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 234,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 637,
+        "tokens_out": 189,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V016",
+    "total_ms": 12225.73,
+    "rag_ms": 3895.91,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2523.4331000001475
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 1916.639099999884,
+        "vignette_id": "V016",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 311.435099999926,
+        "vignette_id": "V016"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.11010000025635236,
+        "vignette_id": "V016"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 49.157800000102725
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3897000001416018
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3840.2293000003738,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1728,
+        "tokens_out": 428,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 863,
+        "tokens_out": 213,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 616,
+        "tokens_out": 157,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V017",
+    "total_ms": 16387.22,
+    "rag_ms": 4363.09,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4351.646700000401
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3406.4125999998396,
+        "vignette_id": "V017",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 293.0710000000545,
+        "vignette_id": "V017"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.3386999997019302,
+        "vignette_id": "V017"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 41.30329999998139
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.320099999953527
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4314.350099999956,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1717,
+        "tokens_out": 395,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 865,
+        "tokens_out": 274,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 677,
+        "tokens_out": 147,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V018",
+    "total_ms": 15038.69,
+    "rag_ms": 4662.46,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3348.4847999998237
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3330.1964000002044,
+        "vignette_id": "V018",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 398.22419999973135,
+        "vignette_id": "V018"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.23819999978513806,
+        "vignette_id": "V018"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 69.60570000001098
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.6046999997124658
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4577.149299999746,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 148,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 506,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 863,
+        "tokens_out": 215,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 618,
+        "tokens_out": 177,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V020",
+    "total_ms": 34967.47,
+    "rag_ms": 4744.76,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2449.731299999712
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 22638.49570000002,
+        "vignette_id": "V020",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 346.8868999998449,
+        "vignette_id": "V020"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.3473000003614288,
+        "vignette_id": "V020"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 48.59069999974963
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.46590000010837684
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4688.647800000126,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 148,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1721,
+        "tokens_out": 609,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 880,
+        "tokens_out": 224,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 635,
+        "tokens_out": 133,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V021",
+    "total_ms": 30976.26,
+    "rag_ms": 4382.62,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4383.786100000179
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 17982.68909999979,
+        "vignette_id": "V021",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 308.2558999999492,
+        "vignette_id": "V021"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.04250000029060175,
+        "vignette_id": "V021"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 34.48440000011033
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3349000003254332
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4342.130699999871,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1722,
+        "tokens_out": 456,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 876,
+        "tokens_out": 247,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 658,
+        "tokens_out": 186,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V022",
+    "total_ms": 14214.93,
+    "rag_ms": 4429.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3535.3344000000106
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2344.9540000001434,
+        "vignette_id": "V022",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 303.50019999968936,
+        "vignette_id": "V022"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.1721999999281252,
+        "vignette_id": "V022"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 53.86129999988043
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.701000000390195
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4362.268800000038,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 149,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1721,
+        "tokens_out": 253,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 883,
+        "tokens_out": 220,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 631,
+        "tokens_out": 242,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V023",
+    "total_ms": 39837.43,
+    "rag_ms": 6793.57,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3094.216100000267
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 25505.059099999926,
+        "vignette_id": "V023",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 374.12910000011834,
+        "vignette_id": "V023"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.7218999999167863,
+        "vignette_id": "V023"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 53.42870000004041
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.9368000000904431
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 6729.267499999878,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1574,
+        "tokens_out": 459,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 913,
+        "tokens_out": 161,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V025",
+    "total_ms": 20082.87,
+    "rag_ms": 5148.09,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4783.86509999973
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5122.512699999788,
+        "vignette_id": "V025",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 542.3286000000189,
+        "vignette_id": "V025"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.5425999997896724,
+        "vignette_id": "V025"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 65.42130000025281
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4748999999719672
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5072.40610000008,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 148,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1719,
+        "tokens_out": 786,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 870,
+        "tokens_out": 244,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 647,
+        "tokens_out": 220,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V026",
+    "total_ms": 30307.48,
+    "rag_ms": 4861.23,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4373.069799999939
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 14701.030799999899,
+        "vignette_id": "V026",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 232.92340000034528,
+        "vignette_id": "V026"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09939999972630176,
+        "vignette_id": "V026"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 38.84950000019671
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3569999998944695
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4809.159700000237,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1718,
+        "tokens_out": 429,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 861,
+        "tokens_out": 261,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 664,
+        "tokens_out": 179,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V028",
+    "total_ms": 20258.19,
+    "rag_ms": 4908.61,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3925.9643000000324
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 6763.616499999898,
+        "vignette_id": "V028",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 509.820000000218,
+        "vignette_id": "V028"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.3562000001693377,
+        "vignette_id": "V028"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 68.44809999984136
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4174000000602973
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4829.6181999999135,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 142,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1721,
+        "tokens_out": 416,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 182,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 585,
+        "tokens_out": 184,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V029",
+    "total_ms": 25793.13,
+    "rag_ms": 3464.19,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3832.639499999914
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 14897.510999999668,
+        "vignette_id": "V029",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 202.38900000003923,
+        "vignette_id": "V029"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.12590000005729962,
+        "vignette_id": "V029"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 29.97430000004897
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.2248999999210355
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3428.316700000323,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 143,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1716,
+        "tokens_out": 895,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 170,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 573,
+        "tokens_out": 171,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V030",
+    "total_ms": 25649.17,
+    "rag_ms": 3444.58,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3353.849699999955
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15024.114199999985,
+        "vignette_id": "V030",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 218.7960999999632,
+        "vignette_id": "V030"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6920000000718574,
+        "vignette_id": "V030"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 38.0790999997771
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.2662000001691922
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3397.1511999998256,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 143,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1725,
+        "tokens_out": 615,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 920,
+        "tokens_out": 187,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 685,
+        "tokens_out": 214,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V033",
+    "total_ms": 32553.68,
+    "rag_ms": 3803.22,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2791.6214000001673
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 21433.850999999777,
+        "vignette_id": "V033",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 246.60800000037852,
+        "vignette_id": "V033"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.4877999999735039,
+        "vignette_id": "V033"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 41.614799999933894
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.5804000002171961
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3755.3579999998874,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1724,
+        "tokens_out": 297,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 882,
+        "tokens_out": 223,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 634,
+        "tokens_out": 191,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V035",
+    "total_ms": 15180.04,
+    "rag_ms": 4407.66,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3832.9085000000305
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2963.693400000011,
+        "vignette_id": "V035",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 308.8824999999815,
+        "vignette_id": "V035"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6284999999479624,
+        "vignette_id": "V035"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 46.11399999976129
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.47969999968699994
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4354.523999999856,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 142,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1720,
+        "tokens_out": 554,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 880,
+        "tokens_out": 251,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 662,
+        "tokens_out": 134,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V036",
+    "total_ms": 27865.66,
+    "rag_ms": 4990.3,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 6095.673100000113
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 11692.662400000245,
+        "vignette_id": "V036",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1313.426900000195,
+        "vignette_id": "V036"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 2.188200000091456,
+        "vignette_id": "V036"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 97.09059999977399
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.46840000004522153
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4874.096200000167,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 352,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1751,
+        "tokens_out": 497,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 918,
+        "tokens_out": 203,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 701,
+        "tokens_out": 207,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V037",
+    "total_ms": 28915.75,
+    "rag_ms": 5361.11,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3000.1029000000017
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15078.428299999814,
+        "vignette_id": "V037",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 551.0496000001694,
+        "vignette_id": "V037"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.47850000009930227,
+        "vignette_id": "V037"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 57.99509999997099
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4816999999093241
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5294.206699999904,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1752,
+        "tokens_out": 623,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 942,
+        "tokens_out": 245,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 766,
+        "tokens_out": 253,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V039",
+    "total_ms": 17943.42,
+    "rag_ms": 5055.77,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4517.167900000004
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2980.858100000205,
+        "vignette_id": "V039",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 693.5060999999223,
+        "vignette_id": "V039"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.23700000019744039,
+        "vignette_id": "V039"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 58.11210000001665
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3307000001768756
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4989.336700000422,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 147,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1750,
+        "tokens_out": 478,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 232,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 635,
+        "tokens_out": 240,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V040",
+    "total_ms": 15837.99,
+    "rag_ms": 4558.45,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3742.3194999996667
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3139.7179000000506,
+        "vignette_id": "V040",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 714.4218999997065,
+        "vignette_id": "V040"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6678999998257495,
+        "vignette_id": "V040"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 55.03950000002078
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.34279999999853317
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4494.188199999826,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 149,
+        "tokens_out": 288,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1744,
+        "tokens_out": 560,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 868,
+        "tokens_out": 228,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 631,
+        "tokens_out": 177,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V041",
+    "total_ms": 24690.29,
+    "rag_ms": 5630.36,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 7287.338000000091
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4407.960099999855,
+        "vignette_id": "V041",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 2531.8938999998863,
+        "vignette_id": "V041"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.8124000000861997,
+        "vignette_id": "V041"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 96.28969999994297
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.6491999997706444
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5521.385800000189,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1742,
+        "tokens_out": 610,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 155,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 558,
+        "tokens_out": 212,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V042",
+    "total_ms": 27016.37,
+    "rag_ms": 4183.64,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3618.403799999669
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15074.324300000171,
+        "vignette_id": "V042",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 690.0242000001526,
+        "vignette_id": "V042"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.12289999995118706,
+        "vignette_id": "V042"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 37.34870000016599
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4484000000957167
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4139.932600000066,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 147,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1753,
+        "tokens_out": 480,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 878,
+        "tokens_out": 338,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 749,
+        "tokens_out": 146,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V043",
+    "total_ms": 18410.31,
+    "rag_ms": 30.52,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3576.8284000000676
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 14348.369599999842,
+        "vignette_id": "V043",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 446.23249999995096,
+        "vignette_id": "V043"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.1388000000588363,
+        "vignette_id": "V043"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 16.25389999981053
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3569999998944695
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 8.208100000047125,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 143,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1749,
+        "tokens_out": 475,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 878,
+        "tokens_out": 338,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V044",
+    "total_ms": 28275.73,
+    "rag_ms": 3670.65,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4386.405399999603
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15763.068100000055,
+        "vignette_id": "V044",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 442.16210000013234,
+        "vignette_id": "V044"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.33130000019809813,
+        "vignette_id": "V044"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 42.49699999991208
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3341999999975087
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3621.723799999927,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1748,
+        "tokens_out": 678,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 881,
+        "tokens_out": 217,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 628,
+        "tokens_out": 127,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V046",
+    "total_ms": 17367.58,
+    "rag_ms": 4940.37,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3440.624899999875
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3116.109499999766,
+        "vignette_id": "V046",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 914.8645000000215,
+        "vignette_id": "V046"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6178999997246137,
+        "vignette_id": "V046"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 106.0232999998334
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.7031999998616811
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4818.721000000096,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1744,
+        "tokens_out": 599,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 870,
+        "tokens_out": 196,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 599,
+        "tokens_out": 226,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V051",
+    "total_ms": 17876.8,
+    "rag_ms": 5879.39,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4054.64290000009
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3411.4872999998624,
+        "vignette_id": "V051",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 808.5763999997653,
+        "vignette_id": "V051"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.8612999999968451,
+        "vignette_id": "V051"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 65.04529999983788
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.35260000004200265
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5804.792700000235,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 149,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 317,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 868,
+        "tokens_out": 241,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 644,
+        "tokens_out": 201,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V053",
+    "total_ms": 18299.68,
+    "rag_ms": 3827.77,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 6202.512599999864
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4297.639600000366,
+        "vignette_id": "V053",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 693.6816000002182,
+        "vignette_id": "V053"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.14409999994313694,
+        "vignette_id": "V053"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 52.57809999966412
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.6416999999601103
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3766.125400000419,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1744,
+        "tokens_out": 456,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 881,
+        "tokens_out": 233,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 642,
+        "tokens_out": 246,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V054",
+    "total_ms": 16803.13,
+    "rag_ms": 4664.98,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3130.3430000002663
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5032.823000000008,
+        "vignette_id": "V054",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 696.7334999999366,
+        "vignette_id": "V054"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.20320000021456508,
+        "vignette_id": "V054"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 55.89970000028188
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.5295999999361811
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4596.049700000094,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1737,
+        "tokens_out": 343,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 879,
+        "tokens_out": 338,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 747,
+        "tokens_out": 194,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V055",
+    "total_ms": 36184.02,
+    "rag_ms": 4102.2,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2712.1695999999247
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 25657.236300000022,
+        "vignette_id": "V055",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 491.6456000000835,
+        "vignette_id": "V055"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09989999989556964,
+        "vignette_id": "V055"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 43.86759999988499
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4490000001169392
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4051.3639000000694,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 881,
+        "tokens_out": 299,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 708,
+        "tokens_out": 216,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V056",
+    "total_ms": 14605.78,
+    "rag_ms": 5520.7,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2556.170299999849
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 2524.958400000287,
+        "vignette_id": "V056",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 467.0533000003161,
+        "vignette_id": "V056"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.33230000008188654,
+        "vignette_id": "V056"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 41.199300000243966
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.4155999999966298
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5471.617300000162,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1748,
+        "tokens_out": 427,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1571,
+        "tokens_out": 425,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 879,
+        "tokens_out": 128,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V058",
+    "total_ms": 27606.28,
+    "rag_ms": 3069.19,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3729.434399999718
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 17410.784599999715,
+        "vignette_id": "V058",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 507.3765000001913,
+        "vignette_id": "V058"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.2449000003252877,
+        "vignette_id": "V058"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 34.909500000139815
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.22369999987859046
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3028.3942000000934,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 147,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1757,
+        "tokens_out": 331,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 865,
+        "tokens_out": 172,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 575,
+        "tokens_out": 178,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V059",
+    "total_ms": 36838.4,
+    "rag_ms": 4079.45,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3441.5960999999697
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 25843.999500000336,
+        "vignette_id": "V059",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 556.4763000002131,
+        "vignette_id": "V059"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.13320000016392441,
+        "vignette_id": "V059"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 47.340499999791064
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3164999998261919
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4025.8113999998386,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 141,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 868,
+        "tokens_out": 274,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 677,
+        "tokens_out": 152,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V061",
+    "total_ms": 30679.04,
+    "rag_ms": 3362.13,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3868.784499999947
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 19072.61900000003,
+        "vignette_id": "V061",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 526.6750000000684,
+        "vignette_id": "V061"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.42329999996582046,
+        "vignette_id": "V061"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 46.89310000003388
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.2650000001267472
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3306.7275999997037,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1740,
+        "tokens_out": 354,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 871,
+        "tokens_out": 179,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 582,
+        "tokens_out": 189,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V066",
+    "total_ms": 21103.65,
+    "rag_ms": 3419.22,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 3509.0885999998136
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 10184.640999999829,
+        "vignette_id": "V066",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 471.96660000008706,
+        "vignette_id": "V066"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.06759999996575061,
+        "vignette_id": "V066"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 37.352800000007846
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.28040000006512855
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3375.8457999997518,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 148,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 301,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 849,
+        "tokens_out": 271,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 710,
+        "tokens_out": 173,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V067",
+    "total_ms": 36360.52,
+    "rag_ms": 3707.75,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 2885.918800000127
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 25838.46279999989,
+        "vignette_id": "V067",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 585.2300999999898,
+        "vignette_id": "V067"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.08720000005268957,
+        "vignette_id": "V067"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 39.462599999751546
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.23659999988012714
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 3658.6655999999493,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 908,
+        "tokens_out": 294,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 792,
+        "tokens_out": 283,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V068",
+    "total_ms": 21006.43,
+    "rag_ms": 5383.22,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4065.84840000005
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4764.126299999589,
+        "vignette_id": "V068",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1647.1556999999848,
+        "vignette_id": "V068"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.3453999997873325,
+        "vignette_id": "V068"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 97.50260000009803
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.7575999998152838
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5270.402199999808,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 152,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1754,
+        "tokens_out": 409,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 808,
+        "tokens_out": 238,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 664,
+        "tokens_out": 159,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V069",
+    "total_ms": 31914.01,
+    "rag_ms": 4960.84,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4608.3301999997275
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 16591.438299999936,
+        "vignette_id": "V069",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1179.0060000002995,
+        "vignette_id": "V069"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.07509999977628468,
+        "vignette_id": "V069"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 90.0816000003033
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.5681000002368819
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4858.133099999577,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 32,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 738,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 806,
+        "tokens_out": 220,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 646,
+        "tokens_out": 205,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V071",
+    "total_ms": 20145.81,
+    "rag_ms": 5160.2,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5039.4162000002325
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3158.357799999976,
+        "vignette_id": "V071",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1184.388399999989,
+        "vignette_id": "V071"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.11129999984405003,
+        "vignette_id": "V071"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 88.42220000042289
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.3606999998737592
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5056.943600000523,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1737,
+        "tokens_out": 334,
+        "cached": false,
+        "model": "openai/gpt-oss-120b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 806,
+        "tokens_out": 207,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 633,
+        "tokens_out": 211,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V072",
+    "total_ms": 23780.74,
+    "rag_ms": 6024.79,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5698.163000000022
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5142.569300000105,
+        "vignette_id": "V072",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1016.3503999992827,
+        "vignette_id": "V072"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.23260000034497352,
+        "vignette_id": "V072"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 133.7851000007504
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.527400000464695
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5874.0762000006725,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 145,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1750,
+        "tokens_out": 386,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 862,
+        "tokens_out": 208,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 611,
+        "tokens_out": 307,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V073",
+    "total_ms": 30797.19,
+    "rag_ms": 58.44,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4463.7313000002905
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 24517.496700000265,
+        "vignette_id": "V073",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1737.4643000002834,
+        "vignette_id": "V073"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.17219999972439837,
+        "vignette_id": "V073"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 26.521599999796308
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.2520000007280032
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 19.344500000443077,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 143,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1738,
+        "tokens_out": 221,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 862,
+        "tokens_out": 208,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V074",
+    "total_ms": 23046.58,
+    "rag_ms": 32.81,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4753.379100000529
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 17352.90350000014,
+        "vignette_id": "V074",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 906.839399999626,
+        "vignette_id": "V074"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.07400000049528899,
+        "vignette_id": "V074"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 25.84500000011758
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.252599999839731
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 0.5330000003596069,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 147,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1740,
+        "tokens_out": 339,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 862,
+        "tokens_out": 208,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V076",
+    "total_ms": 28026.68,
+    "rag_ms": 5504.54,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5046.149499999956
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 11454.778899999837,
+        "vignette_id": "V076",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1239.2125000005763,
+        "vignette_id": "V076"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.6475000000136788,
+        "vignette_id": "V076"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 95.92840000004799
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 1.185799999802839
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5390.469699999812,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 155,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1752,
+        "tokens_out": 370,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_PERSONAL_ELIGIBILITY",
+        "tokens_in": 1570,
+        "tokens_out": 436,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 890,
+        "tokens_out": 226,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V077",
+    "total_ms": 22059.45,
+    "rag_ms": 36.06,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4667.359000000033
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 16043.90819999935,
+        "vignette_id": "V077",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1310.8867000000828,
+        "vignette_id": "V077"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.11319999975967221,
+        "vignette_id": "V077"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 24.48389999972278
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.23350000083155464
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 1.0919999995167018,
+        "cached": true
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 156,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1749,
+        "tokens_out": 223,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 862,
+        "tokens_out": 208,
+        "cached": true
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V078",
+    "total_ms": 32314.17,
+    "rag_ms": 5042.98,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5068.105800000012
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15735.550100000182,
+        "vignette_id": "V078",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1026.500599999963,
+        "vignette_id": "V078"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.1514999996506958,
+        "vignette_id": "V078"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 106.79179999988264
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.40950000038719736
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4916.9136000000435,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 152,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1748,
+        "tokens_out": 188,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 912,
+        "tokens_out": 183,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 681,
+        "tokens_out": 212,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V079",
+    "total_ms": 30984.54,
+    "rag_ms": 4895.73,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4475.830000000315
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 15594.221399999697,
+        "vignette_id": "V079",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 827.6796999998624,
+        "vignette_id": "V079"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.8354000001418171,
+        "vignette_id": "V079"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 75.69119999971008
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.42750000011437805
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4810.4277000002185,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 155,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 370,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 863,
+        "tokens_out": 201,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 604,
+        "tokens_out": 227,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V080",
+    "total_ms": 32936.34,
+    "rag_ms": 5844.09,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4316.208500000357
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 17367.746400000215,
+        "vignette_id": "V080",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1066.5839000002961,
+        "vignette_id": "V080"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.10519999977987027,
+        "vignette_id": "V080"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 88.68110000003071
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.6444999999075662
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5744.069100000161,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 157,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1746,
+        "tokens_out": 358,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 867,
+        "tokens_out": 185,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 588,
+        "tokens_out": 177,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V081",
+    "total_ms": 20336.49,
+    "rag_ms": 5597.16,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4954.859600000418
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 3649.574699999903,
+        "vignette_id": "V081",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1238.5395999999673,
+        "vignette_id": "V081"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.9117999998125015,
+        "vignette_id": "V081"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 113.46140000023297
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.9633999998186482
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5464.361800000006,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 146,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1743,
+        "tokens_out": 319,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 878,
+        "tokens_out": 250,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 659,
+        "tokens_out": 156,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V082",
+    "total_ms": 20526.61,
+    "rag_ms": 5616.25,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5029.429600000185
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 4403.480899999522,
+        "vignette_id": "V082",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 847.387400000116,
+        "vignette_id": "V082"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.09490000047662761,
+        "vignette_id": "V082"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 99.27340000012919
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.5689999998139683
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 5505.19020000047,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 153,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1741,
+        "tokens_out": 230,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 863,
+        "tokens_out": 285,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 688,
+        "tokens_out": 207,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V086",
+    "total_ms": 32238.69,
+    "rag_ms": 5063.27,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 4300.091400000383
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 16752.625099999932,
+        "vignette_id": "V086",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1203.9667999997619,
+        "vignette_id": "V086"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 1.0450999998283805,
+        "vignette_id": "V086"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 81.34579999932612
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.9062999997695442
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4968.250900000385,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1739,
+        "tokens_out": 415,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 864,
+        "tokens_out": 262,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 665,
+        "tokens_out": 195,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V087",
+    "total_ms": 32792.48,
+    "rag_ms": 5078.46,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5719.6413000001485
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 16399.936499999967,
+        "vignette_id": "V087",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 940.113300000121,
+        "vignette_id": "V087"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.45399999999062857,
+        "vignette_id": "V087"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 92.42970000013884
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.6241000000954955
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 4974.858099999437,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 33,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1740,
+        "tokens_out": 1123,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 873,
+        "tokens_out": 197,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 600,
+        "tokens_out": 301,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V088",
+    "total_ms": 45530.84,
+    "rag_ms": 6189.07,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5077.410100000634
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 27158.997399999862,
+        "vignette_id": "V088",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1484.690700000101,
+        "vignette_id": "V088"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.7047000008242321,
+        "vignette_id": "V088"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 125.27859999954671
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.6499999999505235
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 6047.498500000074,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 144,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 870,
+        "tokens_out": 265,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 668,
+        "tokens_out": 258,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  },
+  {
+    "experiment": "E3_integrated",
+    "id": "V090",
+    "total_ms": 22879.45,
+    "rag_ms": 6308.6,
+    "timings": [
+      {
+        "stage": "guardrail",
+        "elapsed_ms": 5255.65590000042
+      },
+      {
+        "stage": "intake",
+        "elapsed_ms": 5038.959500000601,
+        "vignette_id": "V090",
+        "stage_group": "e3_integrated"
+      },
+      {
+        "stage": "extraction",
+        "elapsed_ms": 1111.6196000002674,
+        "vignette_id": "V090"
+      },
+      {
+        "stage": "rule_engine",
+        "elapsed_ms": 0.07869999990361976,
+        "vignette_id": "V090"
+      },
+      {
+        "stage": "retrieval",
+        "elapsed_ms": 106.1163000003944
+      },
+      {
+        "stage": "rerank",
+        "elapsed_ms": 0.38580000000365544
+      },
+      {
+        "stage": "generation",
+        "elapsed_ms": 6186.340199999904,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ],
+    "token_events": [
+      {
+        "feature": "general_inference",
+        "tokens_in": 141,
+        "tokens_out": 28,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "symptom_assessment",
+        "tokens_in": 1732,
+        "tokens_out": 934,
+        "cached": false,
+        "model": "openai/gpt-oss-20b"
+      },
+      {
+        "feature": "rag_COVERAGE_QUERY",
+        "tokens_in": 864,
+        "tokens_out": 300,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      },
+      {
+        "feature": "e3_judge",
+        "tokens_in": 703,
+        "tokens_out": 193,
+        "cached": false,
+        "model": "gemini-3.5-flash-lite"
+      }
+    ]
+  }
+]

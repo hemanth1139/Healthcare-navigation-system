@@ -1,0 +1,7 @@
+{
+  "text": "If I am admitted to the hospital with severe kidney infection and sepsis, what specific intravenous antibiotics should be given within the first hour, particularly in regions where resistance rates are high?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 246,
+  "tokens_out": 35
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Do you have any chronic health conditions, such as asthma, diabetes, or heart disease?\",\"options\":null,\"symptoms\":[\"productive_cough\",\"fever\",\"shortness_of_breath\",\"chest_pain\",\"body_aches\",\"fatigue\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1847,
+  "tokens_out": 543
+}

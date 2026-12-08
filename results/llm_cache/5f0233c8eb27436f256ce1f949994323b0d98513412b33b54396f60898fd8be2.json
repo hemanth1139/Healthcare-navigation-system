@@ -1,0 +1,7 @@
+{
+  "text": "If an elderly person with diabetes has a kidney infection but no back pain, what warning signs should prompt me to seek urgent medical care?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 222,
+  "tokens_out": 31
+}

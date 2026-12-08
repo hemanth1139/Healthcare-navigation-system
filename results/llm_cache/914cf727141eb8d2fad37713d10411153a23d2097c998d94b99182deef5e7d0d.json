@@ -1,0 +1,7 @@
+{
+  "text": "Where should a retired central government employee go to submit their CGHS card application?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 157,
+  "tokens_out": 30
+}

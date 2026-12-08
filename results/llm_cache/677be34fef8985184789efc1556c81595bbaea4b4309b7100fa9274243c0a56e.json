@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"urinary_retention\", \"inability_to_urinate\", \"bladder_fullness\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Urologist\"],\n  \"message\": \"You are unable to pass urine and your bladder feels very full, which can quickly become dangerous. Please seek emergency medical care right away by calling 112 (or your local emergency number) and go to the nearest hospital. Do not wait or try to drive yourself. This is not a diagnosis, but urgent evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1835,
+  "tokens_out": 369
+}

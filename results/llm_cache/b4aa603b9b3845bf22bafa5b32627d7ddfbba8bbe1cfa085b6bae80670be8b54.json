@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You reported a mild, dull pressure headache across your forehead that started gradually after long screen time, without nausea, fever, light sensitivity, or neck stiffness. This pattern is typical of a tension-type headache and is likely manageable with rest, regular screen breaks, hydration, and over‑the‑counter pain relief if needed. If the pain becomes severe, appears suddenly, is accompanied by vomiting, visual changes, fever, or neck stiffness, seek urgent medical care. This is not a diagnosis; if the headache does not improve in a few days or worsens, please schedule an appointment with a primary care doctor.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1897,
+  "tokens_out": 478
+}

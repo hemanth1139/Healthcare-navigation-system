@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme name is Ayushman Bharat \\u2013 Pradhan Mantri Jan Arogya Yojana (AB-PMJAY).\", \"label\": \"ENTAILED\"}, {\"claim\": \"The provided records do not contain specific information or list packages regarding ENT emergency airway treatment or mild symptoms such as throat pain, body aches, and cough.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme covers secondary and tertiary hospitalization, major surgeries, oncology, and cardiovascular procedures.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage limit is up to \\u20b95 lakh per eligible family per year for listed packages.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be taken at an empanelled public or private hospital to avail cashless benefits.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Routine OPD outside packages is excluded.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Cosmetic procedures and non-approved treatments are excluded.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Patients are advised to verify specific exclusions with the scheme authority before treatment.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 642,
+  "tokens_out": 246
+}

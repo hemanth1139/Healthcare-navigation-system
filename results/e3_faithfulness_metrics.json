@@ -1,0 +1,76 @@
+{
+  "experiment": "E3_faithfulness",
+  "status": "OK",
+  "label_status": "LLM_JUDGE",
+  "seed": 42,
+  "temperature": 0.0,
+  "corpus": "I_guide (360 chunks, 80 parent sections, 20 clinical guidelines)",
+  "generator_model": "gemini-3.1-flash-lite",
+  "judge_model": "openai/gpt-oss-20b",
+  "n_vignettes": 60,
+  "n_claims": 369,
+  "judge_cache_hits": 28,
+  "metrics": {
+    "entailed_rate_excl_absence": {
+      "value": 0.988858,
+      "ci95": [
+        0.971706,
+        0.995659
+      ],
+      "n": 359
+    },
+    "entailed_rate_all": {
+      "value": 0.96206,
+      "ci95": [
+        0.93733,
+        0.977267
+      ],
+      "n": 369
+    },
+    "not_entailed_rate_all": {
+      "value": 0.01084,
+      "ci95": [
+        0.004223,
+        0.027537
+      ],
+      "n": 369
+    },
+    "not_entailed_rate_excl_absence": {
+      "value": 0.011142,
+      "ci95": [
+        0.004341,
+        0.028294
+      ],
+      "n": 359
+    },
+    "unverifiable_absence_rate_all": {
+      "value": 0.0271,
+      "ci95": [
+        0.014786,
+        0.04916
+      ],
+      "n": 369
+    }
+  },
+  "counts": {
+    "total_claims": 369,
+    "entailed": 355,
+    "not_entailed": 4,
+    "unverifiable_absence": 10,
+    "verifiable_excl_absence": 359,
+    "abstained_vignettes": 0,
+    "llm_summary_vignettes": 60,
+    "fallback_summary_vignettes": 0,
+    "guardrail_failed_vignettes": 0
+  },
+  "added_detail_type_counts": {
+    "numbers": 0,
+    "dates": 0,
+    "urls": 0,
+    "names": 0,
+    "rules": 1,
+    "other": 3
+  },
+  "notes": "Strict cross-family judge (openai/gpt-oss-20b, temp=0.0) over 60 test vignettes run through GuardrailAgent -> run_triage_agent -> extract_cumulative_symptoms -> evaluate_deterministic_rules -> merge_assessment_decision -> RAGPipeline.query_clinical_guidelines(k=5, use_llm=True) against full untruncated parent_blocks + query_used + deterministic rule findings.",
+  "errors": []
+}

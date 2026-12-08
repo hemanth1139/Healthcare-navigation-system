@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\n  \"status\": \"NOT_ELIGIBLE\",\n  \"criteria\": {\n    \"state\": \"PASS\",\n    \"age\": \"FAIL\",\n    \"annual_income\": \"PASS\",\n    \"employment_status\": \"PASS\",\n    \"disability_status\": \"PASS\",\n    \"pregnancy_status\": \"FAIL\"\n  }\n}\n```",
+  "model": "gemini-3.6-flash",
+  "temperature": 0.0
+}

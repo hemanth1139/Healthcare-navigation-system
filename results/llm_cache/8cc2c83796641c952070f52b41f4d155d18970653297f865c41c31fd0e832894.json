@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"I’m sorry you’re in pain. Can you tell me if you feel any swelling that makes opening your mouth or speaking difficult?\",\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"difficulty_swallowing\", \"fever\", \"swollen_neck_glands\", \"ear_ache\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1748,
+  "tokens_out": 678
+}

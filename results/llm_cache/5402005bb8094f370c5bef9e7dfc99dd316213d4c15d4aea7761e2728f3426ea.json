@@ -1,0 +1,7 @@
+{
+  "text": "If I am over fifty and have high blood pressure, should I go to the emergency room right away if I suddenly feel sharp side pain and start to faint?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 214,
+  "tokens_out": 32
+}

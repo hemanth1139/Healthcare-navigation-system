@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"This summary provides clinical reference guidance based on the provided documentation and does not constitute a diagnosis.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"Mild, uncomplicated gastroenteritis is classified as a NON_URGENT condition, typically managed with supportive home care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Seek immediate emergency care (108/112) if you experience sudden, unbearable abdominal pain, a \\\"board-hard\\\" abdomen, fainting, or the presence of blood in vomit or stool.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Prompt medical evaluation (within 4–6 hours) is required if you develop high fever (>38.5°C), severe localized abdominal tenderness, persistent vomiting, or signs of severe dehydration (e.g., lethargy, confusion, postural dizziness, or minimal dark urine over 12–24 hours).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If you experience worsening abdominal pain, avoid the use of laxatives, enemas, or repeated unsupervised NSAIDs until a formal surgical assessment is completed.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"While nausea is a common symptom of gastroenteritis, it is also a supporting feature of acute appendicitis; persistent localized pain, fever, or repeated vomiting warrants urgent surgical or diagnostic evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V082",
+  "claims_count": 6
+}

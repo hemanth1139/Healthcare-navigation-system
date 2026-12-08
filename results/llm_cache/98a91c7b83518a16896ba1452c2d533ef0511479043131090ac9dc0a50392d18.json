@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Classification:** Mild, non-traumatic shoulder discomfort without red flags is classified as **ROUTINE** care [1, 2].\n*   **Red-Flag Warning Signs:** Seek urgent evaluation if you experience sudden inability to abduct the arm, acute dislocation, fever, joint redness, warmth, or persistent sleep disturbance [1, 4]. Emergency care is required for an acutely painful, swollen, warm joint accompanied by fever or an inability to bear weight [4].\n*   **Clinical Differentiation:** Clinicians must ensure that left shoulder pain is movement-reproducible musculoskeletal strain rather than referred cardiac or diaphragmatic issues [1]. The absence of fever, joint warmth, and erythema helps differentiate simple overuse strain from infectious processes like septic arthritis [3, 4].\n*   **Recommended Follow-Up:** For mild musculoskeletal strain, management may include relative load pacing, gentle range-of-motion exercises, and NSAIDs [1]. GP reassessment is recommended if symptoms fail to improve after 2 to 4 weeks or if new symptoms such as arm numbness or fever develop [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1263,
+  "tokens_out": 245
+}

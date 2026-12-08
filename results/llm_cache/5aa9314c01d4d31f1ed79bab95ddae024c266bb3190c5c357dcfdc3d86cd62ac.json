@@ -1,0 +1,7 @@
+{
+  "text": "How would you describe the pain intensity and does it interfere with your sleep or daily activities?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1821,
+  "tokens_out": 322
+}

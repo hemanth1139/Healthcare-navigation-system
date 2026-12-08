@@ -1,0 +1,7 @@
+{
+  "text": "If I have a high temperature and trouble breathing, why should I avoid lying down or letting a doctor look inside my throat with a tool?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 243,
+  "tokens_out": 28
+}

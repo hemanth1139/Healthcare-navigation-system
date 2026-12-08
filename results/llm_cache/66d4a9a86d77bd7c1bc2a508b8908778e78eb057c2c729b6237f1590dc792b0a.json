@@ -1,0 +1,7 @@
+{
+  "text": "Got it. Have you noticed any fever or chills, and when did they begin?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

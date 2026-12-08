@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You described a sudden, severe headache that hit you like a blow to the back of your head. This kind of sudden, worst‑ever headache can signal a serious condition and needs immediate medical attention. Please call emergency services (e.g., 112) right away and go to the nearest emergency department; do not drive yourself. This is not a diagnosis, and further evaluation is required.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

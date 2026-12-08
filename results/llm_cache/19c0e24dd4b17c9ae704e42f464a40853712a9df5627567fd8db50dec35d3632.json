@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\n  \"claims\": [\n    {\n      \"claim\": \"The National Health Mission (NHM) covers maternal and child health, immunization, communicable diseases, non-communicable diseases, and public primary healthcare.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Coverage under NHM is programme-specific, with no single insurance amount.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"Cashless benefits are available when treatment is received at an empanelled or government hospital.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"The provided records do not list specific exclusions for body aches and fever.\",\n      \"label\": \"ENTAILED\"\n    },\n    {\n      \"claim\": \"NHM is implemented in all States including Tamil Nadu.\",\n      \"label\": \"ENTAILED\"\n    }\n  ]\n}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

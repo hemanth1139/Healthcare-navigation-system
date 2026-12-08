@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"fever\",\"neck_stiffness\"],\"severity\":\"emergency\",\"specialists\":[\"Neurologist\"],\"message\":\"You have a high fever and severe neck stiffness, which can be a sign of a serious infection. Please seek emergency care right now—call 112 or 108 and go to the nearest emergency department. If you develop breathing difficulty, severe headache, confusion, or any other worsening symptoms, seek help immediately. This is not a diagnosis, and further evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

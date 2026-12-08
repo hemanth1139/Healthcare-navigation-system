@@ -1,0 +1,6 @@
+{
+  "text": "If I am an adult with a stomach emergency and an unclear ultrasound result, should I have a scan with dye, and what should I avoid eating or drinking while waiting for my blood tests?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

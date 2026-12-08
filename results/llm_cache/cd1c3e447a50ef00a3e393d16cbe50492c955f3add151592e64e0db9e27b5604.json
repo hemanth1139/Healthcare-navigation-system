@@ -1,0 +1,7 @@
+{
+  "text": "If I have a pelvic injury or see bleeding at the tip of my penis, should a doctor try to insert a tube into my bladder before performing an imaging test?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 41
+}

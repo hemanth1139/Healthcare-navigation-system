@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"chest_pain\",\"shortness_of_breath\",\"dizziness\",\"jaw_pain\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms could indicate a serious heart problem. Please seek emergency care right now—call 112 or 108 and go to the nearest emergency department. Do not drive yourself. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

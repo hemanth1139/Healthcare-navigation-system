@@ -1,0 +1,7 @@
+{
+  "text": "Could my inability to pass urine be caused by the cold medicine or pain pills I am taking, or is it more likely due to a physical blockage like a stone or a narrowing in my urinary tract?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 230,
+  "tokens_out": 40
+}

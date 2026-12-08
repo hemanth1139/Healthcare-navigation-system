@@ -1,0 +1,7 @@
+{
+  "text": "Should I go to the emergency room if I notice one of my legs is swollen or if I suddenly feel sharp chest pain while breathing during my pregnancy?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 206,
+  "tokens_out": 34
+}

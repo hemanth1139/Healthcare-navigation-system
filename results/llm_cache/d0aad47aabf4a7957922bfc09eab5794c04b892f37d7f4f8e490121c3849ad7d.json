@@ -1,0 +1,6 @@
+{
+  "text": "Should I go to the emergency room if my elderly parent has a high temperature and seems suddenly confused, even though they do not have a stiff neck?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

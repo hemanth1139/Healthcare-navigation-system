@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"body_aches\", \"fatigue\", \"stuffy_nose\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"General Physician\"],\n  \"message\": \"You have a mild fever, generalized body aches, fatigue, and a stuffy nose that started yesterday. These symptoms are typical of a mild viral illness and are not currently causing significant disruption to your daily activities or sleep. It would be reasonable to monitor your condition, stay hydrated, and rest, and see a doctor if the fever persists beyond a few days, symptoms worsen, or new concerning signs appear. This is not a diagnosis, and some uncertainty remains, so please seek medical advice if you have any concerns.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1819,
+  "tokens_out": 394
+}

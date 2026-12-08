@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\n  \"validation_status\": \"passed\",\n  \"violations\": null,\n  \"corrected_response\": null\n}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 143,
+  "tokens_out": 33
+}

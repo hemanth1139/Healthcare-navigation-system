@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Hi, can you tell me what kind of discomfort you’re feeling?\",\"options\":null,\"symptoms\":[],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1704,
+  "tokens_out": 209
+}

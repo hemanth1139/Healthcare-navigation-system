@@ -1,0 +1,6 @@
+{
+  "text": "When should I bring my child back to the clinic for a worsening sore throat and a fever over 38.5 C that has lasted longer than three days?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

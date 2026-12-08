@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"no_urine_output\", \"abdominal_pain\", \"abdominal_distension\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You have reported no urine output for 14 hours and a badly hurting, distended lower belly. This pattern can signal a serious blockage or kidney problem that should be evaluated promptly, ideally today. Please see a doctor as soon as possible; if you develop fever, vomiting, worsening pain, blood in urine, or feel faint, seek urgent care immediately. This is not a diagnosis, and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1901,
+  "tokens_out": 626
+}

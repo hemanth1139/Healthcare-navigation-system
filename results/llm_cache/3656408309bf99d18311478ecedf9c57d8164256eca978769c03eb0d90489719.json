@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance only and does not constitute a diagnosis.\n\n*   **Red-Flag Warning Signs:** Seek immediate emergency care for signs of generalized peritonitis (board-like rigidity, involuntary guarding, absent bowel sounds) [3], signs of urosepsis (tachycardia, hypotension, altered mental status) [4], or severe dehydration (lethargy, confusion, postural dizziness, minimal urine output) [2].\n*   **Urgent Evaluation Criteria:** Persistent localized abdominal pain paired with nausea or repeated vomiting warrants urgent surgical and imaging evaluation within 4 to 6 hours to prevent potential rupture [1].\n*   **Clinical Considerations:** \n    *   Classic appendicitis typically involves pain migrating to the right lower quadrant, though older adults may present with atypical signs [1].\n    *   Severe epigastric pain radiating to the back with persistent vomiting may indicate acute pancreatitis [3].\n    *   Acute pyelonephritis is characterized by fever, chills, and flank tenderness, though older adults may present with confusion or weakness instead of localized pain [4].\n*   **Triage:** Stable patients with mild symptoms (e.g., uncomplicated gastroenteritis) who can tolerate oral fluids and lack severe localized pain or high fever may be managed with supportive home care [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1264,
+  "tokens_out": 268
+}

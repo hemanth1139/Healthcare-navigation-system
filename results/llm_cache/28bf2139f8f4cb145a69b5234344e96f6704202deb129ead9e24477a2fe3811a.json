@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"frequent_urination\", \"lower_abdominal_discomfort\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"General Physician\", \"Urologist\"],\n  \"message\": \"You reported a burning sensation while urinating, needing to go more often, and mild lower abdominal discomfort that started yesterday, without fever, back pain, blood, or other concerning signs. This pattern suggests a possible urinary tract infection or irritation, which should be evaluated by a doctor within the next few days. Seek urgent care if you develop fever, chills, back or flank pain, blood in urine, or worsening symptoms. Please note this is not a diagnosis; a healthcare professional will need to assess you further.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1901,
+  "tokens_out": 653
+}

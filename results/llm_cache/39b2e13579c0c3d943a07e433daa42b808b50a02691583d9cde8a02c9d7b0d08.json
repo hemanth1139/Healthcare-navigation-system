@@ -1,0 +1,7 @@
+{
+  "text": "If I have stomach discomfort that gets worse when I move around or cough, along with feeling sick to my stomach and having a slightly high temperature, how are these signs used to calculate my risk for a burst appendix?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 43
+}

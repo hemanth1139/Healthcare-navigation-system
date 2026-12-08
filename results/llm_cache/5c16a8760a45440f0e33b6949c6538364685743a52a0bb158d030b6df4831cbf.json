@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Hallmarks of ACS include substernal chest discomfort lasting over 10 to 15 minutes, left arm radiation, shortness of breath, and dizziness/lightheadedness.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"This presentation requires emergency triage (Priority 1 EMERGENCY).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate ambulance activation (dialing 108 or 112) for transport to a resuscitation bay.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Avoiding self-driving.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Pain improvement following antacids or sublingual nitroglycerin must never be used to rule out myocardial ischemia or ACS.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V002",
+  "claims_count": 5
+}

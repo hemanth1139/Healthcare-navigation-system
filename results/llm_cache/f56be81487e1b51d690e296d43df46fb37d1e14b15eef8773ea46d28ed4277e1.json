@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"drooling\", \"difficulty_swallowing\", \"gasping\", \"difficulty_breathing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You have trouble swallowing, are drooling, and are gasping for breath. Please seek emergency medical care right away and call 112 (or 108 in India).\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1786,
+  "tokens_out": 331
+}

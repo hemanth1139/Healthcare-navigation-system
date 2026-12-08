@@ -1,0 +1,7 @@
+{
+  "text": "If I am sixty years old with high blood pressure and sudden slurred speech, should I be seen by a specialist for urgent brain scans within a day?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 247,
+  "tokens_out": 26
+}

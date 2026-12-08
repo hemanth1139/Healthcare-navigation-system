@@ -1,0 +1,6 @@
+{
+  "text": "If someone with advanced liver scarring develops a sudden temperature spike, stomach discomfort, or confusion, should they undergo an immediate procedure to test their abdominal fluid for infection?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

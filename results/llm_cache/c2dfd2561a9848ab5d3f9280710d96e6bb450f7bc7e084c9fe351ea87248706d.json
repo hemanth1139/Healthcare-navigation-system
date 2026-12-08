@@ -1,0 +1,7 @@
+{
+  "text": "Could my sudden one-sided neck discomfort and drooping eyelid be related to a recent minor injury to my cervical area?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 262,
+  "tokens_out": 28
+}

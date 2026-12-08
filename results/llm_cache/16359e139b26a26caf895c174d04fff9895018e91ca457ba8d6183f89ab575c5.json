@@ -1,0 +1,6 @@
+{
+  "text": "If my sudden severe head pain started over six hours ago and the initial brain scan shows nothing, do I still need a spinal tap to rule out bleeding?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

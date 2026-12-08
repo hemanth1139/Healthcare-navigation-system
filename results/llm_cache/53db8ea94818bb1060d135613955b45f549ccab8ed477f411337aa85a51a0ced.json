@@ -1,0 +1,7 @@
+{
+  "text": "When should I see a specialist if my acid reflux symptoms continue even after taking my prescribed stomach acid medication for two months?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 217,
+  "tokens_out": 24
+}

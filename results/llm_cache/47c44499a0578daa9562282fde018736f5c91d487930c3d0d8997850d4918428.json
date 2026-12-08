@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_stiffness\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You reported mild knee stiffness after jogging yesterday, with no swelling, fever, pain, or difficulty bearing weight, and you can climb stairs normally. This suggests a mild, likely musculoskeletal issue that can often improve with rest, gentle stretching, and over‑the‑counter pain relief if needed. If the stiffness does not improve within a few days or worsens, consider seeing an orthopedist or your primary care doctor. This is not a diagnosis, and if you develop sudden severe pain, swelling, locking, or inability to bear weight, seek medical care promptly.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1873,
+  "tokens_out": 648
+}

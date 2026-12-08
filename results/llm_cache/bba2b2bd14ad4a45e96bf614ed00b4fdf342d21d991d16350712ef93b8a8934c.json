@@ -1,0 +1,7 @@
+{
+  "text": "Based on the official records for the **Nammai Kaakkum 48** scheme, here are the details regarding your query:\n\n* **Coverage Status:** Yes, **Nammai Kaakkum 48** covers trauma care, accident injuries, and surgery for eligible medical emergencies. \n* **Coverage Details and Limits:** \n  * The scheme provides cashless emergency treatment and stabilization during the first 48 hours.\n  * Treatment must be received at a notified Government hospital or an empanelled private hospital in Tamil Nadu.\n  * The hospital emergency desk registers the trauma or accident case immediately without demanding upfront payment or pre-approval.\n* **Exclusions:** \n  * Non-eligible cases.\n  * Treatment received outside the notified emergency period.\n  * Non-approved services. \n  * (Patients are advised to verify specific exclusions with the scheme authority).",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 920,
+  "tokens_out": 187
+}

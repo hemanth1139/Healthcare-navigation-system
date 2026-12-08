@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"fever\", \"neck_stiffness\", \"confusion\", \"dizziness\", \"vomiting\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [],\n  \"message\": \"You have a high fever, severe neck stiffness, confusion, dizziness, and vomiting, which can indicate a serious infection such as meningitis. Please seek emergency medical care right away and call 112 (or your local emergency number). Do not drive yourself; have someone take you or call an ambulance. This is not a diagnosis, but urgent evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1717,
+  "tokens_out": 395
+}

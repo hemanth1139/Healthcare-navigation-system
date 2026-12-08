@@ -1,0 +1,7 @@
+{
+  "text": "Should I be worried about a heart attack if I have chest pain that spreads to my jaw or back, especially if I also feel sweaty, nauseated, or short of breath?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 218,
+  "tokens_out": 36
+}

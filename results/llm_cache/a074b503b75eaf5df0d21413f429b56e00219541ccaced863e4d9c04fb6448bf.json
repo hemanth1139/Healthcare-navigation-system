@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_ache\"],\n  \"severity\": \"mild\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You mentioned a mild ache in your right knee that started yesterday after a long walk, with no swelling, redness, warmth, fever, or difficulty bearing weight. This pattern suggests a mild issue that can often be managed with rest, gentle stretching, and over‑the‑counter pain relief if needed. We recommend seeing a doctor, preferably an orthopedist or a general physician, within the next few days if the pain does not improve. Seek urgent care if you develop swelling, increasing pain, inability to bear weight, fever, or any sudden worsening.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1902,
+  "tokens_out": 622
+}

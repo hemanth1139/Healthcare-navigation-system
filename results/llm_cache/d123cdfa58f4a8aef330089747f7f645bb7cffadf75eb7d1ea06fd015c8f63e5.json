@@ -1,0 +1,7 @@
+{
+  "text": "What medications should be started for a patient admitted to the ward with lung infection who does not require intensive care?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 246,
+  "tokens_out": 22
+}

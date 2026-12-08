@@ -1,0 +1,7 @@
+{
+  "text": "Should I get a brain scan if my head pain keeps getting worse every day, hurts more when I lie down or strain, and makes me throw up right after waking?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 221,
+  "tokens_out": 26
+}

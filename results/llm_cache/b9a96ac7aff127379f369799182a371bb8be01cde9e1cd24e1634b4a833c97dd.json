@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"Secondary and tertiary hospitalization, oncology, cardiac procedures, and major surgeries are covered under CMCHIS.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage is up to ₹25 lakh per eligible family per year at empanelled or government hospitals for cashless treatment.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official website and application portal for CMCHIS is https://www.cmchistn.com/.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS is available for eligible residents of Tamil Nadu.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Income less than ₹120,000 per family per year is required for CMCHIS eligibility.\", \"label\": \"NOT_ENTAILED\"}, {\"claim\": \"Required documents include Tamil Nadu family or ration card, Income certificate, Aadhaar or identity proof, and Residence proof.\", \"label\": \"NOT_ENTAILED\"}, {\"claim\": \"Application can be done by visiting the District CMCHIS Enrollment Kiosk or e-Sevai Centre.\", \"label\": \"NOT_ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

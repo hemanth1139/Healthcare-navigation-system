@@ -1,0 +1,7 @@
+{
+  "text": "I understand. Have you noticed any blood, black, or tarry material in your stools?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1772,
+  "tokens_out": 241
+}

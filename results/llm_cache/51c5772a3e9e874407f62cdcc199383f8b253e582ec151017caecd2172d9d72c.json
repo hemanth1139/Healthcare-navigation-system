@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis or medical advice.\n\n*   **Emergency Red Flags:** Sudden onset of facial drooping, unilateral arm weakness, or speech deficits are BE-FAST indicators of an acute stroke or TIA, requiring immediate emergency transport [1]. Similarly, chest discomfort radiating to the left arm, jaw, or back, especially when accompanied by diaphoresis, dyspnea, or dizziness, are cardiac red flags for acute coronary syndrome (ACS) [2, 3].\n*   **Required Level of Care:** Patients exhibiting these neurological or cardiac symptoms must not wait for symptom resolution or self-drive; immediate activation of emergency medical services (108 or 112) is required for transport to a stroke-ready or emergency center [1, 2].\n*   **Clinical Priorities:** For suspected stroke, establishing the exact \"last known well\" (LKW) timestamp is critical for determining eligibility for time-sensitive reperfusion treatments [1]. For suspected cardiac events, symptom relief following antacids does not exclude myocardial ischemia, and a 12-lead ECG is necessary for evaluation [2, 3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1041,
+  "tokens_out": 240
+}

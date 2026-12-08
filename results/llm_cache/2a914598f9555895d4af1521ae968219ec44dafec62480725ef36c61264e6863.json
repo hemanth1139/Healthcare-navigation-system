@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"flank_pain\", \"fever\", \"burning_urination\", \"chills\", \"vomiting\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"Nephrologist\", \"General Physician\"],\n  \"message\": \"You reported right‑side flank pain, high fever, chills, vomiting and burning when you urinate. These signs suggest a possible kidney infection that can become serious, so you should be evaluated by a doctor today, preferably a urologist or nephrologist. If you develop worsening pain, inability to urinate, blood in urine, or feel faint, call emergency services. This is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1894,
+  "tokens_out": 617
+}

@@ -1,0 +1,6 @@
+{
+  "text": "If my temperature is under 38 degrees, my breathing rate is below 24, my pulse is normal, and my lungs sound clear without localized crackles, does this mean I can be treated for simple acute bronchitis instead of pneumonia?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

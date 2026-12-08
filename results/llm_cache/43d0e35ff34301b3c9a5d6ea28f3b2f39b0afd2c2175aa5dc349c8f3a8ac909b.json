@@ -1,0 +1,7 @@
+{
+  "text": "* **Level of Care:** Triaged as **Non-Urgent**, suitable for a same-day or 24-hour outpatient clinic evaluation for symptoms of acute burning during urination without upper-tract or systemic red flags [2].\n* **Red-Flag Warning Signs:** Immediate emergency evaluation is required if the patient develops fever (>38°C), shaking chills, unilateral or bilateral flank tenderness, persistent vomiting preventing oral hydration, hemodynamic instability (tachycardia, hypotension), tachypnea, or altered mental status [1, 4].\n* **Symptom Management & Return Guidance:** Acute burning discomfort can be managed with increased oral water intake and frequent voiding [3]. Patients should seek prompt medical reassessment if symptoms fail to improve or if fever or flank pain emerges [3].\n* **Disclaimer:** This is clinical reference guidance, not a diagnosis.",
+  "model": "gemini-2.5-flash",
+  "temperature": 0.0,
+  "tokens_in": 1150,
+  "tokens_out": 177
+}

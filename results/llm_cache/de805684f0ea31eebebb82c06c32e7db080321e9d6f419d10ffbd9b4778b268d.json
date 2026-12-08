@@ -1,0 +1,7 @@
+{
+  "text": "Do you think you’ve been exposed to anyone sick recently or traveled anywhere this week?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1746,
+  "tokens_out": 313
+}

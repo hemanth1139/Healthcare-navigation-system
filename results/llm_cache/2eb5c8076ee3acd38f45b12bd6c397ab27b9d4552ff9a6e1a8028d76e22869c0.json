@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"painful_urination\", \"fever\", \"flank_pain\", \"dizziness\", \"nausea\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You have reported painful urination, a high fever that began today, severe pain in the left kidney area, dizziness, and nausea. These findings suggest a possible kidney infection that should be evaluated promptly, ideally today, by a urologist or a general physician. If you develop worsening fever, confusion, inability to keep fluids down, or the pain becomes unbearable, seek urgent medical care right away. This is not a diagnosis, and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1826,
+  "tokens_out": 662
+}

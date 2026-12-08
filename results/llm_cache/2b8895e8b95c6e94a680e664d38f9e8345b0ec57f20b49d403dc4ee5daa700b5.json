@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Where do you feel the burning sensation when you pee?\",\n  \"options\": null,\n  \"symptoms\": [\"burning_when_peeing\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1741,
+  "tokens_out": 370
+}

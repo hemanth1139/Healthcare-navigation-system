@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"throat_pain\", \"drooling\", \"difficulty_swallowing\", \"shortness_of_breath\"],\n  \"severity\": null,\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You are experiencing severe throat pain, drooling, inability to swallow, and trouble breathing. This can be life‑threatening and requires immediate medical attention. Please call emergency services (112 or 108) right away and go to the nearest emergency department. Do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

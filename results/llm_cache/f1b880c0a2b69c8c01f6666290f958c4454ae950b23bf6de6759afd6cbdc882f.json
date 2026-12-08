@@ -1,0 +1,7 @@
+{
+  "text": "Do you see any blood or notice a change in the color of your urine?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

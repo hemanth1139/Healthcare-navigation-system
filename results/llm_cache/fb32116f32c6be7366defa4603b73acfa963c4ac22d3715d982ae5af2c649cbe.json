@@ -1,0 +1,7 @@
+{
+  "text": "What paperwork do I need to bring to my National Health Mission appointment?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 125,
+  "tokens_out": 14
+}

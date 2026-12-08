@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": null,\n  \"specialists\": [\"Neurologist\"],\n  \"message\": \"You described a sudden, explosive headache that started just 10 minutes ago. This can be a sign of a serious condition that needs immediate medical attention. Please call emergency services (112 or 108) right away and do not drive yourself. This is not a diagnosis, but urgent evaluation is essential.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1703,
+  "tokens_out": 437
+}

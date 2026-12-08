@@ -1,0 +1,22 @@
+# Evaluation Configuration
+seed: 42
+dev_ratio: 0.30
+test_ratio: 0.70
+
+# Spend cap & pricing
+# Sourced published paid-tier API rates (2026):
+# - Groq openai/gpt-oss-120b: $0.33 / 1M input ($0.00033 / 1k), $0.71 / 1M output ($0.00071 / 1k)
+# - Google gemini-3.5-flash-lite: $0.30 / 1M input ($0.00030 / 1k), $2.50 / 1M output ($0.00250 / 1k)
+# Note: Actual evaluation spend used free-tier/studio keys ($0.00 billed).
+max_total_usd: 5.0
+price_per_1k_input: 0.00033
+price_per_1k_output: 0.00071
+groq_price_per_1k_input: 0.00033
+groq_price_per_1k_output: 0.00071
+gemini_price_per_1k_input: 0.00030
+gemini_price_per_1k_output: 0.00250
+
+# LLM settings for deterministic evaluation
+temperature: 0.0
+cache_enabled: true
+cache_dir: "results/llm_cache"

@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Sudden onset of facial drooping, unilateral arm weakness, or speech deficits are BE-FAST indicators of an acute stroke or TIA, requiring immediate emergency transport.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Chest discomfort radiating to the left arm, jaw, or back, especially when accompanied by diaphoresis, dyspnea, or dizziness, are cardiac red flags for acute coronary syndrome (ACS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients exhibiting these neurological or cardiac symptoms must not wait for symptom resolution or self-drive; immediate activation of emergency medical services (108 or 112) is required for transport to a stroke-ready or emergency center.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For suspected stroke, establishing the exact \\\"last known well\\\" (LKW) timestamp is critical for determining eligibility for time-sensitive reperfusion treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For suspected cardiac events, symptom relief following antacids does not exclude myocardial ischemia, and a 12-lead ECG is necessary for evaluation.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V007",
+  "claims_count": 5
+}

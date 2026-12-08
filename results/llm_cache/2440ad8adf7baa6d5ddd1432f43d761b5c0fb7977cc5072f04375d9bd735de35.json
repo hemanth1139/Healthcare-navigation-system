@@ -1,0 +1,7 @@
+{
+  "text": "If I am experiencing sudden loss of bladder control or numbness in my groin area, should I seek an emergency scan right away?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 238,
+  "tokens_out": 25
+}

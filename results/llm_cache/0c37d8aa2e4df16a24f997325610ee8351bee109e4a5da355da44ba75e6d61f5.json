@@ -1,0 +1,7 @@
+{
+  "text": "If I have a nagging ache in my shoulder from sleeping in a weird position but no fever or heart-related symptoms, is it safe to treat this as a standard issue that doesn't require urgent attention?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 234,
+  "tokens_out": 42
+}

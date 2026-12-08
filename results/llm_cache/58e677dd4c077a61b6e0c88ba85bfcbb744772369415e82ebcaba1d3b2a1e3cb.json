@@ -1,0 +1,7 @@
+{
+  "text": "Can you describe the cough—what does the sputum look like and how much are you coughing?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

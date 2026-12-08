@@ -1,0 +1,7 @@
+{
+  "text": "If I have a mini-stroke with a high risk score, how soon should I start taking both aspirin and clopidogrel to prevent a major event?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 243,
+  "tokens_out": 33
+}

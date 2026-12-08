@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"When did the knee pain start, and has it gotten better or worse?\",\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1821,
+  "tokens_out": 336
+}

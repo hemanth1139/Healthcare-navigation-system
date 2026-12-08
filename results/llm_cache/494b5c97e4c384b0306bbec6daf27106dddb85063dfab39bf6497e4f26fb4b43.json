@@ -1,0 +1,7 @@
+{
+  "text": "Should I contact 108 or 112 for urgent transport to a trauma center if a person exhibits fever, neck rigidity, and a rash that does not fade?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 242,
+  "tokens_out": 36
+}

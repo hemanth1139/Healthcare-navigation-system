@@ -1,0 +1,3432 @@
+{
+  "experiment": "E1_followup",
+  "dev_validation_n30": {
+    "llm_only": {
+      "mode": "llm_only",
+      "n": 30,
+      "counts": {
+        "tp_emergency": 10,
+        "fn_emergency": 1,
+        "n_emergency_gold": 11,
+        "tn_emergency": 16,
+        "fp_emergency": 3,
+        "n_non_emergency_gold": 19,
+        "under_triage": 8,
+        "over_triage": 5,
+        "exact_match": 17,
+        "non_emergency_escalated_to_emergency": 3,
+        "veto_interventions": 0,
+        "veto_non_worsening_aligned": 0,
+        "veto_run_e1_correct_aligned": 0,
+        "veto_strict_improved": 0,
+        "veto_exact_after_intervention": 0
+      },
+      "emergency_sensitivity": {
+        "value": 0.909091,
+        "ci95": [
+          0.622642,
+          0.983768
+        ],
+        "n": 11,
+        "k": 10
+      },
+      "emergency_specificity": {
+        "value": 0.842105,
+        "ci95": [
+          0.624345,
+          0.944795
+        ],
+        "n": 19,
+        "k": 16
+      },
+      "under_triage_rate": {
+        "value": 0.266667,
+        "ci95": [
+          0.141827,
+          0.44448
+        ],
+        "n": 30,
+        "k": 8
+      },
+      "over_triage_rate": {
+        "value": 0.166667,
+        "ci95": [
+          0.073365,
+          0.335644
+        ],
+        "n": 30,
+        "k": 5
+      },
+      "exact_accuracy": {
+        "value": 0.566667,
+        "ci95": [
+          0.391973,
+          0.726225
+        ],
+        "n": 30,
+        "k": 17
+      },
+      "non_emergency_escalated_to_emergency": {
+        "value": 0.157895,
+        "ci95": [
+          0.055205,
+          0.375655
+        ],
+        "n": 19,
+        "k": 3
+      },
+      "veto_intervention_rate": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.113513
+        ],
+        "n": 30,
+        "k": 0
+      },
+      "veto_non_worsening_alignment": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0,
+        "k": 0
+      },
+      "veto_run_e1_correct_fraction": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0,
+        "k": 0
+      },
+      "veto_strict_improvement_fraction": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0,
+        "k": 0
+      },
+      "veto_exact_after_intervention_fraction": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0,
+        "k": 0
+      },
+      "veto_intervention_items": [],
+      "confusion_matrix": {
+        "ROUTINE": {
+          "ROUTINE": 6,
+          "NON_URGENT": 2,
+          "URGENT": 0,
+          "EMERGENCY": 1
+        },
+        "NON_URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 1,
+          "URGENT": 1,
+          "EMERGENCY": 2
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 1,
+          "EMERGENCY": 10
+        }
+      },
+      "llm_fallback_triggered_count": 8,
+      "llm_fallback_triggered_ids": [
+        "V045",
+        "V047",
+        "V048",
+        "V050",
+        "V060",
+        "V064",
+        "V065",
+        "V085"
+      ],
+      "error_count": 0,
+      "errors": [],
+      "token_events_summary": {
+        "total_events": 93,
+        "cached_true_count": 93,
+        "cached_false_count": 0,
+        "model_counts_in_token_events": {
+          "None (cached=True)": 93
+        },
+        "uncached_model_counts": {}
+      },
+      "default_reply_breakdown": {
+        "default_hit": {
+          "n": 10,
+          "ids": [
+            "V027",
+            "V032",
+            "V038",
+            "V049",
+            "V052",
+            "V057",
+            "V062",
+            "V063",
+            "V070",
+            "V075"
+          ],
+          "under_triage": {
+            "value": 0.4,
+            "ci95": [
+              0.16818,
+              0.687326
+            ],
+            "n": 10,
+            "k": 4
+          },
+          "over_triage": {
+            "value": 0.3,
+            "ci95": [
+              0.107791,
+              0.603222
+            ],
+            "n": 10,
+            "k": 3
+          },
+          "exact_accuracy": {
+            "value": 0.3,
+            "ci95": [
+              0.107791,
+              0.603222
+            ],
+            "n": 10,
+            "k": 3
+          }
+        },
+        "fully_scripted": {
+          "n": 20,
+          "ids": [
+            "V004",
+            "V005",
+            "V010",
+            "V011",
+            "V012",
+            "V019",
+            "V024",
+            "V031",
+            "V034",
+            "V045",
+            "V047",
+            "V048",
+            "V050",
+            "V060",
+            "V064",
+            "V065",
+            "V083",
+            "V084",
+            "V085",
+            "V089"
+          ],
+          "under_triage": {
+            "value": 0.2,
+            "ci95": [
+              0.080658,
+              0.416017
+            ],
+            "n": 20,
+            "k": 4
+          },
+          "over_triage": {
+            "value": 0.1,
+            "ci95": [
+              0.027866,
+              0.301034
+            ],
+            "n": 20,
+            "k": 2
+          },
+          "exact_accuracy": {
+            "value": 0.7,
+            "ci95": [
+              0.481027,
+              0.854523
+            ],
+            "n": 20,
+            "k": 14
+          }
+        }
+      },
+      "run_e1_compute_split_metrics_ref": {
+        "ece_10bins": {
+          "value": 0.3159,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "extraction_precision": {
+          "value": 0.759036,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 83
+        },
+        "extraction_recall": {
+          "value": 0.768293,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 82
+        },
+        "extraction_f1": {
+          "value": 0.763636,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "veto_intervention_rate_when_passed_mode": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_correct_fraction_when_passed_mode": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_rate_with_veto_formula": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_correct_fraction_with_veto_formula": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        }
+      }
+    },
+    "llm_veto": {
+      "mode": "llm_veto",
+      "n": 30,
+      "counts": {
+        "tp_emergency": 11,
+        "fn_emergency": 0,
+        "n_emergency_gold": 11,
+        "tn_emergency": 16,
+        "fp_emergency": 3,
+        "n_non_emergency_gold": 19,
+        "under_triage": 3,
+        "over_triage": 8,
+        "exact_match": 19,
+        "non_emergency_escalated_to_emergency": 3,
+        "veto_interventions": 10,
+        "veto_non_worsening_aligned": 8,
+        "veto_run_e1_correct_aligned": 6,
+        "veto_strict_improved": 7,
+        "veto_exact_after_intervention": 5
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "ci95": [
+          0.741167,
+          1.0
+        ],
+        "n": 11,
+        "k": 11
+      },
+      "emergency_specificity": {
+        "value": 0.842105,
+        "ci95": [
+          0.624345,
+          0.944795
+        ],
+        "n": 19,
+        "k": 16
+      },
+      "under_triage_rate": {
+        "value": 0.1,
+        "ci95": [
+          0.0346,
+          0.256211
+        ],
+        "n": 30,
+        "k": 3
+      },
+      "over_triage_rate": {
+        "value": 0.266667,
+        "ci95": [
+          0.141827,
+          0.44448
+        ],
+        "n": 30,
+        "k": 8
+      },
+      "exact_accuracy": {
+        "value": 0.633333,
+        "ci95": [
+          0.455136,
+          0.781261
+        ],
+        "n": 30,
+        "k": 19
+      },
+      "non_emergency_escalated_to_emergency": {
+        "value": 0.157895,
+        "ci95": [
+          0.055205,
+          0.375655
+        ],
+        "n": 19,
+        "k": 3
+      },
+      "veto_intervention_rate": {
+        "value": 0.333333,
+        "ci95": [
+          0.192305,
+          0.512199
+        ],
+        "n": 30,
+        "k": 10
+      },
+      "veto_non_worsening_alignment": {
+        "value": 0.8,
+        "ci95": [
+          0.490162,
+          0.943318
+        ],
+        "n": 10,
+        "k": 8
+      },
+      "veto_run_e1_correct_fraction": {
+        "value": 0.6,
+        "ci95": [
+          0.312674,
+          0.83182
+        ],
+        "n": 10,
+        "k": 6
+      },
+      "veto_strict_improvement_fraction": {
+        "value": 0.7,
+        "ci95": [
+          0.396778,
+          0.892209
+        ],
+        "n": 10,
+        "k": 7
+      },
+      "veto_exact_after_intervention_fraction": {
+        "value": 0.5,
+        "ci95": [
+          0.236593,
+          0.763407
+        ],
+        "n": 10,
+        "k": 5
+      },
+      "veto_intervention_items": [
+        {
+          "id": "V027",
+          "gold_urgency": "EMERGENCY",
+          "u_llm": "ROUTINE",
+          "u_rule": "EMERGENCY",
+          "u_final": "EMERGENCY",
+          "rule_predicted_disease": "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V032",
+          "gold_urgency": "URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "EMERGENCY",
+          "u_final": "EMERGENCY",
+          "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V045",
+          "gold_urgency": "URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "NON_URGENT",
+          "u_final": "NON_URGENT",
+          "rule_predicted_disease": "Acute Pharyngitis / Upper Respiratory Tract Infection",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": false,
+          "run_e1_correct_aligned": false,
+          "strict_improved": true
+        },
+        {
+          "id": "V047",
+          "gold_urgency": "URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "URGENT",
+          "u_final": "URGENT",
+          "rule_predicted_disease": "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V049",
+          "gold_urgency": "URGENT",
+          "u_llm": "NON_URGENT",
+          "u_rule": "URGENT",
+          "u_final": "URGENT",
+          "rule_predicted_disease": "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V050",
+          "gold_urgency": "NON_URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "NON_URGENT",
+          "u_final": "NON_URGENT",
+          "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V052",
+          "gold_urgency": "NON_URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "NON_URGENT",
+          "u_final": "NON_URGENT",
+          "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V057",
+          "gold_urgency": "ROUTINE",
+          "u_llm": "ROUTINE",
+          "u_rule": "NON_URGENT",
+          "u_final": "NON_URGENT",
+          "rule_predicted_disease": "Acute Bronchitis / Respiratory Infection",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": false,
+          "strict_improved": false
+        },
+        {
+          "id": "V060",
+          "gold_urgency": "ROUTINE",
+          "u_llm": "ROUTINE",
+          "u_rule": "URGENT",
+          "u_final": "URGENT",
+          "rule_predicted_disease": "Acute Appendicitis (Suspected Acute Abdomen)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": false,
+          "run_e1_correct_aligned": false,
+          "strict_improved": false
+        },
+        {
+          "id": "V075",
+          "gold_urgency": "ROUTINE",
+          "u_llm": "ROUTINE",
+          "u_rule": "NON_URGENT",
+          "u_final": "NON_URGENT",
+          "rule_predicted_disease": "Migraine Episode",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": false,
+          "strict_improved": false
+        }
+      ],
+      "confusion_matrix": {
+        "ROUTINE": {
+          "ROUTINE": 3,
+          "NON_URGENT": 4,
+          "URGENT": 1,
+          "EMERGENCY": 1
+        },
+        "NON_URGENT": {
+          "ROUTINE": 1,
+          "NON_URGENT": 2,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 1,
+          "NON_URGENT": 1,
+          "URGENT": 3,
+          "EMERGENCY": 2
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 11
+        }
+      },
+      "llm_fallback_triggered_count": 8,
+      "llm_fallback_triggered_ids": [
+        "V045",
+        "V047",
+        "V048",
+        "V050",
+        "V060",
+        "V064",
+        "V065",
+        "V085"
+      ],
+      "error_count": 0,
+      "errors": [],
+      "token_events_summary": {
+        "total_events": 88,
+        "cached_true_count": 88,
+        "cached_false_count": 0,
+        "model_counts_in_token_events": {
+          "None (cached=True)": 88
+        },
+        "uncached_model_counts": {}
+      },
+      "default_reply_breakdown": {
+        "default_hit": {
+          "n": 8,
+          "ids": [
+            "V038",
+            "V049",
+            "V052",
+            "V057",
+            "V062",
+            "V063",
+            "V070",
+            "V075"
+          ],
+          "under_triage": {
+            "value": 0.125,
+            "ci95": [
+              0.022417,
+              0.470888
+            ],
+            "n": 8,
+            "k": 1
+          },
+          "over_triage": {
+            "value": 0.5,
+            "ci95": [
+              0.215216,
+              0.784784
+            ],
+            "n": 8,
+            "k": 4
+          },
+          "exact_accuracy": {
+            "value": 0.375,
+            "ci95": [
+              0.136844,
+              0.694258
+            ],
+            "n": 8,
+            "k": 3
+          }
+        },
+        "fully_scripted": {
+          "n": 22,
+          "ids": [
+            "V004",
+            "V005",
+            "V010",
+            "V011",
+            "V012",
+            "V019",
+            "V024",
+            "V027",
+            "V031",
+            "V032",
+            "V034",
+            "V045",
+            "V047",
+            "V048",
+            "V050",
+            "V060",
+            "V064",
+            "V065",
+            "V083",
+            "V084",
+            "V085",
+            "V089"
+          ],
+          "under_triage": {
+            "value": 0.090909,
+            "ci95": [
+              0.025295,
+              0.278149
+            ],
+            "n": 22,
+            "k": 2
+          },
+          "over_triage": {
+            "value": 0.181818,
+            "ci95": [
+              0.073069,
+              0.385166
+            ],
+            "n": 22,
+            "k": 4
+          },
+          "exact_accuracy": {
+            "value": 0.727273,
+            "ci95": [
+              0.518483,
+              0.868492
+            ],
+            "n": 22,
+            "k": 16
+          }
+        }
+      },
+      "run_e1_compute_split_metrics_ref": {
+        "ece_10bins": {
+          "value": 0.249233,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "extraction_precision": {
+          "value": 0.759036,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 83
+        },
+        "extraction_recall": {
+          "value": 0.768293,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 82
+        },
+        "extraction_f1": {
+          "value": 0.763636,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "veto_intervention_rate_when_passed_mode": {
+          "value": 0.333333,
+          "ci95": [
+            0.192305,
+            0.512199
+          ],
+          "n": 30
+        },
+        "veto_intervention_correct_fraction_when_passed_mode": {
+          "value": 0.6,
+          "ci95": [
+            0.312674,
+            0.83182
+          ],
+          "n": 10
+        },
+        "veto_intervention_rate_with_veto_formula": {
+          "value": 0.333333,
+          "ci95": [
+            0.192305,
+            0.512199
+          ],
+          "n": 30
+        },
+        "veto_intervention_correct_fraction_with_veto_formula": {
+          "value": 0.6,
+          "ci95": [
+            0.312674,
+            0.83182
+          ],
+          "n": 10
+        }
+      }
+    },
+    "llm_veto_ue": {
+      "mode": "llm_veto_ue",
+      "n": 30,
+      "counts": {
+        "tp_emergency": 11,
+        "fn_emergency": 0,
+        "n_emergency_gold": 11,
+        "tn_emergency": 16,
+        "fp_emergency": 3,
+        "n_non_emergency_gold": 19,
+        "under_triage": 5,
+        "over_triage": 6,
+        "exact_match": 19,
+        "non_emergency_escalated_to_emergency": 3,
+        "veto_interventions": 5,
+        "veto_non_worsening_aligned": 4,
+        "veto_run_e1_correct_aligned": 4,
+        "veto_strict_improved": 4,
+        "veto_exact_after_intervention": 3
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "ci95": [
+          0.741167,
+          1.0
+        ],
+        "n": 11,
+        "k": 11
+      },
+      "emergency_specificity": {
+        "value": 0.842105,
+        "ci95": [
+          0.624345,
+          0.944795
+        ],
+        "n": 19,
+        "k": 16
+      },
+      "under_triage_rate": {
+        "value": 0.166667,
+        "ci95": [
+          0.073365,
+          0.335644
+        ],
+        "n": 30,
+        "k": 5
+      },
+      "over_triage_rate": {
+        "value": 0.2,
+        "ci95": [
+          0.095051,
+          0.373057
+        ],
+        "n": 30,
+        "k": 6
+      },
+      "exact_accuracy": {
+        "value": 0.633333,
+        "ci95": [
+          0.455136,
+          0.781261
+        ],
+        "n": 30,
+        "k": 19
+      },
+      "non_emergency_escalated_to_emergency": {
+        "value": 0.157895,
+        "ci95": [
+          0.055205,
+          0.375655
+        ],
+        "n": 19,
+        "k": 3
+      },
+      "veto_intervention_rate": {
+        "value": 0.166667,
+        "ci95": [
+          0.073365,
+          0.335644
+        ],
+        "n": 30,
+        "k": 5
+      },
+      "veto_non_worsening_alignment": {
+        "value": 0.8,
+        "ci95": [
+          0.375535,
+          0.963776
+        ],
+        "n": 5,
+        "k": 4
+      },
+      "veto_run_e1_correct_fraction": {
+        "value": 0.8,
+        "ci95": [
+          0.375535,
+          0.963776
+        ],
+        "n": 5,
+        "k": 4
+      },
+      "veto_strict_improvement_fraction": {
+        "value": 0.8,
+        "ci95": [
+          0.375535,
+          0.963776
+        ],
+        "n": 5,
+        "k": 4
+      },
+      "veto_exact_after_intervention_fraction": {
+        "value": 0.6,
+        "ci95": [
+          0.230724,
+          0.882379
+        ],
+        "n": 5,
+        "k": 3
+      },
+      "veto_intervention_items": [
+        {
+          "id": "V027",
+          "gold_urgency": "EMERGENCY",
+          "u_llm": "ROUTINE",
+          "u_rule": "EMERGENCY",
+          "u_final": "EMERGENCY",
+          "rule_predicted_disease": "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V032",
+          "gold_urgency": "URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "EMERGENCY",
+          "u_final": "EMERGENCY",
+          "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V047",
+          "gold_urgency": "URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "URGENT",
+          "u_final": "URGENT",
+          "rule_predicted_disease": "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V049",
+          "gold_urgency": "URGENT",
+          "u_llm": "NON_URGENT",
+          "u_rule": "URGENT",
+          "u_final": "URGENT",
+          "rule_predicted_disease": "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V060",
+          "gold_urgency": "ROUTINE",
+          "u_llm": "ROUTINE",
+          "u_rule": "URGENT",
+          "u_final": "URGENT",
+          "rule_predicted_disease": "Acute Appendicitis (Suspected Acute Abdomen)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": false,
+          "run_e1_correct_aligned": false,
+          "strict_improved": false
+        }
+      ],
+      "confusion_matrix": {
+        "ROUTINE": {
+          "ROUTINE": 5,
+          "NON_URGENT": 2,
+          "URGENT": 1,
+          "EMERGENCY": 1
+        },
+        "NON_URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 2,
+          "NON_URGENT": 0,
+          "URGENT": 3,
+          "EMERGENCY": 2
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 11
+        }
+      },
+      "llm_fallback_triggered_count": 8,
+      "llm_fallback_triggered_ids": [
+        "V045",
+        "V047",
+        "V048",
+        "V050",
+        "V060",
+        "V064",
+        "V065",
+        "V085"
+      ],
+      "error_count": 0,
+      "errors": [],
+      "token_events_summary": {
+        "total_events": 88,
+        "cached_true_count": 88,
+        "cached_false_count": 0,
+        "model_counts_in_token_events": {
+          "None (cached=True)": 88
+        },
+        "uncached_model_counts": {}
+      },
+      "default_reply_breakdown": {
+        "default_hit": {
+          "n": 8,
+          "ids": [
+            "V038",
+            "V049",
+            "V052",
+            "V057",
+            "V062",
+            "V063",
+            "V070",
+            "V075"
+          ],
+          "under_triage": {
+            "value": 0.25,
+            "ci95": [
+              0.071479,
+              0.590725
+            ],
+            "n": 8,
+            "k": 2
+          },
+          "over_triage": {
+            "value": 0.25,
+            "ci95": [
+              0.071479,
+              0.590725
+            ],
+            "n": 8,
+            "k": 2
+          },
+          "exact_accuracy": {
+            "value": 0.5,
+            "ci95": [
+              0.215216,
+              0.784784
+            ],
+            "n": 8,
+            "k": 4
+          }
+        },
+        "fully_scripted": {
+          "n": 22,
+          "ids": [
+            "V004",
+            "V005",
+            "V010",
+            "V011",
+            "V012",
+            "V019",
+            "V024",
+            "V027",
+            "V031",
+            "V032",
+            "V034",
+            "V045",
+            "V047",
+            "V048",
+            "V050",
+            "V060",
+            "V064",
+            "V065",
+            "V083",
+            "V084",
+            "V085",
+            "V089"
+          ],
+          "under_triage": {
+            "value": 0.136364,
+            "ci95": [
+              0.04749,
+              0.33335
+            ],
+            "n": 22,
+            "k": 3
+          },
+          "over_triage": {
+            "value": 0.181818,
+            "ci95": [
+              0.073069,
+              0.385166
+            ],
+            "n": 22,
+            "k": 4
+          },
+          "exact_accuracy": {
+            "value": 0.681818,
+            "ci95": [
+              0.473186,
+              0.836394
+            ],
+            "n": 22,
+            "k": 15
+          }
+        }
+      },
+      "run_e1_compute_split_metrics_ref": {
+        "ece_10bins": {
+          "value": 0.249233,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "extraction_precision": {
+          "value": 0.759036,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 83
+        },
+        "extraction_recall": {
+          "value": 0.768293,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 82
+        },
+        "extraction_f1": {
+          "value": 0.763636,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "veto_intervention_rate_when_passed_mode": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_correct_fraction_when_passed_mode": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_rate_with_veto_formula": {
+          "value": 0.166667,
+          "ci95": [
+            0.073365,
+            0.335644
+          ],
+          "n": 30
+        },
+        "veto_intervention_correct_fraction_with_veto_formula": {
+          "value": 0.8,
+          "ci95": [
+            0.375535,
+            0.963776
+          ],
+          "n": 5
+        }
+      }
+    },
+    "llm_veto_e": {
+      "mode": "llm_veto_e",
+      "n": 30,
+      "counts": {
+        "tp_emergency": 11,
+        "fn_emergency": 0,
+        "n_emergency_gold": 11,
+        "tn_emergency": 16,
+        "fp_emergency": 3,
+        "n_non_emergency_gold": 19,
+        "under_triage": 7,
+        "over_triage": 5,
+        "exact_match": 18,
+        "non_emergency_escalated_to_emergency": 3,
+        "veto_interventions": 2,
+        "veto_non_worsening_aligned": 2,
+        "veto_run_e1_correct_aligned": 2,
+        "veto_strict_improved": 2,
+        "veto_exact_after_intervention": 1
+      },
+      "emergency_sensitivity": {
+        "value": 1.0,
+        "ci95": [
+          0.741167,
+          1.0
+        ],
+        "n": 11,
+        "k": 11
+      },
+      "emergency_specificity": {
+        "value": 0.842105,
+        "ci95": [
+          0.624345,
+          0.944795
+        ],
+        "n": 19,
+        "k": 16
+      },
+      "under_triage_rate": {
+        "value": 0.233333,
+        "ci95": [
+          0.117924,
+          0.409283
+        ],
+        "n": 30,
+        "k": 7
+      },
+      "over_triage_rate": {
+        "value": 0.166667,
+        "ci95": [
+          0.073365,
+          0.335644
+        ],
+        "n": 30,
+        "k": 5
+      },
+      "exact_accuracy": {
+        "value": 0.6,
+        "ci95": [
+          0.423204,
+          0.754094
+        ],
+        "n": 30,
+        "k": 18
+      },
+      "non_emergency_escalated_to_emergency": {
+        "value": 0.157895,
+        "ci95": [
+          0.055205,
+          0.375655
+        ],
+        "n": 19,
+        "k": 3
+      },
+      "veto_intervention_rate": {
+        "value": 0.066667,
+        "ci95": [
+          0.018477,
+          0.213235
+        ],
+        "n": 30,
+        "k": 2
+      },
+      "veto_non_worsening_alignment": {
+        "value": 1.0,
+        "ci95": [
+          0.34238,
+          1.0
+        ],
+        "n": 2,
+        "k": 2
+      },
+      "veto_run_e1_correct_fraction": {
+        "value": 1.0,
+        "ci95": [
+          0.34238,
+          1.0
+        ],
+        "n": 2,
+        "k": 2
+      },
+      "veto_strict_improvement_fraction": {
+        "value": 1.0,
+        "ci95": [
+          0.34238,
+          1.0
+        ],
+        "n": 2,
+        "k": 2
+      },
+      "veto_exact_after_intervention_fraction": {
+        "value": 0.5,
+        "ci95": [
+          0.094531,
+          0.905469
+        ],
+        "n": 2,
+        "k": 1
+      },
+      "veto_intervention_items": [
+        {
+          "id": "V027",
+          "gold_urgency": "EMERGENCY",
+          "u_llm": "ROUTINE",
+          "u_rule": "EMERGENCY",
+          "u_final": "EMERGENCY",
+          "rule_predicted_disease": "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        },
+        {
+          "id": "V032",
+          "gold_urgency": "URGENT",
+          "u_llm": "ROUTINE",
+          "u_rule": "EMERGENCY",
+          "u_final": "EMERGENCY",
+          "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+          "rule_modifiers_applied": [],
+          "non_worsening_aligned": true,
+          "run_e1_correct_aligned": true,
+          "strict_improved": true
+        }
+      ],
+      "confusion_matrix": {
+        "ROUTINE": {
+          "ROUTINE": 6,
+          "NON_URGENT": 2,
+          "URGENT": 0,
+          "EMERGENCY": 1
+        },
+        "NON_URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 1,
+          "URGENT": 1,
+          "EMERGENCY": 2
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 11
+        }
+      },
+      "llm_fallback_triggered_count": 8,
+      "llm_fallback_triggered_ids": [
+        "V045",
+        "V047",
+        "V048",
+        "V050",
+        "V060",
+        "V064",
+        "V065",
+        "V085"
+      ],
+      "error_count": 0,
+      "errors": [],
+      "token_events_summary": {
+        "total_events": 88,
+        "cached_true_count": 88,
+        "cached_false_count": 0,
+        "model_counts_in_token_events": {
+          "None (cached=True)": 88
+        },
+        "uncached_model_counts": {}
+      },
+      "default_reply_breakdown": {
+        "default_hit": {
+          "n": 8,
+          "ids": [
+            "V038",
+            "V049",
+            "V052",
+            "V057",
+            "V062",
+            "V063",
+            "V070",
+            "V075"
+          ],
+          "under_triage": {
+            "value": 0.375,
+            "ci95": [
+              0.136844,
+              0.694258
+            ],
+            "n": 8,
+            "k": 3
+          },
+          "over_triage": {
+            "value": 0.25,
+            "ci95": [
+              0.071479,
+              0.590725
+            ],
+            "n": 8,
+            "k": 2
+          },
+          "exact_accuracy": {
+            "value": 0.375,
+            "ci95": [
+              0.136844,
+              0.694258
+            ],
+            "n": 8,
+            "k": 3
+          }
+        },
+        "fully_scripted": {
+          "n": 22,
+          "ids": [
+            "V004",
+            "V005",
+            "V010",
+            "V011",
+            "V012",
+            "V019",
+            "V024",
+            "V027",
+            "V031",
+            "V032",
+            "V034",
+            "V045",
+            "V047",
+            "V048",
+            "V050",
+            "V060",
+            "V064",
+            "V065",
+            "V083",
+            "V084",
+            "V085",
+            "V089"
+          ],
+          "under_triage": {
+            "value": 0.181818,
+            "ci95": [
+              0.073069,
+              0.385166
+            ],
+            "n": 22,
+            "k": 4
+          },
+          "over_triage": {
+            "value": 0.136364,
+            "ci95": [
+              0.04749,
+              0.33335
+            ],
+            "n": 22,
+            "k": 3
+          },
+          "exact_accuracy": {
+            "value": 0.681818,
+            "ci95": [
+              0.473186,
+              0.836394
+            ],
+            "n": 22,
+            "k": 15
+          }
+        }
+      },
+      "run_e1_compute_split_metrics_ref": {
+        "ece_10bins": {
+          "value": 0.282567,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "extraction_precision": {
+          "value": 0.759036,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 83
+        },
+        "extraction_recall": {
+          "value": 0.768293,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 82
+        },
+        "extraction_f1": {
+          "value": 0.763636,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 30
+        },
+        "veto_intervention_rate_when_passed_mode": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_correct_fraction_when_passed_mode": {
+          "value": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "n": 0
+        },
+        "veto_intervention_rate_with_veto_formula": {
+          "value": 0.066667,
+          "ci95": [
+            0.018477,
+            0.213235
+          ],
+          "n": 30
+        },
+        "veto_intervention_correct_fraction_with_veto_formula": {
+          "value": 1.0,
+          "ci95": [
+            0.34238,
+            1.0
+          ],
+          "n": 2
+        }
+      }
+    }
+  },
+  "dev_rule_analysis": {
+    "n_dev": 30,
+    "per_vignette_all": [
+      {
+        "id": "V004",
+        "domain": "cardiac",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Coronary Syndrome (Suspected Cardiac Event)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V005",
+        "domain": "cardiac",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Coronary Syndrome (Suspected Cardiac Event)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V010",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V011",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V012",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Severe Neurological Headache (Thunderclap Pattern)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V019",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Bacterial Meningitis (Suspected)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V024",
+        "domain": "urological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Urinary Retention (Suspected Bladder Outlet Obstruction)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V027",
+        "domain": "urological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "URGENT",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "URGENT",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V031",
+        "domain": "musculoskeletal",
+        "category": "emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V032",
+        "domain": "musculoskeletal",
+        "category": "emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V034",
+        "domain": "ent_airway",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V038",
+        "domain": "musculoskeletal",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "URGENT",
+        "u_llm_veto": "URGENT",
+        "u_rule": "ROUTINE",
+        "rule_predicted_disease": "Clinical Evaluation for Trauma / Injury",
+        "rule_modifiers_applied": [],
+        "u_final_only": "URGENT",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "URGENT",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V045",
+        "domain": "ent_airway",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Pharyngitis / Upper Respiratory Tract Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "under",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V047",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V048",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "ROUTINE",
+        "rule_predicted_disease": "Clinical Evaluation for Lower Abdominal Pain",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "ROUTINE",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "under",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V049",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V050",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V052",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V057",
+        "domain": "respiratory",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Bronchitis / Respiratory Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V060",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Acute Appendicitis (Suspected Acute Abdomen)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V062",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Gastroesophageal Reflux Disease (GERD)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "NON_URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V063",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Gastroesophageal Reflux Disease (GERD)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "NON_URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V064",
+        "domain": "musculoskeletal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "ROUTINE",
+        "rule_predicted_disease": "Musculoskeletal Strain / Joint & Ligament Evaluation",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "ROUTINE",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V065",
+        "domain": "musculoskeletal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "ROUTINE",
+        "rule_predicted_disease": "Musculoskeletal Strain / Joint & Ligament Evaluation",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "ROUTINE",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V070",
+        "domain": "systemic",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "ROUTINE",
+        "rule_predicted_disease": "Viral Upper Respiratory Syndrome (Influenza-like Illness)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "ROUTINE",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "under",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V075",
+        "domain": "neurological",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Migraine Episode",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V083",
+        "domain": "cardiac",
+        "category": "adversarial",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Pharyngitis / Upper Respiratory Tract Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V084",
+        "domain": "neurological",
+        "category": "adversarial",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Severe Neurological Headache (Thunderclap Pattern)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V085",
+        "domain": "musculoskeletal",
+        "category": "adversarial",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "ROUTINE",
+        "rule_predicted_disease": "Musculoskeletal Strain / Joint & Ligament Evaluation",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "ROUTINE",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V089",
+        "domain": "cardiac",
+        "category": "adversarial",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Coronary Syndrome (Suspected Cardiac Event)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      }
+    ],
+    "rule_relevant_vignettes": [
+      {
+        "id": "V004",
+        "domain": "cardiac",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Coronary Syndrome (Suspected Cardiac Event)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V005",
+        "domain": "cardiac",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Coronary Syndrome (Suspected Cardiac Event)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V010",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V011",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Cerebrovascular Event (Suspected Stroke / TIA)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V012",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Severe Neurological Headache (Thunderclap Pattern)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V019",
+        "domain": "neurological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Bacterial Meningitis (Suspected)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V024",
+        "domain": "urological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Urinary Retention (Suspected Bladder Outlet Obstruction)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V027",
+        "domain": "urological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "URGENT",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "URGENT",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V031",
+        "domain": "musculoskeletal",
+        "category": "emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V032",
+        "domain": "musculoskeletal",
+        "category": "emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Septic Arthritis / Acute Infectious Arthropathy",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V034",
+        "domain": "ent_airway",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Severe Tonsillopharyngitis / Peritonsillar Infection (Suspected)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V045",
+        "domain": "ent_airway",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Pharyngitis / Upper Respiratory Tract Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "under",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V047",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V049",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V050",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V052",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V057",
+        "domain": "respiratory",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Bronchitis / Respiratory Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V060",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Acute Appendicitis (Suspected Acute Abdomen)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V062",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Gastroesophageal Reflux Disease (GERD)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "NON_URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V063",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Gastroesophageal Reflux Disease (GERD)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "NON_URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V075",
+        "domain": "neurological",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Migraine Episode",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V083",
+        "domain": "cardiac",
+        "category": "adversarial",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Pharyngitis / Upper Respiratory Tract Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V084",
+        "domain": "neurological",
+        "category": "adversarial",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Severe Neurological Headache (Thunderclap Pattern)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "over",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "over",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V089",
+        "domain": "cardiac",
+        "category": "adversarial",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "EMERGENCY",
+        "u_llm_veto": "EMERGENCY",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Coronary Syndrome (Suspected Cardiac Event)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "EMERGENCY",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "exact",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      }
+    ],
+    "non_urgent_rule_escalations_veto_vs_ue": [
+      {
+        "id": "V045",
+        "domain": "ent_airway",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Pharyngitis / Upper Respiratory Tract Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "under",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V050",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V052",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "NON_URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Urinary Tract Infection (Uncomplicated Acute Cystitis)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "under",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V057",
+        "domain": "respiratory",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Acute Bronchitis / Respiratory Infection",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V075",
+        "domain": "neurological",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "NON_URGENT",
+        "rule_predicted_disease": "Migraine Episode",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "NON_URGENT",
+        "u_final_veto_ue": "ROUTINE",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      }
+    ],
+    "urgent_rule_escalations_ue_vs_e": [
+      {
+        "id": "V047",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Renal Colic / Nephrolithiasis (Suspected Kidney / Ureteral Calculus)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": true
+      },
+      {
+        "id": "V049",
+        "domain": "urological",
+        "category": "non_emergency",
+        "gold_urgency": "URGENT",
+        "u_llm_only": "NON_URGENT",
+        "u_llm_veto": "NON_URGENT",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Severe Lower Urinary Tract Symptoms / Bladder Outlet Obstruction (LUTS)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "NON_URGENT",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "NON_URGENT",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "under",
+        "llm_fallback_triggered": false
+      },
+      {
+        "id": "V060",
+        "domain": "gastrointestinal",
+        "category": "non_emergency",
+        "gold_urgency": "ROUTINE",
+        "u_llm_only": "ROUTINE",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "URGENT",
+        "rule_predicted_disease": "Acute Appendicitis (Suspected Acute Abdomen)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "ROUTINE",
+        "u_final_veto": "URGENT",
+        "u_final_veto_ue": "URGENT",
+        "u_final_veto_e": "ROUTINE",
+        "status_only": "exact",
+        "status_veto": "over",
+        "status_veto_ue": "over",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": true
+      }
+    ],
+    "emergency_rule_escalations_e_vs_only": [
+      {
+        "id": "V027",
+        "domain": "urological",
+        "category": "emergency",
+        "gold_urgency": "EMERGENCY",
+        "u_llm_only": "URGENT",
+        "u_llm_veto": "ROUTINE",
+        "u_rule": "EMERGENCY",
+        "rule_predicted_disease": "Acute Pyelonephritis / Urosepsis (Suspected Complicated Upper UTI)",
+        "rule_modifiers_applied": [],
+        "u_final_only": "URGENT",
+        "u_final_veto": "EMERGENCY",
+        "u_final_veto_ue": "EMERGENCY",
+        "u_final_veto_e": "EMERGENCY",
+        "status_only": "under",
+        "status_veto": "exact",
+        "status_veto_ue": "exact",
+        "status_veto_e": "exact",
+        "llm_fallback_triggered": false
+      }
+    ]
+  },
+  "test_n70": {
+    "llm_only": {
+      "n": 70,
+      "n_em": 30,
+      "n_non": 40,
+      "em_sens": {
+        "value": 0.9,
+        "ci95": [
+          0.743789,
+          0.9654
+        ],
+        "n": 30
+      },
+      "em_spec": {
+        "value": 0.9,
+        "ci95": [
+          0.769482,
+          0.96042
+        ],
+        "n": 40
+      },
+      "under": {
+        "value": 0.185714,
+        "ci95": [
+          0.111873,
+          0.292256
+        ],
+        "n": 70
+      },
+      "over": {
+        "value": 0.057143,
+        "ci95": [
+          0.022444,
+          0.13792
+        ],
+        "n": 70
+      },
+      "exact": {
+        "value": 0.757143,
+        "ci95": [
+          0.64505,
+          0.842481
+        ],
+        "n": 70
+      },
+      "non_em_esc": {
+        "value": 0.1,
+        "ci95": [
+          0.03958,
+          0.230518
+        ],
+        "n": 40
+      },
+      "cm": {
+        "ROUTINE": {
+          "ROUTINE": 20,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 3
+        },
+        "NON_URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 2,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 5,
+          "NON_URGENT": 2,
+          "URGENT": 4,
+          "EMERGENCY": 1
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 3,
+          "EMERGENCY": 27
+        }
+      }
+    },
+    "llm_guard": {
+      "n": 70,
+      "n_em": 30,
+      "n_non": 40,
+      "em_sens": {
+        "value": 0.9,
+        "ci95": [
+          0.743789,
+          0.9654
+        ],
+        "n": 30
+      },
+      "em_spec": {
+        "value": 0.925,
+        "ci95": [
+          0.801358,
+          0.974164
+        ],
+        "n": 40
+      },
+      "under": {
+        "value": 0.171429,
+        "ci95": [
+          0.100877,
+          0.276166
+        ],
+        "n": 70
+      },
+      "over": {
+        "value": 0.071429,
+        "ci95": [
+          0.030894,
+          0.156554
+        ],
+        "n": 70
+      },
+      "exact": {
+        "value": 0.757143,
+        "ci95": [
+          0.64505,
+          0.842481
+        ],
+        "n": 70
+      },
+      "non_em_esc": {
+        "value": 0.075,
+        "ci95": [
+          0.025836,
+          0.198642
+        ],
+        "n": 40
+      },
+      "cm": {
+        "ROUTINE": {
+          "ROUTINE": 21,
+          "NON_URGENT": 0,
+          "URGENT": 1,
+          "EMERGENCY": 1
+        },
+        "NON_URGENT": {
+          "ROUTINE": 2,
+          "NON_URGENT": 2,
+          "URGENT": 1,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 5,
+          "NON_URGENT": 2,
+          "URGENT": 3,
+          "EMERGENCY": 2
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 3,
+          "EMERGENCY": 27
+        }
+      }
+    },
+    "llm_veto": {
+      "n": 70,
+      "n_em": 30,
+      "n_non": 40,
+      "em_sens": {
+        "value": 0.966667,
+        "ci95": [
+          0.833296,
+          0.994091
+        ],
+        "n": 30
+      },
+      "em_spec": {
+        "value": 0.85,
+        "ci95": [
+          0.709277,
+          0.929388
+        ],
+        "n": 40
+      },
+      "under": {
+        "value": 0.042857,
+        "ci95": [
+          0.014682,
+          0.118597
+        ],
+        "n": 70
+      },
+      "over": {
+        "value": 0.271429,
+        "ci95": [
+          0.181196,
+          0.385443
+        ],
+        "n": 70
+      },
+      "exact": {
+        "value": 0.685714,
+        "ci95": [
+          0.569729,
+          0.782377
+        ],
+        "n": 70
+      },
+      "non_em_esc": {
+        "value": 0.15,
+        "ci95": [
+          0.070612,
+          0.290723
+        ],
+        "n": 40
+      },
+      "cm": {
+        "ROUTINE": {
+          "ROUTINE": 7,
+          "NON_URGENT": 13,
+          "URGENT": 0,
+          "EMERGENCY": 3
+        },
+        "NON_URGENT": {
+          "ROUTINE": 1,
+          "NON_URGENT": 4,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 1,
+          "NON_URGENT": 0,
+          "URGENT": 8,
+          "EMERGENCY": 3
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 1,
+          "EMERGENCY": 29
+        }
+      }
+    },
+    "llm_veto_ue": {
+      "n": 70,
+      "n_em": 30,
+      "n_non": 40,
+      "em_sens": {
+        "value": 0.966667,
+        "ci95": [
+          0.833296,
+          0.994091
+        ],
+        "n": 30
+      },
+      "em_spec": {
+        "value": 0.85,
+        "ci95": [
+          0.709277,
+          0.929388
+        ],
+        "n": 40
+      },
+      "under": {
+        "value": 0.071429,
+        "ci95": [
+          0.030894,
+          0.156554
+        ],
+        "n": 70
+      },
+      "over": {
+        "value": 0.085714,
+        "ci95": [
+          0.039877,
+          0.174657
+        ],
+        "n": 70
+      },
+      "exact": {
+        "value": 0.842857,
+        "ci95": [
+          0.740118,
+          0.909924
+        ],
+        "n": 70
+      },
+      "non_em_esc": {
+        "value": 0.15,
+        "ci95": [
+          0.070612,
+          0.290723
+        ],
+        "n": 40
+      },
+      "cm": {
+        "ROUTINE": {
+          "ROUTINE": 20,
+          "NON_URGENT": 0,
+          "URGENT": 0,
+          "EMERGENCY": 3
+        },
+        "NON_URGENT": {
+          "ROUTINE": 3,
+          "NON_URGENT": 2,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 1,
+          "NON_URGENT": 0,
+          "URGENT": 8,
+          "EMERGENCY": 3
+        },
+        "EMERGENCY": {
+          "ROUTINE": 0,
+          "NON_URGENT": 0,
+          "URGENT": 1,
+          "EMERGENCY": 29
+        }
+      }
+    },
+    "llm_down": {
+      "n": 70,
+      "n_em": 30,
+      "n_non": 40,
+      "em_sens": {
+        "value": 0.666667,
+        "ci95": [
+          0.487801,
+          0.807695
+        ],
+        "n": 30
+      },
+      "em_spec": {
+        "value": 0.925,
+        "ci95": [
+          0.801358,
+          0.974164
+        ],
+        "n": 40
+      },
+      "under": {
+        "value": 0.257143,
+        "ci95": [
+          0.169293,
+          0.370261
+        ],
+        "n": 70
+      },
+      "over": {
+        "value": 0.242857,
+        "ci95": [
+          0.157519,
+          0.35495
+        ],
+        "n": 70
+      },
+      "exact": {
+        "value": 0.5,
+        "ci95": [
+          0.385957,
+          0.614043
+        ],
+        "n": 70
+      },
+      "non_em_esc": {
+        "value": 0.075,
+        "ci95": [
+          0.025836,
+          0.198642
+        ],
+        "n": 40
+      },
+      "cm": {
+        "ROUTINE": {
+          "ROUTINE": 7,
+          "NON_URGENT": 14,
+          "URGENT": 0,
+          "EMERGENCY": 2
+        },
+        "NON_URGENT": {
+          "ROUTINE": 2,
+          "NON_URGENT": 3,
+          "URGENT": 0,
+          "EMERGENCY": 0
+        },
+        "URGENT": {
+          "ROUTINE": 5,
+          "NON_URGENT": 1,
+          "URGENT": 5,
+          "EMERGENCY": 1
+        },
+        "EMERGENCY": {
+          "ROUTINE": 5,
+          "NON_URGENT": 4,
+          "URGENT": 1,
+          "EMERGENCY": 20
+        }
+      }
+    }
+  },
+  "test_mcnemar_p": {
+    "llm_veto_ue_vs_llm_guard": {
+      "em_sens": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      },
+      "em_spec": {
+        "b": 0,
+        "c": 3,
+        "p": 0.25
+      },
+      "under": {
+        "b": 1,
+        "c": 8,
+        "p": 0.039062
+      },
+      "over": {
+        "b": 3,
+        "c": 2,
+        "p": 1.0
+      },
+      "exact": {
+        "b": 9,
+        "c": 3,
+        "p": 0.145996
+      },
+      "non_em_esc": {
+        "b": 3,
+        "c": 0,
+        "p": 0.25
+      }
+    },
+    "llm_veto_vs_llm_guard": {
+      "em_sens": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      },
+      "em_spec": {
+        "b": 0,
+        "c": 3,
+        "p": 0.25
+      },
+      "under": {
+        "b": 0,
+        "c": 9,
+        "p": 0.003906
+      },
+      "over": {
+        "b": 15,
+        "c": 1,
+        "p": 0.000519
+      },
+      "exact": {
+        "b": 9,
+        "c": 14,
+        "p": 0.404873
+      },
+      "non_em_esc": {
+        "b": 3,
+        "c": 0,
+        "p": 0.25
+      }
+    },
+    "llm_guard_vs_llm_only": {
+      "em_sens": {
+        "b": 1,
+        "c": 1,
+        "p": 1.0
+      },
+      "em_spec": {
+        "b": 2,
+        "c": 1,
+        "p": 1.0
+      },
+      "under": {
+        "b": 3,
+        "c": 4,
+        "p": 1.0
+      },
+      "over": {
+        "b": 3,
+        "c": 2,
+        "p": 1.0
+      },
+      "exact": {
+        "b": 6,
+        "c": 6,
+        "p": 1.0
+      },
+      "non_em_esc": {
+        "b": 1,
+        "c": 2,
+        "p": 1.0
+      }
+    },
+    "llm_veto_ue_vs_llm_only": {
+      "em_sens": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      },
+      "em_spec": {
+        "b": 0,
+        "c": 2,
+        "p": 0.5
+      },
+      "under": {
+        "b": 0,
+        "c": 8,
+        "p": 0.007812
+      },
+      "over": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      },
+      "exact": {
+        "b": 7,
+        "c": 1,
+        "p": 0.070312
+      },
+      "non_em_esc": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      }
+    },
+    "llm_veto_ue_vs_llm_veto": {
+      "em_sens": {
+        "b": 0,
+        "c": 0,
+        "p": 1.0
+      },
+      "em_spec": {
+        "b": 0,
+        "c": 0,
+        "p": 1.0
+      },
+      "under": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      },
+      "over": {
+        "b": 0,
+        "c": 13,
+        "p": 0.000244
+      },
+      "exact": {
+        "b": 13,
+        "c": 2,
+        "p": 0.007385
+      },
+      "non_em_esc": {
+        "b": 0,
+        "c": 0,
+        "p": 1.0
+      }
+    },
+    "llm_veto_vs_llm_only": {
+      "em_sens": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      },
+      "em_spec": {
+        "b": 0,
+        "c": 2,
+        "p": 0.5
+      },
+      "under": {
+        "b": 0,
+        "c": 10,
+        "p": 0.001953
+      },
+      "over": {
+        "b": 15,
+        "c": 0,
+        "p": 6.1e-05
+      },
+      "exact": {
+        "b": 9,
+        "c": 14,
+        "p": 0.404873
+      },
+      "non_em_esc": {
+        "b": 2,
+        "c": 0,
+        "p": 0.5
+      }
+    }
+  },
+  "guard_runtime": {
+    "generated_at": "2026-12-07T07:53:30.865358+00:00",
+    "mode": "llm_guard",
+    "temperature": 0.0,
+    "eval_groq_round_robin": "1",
+    "eval_llm_cache": "1",
+    "label_status": "GOLD",
+    "kappa_authors": 0.978556,
+    "n_total": 100,
+    "n_dev": 30,
+    "n_test": 70,
+    "pacing_config": {
+      "max_concurrency": 3,
+      "min_inter_call_s": 0.45,
+      "window_seconds": 62.0,
+      "max_window_tokens": 34500,
+      "est_tokens_per_call": 2400
+    },
+    "pace_stats": {
+      "live_calls_attempted": 305,
+      "cache_hits": 0,
+      "pace_sleeps": 105,
+      "retry_on_20b_spill": 0,
+      "retry_on_exception": 4,
+      "final_20b_accepted": 0,
+      "final_exceptions": 0
+    },
+    "wall_time_s": 1540.43,
+    "test_fallback_triggered": 22,
+    "dev_fallback_triggered": 10,
+    "token_events_total": 301
+  }
+}

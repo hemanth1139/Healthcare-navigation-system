@@ -1,0 +1,7 @@
+{
+  "text": "How much water should I drink every day and when should I schedule my follow-up imaging to ensure my kidney blockage has resolved?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 26
+}

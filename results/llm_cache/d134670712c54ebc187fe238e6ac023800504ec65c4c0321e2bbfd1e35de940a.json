@@ -1,0 +1,6 @@
+{
+  "text": "If a patient has bleeding in the brain, what is the target range for their top blood pressure number and which specialists should be called right away?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

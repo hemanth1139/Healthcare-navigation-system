@@ -1,0 +1,7 @@
+{
+  "text": "Should I seek medical help for antibiotics if I am over eighty years old and have other health conditions, or if my coughing spells are causing me to throw up?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 32
+}

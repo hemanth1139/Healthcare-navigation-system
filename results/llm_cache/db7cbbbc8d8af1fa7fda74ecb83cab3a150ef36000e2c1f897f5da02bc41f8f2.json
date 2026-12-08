@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"sore_throat\", \"fever\", \"muffled_voice\", \"difficulty_swallowing\", \"difficulty_breathing\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"ENT Specialist\"],\n  \"message\": \"You described a severe sore throat with high fever, a muffled voice, inability to swallow saliva, and trouble breathing. These signs suggest a possible airway emergency. Please seek immediate medical care by calling emergency services (e.g., 112 or 108) and go to the nearest emergency department. Do not drive yourself or wait for symptoms to improve. This is not a diagnosis, and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1738,
+  "tokens_out": 278
+}

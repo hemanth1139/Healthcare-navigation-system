@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"When did the burning and urgency start, and has it gotten better or worse?\",\"options\":null,\"symptoms\":[\"dysuria\",\"urinary_urgency\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1776,
+  "tokens_out": 381
+}

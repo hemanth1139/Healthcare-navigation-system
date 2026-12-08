@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"speech_disorder\",\"facial_droop\"],\"severity\":\"emergency\",\"specialists\":[\"Neurologist\"],\"message\":\"You described sudden speech difficulty and right‑sided facial droop, which can be a medical emergency. Please seek emergency care immediately by calling 112 or 108 and do not drive yourself. If you experience worsening symptoms, call emergency services. This is not a diagnosis, and further evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

@@ -1,0 +1,7 @@
+{
+  "text": "When did the pain start, and did it come on suddenly?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

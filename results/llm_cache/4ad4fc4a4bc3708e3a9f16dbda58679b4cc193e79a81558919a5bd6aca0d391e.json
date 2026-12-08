@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"sudden_numbness\",\"sudden_weakness\",\"one_side_face\",\"one_side_arm\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You have described sudden weakness and numbness on one side of your face and arm, which can be a sign of a serious condition. Please seek emergency care immediately—call 112 or 108 and do not drive yourself. This is not a diagnosis, but urgent evaluation is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

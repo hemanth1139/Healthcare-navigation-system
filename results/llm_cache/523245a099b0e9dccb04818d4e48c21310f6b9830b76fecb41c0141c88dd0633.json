@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Immediate emergency care is required for headaches accompanied by fever, neck stiffness, vomiting, confusion, non-blanching rash, or altered mental status.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Immediate emergency care is required for headaches accompanied by thunderclap onset, focal weakness, papilledema, or symptoms of acute angle-closure glaucoma (painful red eye, blurred vision, rainbow halos).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients who are hemodynamically stable and present with symptoms consistent with a typical migraine without the aforementioned red flags are triaged as NON_URGENT.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Migraine is characterized by recurrent 4–72 hour attacks involving at least two of the following: unilateral site, pulsating quality, moderate‑severe intensity, or exertion worsening, plus at least one of: nausea/vomiting or photophobia/phonophobia.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Tension‑type headaches are typically bilateral, pressing/band‑like, mild‑to‑moderate in severity, and are not worsened by routine physical activity.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"For adults aged ≥50, new‑onset headache requires urgent testing for giant cell arteritis, particularly if associated with scalp tenderness, jaw claudication, or vision loss.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V073",
+  "claims_count": 6
+}

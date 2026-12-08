@@ -1,0 +1,6 @@
+{
+  "text": "If my pneumonia severity index is calculated as a two, should I go to the emergency room right away or can I wait for a scheduled appointment?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

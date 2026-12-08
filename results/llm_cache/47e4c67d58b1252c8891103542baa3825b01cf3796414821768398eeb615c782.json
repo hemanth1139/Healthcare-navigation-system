@@ -1,0 +1,7 @@
+{
+  "text": "If my two-month-old baby has a temperature of 38.5 degrees, should I take them to the emergency room for a full infection evaluation even if they seem to be acting normally?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 246,
+  "tokens_out": 41
+}

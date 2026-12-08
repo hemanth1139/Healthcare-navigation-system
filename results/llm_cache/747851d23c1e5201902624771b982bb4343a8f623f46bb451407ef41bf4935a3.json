@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Urgent Evaluation Criteria:** Patients presenting with acute knee trauma accompanied by rapid swelling, mechanical locking, or an inability to bear weight require urgent, same-day orthopedic evaluation and radiographic imaging [1].\n*   **Red-Flag Warning Signs:** Immediate emergency care is required if there is evidence of gross tibiofemoral joint deformity, knee dislocation, absent pedal pulses, foot paresthesia, or open fractures with skin lacerations [1].\n*   **Clinical Indicators for Imaging:** Per the Ottawa Knee Rule, plain radiographs are indicated if the patient is unable to bear weight for four steps, cannot flex the knee to 90 degrees, or exhibits isolated patellar or fibular head tenderness [1].\n*   **Mechanical and Structural Concerns:** True mechanical locking (inability to fully extend the joint) suggests a displaced meniscal tear or loose body, while an inability to perform an active straight-leg raise indicates a potential extensor mechanism rupture [4].\n*   **Infectious Considerations:** While the absence of fever may help differentiate simple strain from septic arthritis, any acutely painful, warm, and swollen joint remains a potential orthopedic emergency requiring immediate triage if sepsis is suspected [3].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1171,
+  "tokens_out": 261
+}

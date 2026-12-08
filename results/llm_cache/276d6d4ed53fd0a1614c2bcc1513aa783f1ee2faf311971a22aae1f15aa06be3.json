@@ -1,0 +1,7 @@
+{
+  "text": "This is clinical reference guidance, not a diagnosis. Based on the provided guidelines, here is a summary for your presentation:\n\n*   **Triage Classification:** Uncomplicated acute pharyngitis and viral upper respiratory infections (URI) in stable patients who can swallow liquids and breathe comfortably are classified as **NON_URGENT** or **ROUTINE** [1, 4].\n*   **Self-Care Measures:** Supportive care includes warm saltwater gargles, throat lozenges, saline nasal sprays, adequate rest, and consistent oral hydration [3].\n*   **Red-Flag Warning Signs:** Seek immediate emergency care if you experience labored breathing, inability to swallow saliva, a non-blanching petechial rash, neck stiffness, or confusion [3].\n*   **Follow-Up Triggers:** Outpatient physician follow-up is recommended within 48 to 72 hours if the sore throat worsens, fever exceeds 38.5°C for more than 3 days, or pain significantly limits fluid intake [3].\n*   **Clinical Context:** Most adult sore throats are viral in origin [1]. Symptoms such as runny nose, sneezing, hoarse voice, and cough strongly favor a viral URI rather than a bacterial (GABHS) infection [1].\n\n*Disclaimer: This information is for reference only and does not constitute a medical diagnosis or treatment plan.*",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1637,
+  "tokens_out": 287
+}

@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"An acutely painful, swollen, warm, and erythematous joint accompanied by fever or chills is considered septic arthritis until proven otherwise.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Inability to bear weight and intense pain with minimal joint motion are strong indicators of intra‑articular sepsis.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Any patient presenting with acute joint pain, fever, and either joint warmth, redness, or inability to bear weight must be routed immediately to an emergency department.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If the symptoms follow acute blunt or twisting trauma, the presence of rapid swelling, mechanical locking, or inability to bear weight requires urgent same‑day orthopedic evaluation and imaging.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The absence of fever does not exclude septic arthritis, particularly in immunosuppressed or elderly patients.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The absence of fever, joint warmth, and erythema helps differentiate simple overuse strains from acute infectious arthritis.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_guideline_faithfulness_judge_strict",
+  "vignette_id": "V030",
+  "claims_count": 6
+}

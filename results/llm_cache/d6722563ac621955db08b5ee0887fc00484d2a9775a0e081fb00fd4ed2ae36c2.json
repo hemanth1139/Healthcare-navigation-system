@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided for clinical reference guidance and does not constitute a diagnosis.\n\n*   **Triage Status:** Patients presenting with typical migraine symptoms who are hemodynamically stable and lack red-flag indicators are categorized as NON_URGENT care [1].\n*   **Red-Flag Warnings:** Immediate clinical attention is required if a headache presents with thunderclap onset, fever, neck stiffness, papilledema, focal weakness, or if the patient is aged ≥50 years (requiring exclusion of giant cell arteritis) [1]. Additional red flags include headaches that worsen over weeks, are exacerbated by coughing or recumbency, or are accompanied by morning vomiting [1].\n*   **Symptom Differentiation:** Under ICHD-3 criteria, a migraine diagnosis typically requires at least two of the following: unilateral site, pulsating/throbbing quality, moderate-to-severe intensity, or worsening with exertion, alongside at least one of: nausea/vomiting or combined photophobia and phonophobia [2]. Tension-type headaches are characterized by bilateral, non-pulsating, pressing pain that is not worsened by routine physical activity and lacks nausea/vomiting [2].\n*   **Clinical Context:** The provided guidelines note that primary headache classification is only assigned after confirming a gradual onset and the absence of the aforementioned red-flag symptoms [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 782,
+  "tokens_out": 277
+}

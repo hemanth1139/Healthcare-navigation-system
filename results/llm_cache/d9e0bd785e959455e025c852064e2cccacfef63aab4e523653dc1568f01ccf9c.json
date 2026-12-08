@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Discussed: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage Status: The provided records do not specifically mention \\\"emergency stroke\\\" or \\\"neurology hospitalization\\\" by name.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization, major surgeries, and offers cashless hospitalization for eligible Tamil Nadu resident families at empanelled or government hospitals.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Financial Limits: Coverage is up to ₹25 lakh per eligible family per year (as announced in August 2026).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions under CMCHIS include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Next Steps: Because your symptoms represent an acute emergency, please seek immediate medical attention at an empanelled hospital and consult the CMCHIS Liaison Officer at the hospital desk to verify if your specific stroke or neurology procedure falls under the covered secondary/tertiary or major surgery packages.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not contain information regarding PM-JAY; therefore, only CMCHIS details are discussed.\",\"label\":\"UNVERIFIABLE_ABSENCE\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V009",
+  "claims_count": 7
+}

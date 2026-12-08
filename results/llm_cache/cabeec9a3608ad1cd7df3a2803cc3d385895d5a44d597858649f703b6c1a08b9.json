@@ -1,0 +1,7 @@
+{
+  "text": "What are the recommended first-line medications for someone experiencing a sudden migraine versus a less severe tension-related head pain?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 255,
+  "tokens_out": 24
+}

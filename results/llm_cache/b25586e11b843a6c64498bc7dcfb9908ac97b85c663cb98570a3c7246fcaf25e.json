@@ -1,0 +1,7 @@
+{
+  "text": "If someone has a lingering cough and fever along with shortness of breath while walking, how can you tell if it is a serious lower-tract lung infection rather than a simple chest cold?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 239,
+  "tokens_out": 37
+}

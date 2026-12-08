@@ -1,0 +1,7 @@
+{
+  "text": "If I am diagnosed with a mild lung infection, what is the standard five-day antibiotic treatment I should take if I have a known allergy to penicillin?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 242,
+  "tokens_out": 31
+}

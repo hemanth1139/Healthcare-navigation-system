@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a medical diagnosis.\n\n*   **Emergency Red Flags:** The symptoms described—facial droop, speech difficulty, and unilateral weakness—are identified as \"BE-FAST\" red flags for an acute cerebrovascular event [1]. Other emergency triggers include sudden onset of gait ataxia, vision loss, or confusion [1, 2].\n*   **Required Level of Care:** These symptoms constitute an immediate emergency [1]. Patients should not wait to see if symptoms resolve; they must call emergency services (108/112) immediately for transport to a stroke-ready center [1].\n*   **Time-Critical Factors:** Establishing the exact \"last known well\" (LKW) timestamp is critical, as eligibility for time-sensitive reperfusion treatments depends on the elapsed time from symptom onset [1].\n*   **Transient Symptoms:** Even if neurological deficits resolve spontaneously (as in a Transient Ischemic Attack), there is a high risk of recurrent stroke within 48 hours, necessitating urgent same-day neuroimaging and vascular workup [1].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 995,
+  "tokens_out": 228
+}

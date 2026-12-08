@@ -1,0 +1,6 @@
+{
+  "text": "If I am having a serious health crisis, should I try to get to the hospital on my own or wait until the local doctor's office opens tomorrow?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

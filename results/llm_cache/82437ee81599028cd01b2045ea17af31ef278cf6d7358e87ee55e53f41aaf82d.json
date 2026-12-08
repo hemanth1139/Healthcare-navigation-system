@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"fever\", \"redness\", \"warmth\"],\n  \"severity\": \"severe\",\n  \"specialists\": [\"Orthopedist\", \"General Physician\"],\n  \"message\": \"You reported a rapidly developing knee pain with fever, redness and warmth around the joint, which can indicate a serious joint infection. It’s important to have this evaluated by a doctor today, preferably an orthopedist, to rule out conditions like septic arthritis. Seek urgent care right away if the pain worsens, you cannot bear weight, the redness spreads, or the fever rises sharply. This advice is not a diagnosis and further assessment is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1782,
+  "tokens_out": 824
+}

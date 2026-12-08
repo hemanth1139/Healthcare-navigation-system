@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"The scheme covers trauma care and surgery as part of its eligible emergency care and accident injuries benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme provides cashless emergency treatment and stabilization during the first 48 hours.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be performed at a notified Government or empanelled private hospital in Tamil Nadu to qualify for the cashless benefit.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers emergency stabilization, accident injuries, critical care, surgery, and trauma care.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include non-eligible cases.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include treatments outside the notified emergency period.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include non-approved services.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Patients are advised to verify specific exclusions with the scheme authority before treatment.\",\"label\":\"ENTAILED\",\"added_detail_types:\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V078",
+  "claims_count": 8
+}

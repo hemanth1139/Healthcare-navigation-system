@@ -1,0 +1,7 @@
+{
+  "text": "If my acid reflux symptoms continue after taking daily stomach acid medication for two months, should I schedule an appointment with my doctor to discuss further care?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 231,
+  "tokens_out": 36
+}

@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": true,\n  \"is_emergency\": false,\n  \"question\": \"Can you tell me about any other symptoms you’ve had, like fever or changes in the mucus?\",\n  \"options\": null,\n  \"symptoms\": [\"wet_cough\"],\n  \"severity\": null,\n  \"specialists\": [],\n  \"message\": null\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1749,
+  "tokens_out": 334
+}

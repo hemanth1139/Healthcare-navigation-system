@@ -1,0 +1,6 @@
+{
+  "text": "Should I seek immediate medical attention if my persistent hacking is accompanied by swelling in my legs, difficulty breathing while lying flat, and the production of bubbly, rose-colored phlegm?",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Am I able to receive cashless treatment for a hospital stay through the AB-PMJAY program at an authorized medical facility?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 220,
+  "tokens_out": 25
+}

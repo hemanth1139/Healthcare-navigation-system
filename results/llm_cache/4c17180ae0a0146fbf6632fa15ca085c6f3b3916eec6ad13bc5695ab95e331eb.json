@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"headache\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"You should seek emergency care immediately. Call 112 or 108 right away and do not drive yourself or wait.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

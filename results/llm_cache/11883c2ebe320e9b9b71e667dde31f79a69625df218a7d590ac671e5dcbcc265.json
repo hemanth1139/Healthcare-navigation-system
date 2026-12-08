@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"knee_pain\", \"fever\", \"redness\", \"warm_joint\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [\"Orthopedist\"],\n  \"message\": \"You have rapid knee pain with fever, redness and warmth, which can indicate a serious joint infection. Please seek emergency medical care right away by going to the nearest emergency department or calling 112 (or 108 in India). Do not drive yourself.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1835,
+  "tokens_out": 524
+}

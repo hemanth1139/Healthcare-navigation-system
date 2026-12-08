@@ -1,0 +1,7 @@
+{
+  "text": "Could my inner knee discomfort actually be caused by a problem in my hip joint instead of an injury to the leg itself?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 225,
+  "tokens_out": 42
+}

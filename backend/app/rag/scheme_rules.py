@@ -64,23 +64,58 @@ def parse_age_bounds(age_group: str) -> Tuple[Optional[int], Optional[int]]:
     return None, None
 
 
-def parse_income_ceiling(income_limit: str) -> Optional[float]:
+def parse_income_spec(income_limit: str) -> Tuple[Optional[float], Optional[float], bool]:
+    """
+    Parse official income_limit_per_annum_inr text into:
+      (base_annual_ceiling, pwd_annual_ceiling, strict_less_than).
+    Never invents hardcoded ₹120,000 / ₹500,000 defaults when no numeric INR ceiling is stated.
+    """
     t = (income_limit or "").lower().strip()
     if not t:
-        return None
-    if any(x in t for x in ["n/a", "na;", "no income", "no ceiling", "no fixed", "based on government", "based on pension"]):
-        return None
-    if "secc" in t and not re.search(r"\d{4,}", t):
-        return 500000.0
-    if any(w in t for w in ["bpl", "low-income", "low income"]) and not re.search(r"\d{4,}", t):
-        return 120000.0
+        return None, None, False
+    if any(
+        x in t
+        for x in [
+            "n/a",
+            "na;",
+            "no income",
+            "no ceiling",
+            "no single universal",
+            "no universal income ceiling",
+            "no fixed",
+            "based on government",
+            "based on pension",
+            "not income-restricted",
+            "varies by",
+            "applicable bpl threshold",
+        ]
+    ):
+        return None, None, False
+
+    strict_lt = any(phrase in t for phrase in ("less than", "strictly below", "below ₹", "below rs"))
+
+    if "per month" in t:
+        nums = [int(n) for n in re.findall(r"(\d{4,})", t.replace(",", "").replace("₹", ""))]
+        if nums:
+            base_annual = float(nums[0]) * 12.0
+            pwd_annual = float(nums[1]) * 12.0 if (len(nums) >= 2 and "disabilit" in t) else None
+            return base_annual, pwd_annual, strict_lt
+        return None, None, strict_lt
+
     lakh = re.search(r"(\d+(?:\.\d+)?)\s*lakh", t)
     if lakh:
-        return float(lakh.group(1)) * 100000.0
+        return float(lakh.group(1)) * 100000.0, None, strict_lt
+
     nums = re.findall(r"(\d{4,})", t.replace(",", "").replace("₹", ""))
     if nums:
-        return float(max(int(n) for n in nums))
-    return None
+        return float(max(int(n) for n in nums)), None, strict_lt
+
+    return None, None, False
+
+
+def parse_income_ceiling(income_limit: str) -> Optional[float]:
+    base_ceiling, _, _ = parse_income_spec(income_limit)
+    return base_ceiling
 
 
 def _get_full_scheme_record(scheme_id: str) -> Optional[Dict[str, Any]]:
@@ -110,7 +145,7 @@ def analyze_scheme(scheme: Dict[str, Any]) -> Dict[str, Any]:
     text = f"{name} {age_group} {beneficiaries} {income_raw}".lower()
 
     age_min, age_max = parse_age_bounds(age_group)
-    income_ceiling = parse_income_ceiling(income_raw)
+    income_ceiling, income_ceiling_pwd, income_strict_lt = parse_income_spec(income_raw)
 
     # Maternity schemes are for pregnant/lactating mothers, NOT for newborns/babies
     maternity = any(
@@ -137,10 +172,11 @@ def analyze_scheme(scheme: Dict[str, Any]) -> Dict[str, Any]:
         and not pensioner
         and not central_govt
     )
-    secc_or_bpl = any(w in (income_raw + " " + beneficiaries + " " + str(ec.get("bpl_or_secc_required", ""))).lower() for w in ["secc", "bpl", "low-income", "low income"])
-
-    if secc_or_bpl and income_ceiling is None:
-        income_ceiling = 120000.0
+    bpl_str = str(ec.get("bpl_or_secc_required", "")).lower()
+    secc_or_bpl = (
+        "secc 2011" in (income_raw + " " + bpl_str).lower()
+        or "bpl required" in bpl_str
+    )
 
     return {
         "scheme_id": scheme.get("scheme_id"),
@@ -151,6 +187,8 @@ def analyze_scheme(scheme: Dict[str, Any]) -> Dict[str, Any]:
         "age_max": age_max,
         "income_raw": income_raw,
         "income_ceiling": income_ceiling,
+        "income_ceiling_pwd": income_ceiling_pwd,
+        "income_strict_lt": income_strict_lt,
         "secc_or_bpl": secc_or_bpl,
         "maternity": maternity,
         "newborn": newborn,
@@ -471,11 +509,18 @@ def evaluate_scheme_from_json(
                 "source": "UNKNOWN",
             })
 
-    # Income only when JSON has a ceiling or SECC/BPL targeting
-    if flags["income_ceiling"] is not None:
+    # Income / SECC / BPL evaluation grounded strictly in healthcare_schemes.json
+    active_ceiling = flags["income_ceiling"]
+    if flags.get("income_ceiling_pwd") is not None and effective_disability == "Yes":
+        active_ceiling = flags["income_ceiling_pwd"]
+
+    if active_ceiling is not None:
         req = flags["income_raw"]
         if parsed_income is not None:
-            ok = parsed_income <= flags["income_ceiling"]
+            if flags.get("income_strict_lt"):
+                ok = parsed_income < active_ceiling
+            else:
+                ok = parsed_income <= active_ceiling
             criteria.append(_crit(
                 "cr_income_doc", "Income / Socio-Economic Category",
                 "PASS" if ok else "FAIL", True,
@@ -489,7 +534,7 @@ def evaluate_scheme_from_json(
                 f"Income details are needed because the scheme record states: {req}.",
                 "UNKNOWN", "annual_income", evidence, True,
                 "What is your approximate annual household income?", "MCQ",
-                ["Up to ₹1,20,000 / year (or valid BPL / Ration Card)", "Above ₹1,20,000 / year", "Prefer not to say"],
+                ["Below ₹1,20,000 / year", "₹1,20,000 to ₹2,52,000 / year", "Above ₹2,52,000 / year"],
             ))
             missing.append({
                 "criterion_id": "cr_income_doc",
@@ -497,11 +542,31 @@ def evaluate_scheme_from_json(
                 "label": "Annual Household Income",
                 "question": "What is your approximate annual household income?",
                 "input_type": "MCQ",
-                "options": ["Up to ₹1,20,000 / year (or valid BPL / Ration Card)", "Above ₹1,20,000 / year", "Prefer not to say"],
+                "options": ["Below ₹1,20,000 / year", "₹1,20,000 to ₹2,52,000 / year", "Above ₹2,52,000 / year"],
                 "status": "UNKNOWN",
                 "patient_value": None,
                 "source": "UNKNOWN",
             })
+    elif flags.get("secc_or_bpl"):
+        req = flags["income_raw"] or "SECC 2011 / BPL category verification"
+        criteria.append(_crit(
+            "cr_income_doc", "Income / Socio-Economic Category", "UNKNOWN", True, None, req,
+            f"This scheme has no single universal numeric INR ceiling ({req}); SECC 2011 / BPL category verification is required.",
+            "UNKNOWN", "annual_income", evidence, True,
+            "Are you listed under SECC 2011 or hold an eligible BPL/Antyodaya ration card?", "MCQ",
+            ["Yes (SECC 2011 / BPL / Antyodaya)", "No", "Unsure"],
+        ))
+        missing.append({
+            "criterion_id": "cr_income_doc",
+            "field_key": "annual_income",
+            "label": "SECC / BPL Category Status",
+            "question": "Are you listed under SECC 2011 or hold an eligible BPL/Antyodaya ration card?",
+            "input_type": "MCQ",
+            "options": ["Yes (SECC 2011 / BPL / Antyodaya)", "No", "Unsure"],
+            "status": "UNKNOWN",
+            "patient_value": None,
+            "source": "UNKNOWN",
+        })
     else:
         criteria.append(_crit(
             "cr_income_doc", "Income / Socio-Economic Category",

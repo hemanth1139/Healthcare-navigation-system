@@ -1,0 +1,7 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme discussed is the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\", \"label\": \"ENTAILED\"}, {\"claim\": \"The scheme broadly covers secondary and tertiary hospitalization, as well as major surgeries.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage is up to \\u20b925 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"The coverage limit of \\u20b925 lakh per family per year was announced in August 2026.\", \"label\": \"ENTAILED\"}, {\"claim\": \"For cashless benefit, treatment must be taken at an empanelled or government hospital.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 637,
+  "tokens_out": 189
+}

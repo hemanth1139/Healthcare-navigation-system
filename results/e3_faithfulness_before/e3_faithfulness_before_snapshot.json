@@ -1,0 +1,32 @@
+{
+  "source": "results/e3_metrics.json",
+  "integrated_faithfulness": {
+    "value": 0.927171,
+    "ci95": [
+      0.895429,
+      0.949818
+    ],
+    "n": 357,
+    "method": "llm_judge"
+  },
+  "integrated": {
+    "n_vignettes": 60,
+    "faithfulness": {
+      "value": 0.927171,
+      "ci95": [
+        0.895429,
+        0.949818
+      ],
+      "n": 357,
+      "method": "llm_judge"
+    },
+    "citation_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        0.987357,
+        1.0
+      ],
+      "n": 300
+    }
+  }
+}

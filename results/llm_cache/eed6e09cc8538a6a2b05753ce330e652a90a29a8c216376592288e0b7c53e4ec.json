@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for sharing. When was your last menstrual period and was it regular?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

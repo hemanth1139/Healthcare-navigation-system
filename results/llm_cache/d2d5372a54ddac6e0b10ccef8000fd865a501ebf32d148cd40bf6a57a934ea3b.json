@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": false,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"burning_urination\", \"urinary_urgency\"],\n  \"severity\": \"moderate\",\n  \"specialists\": [\"Urologist\", \"General Physician\"],\n  \"message\": \"You have been experiencing a burning sensation when you urinate and a frequent urge to go for the past two days, without fever, back pain, blood, or other concerning signs. This pattern suggests a urinary tract irritation or infection, which is not currently an emergency but should be evaluated by a healthcare professional within the next few days. Consider seeing a urologist or a general physician for assessment and appropriate testing. If you develop fever, blood in the urine, severe pain, or difficulty passing urine, seek urgent medical care right away. This advice is not a diagnosis and further evaluation is needed.\"\n}",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1878,
+  "tokens_out": 1031
+}

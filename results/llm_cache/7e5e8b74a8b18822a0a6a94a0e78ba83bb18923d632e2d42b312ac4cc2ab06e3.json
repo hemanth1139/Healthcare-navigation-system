@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Are you experiencing any pain, fever, or swelling?\",\"options\":null,\"symptoms\":[\"urinary_retention\",\"bladder_fullness\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1704,
+  "tokens_out": 636
+}

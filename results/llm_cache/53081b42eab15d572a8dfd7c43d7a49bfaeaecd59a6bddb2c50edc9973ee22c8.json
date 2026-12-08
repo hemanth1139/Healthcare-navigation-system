@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"How bad is the shortness of breath? Does it get worse when you walk or rest?\",\"options\":null,\"symptoms\":[\"productive_cough\",\"high_fever\",\"shortness_of_breath\",\"chest_pain\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

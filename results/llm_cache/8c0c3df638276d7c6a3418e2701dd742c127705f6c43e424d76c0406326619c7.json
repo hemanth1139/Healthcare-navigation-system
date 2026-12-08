@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":false,\"question\":null,\"options\":null,\"symptoms\":[\"flank_pain\",\"fever\",\"burning_urination\",\"vomiting\",\"shivering\",\"chills\"],\"severity\":\"severe\",\"specialists\":[\"Urologist\",\"General Physician\",\"Nephrologist\"],\"message\":\"You reported right flank pain, high fever, burning urination, vomiting, and chills. These symptoms suggest a possible infection of the urinary system that may need prompt medical evaluation. If you develop severe pain, inability to urinate, worsening fever, confusion, or persistent vomiting, seek urgent care. This is not a diagnosis, and further assessment is needed.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": 1840,
+  "tokens_out": 1694
+}

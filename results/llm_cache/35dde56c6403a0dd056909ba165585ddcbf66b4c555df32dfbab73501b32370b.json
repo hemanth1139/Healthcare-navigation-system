@@ -1,0 +1,7 @@
+{
+  "text": "Are you feeling dizzy, confused, or unusually weak right now?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1784,
+  "tokens_out": 412
+}

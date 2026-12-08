@@ -1,0 +1,7 @@
+{
+  "text": "If my knee injury meets the criteria for an urgent X-ray, what steps should I take to support my leg and manage movement until I get those images?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 244,
+  "tokens_out": 34
+}

@@ -1,0 +1,7 @@
+{
+  "text": "Should I be concerned about a brain tumor if my head pain gets worse when I lie down or strain, or if I start throwing up after waking up?",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 242,
+  "tokens_out": 33
+}

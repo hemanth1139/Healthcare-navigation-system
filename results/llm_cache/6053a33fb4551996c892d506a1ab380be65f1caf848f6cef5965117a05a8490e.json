@@ -1,0 +1,7 @@
+{
+  "text": "{\n  \"needs_more_info\": false,\n  \"is_emergency\": true,\n  \"question\": null,\n  \"options\": null,\n  \"symptoms\": [\"headache\"],\n  \"severity\": \"emergency\",\n  \"specialists\": [],\n  \"message\": \"Your sudden severe headache could be a medical emergency. Please seek emergency care immediately and call 112 or 108. Do not drive yourself or wait.\"\n}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

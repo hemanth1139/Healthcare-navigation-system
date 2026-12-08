@@ -1,0 +1,8 @@
+{
+  "text": "{\"claims\":[{\"claim\":\"Scheme Discussed: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided official records do not explicitly mention emergency stroke and neurology hospitalization by name.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers secondary and tertiary hospitalization.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers major surgeries.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The scheme covers overall cashless hospitalization for eligible families.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Coverage limits are up to ₹25 lakh per eligible family per year (as announced in August 2026).\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Treatment must be taken at an empanelled or government hospital to receive cashless benefits.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"Exclusions include routine OPD outside packages, cosmetic procedures, and non-approved treatments.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"The provided records do not contain excerpt details regarding PM-JAY coverage.\",\"label\":\"ENTAILED\",\"added_detail_types\":[]},{\"claim\":\"If you need further clarification on specific neurology packages, you can contact the CMCHIS helpline at 1800-425-3993.\",\"label\":\"ENTAILED\",\"added_detail_types[]\":[]}]}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "feature": "e3_faithfulness_judge_strict",
+  "vignette_id": "V008",
+  "claims_count": 10
+}

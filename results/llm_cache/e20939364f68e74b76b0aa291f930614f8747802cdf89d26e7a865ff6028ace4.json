@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":false,\"is_emergency\":true,\"question\":null,\"options\":null,\"symptoms\":[\"chest_pressure\",\"shortness_of_breath\",\"dizziness\",\"jaw_pain\"],\"severity\":\"emergency\",\"specialists\":[],\"message\":\"Your symptoms—tight chest pressure, shortness of breath, dizziness, and pain spreading to your jaw—could indicate a serious heart problem. Please seek emergency care right now by calling 112 (or your local emergency number) and do not drive yourself. This is not a diagnosis, but urgent medical evaluation is needed. If you feel any worsening or new symptoms, go to the nearest emergency department immediately.\"}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

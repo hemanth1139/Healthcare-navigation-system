@@ -1,0 +1,7 @@
+{
+  "text": "This summary is provided as clinical reference guidance and does not constitute a diagnosis.\n\n*   **Clinical Presentation:** Viral upper respiratory infections (URI) and influenza-like illnesses (ILI) typically present with fever, nasal congestion, rhinorrhea, fatigue, and mild body aches [1]. Coryzal symptoms (runny nose, sneezing) strongly favor a viral etiology over bacterial infections like Group A streptococcus [1].\n*   **Routine Triage:** Stable patients who are able to swallow liquids normally and breathe comfortably are generally triaged as routine or non-urgent for supportive care [1].\n*   **Red Flags (Immediate/Emergency Care):** Seek immediate care if you experience respiratory distress, such as gasping for air, inability to speak in full sentences, cyanosis, confusion, or a respiratory rate ≥30/min [2].\n*   **Upper-Airway Red Flags:** Symptoms requiring clinical evaluation include drooling, inability to swallow saliva, stridor, trismus, severe one-sided tonsil swelling, neck stiffness, or dyspnea [1].\n*   **Differentiating Factors:** Unlike uncomplicated viral URI, lower-tract pneumonia (requiring urgent care) is characterized by exertional dyspnea, pleuritic chest pain, or focal inspiratory crackles [2]. Cough persisting beyond two weeks, hemoptysis, or drenching night sweats warrant further investigation [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 841,
+  "tokens_out": 289
+}

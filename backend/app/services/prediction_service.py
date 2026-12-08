@@ -83,6 +83,11 @@ def _serialize_prediction(pred: DiseasePrediction) -> Dict[str, Any]:
         "limitations": vector.get("limitations", []),
         "original_complaint": vector.get("original_complaint", ""),
         "qa_history": vector.get("qa_history", []),
+        "slots": vector.get("slots") or {},
+        "slot_completeness": float(vector.get("slot_completeness") or 0.0),
+        "contradictions": vector.get("contradictions") or [],
+        "guideline_evidence": vector.get("guideline_evidence") or {},
+        "guideline_citations": vector.get("guideline_citations") or [],
         "disclaimer": vector.get("disclaimer", ""),
         "recommended_action": vector.get("recommended_action", ""),
         "differential": differential,
@@ -166,7 +171,7 @@ class PredictionService:
 
         # ── Deterministic rule engine (independent safety layer) ────────────
         if rule_assessment is None:
-            rule_assessment = evaluate_deterministic_rules(symptoms, cumulative_metadata)
+            rule_assessment = evaluate_deterministic_rules(symptoms, cumulative_metadata, patient_context=ctx)
         rule_status = rule_assessment.get("status", "error")
         rule_result = rule_assessment.get("result") if rule_status == "ok" else None
         rule_result = rule_result if isinstance(rule_result, dict) else None
@@ -231,7 +236,34 @@ class PredictionService:
         )
         recommended_action = (rule_result or {}).get("recommended_action") or ""
 
-        # Compose explanation: LLM narrative + deterministic rationale.
+        # Query I_guide clinical guidelines driven by structured symptom state V_t
+        guideline_res: Dict[str, Any] = {}
+        try:
+            from app.rag.pipeline import RAGPipeline
+            guideline_state = {
+                "primary_symptom": primary_sym,
+                "canonical_symptoms": canonical_list,
+                "all_symptoms": canonical_list,
+                "slots": (cumulative_metadata or {}).get("slots") or {},
+                "negative_findings": negative_findings,
+                "unknown_findings": unknown_findings,
+                "predicted_disease": predicted_disease,
+                "urgency_tier": urgency_tier,
+            }
+            guideline_res = await RAGPipeline.query_clinical_guidelines(
+                symptom_state=guideline_state,
+                patient_context=ctx,
+                k=5,
+                use_llm=False,
+            )
+        except Exception as g_exc:
+            logger.warning("[PREDICTION] Guideline RAG lookup skipped/failed: %s", g_exc)
+            guideline_res = {"status": "error", "abstained": True, "citations": [], "summary": ""}
+
+        guideline_citations = list(guideline_res.get("citations") or [])
+        guideline_summary = (guideline_res.get("summary") or "").strip() if not guideline_res.get("abstained") else ""
+
+        # Compose explanation: LLM narrative + deterministic rationale + cited guideline evidence.
         explanation_parts = []
         if assessment_message:
             explanation_parts.append(assessment_message)
@@ -240,6 +272,8 @@ class PredictionService:
                 explanation_parts.append(rule_result["explanation"])
             if rule_result.get("recommended_action"):
                 explanation_parts.append(rule_result["recommended_action"])
+        if guideline_summary:
+            explanation_parts.append(guideline_summary)
         if emergency_flag and not any("112" in p or "108" in p for p in explanation_parts):
             explanation_parts.append("Call 112 or 108 now. Do not drive yourself or travel alone if you feel unwell.")
         severity_explanation = " ".join(dict.fromkeys(explanation_parts)).strip() or (
@@ -259,6 +293,17 @@ class PredictionService:
             "limitations": limitations,
             "original_complaint": original_complaint,
             "qa_history": qa_history,
+            "slots": (cumulative_metadata or {}).get("slots") or {},
+            "slot_completeness": float((cumulative_metadata or {}).get("slot_completeness") or 0.0),
+            "contradictions": list((cumulative_metadata or {}).get("contradictions") or []),
+            "guideline_evidence": {
+                "status": guideline_res.get("status"),
+                "c_ret": guideline_res.get("c_ret"),
+                "abstained": guideline_res.get("abstained", True),
+                "query_used": guideline_res.get("query_used", ""),
+                "summary": guideline_summary,
+            },
+            "guideline_citations": guideline_citations,
             "disclaimer": disclaimer,
             "recommended_action": recommended_action,
             "rule_engine": rule_engine_meta,
@@ -359,6 +404,11 @@ class PredictionService:
             "limitations": limitations,
             "original_complaint": original_complaint,
             "qa_history": qa_history,
+            "slots": (cumulative_metadata or {}).get("slots") or {},
+            "slot_completeness": float((cumulative_metadata or {}).get("slot_completeness") or 0.0),
+            "contradictions": list((cumulative_metadata or {}).get("contradictions") or []),
+            "guideline_evidence": symptom_vector_payload["guideline_evidence"],
+            "guideline_citations": guideline_citations,
             "disclaimer": disclaimer,
             "recommended_action": recommended_action,
             "differential": differential_list,

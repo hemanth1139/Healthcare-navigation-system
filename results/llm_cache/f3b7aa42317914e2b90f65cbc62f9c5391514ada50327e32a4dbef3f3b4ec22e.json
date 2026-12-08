@@ -1,0 +1,7 @@
+{
+  "text": "{\"needs_more_info\":true,\"is_emergency\":false,\"question\":\"Are you completely unable to pass any urine at all, or can you pass small amounts with straining or a weak stream?\",\"options\":null,\"symptoms\":[\"right_flank_pain\",\"hematuria\",\"nausea\"],\"severity\":null,\"specialists\":[],\"message\":null}",
+  "model": "openai/gpt-oss-20b",
+  "temperature": 0.0,
+  "tokens_in": null,
+  "tokens_out": null
+}

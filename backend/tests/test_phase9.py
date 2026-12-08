@@ -9,6 +9,24 @@ from app.main import app
 pytestmark = pytest.mark.asyncio
 
 
+@pytest.fixture(autouse=True)
+def _mock_tips_llm(monkeypatch):
+    """Stub external Gemini call in HealthTipsAgent for offline / quota-safe testing."""
+    import json
+    import app.core.llm as llm_mod
+
+    async def _fake_gemini(*args, **kwargs):
+        return json.dumps([
+            {"title": "Stay Hydrated", "content": "Drink adequate fluids.", "category": "Self-care", "condition": "Asthma", "escalation": "Seek urgent care for breathing trouble."},
+            {"title": "Avoid Triggers", "content": "Avoid peanuts and smoke.", "category": "Monitoring", "condition": "Allergy", "escalation": "Call 108 for anaphylaxis."},
+            {"title": "Air Quality Check", "content": "Monitor local Air Quality daily.", "category": "Monitoring", "condition": "Asthma", "escalation": "Use rescue inhaler if wheezing."},
+            {"title": "Track Symptoms", "content": "Keep a symptom diary.", "category": "Self-care", "condition": "Asthma", "escalation": "See doctor if worsening."},
+            {"title": "Action Plan", "content": "Follow your written asthma plan.", "category": "When to Seek Care", "condition": "Asthma", "escalation": "Seek emergency care for severe distress."},
+        ])
+
+    monkeypatch.setattr(llm_mod, "invoke_gemini", _fake_gemini)
+
+
 async def _get_auth_headers_and_profile(ac: AsyncClient) -> dict:
     """Helper to register user, log in, create patient profile, and return auth header."""
     reg_payload = {

@@ -1,0 +1,7 @@
+{
+  "text": "How many total rupees and nutrition kits are given to eligible mothers through the Dr. Muthulakshmi Reddy Maternity Benefit Scheme?",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 203,
+  "tokens_out": 25
+}

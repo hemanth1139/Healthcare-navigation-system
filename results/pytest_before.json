@@ -1,0 +1,299 @@
+{
+  "generated_at": "2026-12-05T14:49:42.777013+00:00",
+  "timeout_s": 120,
+  "total_modules": 21,
+  "modules_passed": 13,
+  "modules_failed": 6,
+  "modules_timeout": 2,
+  "tests_passed": 130,
+  "tests_failed": 6,
+  "tests_skipped": 0,
+  "tests_errors": 2,
+  "modules": [
+    {
+      "module": "tests/test_agents.py",
+      "status": "FAIL",
+      "returncode": 1,
+      "duration_s": 47.044,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [
+        "tests/test_agents.py::test_conversational_triage_flow"
+      ],
+      "summary": "1 failed, 1 warning in 36.41s",
+      "error_text": "F                                                                        [100%]\n================================== FAILURES ===================================\n_______________________ test_conversational_triage_flow _______________________\ntests\\test_agents.py:90: in test_conversational_triage_flow\n    assert \"assessment has been completed\" in conclude_data[\"message\"]\nE   AssertionError: assert 'assessment has been completed' in 'Thank you. I have gathered enough clinical details regarding Fever, Headache. This is not a diagnosis; please discuss these symptoms with a healthcare professional.'\n------------------------------ Captured log call ------------------------------\nWARNING  app.core.llm:llm.py:390 [GROQ ROTATOR] feature=symptom_assessment model=openai/gpt-oss-120b key_slot=1 status=429 reason=RESOURCE_EXHAUSTED action=fast_failover_next_credential\nWARNING  app.core.llm:llm.py:390 [GROQ ROTATOR] feature=symptom_assessment model=openai/gpt-oss-120b key_slot=1 status=429 reason=RESOURCE_EXHAUSTED action=fast_failover_next_credential\nWARNING  app.agents.triage_agent:triage_agent.py:844 [TRIAGE] action=rule_based_fallback reason=llm_error error_type=JSONDecodeError: Expecting value: line 1 column 1 (char 0)\n============================== warnings summary ===============================\nvenv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.\n    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_agents.py::test_conversational_triage_flow - AssertionError...\n1 failed, 1 warning in 36.41s"
+    },
+    {
+      "module": "tests/test_auth.py",
+      "status": "FAIL",
+      "returncode": 1,
+      "duration_s": 31.703,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [
+        "tests/test_auth.py::test_complete_auth_lifecycle_and_security"
+      ],
+      "summary": "1 failed, 1 warning in 21.91s",
+      "error_text": "app\\services\\auth_service.py:220: in forgot_password\n    await send_password_reset_email(user.email, user.full_name, reset_token)\napp\\utils\\email.py:56: in send_password_reset_email\n    await _send_email(to_email, \"Reset Your Healthcare Navigator Password\", html)\napp\\utils\\email.py:28: in _send_email\n    await aiosmtplib.send(\nvenv\\Lib\\site-packages\\aiosmtplib\\api.py:129: in send\n    async with client:\n               ^^^^^^\nvenv\\Lib\\site-packages\\aiosmtplib\\smtp.py:201: in __aenter__\n    await self.connect()\nvenv\\Lib\\site-packages\\aiosmtplib\\smtp.py:474: in connect\n    await self._maybe_login_on_connect()\nvenv\\Lib\\site-packages\\aiosmtplib\\smtp.py:596: in _maybe_login_on_connect\n    await self.login(self._login_username, login_password)\nvenv\\Lib\\site-packages\\aiosmtplib\\smtp.py:1158: in login\n    response = await auth_method(username, password, timeout=timeout)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nvenv\\Lib\\site-packages\\aiosmtplib\\smtp.py:1270: in auth_login\n    initial_response = await self.execute_command(\nvenv\\Lib\\site-packages\\aiosmtplib\\smtp.py:613: in execute_command\n    response = await self.protocol.execute_command(\nvenv\\Lib\\site-packages\\aiosmtplib\\protocol.py:348: in execute_command\n    response = await self.read_response(timeout=timeout)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nvenv\\Lib\\site-packages\\aiosmtplib\\protocol.py:300: in read_response\n    result = await asyncio.wait_for(self._response_waiter, timeout)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nC:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\asyncio\\tasks.py:507: in wait_for\n    return await fut\n           ^^^^^^^^^\nE   aiosmtplib.errors.SMTPServerDisconnected: Unexpected EOF received\n============================== warnings summary ===============================\nvenv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.\n    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_auth.py::test_complete_auth_lifecycle_and_security - aiosmt...\n1 failed, 1 warning in 21.91s"
+    },
+    {
+      "module": "tests/test_documents.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 66.716,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "2 passed, 1 warning in 54.09s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_final_audit_fixes.py",
+      "status": "FAIL",
+      "returncode": 1,
+      "duration_s": 60.461,
+      "passed": 15,
+      "failed": 1,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [
+        "tests/test_final_audit_fixes.py::test_real_gemini_embeddings_dimension_and_semantic_search"
+      ],
+      "summary": "1 failed, 15 passed, 14 warnings in 49.55s",
+      "error_text": "tests/test_final_audit_fixes.py::test_vay_vandana_age_eligibility_matrix[60-FAIL]\n  tests\\test_final_audit_fixes.py:69: PytestWarning: The test <Function test_vay_vandana_age_eligibility_matrix[60-FAIL]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"age,expected_result\", [\ntests/test_final_audit_fixes.py::test_vay_vandana_age_eligibility_matrix[69-FAIL]\n  tests\\test_final_audit_fixes.py:69: PytestWarning: The test <Function test_vay_vandana_age_eligibility_matrix[69-FAIL]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"age,expected_result\", [\ntests/test_final_audit_fixes.py::test_vay_vandana_age_eligibility_matrix[70-PASS]\n  tests\\test_final_audit_fixes.py:69: PytestWarning: The test <Function test_vay_vandana_age_eligibility_matrix[70-PASS]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"age,expected_result\", [\ntests/test_final_audit_fixes.py::test_vay_vandana_age_eligibility_matrix[75-PASS]\n  tests\\test_final_audit_fixes.py:69: PytestWarning: The test <Function test_vay_vandana_age_eligibility_matrix[75-PASS]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"age,expected_result\", [\ntests/test_final_audit_fixes.py::test_tn_cmchis_income_eligibility[50000.0-PASS]\n  tests\\test_final_audit_fixes.py:94: PytestWarning: The test <Function test_tn_cmchis_income_eligibility[50000.0-PASS]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"income,expected_result\", [\ntests/test_final_audit_fixes.py::test_tn_cmchis_income_eligibility[120000.0-PASS]\n  tests\\test_final_audit_fixes.py:94: PytestWarning: The test <Function test_tn_cmchis_income_eligibility[120000.0-PASS]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"income,expected_result\", [\ntests/test_final_audit_fixes.py::test_tn_cmchis_income_eligibility[120001.0-FAIL]\n  tests\\test_final_audit_fixes.py:94: PytestWarning: The test <Function test_tn_cmchis_income_eligibility[120001.0-FAIL]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"income,expected_result\", [\ntests/test_final_audit_fixes.py::test_tn_cmchis_income_eligibility[250000.0-FAIL]\n  tests\\test_final_audit_fixes.py:94: PytestWarning: The test <Function test_tn_cmchis_income_eligibility[250000.0-FAIL]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"income,expected_result\", [\ntests/test_final_audit_fixes.py::test_tn_cmchis_income_eligibility[1000000.0-FAIL]\n  tests\\test_final_audit_fixes.py:94: PytestWarning: The test <Function test_tn_cmchis_income_eligibility[1000000.0-FAIL]> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    @pytest.mark.parametrize(\"income,expected_result\", [\ntests/test_final_audit_fixes.py::test_universal_scheme_income_not_required\n  tests\\test_final_audit_fixes.py:118: PytestWarning: The test <Function test_universal_scheme_income_not_required> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    def test_universal_scheme_income_not_required():\ntests/test_final_audit_fixes.py::test_all_20_schemes_context_resolution\n  tests\\test_final_audit_fixes.py:134: PytestWarning: The test <Function test_all_20_schemes_context_resolution> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    def test_all_20_schemes_context_resolution():\ntests/test_final_audit_fixes.py::test_unsupported_state_scheme_not_defaulted_to_pmjay\n  tests\\test_final_audit_fixes.py:150: PytestWarning: The test <Function test_unsupported_state_scheme_not_defaulted_to_pmjay> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.\n    def test_unsupported_state_scheme_not_defaulted_to_pmjay():\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_final_audit_fixes.py::test_real_gemini_embeddings_dimension_and_semantic_search\n1 failed, 15 passed, 14 warnings in 49.55s"
+    },
+    {
+      "module": "tests/test_gemini_rotator.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 10.425,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "5 passed, 1 warning in 0.95s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_hospitals.py",
+      "status": "TIMEOUT",
+      "returncode": -1,
+      "duration_s": 120.065,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 1,
+      "failing_tests": [],
+      "summary": "..",
+      "error_text": "TIMEOUT after 120s\n.."
+    },
+    {
+      "module": "tests/test_hospitals_travel_time.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 47.07,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "6 passed, 1 warning in 36.50s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_phase10.py",
+      "status": "FAIL",
+      "returncode": 1,
+      "duration_s": 15.644,
+      "passed": 2,
+      "failed": 1,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [
+        "tests/test_phase10.py::test_dashboard_and_settings_endpoints"
+      ],
+      "summary": "1 failed, 2 passed, 2 warnings in 9.06s",
+      "error_text": ".F.                                                                      [100%]\n================================== FAILURES ===================================\n____________________ test_dashboard_and_settings_endpoints ____________________\ntests\\test_phase10.py:80: in test_dashboard_and_settings_endpoints\n    assert res_get_set.json()[\"theme\"] == \"light\"\nE   AssertionError: assert 'dark' == 'light'\nE     \nE     - light\nE     + dark\n============================== warnings summary ===============================\nvenv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.\n    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber\ntests/test_phase10.py::test_guardrails_evaluation\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\google\\genai\\_api_client.py:1593: DeprecationWarning: Inheritance class AiohttpClientSession from ClientSession is discouraged\n    class AiohttpClientSession(aiohttp.ClientSession):  # type: ignore[misc]\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_phase10.py::test_dashboard_and_settings_endpoints - Asserti...\n1 failed, 2 passed, 2 warnings in 9.06s"
+    },
+    {
+      "module": "tests/test_phase9.py",
+      "status": "FAIL",
+      "returncode": 1,
+      "duration_s": 14.697,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [
+        "tests/test_phase9.py::test_daily_health_tips"
+      ],
+      "summary": "1 failed, 2 warnings in 7.15s",
+      "error_text": "F                                                                        [100%]\n================================== FAILURES ===================================\n___________________________ test_daily_health_tips ____________________________\ntests\\test_phase9.py:54: in test_daily_health_tips\n    assert any(\"Air Quality\" in title for title in tips_titles) or len(tips) >= 3\nE   AssertionError: assert (False or 2 >= 3)\nE    +  where False = any(<generator object test_daily_health_tips.<locals>.<genexpr> at 0x0000018AEF63FAC0>)\nE    +  and   2 = len([{'tipId': 'tip-f84603d54d', 'title': 'Follow the assessment plan', 'content': 'Use the next-step guidance from your a...orse, and any new symptoms. This can help a clinician understand the change over time.', 'category': 'Self-care', ...}])\n------------------------------ Captured log call ------------------------------\nERROR    app.agents.tips_agent:tips_agent.py:166 Failed to generate dynamic health tips: name 'pos' is not defined\n============================== warnings summary ===============================\nvenv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.\n    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber\ntests/test_phase9.py::test_daily_health_tips\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\google\\genai\\_api_client.py:1593: DeprecationWarning: Inheritance class AiohttpClientSession from ClientSession is discouraged\n    class AiohttpClientSession(aiohttp.ClientSession):  # type: ignore[misc]\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_phase9.py::test_daily_health_tips - AssertionError: assert ...\n1 failed, 2 warnings in 7.15s"
+    },
+    {
+      "module": "tests/test_predictions.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 12.973,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "1 passed, 1 warning in 7.64s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_profile.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 11.845,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "1 passed, 1 warning in 2.04s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_profile_eligibility.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 97.291,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "4 passed, 4 warnings in 86.78s (0:01:26)",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_records.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 7.789,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "1 passed, 2 warnings in 2.58s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_rule_engine_integration.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 25.519,
+      "passed": 33,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "33 passed, 1 warning in 18.41s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_rules.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 7.246,
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "18 passed, 1 warning in 1.56s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_scheme_rag_actionability.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 66.809,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "4 passed, 7 warnings in 60.55s (0:01:00)",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_schemes.py",
+      "status": "TIMEOUT",
+      "returncode": -1,
+      "duration_s": 120.023,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 1,
+      "failing_tests": [],
+      "summary": ".....",
+      "error_text": "TIMEOUT after 120s\n....."
+    },
+    {
+      "module": "tests/test_schemes_rag_all_20.py",
+      "status": "FAIL",
+      "returncode": 1,
+      "duration_s": 29.249,
+      "passed": 5,
+      "failed": 1,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [
+        "tests/test_schemes_rag_all_20.py::test_vector_store_all_20_schemes_indexed"
+      ],
+      "summary": "1 failed, 5 passed, 4 warnings in 24.83s",
+      "error_text": "..F...                                                                   [100%]\n================================== FAILURES ===================================\n__________________ test_vector_store_all_20_schemes_indexed ___________________\ntests\\test_schemes_rag_all_20.py:74: in test_vector_store_all_20_schemes_indexed\n    assert len(vs.documents) >= 200\nE   AssertionError: assert 14 >= 200\nE    +  where 14 = len([{'text': '%PDF-1.4 Mock Government Income Certificate Content', 'embedding': [-0.07461125780091551, -0.06876888287398...heme_C02', 'scheme_name': 'Ayushman Vay Vandana Card (PM-JAY for 70+)', 'official_url': 'https://pmjay.gov.in/'}}, ...])\nE    +    where [{'text': '%PDF-1.4 Mock Government Income Certificate Content', 'embedding': [-0.07461125780091551, -0.06876888287398...heme_C02', 'scheme_name': 'Ayushman Vay Vandana Card (PM-JAY for 70+)', 'official_url': 'https://pmjay.gov.in/'}}, ...] = <app.rag.vectorstore.VectorStore object at 0x000002637C13C590>.documents\n---------------------------- Captured stdout call -----------------------------\n[INFO] Vector store loaded: 14 chunks.\n============================== warnings summary ===============================\nvenv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\fastapi\\telemetry\\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.\n    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber\ntests/test_schemes_rag_all_20.py::test_rag_no_default_ab_pmjay_for_accident_query\ntests/test_schemes_rag_all_20.py::test_rag_no_default_ab_pmjay_for_accident_query\ntests/test_schemes_rag_all_20.py::test_rag_no_default_ab_pmjay_for_accident_query\n  H:\\Healthcare-navigation-system\\backend\\venv\\Lib\\site-packages\\google\\genai\\_api_client.py:1593: DeprecationWarning: Inheritance class AiohttpClientSession from ClientSession is discouraged\n    class AiohttpClientSession(aiohttp.ClientSession):  # type: ignore[misc]\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nFAILED tests/test_schemes_rag_all_20.py::test_vector_store_all_20_schemes_indexed\n1 failed, 5 passed, 4 warnings in 24.83s"
+    },
+    {
+      "module": "tests/test_schemes_rag_resilience.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 12.696,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "9 passed, 1 warning in 8.29s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_symptom_assessment.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 30.337,
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "12 passed, 1 warning in 27.40s",
+      "error_text": ""
+    },
+    {
+      "module": "tests/test_symptom_triage_clinical.py",
+      "status": "PASS",
+      "returncode": 0,
+      "duration_s": 8.755,
+      "passed": 12,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0,
+      "failing_tests": [],
+      "summary": "12 passed, 2 warnings in 5.26s",
+      "error_text": ""
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "text": "If I am managing my acute illness at home, at what point should I schedule a formal doctor's visit if my condition fails to get better or gets worse despite supportive care?",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

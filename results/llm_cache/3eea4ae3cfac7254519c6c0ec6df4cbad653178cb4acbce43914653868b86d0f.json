@@ -1,0 +1,5 @@
+{
+  "text": "```json\n{\"claims\": [{\"claim\": \"The scheme discussed is the Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS).\", \"label\": \"ENTAILED\"}, {\"claim\": \"The official records do not contain specific package details for emergency stroke or neurology hospitalization.\", \"label\": \"ENTAILED\"}, {\"claim\": \"CMCHIS provides cashless hospitalization for secondary and tertiary hospitalization, major surgeries, oncology, and cardiac procedures.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Coverage is up to \\u20b925 lakh per eligible family per year.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Treatment must be received at an empanelled or government hospital to qualify for cashless benefits.\", \"label\": \"ENTAILED\"}, {\"claim\": \"Exclusions include routine out-patient department (OPD) visits outside of approved packages, cosmetic procedures, and non-approved treatments.\", \"label\": \"ENTAILED\"}]}\n```",
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0.0
+}

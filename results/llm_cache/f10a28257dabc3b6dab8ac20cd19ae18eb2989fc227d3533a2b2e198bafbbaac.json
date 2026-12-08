@@ -1,0 +1,7 @@
+{
+  "text": "Thanks for sharing. How would you describe how the pain has changed since it began?",
+  "model": "openai/gpt-oss-120b",
+  "temperature": 0.0,
+  "tokens_in": 1778,
+  "tokens_out": 232
+}

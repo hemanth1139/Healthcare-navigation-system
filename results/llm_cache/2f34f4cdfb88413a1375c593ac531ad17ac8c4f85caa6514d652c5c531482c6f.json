@@ -1,0 +1,7 @@
+{
+  "text": "This summary is for clinical reference guidance only and does not constitute a diagnosis.\n\n*   **Emergency Red Flags:** Sudden onset of facial drooping and slurred speech are recognized as acute neurological deficits under the BE-FAST mnemonic [1]. These symptoms, along with unilateral weakness or gait ataxia, are classified as immediate emergencies [1, 2].\n*   **Required Level of Care:** Patients exhibiting these symptoms must not wait for improvement; immediate action is required by calling emergency services (108 or 112) for transport to a stroke-ready center [1].\n*   **Clinical Priority:** Establishing the exact \"last known well\" (LKW) timestamp is critical for determining eligibility for time-sensitive reperfusion treatments [1]. Prehospital notification is recommended to minimize delays in diagnostic imaging and care [1].\n*   **Safety-Netting:** Facial droop and slurred speech are explicitly listed as universal organ-specific escalation triggers that mandate immediate emergency medical evaluation [2].",
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.0,
+  "tokens_in": 1044,
+  "tokens_out": 203
+}
