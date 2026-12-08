@@ -1,12 +1,16 @@
-# 🏥 Healthcare Navigation System
+# 🏥 Healthcare Navigation System (ArogyaPath)
 
-A full-stack AI-powered healthcare navigation platform that helps citizens discover government health schemes, find nearby hospitals, check symptom-based triage, manage medical records, and predict specialist recommendations — all through a single unified interface.
+A rule-guarded LLM healthcare navigation platform that combines multi-turn symptom intake, an upward-only urgency floor, retrieval-augmented generation (RAG) over government health schemes and clinical guidelines, criterion-level scheme eligibility checking, and geospatial facility discovery over a Tamil Nadu facility registry. This repository also contains the full evaluation harness (experiments E1–E8), all datasets, and all reported results for the accompanying research paper.
+
+> **Research prototype — advisory only, not a medical device.** All evaluation data is synthetic; no real patient data is used. The urgency floor is a deterministic safety layer over an LLM, not a clinically validated triage system.
 
 ---
 
 ## 📋 Table of Contents
 
 - [Project Overview](#-project-overview)
+- [Research Evaluation (E1–E8)](#-research-evaluation-e1e8)
+- [Datasets & Results](#-datasets--results)
 - [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
 - [Features](#-features)
@@ -14,6 +18,7 @@ A full-stack AI-powered healthcare navigation platform that helps citizens disco
 - [Environment Setup](#-environment-setup)
 - [Running the Backend](#-running-the-backend)
 - [Running the Frontend](#-running-the-frontend)
+- [Running the Evaluations](#-running-the-evaluations)
 - [API Reference](#-api-reference)
 - [Database](#-database)
 
@@ -21,7 +26,49 @@ A full-stack AI-powered healthcare navigation platform that helps citizens disco
 
 ## 🔍 Project Overview
 
-The Healthcare Navigation System is designed to bridge the gap between citizens and India's public healthcare infrastructure. It uses Google Gemini LLMs and a RAG (Retrieval-Augmented Generation) pipeline to provide accurate, document-grounded answers about government health schemes (PM-JAY, Ayushman Vay Vandana, Tamil Nadu state schemes, etc.).
+The Healthcare Navigation System bridges the gap between citizens and India's public healthcare infrastructure. It combines:
+
+- **Symptom intake & triage** — a LangGraph conversational agent (Groq gpt-oss models) with a deterministic offline finite-state fallback, a 35-symptom extractor, and 23 clinical decision rules.
+- **Upward-only urgency floor** — `U_final = max(U_LLM, U_rule)`: deterministic rules can raise but never lower LLM-assigned urgency.
+- **RAG over schemes & guidelines** — 20 government schemes (269 chunks) and 20 clinical guidelines (360 child chunks), embedded with `all-MiniLM-L6-v2`, fused with BM25 (`α=0.6`), reranked (cross-encoder or lexical fallback), with heuristic abstention.
+- **Eligibility engine** — deterministic `PASS / FAIL / UNKNOWN / NOT_REQUIRED` criterion evaluation; an LLM explains verdicts without altering them.
+- **Facility discovery** — merged CMCHIS + PM-JAY + Nammai Kakkum registry (3,171 Tamil Nadu facilities), Overpass fallback, Haversine + OSRM routing.
+
+The system uses Google Gemini and Groq LLMs. See `results/REPO_MAP.md` for a detailed module map.
+
+---
+
+## 🧪 Research Evaluation (E1–E8)
+
+The `eval/` directory contains the reproducible evaluation harness for the paper:
+
+| Experiment | What it measures | Key script |
+|---|---|---|
+| **E1** | Triage safety on 100 guideline-derived vignettes (30 dev / 70 test), 6 arms incl. LLM-only, rules-off, and three urgency-floor configurations | `eval/run_e1.py` |
+| **E2** | Implementation check that the urgency merge is upward-only (property test) | `eval/run_e2.py` |
+| **E3** | Retrieval NDCG@5 / Hit@5 / MRR on scheme & guideline corpora + faithfulness judging | `eval/run_e3.py` |
+| **E4** | Eligibility conformance: rule engine vs. specification oracle on 800 profiles, vs. LLM baselines | `eval/run_e4.py`, `eval/run_e4_longctx.py` |
+| **E5** | Facility registry audit — out-of-bounding-box coordinate check on 200 sampled facilities | `eval/run_e5.py` |
+| **E6** | End-to-end latency timings (p50/p95) over recorded sessions | `eval/run_e6.py` |
+| **E7** | Demographic-sensitivity audit (360 swaps × 2 floor configs) | `eval/run_e7.py`, `eval/run_e7_ue.py` |
+| **E8** | Per-user document-store isolation unit tests | `eval/run_pytest_audit.py` + `backend/tests/` |
+
+Hyperparameters (`α`, `τ`) and the floor configuration were selected on the dev split (seed 42) before the test evaluation; all LLM calls used temperature 0 with disk-cached responses (`results/llm_cache/`, configured in `eval/config.yaml`).
+
+---
+
+## 📊 Datasets & Results
+
+| Path | Contents |
+|---|---|
+| `data/vignettes/` | E1 dataset: `vignettes_draft.jsonl`, `gold.jsonl` (author-labeled tiers + gold symptoms), `annotation_sheet_A/B.csv` |
+| `data/tamil_tanglish/` | Language assets of the earlier Tamil/Tanglish prototype: Tanglish lexicon, multilingual keywords, symptom ontology (with `label_ta`), native-speaker review sheet, and synthetic trilingual eval CSVs |
+| `hospital/` | Facility source registries: CMCHIS, PM-JAY, Nammai Kakkum CSVs + merged `empanelment_registry` |
+| `backend/healthcare_schemes.json` | 20 schemes, 269 chunks (scheme corpus for E3/E4) |
+| `backend/clinical_guidelines.json` | 20 de-identified guidelines, 80 sections, 360 child chunks (guideline corpus for E3) |
+| `results/` | All reported metrics, per-item predictions, raw sessions, timings, faithfulness reviews, and the LLM cache |
+
+`results/SUMMARY.md`, `results/REPO_MAP.md`, and `results/FIX_LOG.md` document the analysis pipeline and known caveats.
 
 ---
 
@@ -89,7 +136,15 @@ Healthcare-navigation-system/
     │   └── core/              # Database engine & base config
     ├── alembic/               # Database migration scripts
     ├── requirements.txt       # Python dependencies
-    └── healthcare_schemes.json # Seed data for government schemes
+    ├── healthcare_schemes.json # Seed data for government schemes (20 schemes, 269 chunks)
+    └── clinical_guidelines.json # 20 de-identified clinical guidelines (360 chunks)
+│
+├── eval/                      # E1–E8 evaluation harness (see above)
+├── data/
+│   ├── vignettes/             # E1 vignette dataset + annotation sheets
+│   └── tamil_tanglish/        # Tamil/Tanglish prototype language assets
+├── hospital/                  # Facility source registries (CMCHIS, PM-JAY, Nammai Kakkum)
+└── results/                   # All evaluation metrics, per-item data, timings, LLM cache
 ```
 
 ---
@@ -198,6 +253,7 @@ alembic upgrade head
 
 # 5. Initialize database with seed data
 python scripts/seed_schemes.py
+python scripts/seed_guidelines.py
 python scripts/seed_chennai_hospitals.py
 python scripts/seed_demo_user.py
 
@@ -241,6 +297,36 @@ npm start
 # Run ESLint
 npm run lint
 ```
+
+---
+
+## 🧪 Running the Evaluations
+
+The evaluation harness lives in `eval/` and writes all artifacts to `results/`. Config is in `eval/config.yaml` (seed 42, temperature 0, spend cap $5).
+
+```bash
+# From the repo root, with the backend virtualenv active
+cd backend && source venv/Scripts/activate   # Windows; venv/bin/activate elsewhere
+cd ..
+
+# Individual experiments
+python -m eval.run_e1     # triage safety (E1)
+python -m eval.run_e3     # retrieval + faithfulness (E3)
+python -m eval.run_e4     # eligibility conformance (E4)
+python -m eval.run_e5     # facility coordinate audit (E5)
+python -m eval.run_e6     # latency timings (E6)
+python -m eval.run_e7     # demographic sensitivity (E7)
+python -m eval.run_e2     # urgency-merge property test (E2)
+python -m eval.run_pytest_audit   # isolation unit tests (E8)
+
+# Or run the full pipeline
+python -m eval.run_all
+```
+
+Notes:
+- E1/E3/E4/E7 call LLM APIs (Groq, Gemini); responses are disk-cached under `results/llm_cache/`, so re-runs are free and deterministic where cache hits occur.
+- `results/` already contains every artifact reported in the paper — you can inspect metrics without re-running anything.
+- See `results/SUMMARY.md` and `results/REPO_MAP.md` for the analysis pipeline and module map.
 
 ---
 
